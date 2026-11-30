@@ -1,0 +1,3388 @@
+[
+  {
+    "id": "KK-01",
+    "legacyId": "kahve-kosesi-01",
+    "anchor": "kk-01",
+    "title": "Modern Minimalist Ahşap Kulplu Kahve Köşesi ve Fincan Ünitesi",
+    "category": "console",
+    "categoryLabel": "Konsol Tipi Kahve Ünitesi",
+    "architectureNote": "Alt konsol yüksekliği (üst dolap duvar ölçünüze göre planlanır)",
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-001.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-001.webp",
+      "/images/kahve-kosesi/kahve-kosesi-002.webp",
+      "/images/kahve-kosesi/kahve-kosesi-003.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140,
+        160
+      ],
+      "height": [
+        85,
+        90,
+        95
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 60,
+        "max": 220
+      },
+      "height": {
+        "min": 70,
+        "max": 120
+      },
+      "depth": {
+        "min": 30,
+        "max": 65
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-02",
+    "legacyId": "kahve-kosesi-02",
+    "anchor": "kk-02",
+    "title": "İskandinav Meşe Gövdeli Çok Raflı Barista Kahve İstasyonu",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-004.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-004.webp",
+      "/images/kahve-kosesi/kahve-kosesi-005.webp",
+      "/images/kahve-kosesi/kahve-kosesi-006.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        90,
+        100,
+        120,
+        140
+      ],
+      "height": [
+        180,
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-03",
+    "legacyId": "kahve-kosesi-03",
+    "anchor": "kk-03",
+    "title": "Rustik Masif Ahşap Tablalı Fonksiyonel Kahve Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-007.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-007.webp",
+      "/images/kahve-kosesi/kahve-kosesi-008.webp",
+      "/images/kahve-kosesi/kahve-kosesi-009.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        90,
+        100,
+        120,
+        140
+      ],
+      "height": [
+        180,
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-04",
+    "legacyId": "kahve-kosesi-04",
+    "anchor": "kk-04",
+    "title": "İki Kapaklı Geniş Kiler Bölmeli Çok Amaçlı Kahve Dolabı",
+    "category": "mini",
+    "categoryLabel": "Mini / Kompakt Kahve Dolabı",
+    "architectureNote": "Dar dikey kule mimarisi",
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-010.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-010.webp",
+      "/images/kahve-kosesi/kahve-kosesi-011.webp",
+      "/images/kahve-kosesi/kahve-kosesi-012.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        45,
+        55,
+        60,
+        70
+      ],
+      "height": [
+        175,
+        185,
+        195
+      ],
+      "depth": [
+        35,
+        40,
+        45
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 35,
+        "max": 120
+      },
+      "height": {
+        "min": 140,
+        "max": 230
+      },
+      "depth": {
+        "min": 28,
+        "max": 55
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-05",
+    "legacyId": "kahve-kosesi-05",
+    "anchor": "kk-05",
+    "title": "Led Aydınlatmalı Füme Temperli Cam Kapaklı 4 Kapaklı Kahve Ünitesi",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-013.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-013.webp",
+      "/images/kahve-kosesi/kahve-kosesi-014.webp",
+      "/images/kahve-kosesi/kahve-kosesi-015.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-06",
+    "legacyId": "kahve-kosesi-06",
+    "anchor": "kk-06",
+    "title": "Entegre Spot Aydınlatmalı Vitrinli 5 Kapaklı Lüks Kahve İstasyonu",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-016.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-016.webp",
+      "/images/kahve-kosesi/kahve-kosesi-017.webp",
+      "/images/kahve-kosesi/kahve-kosesi-018.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        120,
+        140,
+        160,
+        180
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-07",
+    "legacyId": "kahve-kosesi-07",
+    "anchor": "kk-07",
+    "title": "Kompakt Askılıklı Fincan Raflı Ahşap Mutfak Kahve Köşesi",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-019.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-019.webp",
+      "/images/kahve-kosesi/kahve-kosesi-020.webp",
+      "/images/kahve-kosesi/kahve-kosesi-021.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        120,
+        140,
+        160,
+        180
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-08",
+    "legacyId": "kahve-kosesi-08",
+    "anchor": "kk-08",
+    "title": "Özel Ölçü Raf Bölmeli Geniş Tezgahlı Konsol Kahve Ünitesi (120x62 cm)",
+    "category": "console",
+    "categoryLabel": "Konsol Tipi Kahve Ünitesi",
+    "architectureNote": "Duvar tipi üst kahve dolabı modülü",
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-022.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-022.webp",
+      "/images/kahve-kosesi/kahve-kosesi-023.webp",
+      "/images/kahve-kosesi/kahve-kosesi-024.webp"
+    ],
+    "referenceDimensions": {
+      "width": 120,
+      "height": 62,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        90,
+        100,
+        120,
+        140
+      ],
+      "height": [
+        55,
+        62,
+        70,
+        80
+      ],
+      "depth": [
+        32,
+        35,
+        40
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 60,
+        "max": 200
+      },
+      "height": {
+        "min": 40,
+        "max": 110
+      },
+      "depth": {
+        "min": 25,
+        "max": 50
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-09",
+    "legacyId": "kahve-kosesi-09",
+    "anchor": "kk-09",
+    "title": "Dört Kapaklı ve Çift Çekmeceli Çatal-Bıçak & Kapsül Düzenleyicili Kahve Dolabı",
+    "category": "console",
+    "categoryLabel": "Konsol Tipi Kahve Ünitesi",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-025.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-025.webp",
+      "/images/kahve-kosesi/kahve-kosesi-026.webp",
+      "/images/kahve-kosesi/kahve-kosesi-027.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        90,
+        100,
+        120,
+        140
+      ],
+      "height": [
+        85,
+        90,
+        95
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 60,
+        "max": 220
+      },
+      "height": {
+        "min": 70,
+        "max": 120
+      },
+      "depth": {
+        "min": 30,
+        "max": 65
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-10",
+    "legacyId": "kahve-kosesi-10",
+    "anchor": "kk-10",
+    "title": "Yedi Kapaklı İki Çekmeceli Geniş Hacimli Çok Fonksiyonlu Kiler & Kahve Dolabı",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-028.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-028.webp",
+      "/images/kahve-kosesi/kahve-kosesi-029.webp",
+      "/images/kahve-kosesi/kahve-kosesi-030.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        120,
+        140,
+        160,
+        180
+      ],
+      "height": [
+        185,
+        195,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-11",
+    "legacyId": "kahve-kosesi-11",
+    "anchor": "kk-11",
+    "title": "Dört Kapaklı Açık Teşhir Raflı Mutfak Kahve İstasyonu",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-031.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-031.webp",
+      "/images/kahve-kosesi/kahve-kosesi-032.webp",
+      "/images/kahve-kosesi/kahve-kosesi-033.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        80,
+        90,
+        100,
+        120
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-12",
+    "legacyId": "kahve-kosesi-12",
+    "anchor": "kk-12",
+    "title": "Dört Kapaklı Simetrik Orta Bölmeli Barista Servis Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-034.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-034.webp",
+      "/images/kahve-kosesi/kahve-kosesi-035.webp",
+      "/images/kahve-kosesi/kahve-kosesi-036.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-13",
+    "legacyId": "kahve-kosesi-13",
+    "anchor": "kk-13",
+    "title": "Üç Çekmeceli Dört Kapaklı Geniş Depolamalı Kahve Dolabı",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-037.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-037.webp",
+      "/images/kahve-kosesi/kahve-kosesi-038.webp",
+      "/images/kahve-kosesi/kahve-kosesi-039.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        160,
+        180,
+        200
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-14",
+    "legacyId": "kahve-kosesi-14",
+    "anchor": "kk-14",
+    "title": "180 cm Dokuz Kapaklı Tam Boy Mimari Mutfak & Kahve Depolama Ünitesi",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-040.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-040.webp",
+      "/images/kahve-kosesi/kahve-kosesi-041.webp",
+      "/images/kahve-kosesi/kahve-kosesi-042.webp"
+    ],
+    "referenceDimensions": {
+      "width": 180,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        160,
+        180,
+        200,
+        220
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-15",
+    "legacyId": "kahve-kosesi-15",
+    "anchor": "kk-15",
+    "title": "Katlanabilir Açılır Masalı Kompakt Kahve Köşesi (70 cm)",
+    "category": "mini",
+    "categoryLabel": "Mini / Kompakt Kahve Dolabı",
+    "architectureNote": "Katlanabilir masa kanadı dahil modüler yerleşim",
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-043.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-043.webp",
+      "/images/kahve-kosesi/kahve-kosesi-044.webp",
+      "/images/kahve-kosesi/kahve-kosesi-045.webp"
+    ],
+    "referenceDimensions": {
+      "width": 70,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        60,
+        70,
+        80
+      ],
+      "height": [
+        170,
+        180,
+        190
+      ],
+      "depth": [
+        35,
+        40,
+        45
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 35,
+        "max": 120
+      },
+      "height": {
+        "min": 140,
+        "max": 230
+      },
+      "depth": {
+        "min": 28,
+        "max": 55
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-16",
+    "legacyId": "kahve-kosesi-16",
+    "anchor": "kk-16",
+    "title": "Yüksek Boy Kiler & Barista Kahve Dolabı (190x80 cm)",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-046.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-046.webp",
+      "/images/kahve-kosesi/kahve-kosesi-047.webp",
+      "/images/kahve-kosesi/kahve-kosesi-048.webp"
+    ],
+    "referenceDimensions": {
+      "width": 80,
+      "height": 190,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-17",
+    "legacyId": "kahve-kosesi-17",
+    "anchor": "kk-17",
+    "title": "Mat Beyaz Lake Kapaklı Çok Raflı Geniş Hacimli Kahve Dolabı",
+    "category": "console",
+    "categoryLabel": "Konsol Tipi Kahve Ünitesi",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-049.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-049.webp",
+      "/images/kahve-kosesi/kahve-kosesi-050.webp",
+      "/images/kahve-kosesi/kahve-kosesi-051.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        80,
+        100,
+        120,
+        140
+      ],
+      "height": [
+        85,
+        90,
+        95
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 60,
+        "max": 220
+      },
+      "height": {
+        "min": 70,
+        "max": 120
+      },
+      "depth": {
+        "min": 30,
+        "max": 65
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-18",
+    "legacyId": "kahve-kosesi-18",
+    "anchor": "kk-18",
+    "title": "İki Modüllü Çift Gövdeli Kiler & Kahve Köşesi Dolabı (190x120 cm)",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-052.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-052.webp",
+      "/images/kahve-kosesi/kahve-kosesi-053.webp",
+      "/images/kahve-kosesi/kahve-kosesi-054.webp"
+    ],
+    "referenceDimensions": {
+      "width": 120,
+      "height": 190,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140,
+        160
+      ],
+      "height": [
+        180,
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-19",
+    "legacyId": "kahve-kosesi-19",
+    "anchor": "kk-19",
+    "title": "Zeytin Yeşili Lake Kapaklı Yüksek Hacimli Kiler & Kahve Köşesi (190x120 cm)",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-055.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-055.webp",
+      "/images/kahve-kosesi/kahve-kosesi-056.webp",
+      "/images/kahve-kosesi/kahve-kosesi-057.webp"
+    ],
+    "referenceDimensions": {
+      "width": 120,
+      "height": 190,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140,
+        160
+      ],
+      "height": [
+        180,
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-20",
+    "legacyId": "kahve-kosesi-20",
+    "anchor": "kk-20",
+    "title": "Ferah Açık Raflı Çift Kapaklı Pratik Tezgah Mutfak Kahve Dolabı",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-058.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-058.webp",
+      "/images/kahve-kosesi/kahve-kosesi-059.webp",
+      "/images/kahve-kosesi/kahve-kosesi-060.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        160,
+        180,
+        200
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-21",
+    "legacyId": "kahve-kosesi-21",
+    "anchor": "kk-21",
+    "title": "Geniş Tezgahlı Akıllı Raf Düzenekli Kahve İstasyonu (85 cm)",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-061.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-061.webp",
+      "/images/kahve-kosesi/kahve-kosesi-062.webp",
+      "/images/kahve-kosesi/kahve-kosesi-063.webp"
+    ],
+    "referenceDimensions": {
+      "width": 85,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        75,
+        85,
+        95,
+        110
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-22",
+    "legacyId": "kahve-kosesi-22",
+    "anchor": "kk-22",
+    "title": "Ahşap Çerçeve Kapaklı Fincan Askılıklı Kompakt Kahve Köşesi",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-064.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-064.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-23",
+    "legacyId": "kahve-kosesi-23",
+    "anchor": "kk-23",
+    "title": "Mat Beyaz Kiler Boyutlu Açık Tezgahlı Kahve Dolabı (160 cm)",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-065.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-065.webp",
+      "/images/kahve-kosesi/kahve-kosesi-066.webp",
+      "/images/kahve-kosesi/kahve-kosesi-067.webp"
+    ],
+    "referenceDimensions": {
+      "width": 160,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        160,
+        180,
+        200
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-24",
+    "legacyId": "kahve-kosesi-24",
+    "anchor": "kk-24",
+    "title": "Doğal Ahşap Dokulu Geniş Hacimli Kapaklı Kahve İstasyonu",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-068.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-068.webp",
+      "/images/kahve-kosesi/kahve-kosesi-069.webp",
+      "/images/kahve-kosesi/kahve-kosesi-070.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        170,
+        180,
+        190
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-25",
+    "legacyId": "kahve-kosesi-25",
+    "anchor": "kk-25",
+    "title": "Doğal Meşe Kaplamalı Tek Modüllü Barista Kahve Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-071.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-071.webp",
+      "/images/kahve-kosesi/kahve-kosesi-072.webp",
+      "/images/kahve-kosesi/kahve-kosesi-073.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        80,
+        90,
+        100,
+        120
+      ],
+      "height": [
+        180,
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-26",
+    "legacyId": "kahve-kosesi-26",
+    "anchor": "kk-26",
+    "title": "Dar Mekanlara Özel Çekmeceli Kompakt Kahve İstasyonu (80 cm)",
+    "category": "mini",
+    "categoryLabel": "Mini / Kompakt Kahve Dolabı",
+    "architectureNote": "Dar mekanlara özel kompakt istasyon",
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-074.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-074.webp",
+      "/images/kahve-kosesi/kahve-kosesi-075.webp",
+      "/images/kahve-kosesi/kahve-kosesi-076.webp"
+    ],
+    "referenceDimensions": {
+      "width": 80,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        60,
+        70,
+        80,
+        90
+      ],
+      "height": [
+        175,
+        185,
+        195
+      ],
+      "depth": [
+        35,
+        40,
+        45
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 35,
+        "max": 120
+      },
+      "height": {
+        "min": 140,
+        "max": 230
+      },
+      "depth": {
+        "min": 28,
+        "max": 55
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-27",
+    "legacyId": "kahve-kosesi-27",
+    "anchor": "kk-27",
+    "title": "Dört Modüllü Dev Kiler & Barista Komple Depolama Sistemi (190x240 cm)",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-077.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-077.webp",
+      "/images/kahve-kosesi/kahve-kosesi-078.webp",
+      "/images/kahve-kosesi/kahve-kosesi-079.webp"
+    ],
+    "referenceDimensions": {
+      "width": 240,
+      "height": 190,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        180,
+        200,
+        220,
+        240
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220,
+        240
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-28",
+    "legacyId": "kahve-kosesi-28",
+    "anchor": "kk-28",
+    "title": "Zarif Çizgili İki Kapaklı Teşhir Raflı Kahve Köşesi",
+    "category": "mini",
+    "categoryLabel": "Mini / Kompakt Kahve Dolabı",
+    "architectureNote": "Alçak kompakt servis dolabı",
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-080.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-080.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        60,
+        70,
+        80,
+        90
+      ],
+      "height": [
+        85,
+        90,
+        95
+      ],
+      "depth": [
+        35,
+        40,
+        45
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 35,
+        "max": 120
+      },
+      "height": {
+        "min": 70,
+        "max": 120
+      },
+      "depth": {
+        "min": 28,
+        "max": 55
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-29",
+    "legacyId": "kahve-kosesi-29",
+    "anchor": "kk-29",
+    "title": "Ada Yeşili Çift Modüllü Geniş Kiler & Kahve İstasyonu (190x160 cm)",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-081.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-081.webp",
+      "/images/kahve-kosesi/kahve-kosesi-082.webp",
+      "/images/kahve-kosesi/kahve-kosesi-083.webp"
+    ],
+    "referenceDimensions": {
+      "width": 160,
+      "height": 190,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        160,
+        180,
+        200
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-30",
+    "legacyId": "kahve-kosesi-30",
+    "anchor": "kk-30",
+    "title": "Entegre Gizli Ledli İki Kapaklı Modern Kahve İstasyonu",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-084.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-084.webp",
+      "/images/kahve-kosesi/kahve-kosesi-085.webp",
+      "/images/kahve-kosesi/kahve-kosesi-086.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-31",
+    "legacyId": "kahve-kosesi-31",
+    "anchor": "kk-31",
+    "title": "İkiz Modüllü Simetrik Kiler Dolabı ve Kahve Barı (190x160 cm)",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-087.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-087.webp",
+      "/images/kahve-kosesi/kahve-kosesi-088.webp",
+      "/images/kahve-kosesi/kahve-kosesi-089.webp"
+    ],
+    "referenceDimensions": {
+      "width": 160,
+      "height": 190,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        160,
+        180,
+        200
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-32",
+    "legacyId": "kahve-kosesi-32",
+    "anchor": "kk-32",
+    "title": "Dikey Raflı Tek Kapaklı Ergonomik Kahve Köşesi Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-090.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-090.webp",
+      "/images/kahve-kosesi/kahve-kosesi-091.webp",
+      "/images/kahve-kosesi/kahve-kosesi-092.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140
+      ],
+      "height": [
+        180,
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-33",
+    "legacyId": "kahve-kosesi-33",
+    "anchor": "kk-33",
+    "title": "180 cm Mat Beyaz Çok Bölmeli Kiler Tipi Kahve Dolabı",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-093.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-093.webp",
+      "/images/kahve-kosesi/kahve-kosesi-094.webp",
+      "/images/kahve-kosesi/kahve-kosesi-095.webp"
+    ],
+    "referenceDimensions": {
+      "width": 180,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        160,
+        180,
+        200,
+        220
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-34",
+    "legacyId": "kahve-kosesi-34",
+    "anchor": "kk-34",
+    "title": "Dört Kapaklı Beş Raflı Lake Yüzeyli Kahve Köşesi",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-096.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-096.webp",
+      "/images/kahve-kosesi/kahve-kosesi-097.webp",
+      "/images/kahve-kosesi/kahve-kosesi-098.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        160,
+        180,
+        200
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-35",
+    "legacyId": "kahve-kosesi-35",
+    "anchor": "kk-35",
+    "title": "Altı Kapaklı Bronz Cam Vitrinli Ledli Kahve Köşesi (125 cm)",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-099.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-099.webp",
+      "/images/kahve-kosesi/kahve-kosesi-100.webp",
+      "/images/kahve-kosesi/kahve-kosesi-101.webp"
+    ],
+    "referenceDimensions": {
+      "width": 125,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        110,
+        125,
+        140,
+        160
+      ],
+      "height": [
+        185,
+        195,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-36",
+    "legacyId": "kahve-kosesi-36",
+    "anchor": "kk-36",
+    "title": "Ceviz Kaplama Cam Vitrinli Işıklı Lüks Kahve Konsolu",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-102.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-102.webp",
+      "/images/kahve-kosesi/kahve-kosesi-103.webp",
+      "/images/kahve-kosesi/kahve-kosesi-104.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        160,
+        180,
+        200
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-37",
+    "legacyId": "kahve-kosesi-37",
+    "anchor": "kk-37",
+    "title": "Alt Bölmeli Gizli Led Aydınlatmalı Barista Kahve Barı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-105.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-105.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        80,
+        90,
+        100,
+        120
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-38",
+    "legacyId": "kahve-kosesi-38",
+    "anchor": "kk-38",
+    "title": "İki Kapaklı Minimalist Ahşap Kulplu Çok Amaçlı Kahve Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-106.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-106.webp",
+      "/images/kahve-kosesi/kahve-kosesi-107.webp",
+      "/images/kahve-kosesi/kahve-kosesi-108.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-39",
+    "legacyId": "kahve-kosesi-39",
+    "anchor": "kk-39",
+    "title": "Derin Teleskopik Çekmeceli Açık Teşhir Raflı Kahve Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-109.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-109.webp",
+      "/images/kahve-kosesi/kahve-kosesi-110.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-40",
+    "legacyId": "kahve-kosesi-40",
+    "anchor": "kk-40",
+    "title": "Çok Gözlü Kiler & Fincan Raf Düzenekli Kahve Ünitesi (154 cm)",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-111.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-111.webp",
+      "/images/kahve-kosesi/kahve-kosesi-112.webp",
+      "/images/kahve-kosesi/kahve-kosesi-113.webp"
+    ],
+    "referenceDimensions": {
+      "width": 154,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        154,
+        170,
+        190
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-41",
+    "legacyId": "kahve-kosesi-41",
+    "anchor": "kk-41",
+    "title": "Petek Üstü İnce Hatlı Dresuar Tipi Kahve Köşesi (90 cm)",
+    "category": "mini",
+    "categoryLabel": "Mini / Kompakt Kahve Dolabı",
+    "architectureNote": "Petek üstü ince derinlikli dresuar mimarisi",
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-114.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-114.webp",
+      "/images/kahve-kosesi/kahve-kosesi-115.webp",
+      "/images/kahve-kosesi/kahve-kosesi-116.webp"
+    ],
+    "referenceDimensions": {
+      "width": 90,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100,
+        120
+      ],
+      "height": [
+        80,
+        85,
+        90,
+        95
+      ],
+      "depth": [
+        28,
+        35,
+        40
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 180
+      },
+      "height": {
+        "min": 70,
+        "max": 120
+      },
+      "depth": {
+        "min": 25,
+        "max": 50
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-42",
+    "legacyId": "kahve-kosesi-42",
+    "anchor": "kk-42",
+    "title": "120 cm Füme Cam Kapaklı Led Ambiyans Aydınlatmalı Kahve Barı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-117.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-117.webp",
+      "/images/kahve-kosesi/kahve-kosesi-118.webp",
+      "/images/kahve-kosesi/kahve-kosesi-119.webp"
+    ],
+    "referenceDimensions": {
+      "width": 120,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140
+      ],
+      "height": [
+        180,
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-43",
+    "legacyId": "kahve-kosesi-43",
+    "anchor": "kk-43",
+    "title": "Mat Zümrüt Yeşili 4 Modüllü Büyük Kiler & Kahve İstasyonu (190x240 cm)",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-120.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-120.webp",
+      "/images/kahve-kosesi/kahve-kosesi-121.webp",
+      "/images/kahve-kosesi/kahve-kosesi-122.webp"
+    ],
+    "referenceDimensions": {
+      "width": 240,
+      "height": 190,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        180,
+        200,
+        220,
+        240
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220,
+        240
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-44",
+    "legacyId": "kahve-kosesi-44",
+    "anchor": "kk-44",
+    "title": "İki Çekmeceli ve Kadeh/Fincan Askılıklı Kahve Köşesi",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-123.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-123.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-45",
+    "legacyId": "kahve-kosesi-45",
+    "anchor": "kk-45",
+    "title": "Toros Meşesi Dokulu Ahşap Ayaklı Modüler Kahve İstasyonu",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-124.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-124.webp",
+      "/images/kahve-kosesi/kahve-kosesi-125.webp",
+      "/images/kahve-kosesi/kahve-kosesi-126.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140,
+        160
+      ],
+      "height": [
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-46",
+    "legacyId": "kahve-kosesi-46",
+    "anchor": "kk-46",
+    "title": "40 cm İnce Hatlı Dikey Kiler & Kahve Dolabı (190x40 cm)",
+    "category": "mini",
+    "categoryLabel": "Mini / Kompakt Kahve Dolabı",
+    "architectureNote": "İnce hatlı dikey tek kolon modül",
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-127.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-127.webp",
+      "/images/kahve-kosesi/kahve-kosesi-128.webp",
+      "/images/kahve-kosesi/kahve-kosesi-129.webp"
+    ],
+    "referenceDimensions": {
+      "width": 40,
+      "height": 190,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        40,
+        50,
+        60
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        35,
+        40,
+        45
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 35,
+        "max": 120
+      },
+      "height": {
+        "min": 140,
+        "max": 230
+      },
+      "depth": {
+        "min": 28,
+        "max": 55
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-47",
+    "legacyId": "kahve-kosesi-47",
+    "anchor": "kk-47",
+    "title": "İki Kapaklı Raflı Kompakt Mutfak Servis Dolabı",
+    "category": "mini",
+    "categoryLabel": "Mini / Kompakt Kahve Dolabı",
+    "architectureNote": "Kompakt dikey servis dolabı",
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-130.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-130.webp",
+      "/images/kahve-kosesi/kahve-kosesi-131.webp",
+      "/images/kahve-kosesi/kahve-kosesi-132.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        60,
+        70,
+        80
+      ],
+      "height": [
+        175,
+        185,
+        195
+      ],
+      "depth": [
+        35,
+        40,
+        45
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 35,
+        "max": 120
+      },
+      "height": {
+        "min": 140,
+        "max": 230
+      },
+      "depth": {
+        "min": 28,
+        "max": 55
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-48",
+    "legacyId": "kahve-kosesi-48",
+    "anchor": "kk-48",
+    "title": "135 cm Mat Beyaz İki Kademeli Kahve ve Mutfak Ünitesi",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-133.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-133.webp",
+      "/images/kahve-kosesi/kahve-kosesi-134.webp",
+      "/images/kahve-kosesi/kahve-kosesi-135.webp"
+    ],
+    "referenceDimensions": {
+      "width": 135,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        120,
+        135,
+        150,
+        160
+      ],
+      "height": [
+        185,
+        195,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-49",
+    "legacyId": "kahve-kosesi-49",
+    "anchor": "kk-49",
+    "title": "120 cm Beyaz Lake Gövdeli Geniş Çok Amaçlı Kahve Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-136.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-136.webp",
+      "/images/kahve-kosesi/kahve-kosesi-137.webp",
+      "/images/kahve-kosesi/kahve-kosesi-138.webp"
+    ],
+    "referenceDimensions": {
+      "width": 120,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140
+      ],
+      "height": [
+        180,
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-50",
+    "legacyId": "kahve-kosesi-50",
+    "anchor": "kk-50",
+    "title": "Açık Teşhir Raflı Tek Kapaklı Dikey Kahve Köşesi",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-139.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-139.webp",
+      "/images/kahve-kosesi/kahve-kosesi-140.webp",
+      "/images/kahve-kosesi/kahve-kosesi-141.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140,
+        160
+      ],
+      "height": [
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-51",
+    "legacyId": "kahve-kosesi-51",
+    "anchor": "kk-51",
+    "title": "Retro Çizgili Ahşap Ayaklı Çok Fonksiyonlu Kahve İstasyonu",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-142.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-142.webp",
+      "/images/kahve-kosesi/kahve-kosesi-143.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-52",
+    "legacyId": "kahve-kosesi-52",
+    "anchor": "kk-52",
+    "title": "Mat Beyaz Çizgisel Detaylı Ergonomik Kahve İstasyonu",
+    "category": "console",
+    "categoryLabel": "Konsol Tipi Kahve Ünitesi",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-144.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-144.webp",
+      "/images/kahve-kosesi/kahve-kosesi-145.webp",
+      "/images/kahve-kosesi/kahve-kosesi-146.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        80,
+        100,
+        120,
+        140
+      ],
+      "height": [
+        85,
+        90,
+        95
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 60,
+        "max": 220
+      },
+      "height": {
+        "min": 70,
+        "max": 120
+      },
+      "depth": {
+        "min": 30,
+        "max": 65
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-53",
+    "legacyId": "kahve-kosesi-53",
+    "anchor": "kk-53",
+    "title": "Hasır Sepetli Doğal Ahşap Dokulu Country Kahve Köşesi",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-147.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-147.webp",
+      "/images/kahve-kosesi/kahve-kosesi-148.webp",
+      "/images/kahve-kosesi/kahve-kosesi-149.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        80,
+        90,
+        100,
+        120
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-54",
+    "legacyId": "kahve-kosesi-54",
+    "anchor": "kk-54",
+    "title": "Beyaz & Ahşap Kombinasyonlu İki Renkli Kahve Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-150.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-150.webp",
+      "/images/kahve-kosesi/kahve-kosesi-151.webp",
+      "/images/kahve-kosesi/kahve-kosesi-152.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-55",
+    "legacyId": "kahve-kosesi-55",
+    "anchor": "kk-55",
+    "title": "Çift Modüllü Geniş Kiler Boyutlu Kahve Depolama Sistemi (190x160 cm)",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-153.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-153.webp",
+      "/images/kahve-kosesi/kahve-kosesi-154.webp",
+      "/images/kahve-kosesi/kahve-kosesi-155.webp"
+    ],
+    "referenceDimensions": {
+      "width": 160,
+      "height": 190,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        160,
+        180,
+        200
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-56",
+    "legacyId": "kahve-kosesi-56",
+    "anchor": "kk-56",
+    "title": "Geniş Tablalı Mat Beyaz Kahve ve Mutfak Servis Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-156.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-156.webp",
+      "/images/kahve-kosesi/kahve-kosesi-157.webp",
+      "/images/kahve-kosesi/kahve-kosesi-158.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        90,
+        100,
+        120,
+        140
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-57",
+    "legacyId": "kahve-kosesi-57",
+    "anchor": "kk-57",
+    "title": "Bronz Reflektif Cam Kapaklı Led Işıklı Beyaz Kahve Köşesi",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-159.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-159.webp",
+      "/images/kahve-kosesi/kahve-kosesi-160.webp",
+      "/images/kahve-kosesi/kahve-kosesi-161.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140,
+        160
+      ],
+      "height": [
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-58",
+    "legacyId": "kahve-kosesi-58",
+    "anchor": "kk-58",
+    "title": "Doğal Meşe Kaplamalı Üst Raflı Mutfak Kahve Barı",
+    "category": "wide",
+    "categoryLabel": "Geniş Vitrinli Premium Model",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-162.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-162.webp",
+      "/images/kahve-kosesi/kahve-kosesi-163.webp",
+      "/images/kahve-kosesi/kahve-kosesi-164.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        140,
+        160,
+        180,
+        200
+      ],
+      "height": [
+        190,
+        200,
+        210,
+        220
+      ],
+      "depth": [
+        45,
+        50,
+        55,
+        60
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 110,
+        "max": 360
+      },
+      "height": {
+        "min": 160,
+        "max": 280
+      },
+      "depth": {
+        "min": 38,
+        "max": 75
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-59",
+    "legacyId": "kahve-kosesi-59",
+    "anchor": "kk-59",
+    "title": "Rustik Meşe Yüzeyli Modüler Kahve İstasyonu ve Servis Sehpası",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-165.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-165.webp",
+      "/images/kahve-kosesi/kahve-kosesi-166.webp",
+      "/images/kahve-kosesi/kahve-kosesi-167.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "height": [
+        180,
+        190,
+        200
+      ],
+      "depth": [
+        40,
+        45,
+        50
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  },
+  {
+    "id": "KK-60",
+    "legacyId": "kahve-kosesi-60",
+    "anchor": "kk-60",
+    "title": "Cam Kapaklı Vitrin Bölmeli Dikey Raflı Beyaz Kahve Dolabı",
+    "category": "tall",
+    "categoryLabel": "Tam Boy Kahve Dolabı",
+    "architectureNote": null,
+    "main_image": "/images/kahve-kosesi/kahve-kosesi-168.webp",
+    "images": [
+      "/images/kahve-kosesi/kahve-kosesi-168.webp",
+      "/images/kahve-kosesi/kahve-kosesi-169.webp",
+      "/images/kahve-kosesi/kahve-kosesi-170.webp"
+    ],
+    "referenceDimensions": {
+      "width": null,
+      "height": null,
+      "depth": null
+    },
+    "suggestedDimensions": {
+      "width": [
+        100,
+        120,
+        140,
+        160
+      ],
+      "height": [
+        190,
+        200,
+        210
+      ],
+      "depth": [
+        45,
+        50,
+        55
+      ]
+    },
+    "technicalBounds": {
+      "width": {
+        "min": 55,
+        "max": 220
+      },
+      "height": {
+        "min": 150,
+        "max": 260
+      },
+      "depth": {
+        "min": 35,
+        "max": 70
+      }
+    },
+    "unit": "cm",
+    "customDimensions": true,
+    "measurementSupport": true,
+    "productionStatus": "pending_approval"
+  }
+]

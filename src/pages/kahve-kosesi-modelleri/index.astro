@@ -1,6 +1,30 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import kahveKosesiList from '../../data/kahveKosesiData.json';
+import CoffeeConfigurator, { type CoffeeProduct } from '../../components/CoffeeConfigurator.astro';
+import rawCoffeeProducts from '../../data/coffee-products.json';
+
+const coffeeProducts = rawCoffeeProducts as CoffeeProduct[];
+
+function formatDimCell(val: number | null, unit: string): string {
+  return val !== null ? `${val} ${unit}` : 'Özel ölçü';
+}
+
+function buildFallbackWhatsappUrl(product: CoffeeProduct): string {
+  const unit = product.unit || 'cm';
+  const ref = product.referenceDimensions;
+  const productUrl = `https://yesilaymutfak.com/kahve-kosesi-modelleri/#${product.anchor}`;
+  const msg = [
+    'Merhaba Yeşilay Mutfak,',
+    `${product.id} kahve dolabı için fiyat teklifi almak istiyorum.`,
+    `Model: ${product.id} - ${product.title}`,
+    `Genişlik: ${formatDimCell(ref.width, unit)}`,
+    `Yükseklik: ${formatDimCell(ref.height, unit)}`,
+    `Derinlik: ${formatDimCell(ref.depth, unit)}`,
+    'Üretim: Özel ölçü',
+    `Ürün bağlantısı: ${productUrl}`
+  ].join('\n');
+  return `https://wa.me/905324261788?text=${encodeURIComponent(msg)}`;
+}
 
 const faqItems = [
   {
@@ -128,7 +152,7 @@ const seoData = {
             ATÖLYE KOLEKSİYONU
           </span>
           <h2 class="text-2xl sm:text-4xl font-extrabold text-[#15231C] tracking-tight leading-tight">
-            {kahveKosesiList.length} Farklı Mimari Kahve Köşesi ve Barista Ünitesi
+            {coffeeProducts.length} Farklı Mimari Kahve Köşesi ve Barista Ünitesi
           </h2>
         </div>
         <p class="text-sm sm:text-base text-stone-600 leading-relaxed max-w-2xl">
@@ -137,8 +161,12 @@ const seoData = {
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-        {kahveKosesiList.map((item, idx) => (
-          <article class="group bg-white rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+        {coffeeProducts.map((item, idx) => (
+          <article
+            id={item.anchor}
+            data-kk-product-id={item.id}
+            class="kk-product-card group bg-white rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col"
+          >
             <div class="relative aspect-[4/3] bg-stone-100 overflow-hidden">
               <img
                 src={item.main_image}
@@ -151,7 +179,7 @@ const seoData = {
                 height="320"
               />
               <div class="absolute top-3 left-3 bg-[#15231C]/85 backdrop-blur-sm text-white px-2.5 py-1 rounded-lg text-xs font-mono font-medium">
-                #{item.id.replace('kahve-kosesi-', 'KK-').toUpperCase()}
+                #{item.id}
               </div>
               <div class="absolute bottom-3 right-3 bg-white/90 backdrop-blur-sm text-[#006039] px-2.5 py-1 rounded-lg text-xs font-bold shadow-sm">
                 Özel İmalat
@@ -160,28 +188,84 @@ const seoData = {
 
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
-                <h3 class="text-base font-bold text-[#15231C] group-hover:text-[#006039] transition mb-2 line-clamp-2">
+                <div class="kk-arch-meta">
+                  <span class="kk-arch-pill">{item.categoryLabel}</span>
+                  <a
+                    href={`#${item.anchor}`}
+                    class="kk-anchor-link"
+                    aria-label={`${item.id} modeline doğrudan bağlantı`}
+                  >
+                    #{item.anchor}
+                  </a>
+                </div>
+
+                <h3 class="text-base font-bold text-[#15231C] group-hover:text-[#006039] transition mb-1 line-clamp-2">
                   {item.title}
                 </h3>
-                <ul class="text-xs text-stone-600 space-y-1.5 mb-4">
+
+                <div class="kk-dims-box" aria-label={`${item.id} ölçü özeti`}>
+                  <div class="kk-dim-cell">
+                    <span class="kk-dim-label">Genişlik</span>
+                    <span
+                      data-kk-card-dim="width"
+                      class={`kk-dim-value ${item.referenceDimensions.width === null ? 'kk-dim-value--custom' : ''}`}
+                    >
+                      {formatDimCell(item.referenceDimensions.width, item.unit)}
+                    </span>
+                  </div>
+                  <div class="kk-dim-cell">
+                    <span class="kk-dim-label">Yükseklik</span>
+                    <span
+                      data-kk-card-dim="height"
+                      class={`kk-dim-value ${item.referenceDimensions.height === null ? 'kk-dim-value--custom' : ''}`}
+                    >
+                      {formatDimCell(item.referenceDimensions.height, item.unit)}
+                    </span>
+                  </div>
+                  <div class="kk-dim-cell">
+                    <span class="kk-dim-label">Derinlik</span>
+                    <span
+                      data-kk-card-dim="depth"
+                      class={`kk-dim-value ${item.referenceDimensions.depth === null ? 'kk-dim-value--custom' : ''}`}
+                    >
+                      {formatDimCell(item.referenceDimensions.depth, item.unit)}
+                    </span>
+                  </div>
+                </div>
+
+                <p class="kk-card-note" data-kk-card-note={item.id}>
+                  Farklı ölçü ve renklerde üretim yapılabilir.
+                </p>
+
+                <ul class="text-xs text-stone-600 space-y-1 mb-3">
                   <li class="flex items-center gap-1.5">
-                    <span class="text-emerald-600 font-bold">✓</span> 18mm MDF Gövde & Blum Donanım
+                    <span class="text-emerald-600 font-bold">✓</span> 18mm MDF Gövde &amp; Blum Donanım
                   </li>
                   <li class="flex items-center gap-1.5">
-                    <span class="text-emerald-600 font-bold">✓</span> Kahve Makinesi & Priz Kanalı Uyumlu
+                    <span class="text-emerald-600 font-bold">✓</span> Kahve Makinesi &amp; Priz Kanalı Uyumlu
                   </li>
                   <li class="flex items-center gap-1.5">
-                    <span class="text-emerald-600 font-bold">✓</span> İsteğe Bağlı LED Spot & Fincan Askılığı
+                    <span class="text-emerald-600 font-bold">✓</span> İsteğe Bağlı LED Spot &amp; Fincan Askılığı
                   </li>
                 </ul>
               </div>
 
-              <div class="pt-4 border-t border-stone-100 flex items-center justify-between gap-3">
+              <div class="kk-card-actions">
+                <button
+                  type="button"
+                  class="kk-btn-config"
+                  data-kk-open={item.id}
+                  aria-haspopup="dialog"
+                >
+                  Ölçü Seçenekleri
+                </button>
                 <a
-                  href={`https://wa.me/905324261788?text=${encodeURIComponent('Merhaba Yeşilay Mutfak, ' + item.title + ' kahve köşesi modeli için özel ölçü fiyat teklifi almak istiyorum.')}`}
+                  href={buildFallbackWhatsappUrl(item)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="w-full inline-flex items-center justify-center px-4 py-2.5 bg-[#006039] hover:bg-[#004e2e] text-white text-xs font-bold rounded-xl transition gap-1.5 shadow-sm"
+                  class="kk-btn-whatsapp"
+                  data-kk-wa-link={item.id}
+                  data-conversion-event="whatsapp_lead"
                 >
                   Bu Model İçin Fiyat Al
                 </a>
@@ -361,4 +445,6 @@ const seoData = {
       </div>
     </div>
   </section>
+
+  <CoffeeConfigurator products={coffeeProducts} />
 </Layout>

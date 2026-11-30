@@ -1,0 +1,279 @@
+---
+export interface CoffeeDimensions {
+  width: number | null;
+  height: number | null;
+  depth: number | null;
+}
+
+export interface CoffeeSuggestedDimensions {
+  width: number[];
+  height: number[];
+  depth: number[];
+}
+
+export interface CoffeeProduct {
+  id: string;
+  legacyId: string;
+  anchor: string;
+  title: string;
+  category: 'mini' | 'console' | 'tall' | 'wide';
+  categoryLabel: string;
+  architectureNote: string | null;
+  main_image: string;
+  images: string[];
+  referenceDimensions: CoffeeDimensions;
+  suggestedDimensions: CoffeeSuggestedDimensions;
+  technicalBounds: {
+    width: { min: number; max: number };
+    height: { min: number; max: number };
+    depth: { min: number; max: number };
+  };
+  unit: string;
+  customDimensions: boolean;
+  measurementSupport: boolean;
+  productionStatus: string;
+}
+
+export interface Props {
+  products: CoffeeProduct[];
+}
+
+const { products } = Astro.props;
+
+const clientCatalog = products.map((p) => ({
+  id: p.id,
+  anchor: p.anchor,
+  title: p.title,
+  category: p.category,
+  categoryLabel: p.categoryLabel,
+  architectureNote: p.architectureNote,
+  main_image: p.main_image,
+  referenceDimensions: p.referenceDimensions,
+  suggestedDimensions: p.suggestedDimensions,
+  technicalBounds: p.technicalBounds,
+  unit: p.unit,
+  customDimensions: p.customDimensions,
+  measurementSupport: p.measurementSupport,
+  productionStatus: p.productionStatus
+}));
+---
+
+<link rel="stylesheet" href="/assets/coffee-configurator.css?v=20261130" />
+
+<script type="application/json" id="kk-products-data" set:html={JSON.stringify(clientCatalog)}></script>
+
+<div
+  id="kk-configurator-backdrop"
+  class="kk-backdrop"
+  aria-hidden="true"
+>
+  <div
+    id="kk-configurator-dialog"
+    class="kk-dialog"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="kk-modal-title"
+  >
+    <div class="kk-sheet-handle" aria-hidden="true"><span></span></div>
+
+    <div class="kk-dialog-header">
+      <div class="kk-header-product">
+        <img
+          id="kk-modal-thumb"
+          src="/images/kahve-kosesi/kahve-kosesi-001.webp"
+          alt="Seçili kahve dolabı modeli"
+          width="64"
+          height="48"
+          class="kk-header-thumb"
+        />
+        <div class="kk-header-meta">
+          <div class="kk-header-badges">
+            <span id="kk-modal-code" class="kk-code-badge">KK-01</span>
+            <span id="kk-modal-category" class="kk-cat-badge">Kahve Dolabı</span>
+          </div>
+          <h3 id="kk-modal-title" class="kk-dialog-title">Model Ölçü Seçenekleri</h3>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        id="kk-modal-close"
+        class="kk-close-btn"
+        aria-label="Ölçü panelini kapat"
+      >
+        ×
+      </button>
+    </div>
+
+    <div class="kk-dialog-body">
+      <div class="kk-ref-summary" aria-label="Modelin mevcut doğrulanmış ölçüleri">
+        <div class="kk-ref-item">
+          <span class="kk-ref-label">Genişlik</span>
+          <span id="kk-ref-width" class="kk-ref-val">Özel ölçü</span>
+        </div>
+        <div class="kk-ref-item">
+          <span class="kk-ref-label">Yükseklik</span>
+          <span id="kk-ref-height" class="kk-ref-val">Özel ölçü</span>
+        </div>
+        <div class="kk-ref-item">
+          <span class="kk-ref-label">Derinlik</span>
+          <span id="kk-ref-depth" class="kk-ref-val">Özel ölçü</span>
+        </div>
+      </div>
+
+      <p id="kk-modal-arch-note" class="kk-arch-note" hidden></p>
+
+      <div class="kk-mode-tabs" role="tablist" aria-label="Ölçülendirme yöntemi">
+        <button
+          type="button"
+          class="kk-mode-tab"
+          role="tab"
+          data-kk-mode="preset"
+          aria-selected="true"
+        >
+          Önerilen Ölçüler
+        </button>
+        <button
+          type="button"
+          class="kk-mode-tab"
+          role="tab"
+          data-kk-mode="custom"
+          aria-selected="false"
+        >
+          Özel Ölçü Gir
+        </button>
+        <button
+          type="button"
+          class="kk-mode-tab"
+          role="tab"
+          data-kk-mode="unknown"
+          aria-selected="false"
+        >
+          Ölçülerimi Bilmiyorum
+        </button>
+      </div>
+
+      <!-- 1. ÖNERİLEN ÖLÇÜ MATRİSİ -->
+      <div id="kk-panel-preset" class="kk-panel" role="tabpanel">
+        <div class="kk-axis-group">
+          <div class="kk-axis-head">
+            <span class="kk-axis-title">Genişlik (cm)</span>
+            <span id="kk-selected-width" class="kk-axis-selected">—</span>
+          </div>
+          <div id="kk-chips-width" class="kk-chip-row"></div>
+        </div>
+
+        <div class="kk-axis-group">
+          <div class="kk-axis-head">
+            <span class="kk-axis-title">Yükseklik (cm)</span>
+            <span id="kk-selected-height" class="kk-axis-selected">—</span>
+          </div>
+          <div id="kk-chips-height" class="kk-chip-row"></div>
+        </div>
+
+        <div class="kk-axis-group">
+          <div class="kk-axis-head">
+            <span class="kk-axis-title">Derinlik (cm)</span>
+            <span id="kk-selected-depth" class="kk-axis-selected">—</span>
+          </div>
+          <div id="kk-chips-depth" class="kk-chip-row"></div>
+        </div>
+
+        <div class="kk-notice">
+          <strong>Üretim Notu:</strong> Referans dışındaki ölçüler bu modelin mimarisine uygun üretim önerisidir. Kesin üretim onayı, ücretsiz Buca atölye veya yerinde lazer rölöve kontrolünden sonra verilir.
+        </div>
+      </div>
+
+      <!-- 2. MÜŞTERİYE ÖZEL ÖLÇÜ GİRİŞİ -->
+      <div id="kk-panel-custom" class="kk-panel" role="tabpanel" hidden>
+        <div class="kk-custom-grid">
+          <div class="kk-field">
+            <label for="kk-custom-width" class="kk-field-label">Genişlik (cm)</label>
+            <input
+              id="kk-custom-width"
+              type="text"
+              inputmode="decimal"
+              class="kk-input"
+              placeholder="Örn: 110"
+              aria-describedby="kk-hint-width kk-err-width"
+            />
+            <span id="kk-hint-width" class="kk-field-hint"></span>
+            <span id="kk-err-width" class="kk-field-error" role="alert"></span>
+          </div>
+
+          <div class="kk-field">
+            <label for="kk-custom-height" class="kk-field-label">Yükseklik (cm)</label>
+            <input
+              id="kk-custom-height"
+              type="text"
+              inputmode="decimal"
+              class="kk-input"
+              placeholder="Örn: 195"
+              aria-describedby="kk-hint-height kk-err-height"
+            />
+            <span id="kk-hint-height" class="kk-field-hint"></span>
+            <span id="kk-err-height" class="kk-field-error" role="alert"></span>
+          </div>
+
+          <div class="kk-field">
+            <label for="kk-custom-depth" class="kk-field-label">Derinlik (cm)</label>
+            <input
+              id="kk-custom-depth"
+              type="text"
+              inputmode="decimal"
+              class="kk-input"
+              placeholder="Örn: 45"
+              aria-describedby="kk-hint-depth kk-err-depth"
+            />
+            <span id="kk-hint-depth" class="kk-field-hint"></span>
+            <span id="kk-err-depth" class="kk-field-error" role="alert"></span>
+          </div>
+        </div>
+
+        <div id="kk-custom-error-banner" class="kk-error-banner" role="alert" hidden></div>
+
+        <div class="kk-notice" style="margin-top: 12px;">
+          <strong>Özel İmalat:</strong> Duvar veya niş alanınıza göre milimetrik ölçü iletebilirsiniz. Sıfır, negatif veya modelin teknik sınırları dışındaki değerler teklif öncesi kontrol edilir.
+        </div>
+      </div>
+
+      <!-- 3. ÖLÇÜLERİMİ HENÜZ BİLMİYORUM -->
+      <div id="kk-panel-unknown" class="kk-panel" role="tabpanel" hidden>
+        <div class="kk-unknown-box">
+          <h4 class="kk-unknown-title">Ölçü Desteği &amp; Ücretsiz Keşif ile Devam Edin</h4>
+          <p class="kk-unknown-text">
+            Henüz duvar veya niş ölçünüzü almadıysanız endişelenmeyin. WhatsApp üzerinden duvarınızın fotoğrafını paylaşabilir veya İzmir içi ücretsiz 3D lazer rölöve randevusu alarak bu modelin mekânınıza uygun ölçülerini ekibimizle netleştirebilirsiniz.
+          </p>
+        </div>
+      </div>
+
+      <!-- WHATSAPP TEKLİF ÖNİZLEMESİ -->
+      <div class="kk-preview-box">
+        <div class="kk-preview-label">WhatsApp Teklif Özeti</div>
+        <pre id="kk-modal-preview" class="kk-preview-text"></pre>
+      </div>
+    </div>
+
+    <div class="kk-dialog-footer">
+      <button
+        type="button"
+        id="kk-modal-apply-close"
+        class="kk-footer-secondary"
+      >
+        Kapat
+      </button>
+      <a
+        id="kk-modal-whatsapp"
+        href="https://wa.me/905324261788"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="kk-footer-whatsapp"
+        data-conversion-event="whatsapp_lead"
+      >
+        WhatsApp ile Teklif Al →
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="/assets/coffee-configurator.js?v=20261130" defer></script>
