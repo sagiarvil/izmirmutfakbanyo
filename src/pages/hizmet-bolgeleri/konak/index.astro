@@ -1,0 +1,199 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+
+const faqItems = [
+  {
+    question: "Göztepe, Güzelyalı ve Alsancak’taki yüksek tavanlı koridor mutfaklara dolap sığdırılabiliyor mu?",
+    answer: "Evet. Mithatpaşa ve Mustafa Kemal Sahil Bulvarı hattındaki eski apartmanlarda duvar eğrilikleri ve 3 metreyi aşan tavan kotları lazer rölöveyle ölçülür; tavana sıfır üst ilave modüller ve dar alanlar için raylı boy kiler sistemleri üretilir."
+  },
+  {
+    question: "Konak ve Alsancak binalarında tesisat yenilemesi ve eski seramik kırımı nasıl ilerliyor?",
+    answer: "Eski dairelerde kırım esnasında öngörülemeyen demir su borusu ve topraklamasız priz hatlarını tespit edip yeni PPRC tesisat ve sigorta panosuyla sıfırlıyoruz; moloz tahliyesi çuvallı araçla belediye kurallarına uygun yapılır."
+  },
+  {
+    question: "Konak bölgesi için ücretsiz mimari keşif ve Buca showroom randevusu nasıl alınır?",
+    answer: "Konak merkez, Göztepe ve Alsancak Buca atölyemize yalnızca 15 dakika mesafededir. WhatsApp veya telefonla randevu oluşturduğunuzda 24 saat içinde mimarımız yerinde lazer ölçüm alır."
+  }
+];
+
+const seo = {
+  title: "Konak & Göztepe Mutfak Tadilatı | Yeşilay Mutfak",
+  description: "Konak, Göztepe, Alsancak ve Güzelyalı dairelerinin yüksek tavan ve farklı duvar ölçülerine özel 3D mimari mutfak dolabı ve komple tadilat keşfi alın.",
+  canonical: "https://yesilaymutfak.com/hizmet-bolgeleri/konak/",
+  image: "/media/projeler/proje-04.webp",
+  serviceName: "Konak ve Göztepe Tarihi & Modern Daire Mutfak Tadilatı",
+  breadcrumbs: [
+    { name: "Ana Sayfa", url: "/" },
+    { name: "Konak Mutfak Tadilatı", url: "/hizmet-bolgeleri/konak/" }
+  ],
+  faqList: faqItems
+};
+---
+
+<Layout seo={seo} activeService="Konak Mutfak Tadilatı">
+  <!-- HERO BÖLÜMÜ -->
+  <section class="relative bg-[#0E2017] text-white py-20 sm:py-28 overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center opacity-85" style="background-image: url('/media/projeler/proje-04.webp');"></div>
+    <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(10, 26, 18, 0.92), rgba(10, 26, 18, 0.50), rgba(10, 26, 18, 0.65));"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
+      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
+        <span>/</span>
+        <span class="text-emerald-400">Konak &amp; Göztepe Mutfak</span>
+      </nav>
+
+      <span class="inline-block px-3.5 py-1.5 bg-emerald-950/80 border border-emerald-400/40 text-emerald-300 text-[11px] font-black tracking-[0.2em] uppercase shadow-lg">
+        GÖZTEPE, ALSANCAK, KÜÇÜKYALI, GÜZELYALI &amp; MİTHATPAŞA
+      </span>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-[1.15]" style="font-family: 'Playfair Display', Georgia, serif;">
+        Konak &amp; Göztepe Mutfak Tadilatı <br /><span class="font-normal">Yüksek Tavan ve Koridor Planlara Özel İmalat</span>
+      </h1>
+
+      <p data-answer-capsule="true" class="text-sm sm:text-base text-stone-200 font-light leading-relaxed max-w-3xl">
+        Yeşilay Mutfak olarak Konak, Göztepe, Alsancak ve Güzelyalı dairelerinin yüksek tavanlı, kolon çıkıntılı ve dar koridorlu mimarisine özel 18 mm E1 neme dayanıklı MDF-Lam dolapları Buca atölyemizde CNC gönyeli üretiyor, tesisat dahil 10 yıl garantili teslim ediyoruz.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-4 pt-2">
+        <a data-cro-cta="true" href="https://wa.me/905324261788?text=Merhaba,%20Konak%20Göztepe%20bölgesindeki%20dairem%20için%20ücretsiz%203D%20mutfak%20keşfi%20istiyorum." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shadow-lg inline-flex items-center gap-2">
+          <span>💬</span> <span>WhatsApp ile Konak Keşif İste</span>
+        </a>
+        <a href="tel:+902324411060" class="px-8 py-3.5 bg-transparent border border-stone-400 text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-stone-950 transition">
+          📞 0232 441 10 60
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONAK & GÖZTEPE REFERANS PROJELERİ -->
+  <section class="py-16 sm:py-20 bg-stone-50 border-b border-[#E5DFD5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+      <div class="max-w-3xl space-y-3">
+        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#006039]">Doğrulanmış Konak, Göztepe &amp; Alsancak Referanslarımız</div>
+        <h2 id="konak-goztepe-referans-projeleri" class="text-2xl sm:text-4xl font-light text-[#1D1D1F] tracking-tight" style="font-family: 'Playfair Display', Georgia, serif;">
+          Göztepe ve Alsancak’ta Yenilediğimiz <span class="font-bold">Daireler</span>
+        </h2>
+        <p class="text-sm text-[#6E675F] leading-relaxed">
+          Mithatpaşa Caddesi ve Göztepe sahil apartmanlarında gerçekleştirdiğimiz mutfak ve banyo dönüşümlerini <a href="/yapilan-isler/" class="text-emerald-700 font-semibold underline underline-offset-4">tamamlanan projelerimizde</a>, kulpsuz modern serilerimizi ise <a href="/modern-mutfak-modelleri/" class="text-emerald-700 font-semibold underline underline-offset-4">modern mutfak modelleri sayfamızda</a> inceleyebilirsiniz.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="group bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="aspect-[16/10] overflow-hidden bg-stone-900 relative">
+            <img
+              src="/media/projeler/proje-04.webp"
+              alt="Konak Göztepe Sahil Çizgili Antrasit Kulpsuz Gola Mutfak"
+              width="882"
+              height="750"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="absolute top-3 left-3 px-3 py-1 bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider rounded">KONAK / GÖZTEPE</span>
+          </div>
+          <div class="p-6 space-y-2">
+            <h3 class="text-base font-bold text-stone-900">Göztepe Sahil Çizgili Antrasit Gola Mutfak</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">C ve L alüminyum profil kulpsuz sistem, siyah parlak Belenco kuvars tezgah ve gizli LED alt aydınlatmasıyla 17 iş gününde teslim edildi.</p>
+          </div>
+        </div>
+
+        <div class="group bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="aspect-[16/10] overflow-hidden bg-stone-900 relative">
+            <img
+              src="/media/real/yesilay-mimari-danismanlik-toplanti-wide.webp"
+              alt="Alsancak ve Küçükyalı Eski Dairelerde 3D Mimari Mutfak Projelendirmesi"
+              width="1200"
+              height="675"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="absolute top-3 left-3 px-3 py-1 bg-stone-900 text-emerald-400 border border-emerald-500/30 text-[10px] font-bold uppercase tracking-wider rounded">ALSANCAK &amp; MİTHATPAŞA</span>
+          </div>
+          <div class="p-6 space-y-2">
+            <h3 class="text-base font-bold text-stone-900">Mithatpaşa Koridor Tipi Mutfak &amp; Tesisat Yenilemesi</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">İki karşılıklı tezgah sırası olan koridor planlarda 100 cm geçiş aksı korunarak derin çekmece ve yüksek kiler modülleri uyarlandı.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BÖLGESEL TEKNİK MATRİS -->
+  <section class="py-16 sm:py-24 bg-white border-b border-[#E5DFD5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-10">
+      <div class="max-w-3xl space-y-3">
+        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#006039]">Merkez Daire &amp; Tarihi Bina Mühendisliği</div>
+        <h2 id="konak-mahalle-bazli-imalat-cozumleri" class="text-2xl sm:text-4xl font-light text-[#1D1D1F] tracking-tight" style="font-family: 'Playfair Display', Georgia, serif;">
+          Konak ve Güzelyalı Yapı Stoğuna Özel <span class="font-bold">Üretim Çözümleri</span>
+        </h2>
+        <p class="text-sm text-[#6E675F] leading-relaxed">
+          Alsancak Kordon ve Göztepe’deki köklü apartmanlarda standart hazır dolapların açıkta bıraktığı tavan üstü boşluklarını çift kademeli dolaplarla kapatıyor; eski su tesisatı ve kolon çıkıntılarını milimetrik CNC gövde kesimleriyle görünmez kılıyoruz.
+        </p>
+      </div>
+
+      <div class="overflow-x-auto bg-[#FAF9F6] border border-[#E5DFD5]">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-[#15231C] text-white">
+              <th scope="col" class="p-3.5 font-semibold">Konak Alt Bölgesi</th>
+              <th scope="col" class="p-3.5 font-semibold">Mekânsal Özellik</th>
+              <th scope="col" class="p-3.5 font-semibold">Atölye Mühendisliği Çözümü</th>
+              <th scope="col" class="p-3.5 font-semibold">Teslim &amp; Garanti</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#E5DFD5] text-[#4A443D]">
+            <tr class="bg-white">
+              <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Göztepe &amp; Güzelyalı</th>
+              <td class="p-3.5">Koridor tipi mutfak ve sahil nemi</td>
+              <td class="p-3.5">18 mm neme dayanıklı MDF-Lam, Gola kulpsuz profil</td>
+              <td class="p-3.5">17–21 iş günü · 10 yıl garanti</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Alsancak &amp; Kültür</th>
+              <td class="p-3.5">3.10+ m yüksek tavan, şakul dışı duvarlar</td>
+              <td class="p-3.5">Çift kat tavan boyu üst modül, CNC duvar geçiş körleri</td>
+              <td class="p-3.5">18–25 iş günü · 10 yıl garanti</td>
+            </tr>
+            <tr class="bg-white">
+              <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Küçükyalı &amp; Hatay</th>
+              <td class="p-3.5">Eski tesisatlı daire yenileme ihtiyacı</td>
+              <td class="p-3.5">Komple kırım, PPRC tesisat, seramik ve banyo dolabı</td>
+              <td class="p-3.5">22–28 iş günü · 10 yıl garanti</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-xs sm:text-sm text-[#6E675F] leading-relaxed">
+        Dar koridorlar veya salon köşeleri için <a href="/kahve-kosesi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-4">özel ölçü kahve köşesi dolaplarımızı</a>, banyo ve seramik yenileme çözümlerimiz için <a href="/izmir-banyo-yenileme-seramik/" class="text-[#006039] font-semibold underline underline-offset-4">İzmir banyo yenileme sayfamızı</a> veya çevre ilçelerimizden <a href="/hizmet-bolgeleri/narlidere/" class="text-[#006039] font-semibold underline underline-offset-4">Narlıdere</a> ve <a href="/hizmet-bolgeleri/buca/" class="text-[#006039] font-semibold underline underline-offset-4">Buca</a> bölgelerimizi inceleyebilirsiniz.
+      </p>
+    </div>
+  </section>
+
+  <!-- SSS -->
+  <section class="py-16 bg-[#FAF9F6]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-8">
+      <div class="text-center space-y-2">
+        <h2 id="konak-mutfak-tadilati-sss" class="text-2xl sm:text-3xl font-light text-[#1D1D1F]" style="font-family: 'Playfair Display', Georgia, serif;">
+          Konak &amp; Göztepe Mutfak Tadilatı <span class="font-bold">Sıkça Sorulan Sorular</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-[#6E675F]">Alsancak, Göztepe ve Hatay apartman dairelerinde yüksek tavan dolabı, tesisat değişimi ve keşif randevusu hakkında yanıtlar.</p>
+      </div>
+
+      <div class="space-y-4">
+        {seo.faqList.map((faq) => (
+          <details class="p-5 bg-white border border-[#E5DFD5] space-y-2 group">
+            <summary class="text-sm font-bold text-[#1D1D1F] cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>{faq.question}</span>
+              <span class="text-[#006039] font-light text-lg group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-xs text-[#6E675F] leading-relaxed pt-2 border-t border-[#E5DFD5]/60">{faq.answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

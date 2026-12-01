@@ -1,0 +1,199 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+
+const faqItems = [
+  {
+    question: "Bornova, Özkanlar ve Manavkuyu'daki çok katlı binalarda mutfak ve salon birleştirmesi yapıyor musunuz?",
+    answer: "Evet. Taşıyıcı kolon ve kiriş sistemine müdahale etmeden, yalnızca bölme tuğla duvarı kaldırarak salonla bütünleşik açık plan ada mutfaklar ve devamında akustik ahşap çıtalı TV üniteleri üretiyoruz."
+  },
+  {
+    question: "Buca Adatepe atölyenizden Bornova ve Evka 3'e keşif ve montaj lojistiği ne kadar sürüyor?",
+    answer: "Adatepe tesisimizden Bornova merkez, Özkanlar ve Evka 3 bölgesine ulaşım yaklaşık 15–20 dakikadır; aynı hafta içinde ücretsiz 3D lazer rölöve alınır ve montaj sonrası servis müdahalesi ertesi gün sağlanır."
+  },
+  {
+    question: "Küçükpark veya Erzene dairelerinde kompakt mutfak ve gizli çamaşır dolabı çözümleri üretiliyor mu?",
+    answer: "Evet. Dar mutfaklarda çamaşır makinesini ve kombiyi kapak arkasına gizleyen özel boy kabinler, dar kiler rayları ve tavana uzanan depolama modülleri milimetrik ölçümle imal edilir."
+  }
+];
+
+const seo = {
+  title: "Bornova & Özkanlar Mutfak Tadilatı | Yeşilay Mutfak",
+  description: "Bornova, Özkanlar, Evka ve Küçükpark konutlarına lake, akrilik mutfak dolabı ve anahtar teslim tadilat. Buca atölyesinden ücretsiz keşif randevusu alın.",
+  canonical: "https://yesilaymutfak.com/hizmet-bolgeleri/bornova/",
+  image: "/media/projeler/proje-03.webp",
+  serviceName: "Bornova ve Özkanlar Özel Ölçü Mutfak Dolabı ve Daire Tadilatı",
+  breadcrumbs: [
+    { name: "Ana Sayfa", url: "/" },
+    { name: "Bornova Mutfak Tadilatı", url: "/hizmet-bolgeleri/bornova/" }
+  ],
+  faqList: faqItems
+};
+---
+
+<Layout seo={seo} activeService="Bornova Mutfak Tadilatı">
+  <!-- HERO BÖLÜMÜ -->
+  <section class="relative bg-[#0E2017] text-white py-20 sm:py-28 overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center opacity-85" style="background-image: url('/media/projeler/proje-03.webp');"></div>
+    <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(10, 26, 18, 0.92), rgba(10, 26, 18, 0.50), rgba(10, 26, 18, 0.65));"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
+      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
+        <span>/</span>
+        <span class="text-emerald-400">Bornova &amp; Özkanlar Mutfak</span>
+      </nav>
+
+      <span class="inline-block px-3.5 py-1.5 bg-emerald-950/80 border border-emerald-400/40 text-emerald-300 text-[11px] font-black tracking-[0.2em] uppercase shadow-lg">
+        ÖZKANLAR, MANAVKUYU, EVKA 3, KAZIMDİRİK &amp; KÜÇÜKPARK
+      </span>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-[1.15]" style="font-family: 'Playfair Display', Georgia, serif;">
+        Bornova &amp; Özkanlar Mutfak Tadilatı <br /><span class="font-normal">Açık Plan Mutfak ve Komple Ev Renovasyonu</span>
+      </h1>
+
+      <p data-answer-capsule="true" class="text-sm sm:text-base text-stone-200 font-light leading-relaxed max-w-3xl">
+        Yeşilay Mutfak olarak Bornova, Özkanlar ve Evka 3’teki apartman ve dubleks konutlara Buca Adatepe imalat tesisimizden doğrudan 18 mm E1 MDF-Lam gövdeli, Blum donanımlı özel ölçü mutfak dolapları, TV üniteleri ve anahtar teslim daire tadilatı hizmeti veriyoruz.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-4 pt-2">
+        <a data-cro-cta="true" href="https://wa.me/905324261788?text=Merhaba,%20Bornova%20bölgesindeki%20evim%20için%20ücretsiz%203D%20mutfak%20ve%20tadilat%20keşfi%20istiyorum." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shadow-lg inline-flex items-center gap-2">
+          <span>💬</span> <span>WhatsApp ile Bornova Keşif İste</span>
+        </a>
+        <a href="tel:+902324411060" class="px-8 py-3.5 bg-transparent border border-stone-400 text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-stone-950 transition">
+          📞 0232 441 10 60
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BORNOVA REFERANS PROJELERİ -->
+  <section class="py-16 sm:py-20 bg-stone-50 border-b border-[#E5DFD5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+      <div class="max-w-3xl space-y-3">
+        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#006039]">Doğrulanmış Bornova &amp; Özkanlar Referanslarımız</div>
+        <h2 id="bornova-ozkanlar-referans-projeleri" class="text-2xl sm:text-4xl font-light text-[#1D1D1F] tracking-tight" style="font-family: 'Playfair Display', Georgia, serif;">
+          Özkanlar ve Evka 3’te Tamamladığımız <span class="font-bold">Örnek Uygulamalar</span>
+        </h2>
+        <p class="text-sm text-[#6E675F] leading-relaxed">
+          Özkanlar’da salonla bütünleşik açık mutfaktan Manavkuyu ve Küçükpark’taki komple daire renovasyonlarına kadar tüm referanslarımızı <a href="/yapilan-isler/" class="text-emerald-700 font-semibold underline underline-offset-4">tamamlanan işler galerimizde</a> inceleyebilir, salon duvarı birleşimleri için <a href="/salon-modelleri/" class="text-emerald-700 font-semibold underline underline-offset-4">salon TV ünitesi modellerimize</a> göz atabilirsiniz.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="group bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="aspect-[16/10] overflow-hidden bg-stone-900 relative">
+            <img
+              src="/media/projeler/proje-03.webp"
+              alt="Bornova Özkanlar Salonla Bütünleşik Açık Mutfak ve Akustik Ahşap TV Ünitesi"
+              width="1200"
+              height="675"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="absolute top-3 left-3 px-3 py-1 bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider rounded">BORNOVA / ÖZKANLAR</span>
+          </div>
+          <div class="p-6 space-y-2">
+            <h3 class="text-base font-bold text-stone-900">Özkanlar Salonla Bütünleşik Açık Mutfak &amp; TV Ünitesi</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">Antrasit çizilmez akrilik kapaklar, akustik ahşap çıta duvar paneli ve gizli boy kiler entegrasyonu ile 19 iş gününde teslim edildi.</p>
+          </div>
+        </div>
+
+        <div class="group bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="aspect-[16/10] overflow-hidden bg-stone-900 relative">
+            <img
+              src="/media/real/yesilay-tv-unitesi-somine-luxury-wide.webp"
+              alt="Bornova Evka 3 ve Atatürk Mahallesi Bütünleşik Salon Mutfak Konsepti"
+              width="1200"
+              height="675"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="absolute top-3 left-3 px-3 py-1 bg-stone-900 text-emerald-400 border border-emerald-500/30 text-[10px] font-bold uppercase tracking-wider rounded">EVKA 3 &amp; ATATÜRK MAH.</span>
+          </div>
+          <div class="p-6 space-y-2">
+            <h3 class="text-base font-bold text-stone-900">Evka 3 &amp; Küçükpark Dubleks Komple İç Tasarım</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">Çatı eğimine özel ölçü gardırop, mutfak-salon devamlılığı sağlayan lake medya duvarı ve komple tesisat yenilemesi tek ekipçe uygulanır.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BÖLGESEL TEKNİK MATRİS -->
+  <section class="py-16 sm:py-24 bg-white border-b border-[#E5DFD5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-10">
+      <div class="max-w-3xl space-y-3">
+        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#006039]">Bornova Konut &amp; Daire Mühendisliği</div>
+        <h2 id="bornova-mahalle-bazli-cozumler" class="text-2xl sm:text-4xl font-light text-[#1D1D1F] tracking-tight" style="font-family: 'Playfair Display', Georgia, serif;">
+          Bornova Mahallelerinin Mimari İhtiyaçlarına Göre <span class="font-bold">Üretim Planı</span>
+        </h2>
+        <p class="text-sm text-[#6E675F] leading-relaxed">
+          Manavkuyu ve Özkanlar’daki deprem sonrası yenilenen geniş aile dairelerinden Kazımdirik yeni rezidanslarına, Küçükpark’taki çatı katı dublekslerinden Evka 3 müstakil villalarına kadar farklı bina tiplerine özel üretim standartları uyguluyoruz.
+        </p>
+      </div>
+
+      <div class="overflow-x-auto bg-[#FAF9F6] border border-[#E5DFD5]">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-[#15231C] text-white">
+              <th scope="col" class="p-3.5 font-semibold">Bornova Alt Bölgesi</th>
+              <th scope="col" class="p-3.5 font-semibold">Tipik Mimari İhtiyaç</th>
+              <th scope="col" class="p-3.5 font-semibold">Yeşilay Atölye Çözümü</th>
+              <th scope="col" class="p-3.5 font-semibold">Teslim &amp; Güvence</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#E5DFD5] text-[#4A443D]">
+            <tr class="bg-white">
+              <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Özkanlar &amp; Manavkuyu</th>
+              <td class="p-3.5">Açık plan mutfak-salon geçişi ve tesisat yenileme</td>
+              <td class="p-3.5">18 mm MDF akrilik/lake mutfak + bütünleşik TV ünitesi</td>
+              <td class="p-3.5">18–22 iş günü · 10 yıl garanti</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Evka 3 &amp; Çamkule</th>
+              <td class="p-3.5">Geniş aile mutfağı, yüksek boy kiler ve ada ünite</td>
+              <td class="p-3.5">Blum tam açılım çekmece, kuvars tezgah ve barista köşesi</td>
+              <td class="p-3.5">18–24 iş günü · 10 yıl garanti</td>
+            </tr>
+            <tr class="bg-white">
+              <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Küçükpark &amp; Kazımdirik</th>
+              <td class="p-3.5">Kompakt dairelerde çamaşır ve kombi gizleme</td>
+              <td class="p-3.5">Tavan boyu kapalı makine nişleri, CNC eğimli dolap</td>
+              <td class="p-3.5">15–18 iş günü · 10 yıl garanti</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-xs sm:text-sm text-[#6E675F] leading-relaxed">
+        Bornova dairelerinizde komple kırım ve zemin yenileme için <a href="/izmir-komple-daire-tadilati/" class="text-[#006039] font-semibold underline underline-offset-4">komple ev tadilatı hizmetimizi</a>, fincan ve kahve makinesi alanı için <a href="/kahve-kosesi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-4">özel ölçü kahve köşesi modellerimizi</a>, çevre ilçe çözümleri için <a href="/hizmet-bolgeleri/karsiyaka/" class="text-[#006039] font-semibold underline underline-offset-4">Karşıyaka</a> ve <a href="/hizmet-bolgeleri/konak/" class="text-[#006039] font-semibold underline underline-offset-4">Konak</a> sayfalarımızı ziyaret edebilirsiniz.
+      </p>
+    </div>
+  </section>
+
+  <!-- SSS -->
+  <section class="py-16 bg-[#FAF9F6]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-8">
+      <div class="text-center space-y-2">
+        <h2 id="bornova-mutfak-tadilati-sss" class="text-2xl sm:text-3xl font-light text-[#1D1D1F]" style="font-family: 'Playfair Display', Georgia, serif;">
+          Bornova Mutfak Tadilatı <span class="font-bold">Sıkça Sorulan Sorular</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-[#6E675F]">Özkanlar, Manavkuyu ve Evka 3 konut sahiplerinin açık plan dönüşüm, küçük alan modülleri ve keşif süresi hakkındaki soruları.</p>
+      </div>
+
+      <div class="space-y-4">
+        {seo.faqList.map((faq) => (
+          <details class="p-5 bg-white border border-[#E5DFD5] space-y-2 group">
+            <summary class="text-sm font-bold text-[#1D1D1F] cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>{faq.question}</span>
+              <span class="text-[#006039] font-light text-lg group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-xs text-[#6E675F] leading-relaxed pt-2 border-t border-[#E5DFD5]/60">{faq.answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

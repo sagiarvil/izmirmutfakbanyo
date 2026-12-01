@@ -4,6 +4,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import WhatsAppFloating from "../components/WhatsAppFloating.astro";
 import ScrollToTop from "../components/ScrollToTop.astro";
+import { SEO_REGISTRY } from "../seo/registry";
 
 export interface Props {
   seo: SEOProps;
@@ -11,6 +12,14 @@ export interface Props {
 }
 
 const { seo, activeService } = Astro.props;
+const rawPathname = Astro.url.pathname;
+const normalizedRoute = rawPathname.endsWith(".html")
+  ? rawPathname
+  : rawPathname.replace(/\/$/, "") === ""
+    ? "/"
+    : `${rawPathname.replace(/\/$/, "")}/`;
+const resolvedModifiedDate =
+  SEO_REGISTRY[normalizedRoute]?.modifiedAt || seo.modifiedTime || "2026-12-01";
 ---
 
 <!doctype html>
@@ -20,12 +29,7 @@ const { seo, activeService } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, minimum-scale=1, maximum-scale=5" />
 
     <SEO {...seo} />
-    
-    <link rel="dns-prefetch" href="https://images.unsplash.com" />
-    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600;1,700&display=swap" rel="stylesheet" />
+
     <link rel="stylesheet" href="/assets/tailwind-build.css" />
 
     <!-- Favicon & Touch Icons (Logo İle Senkron - v=20261028c Cache-Buster) -->
@@ -68,7 +72,7 @@ const { seo, activeService } = Astro.props;
     <main id="main-content" class="flex-1 w-full overflow-hidden">
       <slot />
     </main>
-    <Footer />
+    <Footer modifiedDate={resolvedModifiedDate} />
     <WhatsAppFloating service={activeService} />
     <ScrollToTop />
   

@@ -1,0 +1,173 @@
+---
+export interface Props {
+  pageTitle: string;
+  toolname: string;
+  tooldescription: string;
+  messagePlaceholder?: string;
+  submitLabel?: string;
+}
+
+const {
+  pageTitle,
+  toolname,
+  tooldescription,
+  messagePlaceholder = "İlgilendiğiniz model, duvar/oda ölçünüz veya özel talepleriniz...",
+  submitLabel = "WhatsApp ile 3D Keşif & Teklif Al",
+} = Astro.props;
+
+const fallbackText = `Merhaba Yeşilay Mutfak, ${pageTitle} için ücretsiz 3D keşif ve özel ölçü imalat teklifi almak istiyorum.`;
+const directWaHref = `https://wa.me/905324261788?text=${encodeURIComponent(fallbackText)}`;
+const uid = toolname.replace(/[^a-z0-9_-]/gi, "-");
+---
+
+<form
+  action="https://wa.me/905324261788"
+  method="GET"
+  target="_blank"
+  novalidate
+  data-ym-inquiry-form="true"
+  data-seo-interactive="true"
+  data-page-title={pageTitle}
+  toolname={toolname}
+  tooldescription={tooldescription}
+  class="space-y-4"
+>
+  <input type="hidden" name="text" value={fallbackText} />
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+    <div>
+      <label for={`${uid}-adsoyad`} class="block text-xs font-semibold text-[#15231C] mb-1.5">
+        Ad Soyad*
+      </label>
+      <input
+        type="text"
+        id={`${uid}-adsoyad`}
+        name="adsoyad"
+        required
+        minlength="2"
+        placeholder="Adınız ve Soyadınız"
+        class="w-full px-3.5 py-2.5 bg-white border border-[#D0CAC0] rounded-none text-xs text-[#15231C] focus:outline-none focus:border-[#006039] transition"
+      />
+    </div>
+    <div>
+      <label for={`${uid}-telefon`} class="block text-xs font-semibold text-[#15231C] mb-1.5">
+        Telefon*
+      </label>
+      <input
+        type="tel"
+        id={`${uid}-telefon`}
+        name="telefon"
+        required
+        minlength="10"
+        placeholder="05XX XXX XX XX"
+        class="w-full px-3.5 py-2.5 bg-white border border-[#D0CAC0] rounded-none text-xs text-[#15231C] focus:outline-none focus:border-[#006039] transition"
+      />
+    </div>
+  </div>
+
+  <div>
+    <label for={`${uid}-email`} class="block text-xs font-semibold text-[#15231C] mb-1.5">
+      E-posta (Opsiyonel)
+    </label>
+    <input
+      type="email"
+      id={`${uid}-email`}
+      name="email"
+      placeholder="ornek@email.com"
+      class="w-full px-3.5 py-2.5 bg-white border border-[#D0CAC0] rounded-none text-xs text-[#15231C] focus:outline-none focus:border-[#006039] transition"
+    />
+  </div>
+
+  <div>
+    <label for={`${uid}-mesaj`} class="block text-xs font-semibold text-[#15231C] mb-1.5">
+      Ölçü veya Proje Notunuz
+    </label>
+    <textarea
+      id={`${uid}-mesaj`}
+      name="mesaj"
+      rows="3"
+      placeholder={messagePlaceholder}
+      class="w-full px-3.5 py-2.5 bg-white border border-[#D0CAC0] rounded-none text-xs text-[#15231C] focus:outline-none focus:border-[#006039] transition"
+    ></textarea>
+  </div>
+
+  <p data-ym-inquiry-status="true" role="status" aria-live="polite" class="hidden text-xs font-semibold px-3 py-2 border"></p>
+
+  <div class="pt-2 flex flex-wrap items-center gap-3">
+    <button
+      type="submit"
+      class="w-full sm:w-auto px-7 py-3 bg-[#006039] hover:bg-[#15231C] text-white text-xs font-bold uppercase tracking-wider transition-colors duration-200 select-none cursor-pointer"
+    >
+      {submitLabel}
+    </button>
+    <a
+      href={directWaHref}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-cro-cta="true"
+      class="inline-flex items-center justify-center px-5 py-3 bg-white border border-[#D0CAC0] hover:border-[#006039] text-[#15231C] text-xs font-bold uppercase tracking-wider transition"
+    >
+      Doğrudan WhatsApp ile Yaz
+    </a>
+    <a
+      href="tel:+902324411060"
+      class="inline-flex items-center justify-center px-4 py-3 text-[#006039] text-xs font-bold hover:underline"
+    >
+      0232 441 10 60
+    </a>
+  </div>
+</form>
+
+<script is:inline>
+  if (!window.__ymInquiryBound) {
+    window.__ymInquiryBound = true;
+    document.addEventListener("submit", function (evt) {
+      var form = evt.target;
+      if (!form || !form.matches || !form.matches("form[data-ym-inquiry-form='true']")) return;
+      evt.preventDefault();
+
+      var statusEl = form.querySelector("[data-ym-inquiry-status='true']");
+      var nameInput = form.querySelector("input[name='adsoyad']");
+      var phoneInput = form.querySelector("input[name='telefon']");
+      var emailInput = form.querySelector("input[name='email']");
+      var msgInput = form.querySelector("textarea[name='mesaj']");
+      var textField = form.querySelector("input[name='text']");
+
+      var adSoyad = nameInput ? String(nameInput.value || "").trim() : "";
+      var telefon = phoneInput ? String(phoneInput.value || "").trim() : "";
+      var email = emailInput ? String(emailInput.value || "").trim() : "";
+      var mesaj = msgInput ? String(msgInput.value || "").trim() : "";
+      var pageTitle = form.getAttribute("data-page-title") || document.title;
+
+      var phoneDigits = telefon.replace(/\D/g, "");
+      if (adSoyad.length < 2 || phoneDigits.length < 10) {
+        if (statusEl) {
+          statusEl.textContent = "Lütfen adınızı ve geçerli bir 10 haneli telefon numarası giriniz.";
+          statusEl.className = "text-xs font-semibold px-3 py-2 border border-red-300 bg-red-50 text-red-800";
+        }
+        return;
+      }
+
+      var lines = [
+        "Merhaba Yeşilay Mutfak,",
+        pageTitle + " için ücretsiz 3D keşif ve özel ölçü teklifi istiyorum.",
+        "Ad Soyad: " + adSoyad,
+        "Telefon: " + telefon
+      ];
+      if (email) lines.push("E-posta: " + email);
+      if (mesaj) lines.push("Proje / Ölçü Notu: " + mesaj);
+      lines.push("Sayfa: " + window.location.href);
+
+      var compiled = lines.join("\n");
+      if (textField) textField.value = compiled;
+
+      if (statusEl) {
+        statusEl.textContent = "Bilgileriniz WhatsApp mesajına hazırlandı. Görüşme penceresi açılıyor...";
+        statusEl.className = "text-xs font-semibold px-3 py-2 border border-emerald-300 bg-emerald-50 text-emerald-900";
+      }
+
+      var waUrl = "https://wa.me/905324261788?text=" + encodeURIComponent(compiled);
+      window.open(waUrl, "_blank", "noopener,noreferrer");
+    });
+  }
+</script>

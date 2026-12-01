@@ -21,7 +21,7 @@ export function buildCompleteJsonLdGraph(
   const pageUrl = page.route === '/' ? `${origin}/` : `${origin}${page.route}`;
   const pageImage = ensureAbsoluteHttps(page.image, origin);
   const datePublished = (page.publishedAt || '2024-01-15').slice(0, 10);
-  const dateModified = '2026-11-26';
+  const dateModified = (page.modifiedAt || '2026-12-01').slice(0, 10);
   const cleanPageName = page.title.split('|')[0].trim();
 
   const areaServedDefault = [
@@ -101,8 +101,8 @@ export function buildCompleteJsonLdGraph(
     '@id': `${pageUrl}#primaryimage`,
     url: pageImage,
     contentUrl: pageImage,
-    width: 1200,
-    height: 630,
+    width: page.imageWidth || 1200,
+    height: page.imageHeight || 630,
     creator: { '@id': `${origin}/#organization` },
     creditText: siteConfig.name,
     copyrightNotice: `© 2026 ${siteConfig.legalName}`,
@@ -125,22 +125,11 @@ export function buildCompleteJsonLdGraph(
     sameAs: [siteConfig.socials.instagram]
   };
 
-  // 5. Dataset (Veri Arama Mıknatısı)
-  const datasetNode: Record<string, unknown> = {
-    '@type': 'Dataset',
-    '@id': `${pageUrl}#dataset`,
-    name: `${cleanPageName} Teknik Spesifikasyon ve Karşılaştırma Veri Kümesi`,
-    description: `${cleanPageName} sayfasındaki malzeme standartları, teknik toleranslar, garanti süreleri ve uygulama parametrelerini içeren doğrulanmış atölye veri kümesi.`,
-    creator: { '@id': `${origin}/#organization` },
-    license: 'https://creativecommons.org/licenses/by/4.0/'
-  };
-
   const graph: Record<string, unknown>[] = [
     organizationNode,
     websiteNode,
     primaryImageNode,
-    authorNode,
-    datasetNode
+    authorNode
   ];
 
   // 6. BreadcrumbList (Her alt sayfada eksiksiz mutlak HTTPS item ile)

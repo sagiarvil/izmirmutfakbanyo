@@ -1,10 +1,12 @@
 import type { SeoPageRecord } from './registry.types';
+import rawCoffeeProducts from '../data/coffee-products.json';
 
 export const DOMAIN = 'yesilaymutfak.com';
 export const SITE_URL = 'https://yesilaymutfak.com';
 
 const PUBLISHED_AT = '2024-01-15T09:00:00+03:00';
-const MODIFIED_AT = '2026-11-14T12:00:00+03:00';
+const MODIFIED_AT = '2026-11-26T12:00:00+03:00';
+const UPDATED_AT = '2026-12-01T14:00:00+03:00';
 
 export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
   '/': {
@@ -13,6 +15,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Özel Ölçü Mutfak Dolabı & Tadilat | Yeşilay Mutfak',
     metaDescription: 'İzmir Buca Adatepe atölyemizde 18 mm E1 MDF ve Blum donanımla özel ölçü mutfak dolabı, banyo ve anahtar teslim tadilat. Ücretsiz 3D keşif randevusu alın.',
     image: '/media/hero/hero-slide-1.webp',
+    imageWidth: 1920,
+    imageHeight: 977,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: []
@@ -23,6 +27,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Hakkımızda – 28 Yıllık Buca Atölye Mirası | Yeşilay Mutfak',
     metaDescription: '1998 yılından bu yana İzmir Buca Adatepe atölyemizde aracı komisyonu olmadan özel ölçü mutfak dolabı ve mimari mobilya üretiyoruz. Atölyemizi tanıyın.',
     image: '/media/real/yesilay-buca-showroom-dis-bina.webp',
+    imageWidth: 1280,
+    imageHeight: 720,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: [
@@ -36,6 +42,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İletişim & Buca Showroom Yol Tarifi | Yeşilay Mutfak',
     metaDescription: 'İzmir Buca Gaziler showroomumuza ve Adatepe imalat atölyemize yol tarifi alın. Ücretsiz lazer rölöve ve 3D keşif için 0232 441 10 60 hattımızı arayın.',
     image: '/media/real/yesilay-showroom-gece-cephe.webp',
+    imageWidth: 1672,
+    imageHeight: 941,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: [
@@ -49,8 +57,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Özel Ölçü Mutfak Dolabı Modelleri | Yeşilay Mutfak',
     metaDescription: 'Buca Adatepe atölyemizde üretilen ipek mat lake, çizilmez akrilik ve masif meşe özel ölçü mutfak dolabı modelleri. Ücretsiz 3D mimari çizim teklifi alın.',
     image: '/images/models/mutfak/mutfak-sakura.webp',
+    imageWidth: 1000,
+    imageHeight: 560,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Mutfak Dolabı Modelleri', item: '/izmir-mutfak-dolabi-imalati/' }
@@ -79,8 +89,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Mutfak, Banyo ve Dolap Modelleri Kataloğu | Yeşilay Mutfak',
     metaDescription: 'Özel ölçü üretilen 137+ modern, ada ve country mutfak dolabı, banyo mobilyası, lake iç kapı ve gömme dolap modelini inceleyin. 3D keşif talebi oluşturun.',
     image: '/media/tasarimlar/model-1-3.webp',
+    imageWidth: 1000,
+    imageHeight: 750,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Tasarımlar Kataloğu', item: '/tasarimlar/' }
@@ -100,8 +112,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Modern & Kulpsuz Mutfak Modelleri | Yeşilay Mutfak',
     metaDescription: 'Kulpsuz Gola profil, parmak izi bırakmayan ipek mat lake ve UV akrilik modern mutfak dolabı imalatı. İzmir geneli ücretsiz lazer ölçü ve 3D çizim alın.',
     image: '/media/cinematic/modern-mutfak.webp',
+    imageWidth: 960,
+    imageHeight: 960,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Mutfak Modelleri', item: '/izmir-mutfak-dolabi-imalati/' },
@@ -119,8 +133,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Klasik & Country Mutfak Modelleri | Yeşilay Mutfak',
     metaDescription: 'CNC çıtalı kapaklar, sararmayan poliüretan fırın lake ve masif ahşap detaylarla klasik country mutfak imalatı. Buca atölyemizden ücretsiz 3D keşif alın.',
     image: '/media/cinematic/klasik-mutfak.webp',
+    imageWidth: 960,
+    imageHeight: 960,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Mutfak Modelleri', item: '/izmir-mutfak-dolabi-imalati/' },
@@ -138,8 +154,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Açık Mutfak & Ada Bar Yaşam Modelleri | Yeşilay Mutfak',
     metaDescription: 'Salonla bütünleşik açık plan ada mutfaklar, kahvaltı barları ve entegre mermer TV üniteleri. Mekanınıza özel 3D mimari rölöve ve imalat teklifi alın.',
     image: '/media/real/yesilay-tv-unitesi-somine-luxury-wide.webp',
+    imageWidth: 1200,
+    imageHeight: 675,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Mutfak Modelleri', item: '/izmir-mutfak-dolabi-imalati/' },
@@ -157,6 +175,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Hazır & Modüler Mutfak Modelleri İzmir | Yeşilay Mutfak',
     metaDescription: '18 mm E1 MDF gövdeli, Blum frenli menteşeli hazır ve modüler mutfak dolabı modelleri. Buca atölyemizden hızlı teslimat ve doğrudan üretici teklifi alın.',
     image: '/media/tasarimlar/model-5.webp',
+    imageWidth: 720,
+    imageHeight: 960,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: [
@@ -176,18 +196,20 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Özel Ölçü Kahve Köşesi Modelleri | Yeşilay Mutfak',
     metaDescription: 'Buca atölyemizde niş ölçünüze özel üretilen LED aydınlatmalı, gizli prizli ve Blum çekmeceli kahve köşesi dolapları. Ücretsiz 3D tasarım teklifi alın.',
     image: '/media/real/yesilay-showroom-ic-mekan.webp',
+    imageWidth: 1920,
+    imageHeight: 1080,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Tasarımlar', item: '/tasarimlar/' },
       { name: 'Kahve Köşesi Modelleri', item: '/kahve-kosesi-modelleri/' }
     ],
-    catalogItems: [
-      { name: 'Fluted Cam Kapaklı LED Aydınlatmalı Barista Dolabı', url: '/kahve-kosesi-modelleri/#modeller', image: '/media/real/yesilay-aluminyum-fluted-cam-kapak-square.webp' },
-      { name: 'Modern Minimalist Ahşap Kulplu Kahve Köşesi', url: '/kahve-kosesi-modelleri/#modeller', image: '/media/tasarimlar/model-14.webp' },
-      { name: 'Kiler Bölmeli ve Çekmeceli Kahve İstasyonu', url: '/kahve-kosesi-modelleri/#modeller', image: '/media/tasarimlar/model-18.webp' }
-    ]
+    catalogItems: rawCoffeeProducts.map((item) => ({
+      name: `${item.id} – ${item.title}`,
+      url: `/kahve-kosesi-modelleri/#${item.anchor}`,
+      image: item.main_image
+    }))
   },
   '/salon-modelleri/': {
     route: '/salon-modelleri/',
@@ -195,8 +217,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Özel Ölçü Salon & TV Ünitesi Modelleri | Yeşilay Mutfak',
     metaDescription: 'Moderna, Aura ve Elegance serisi özel ölçü TV üniteleri, duvar kütüphaneleri ve asma konsollar. İzmir Buca atölyemizden ücretsiz 3D keşif randevusu alın.',
     image: '/images/models/koleksiyonlar/salon-golf.webp',
+    imageWidth: 1361,
+    imageHeight: 935,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Tasarımlar', item: '/tasarimlar/' },
@@ -214,8 +238,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Yatak Odası, Gardırop & Giyinme Odası | Yeşilay Mutfak',
     metaDescription: 'Tavan boyu sürgülü ve menteşeli lake gardıroplar, LED aydınlatmalı giyinme odaları ve ada şifonyerler. İzmir içi ücretsiz rölöve ve 3D proje teklifi alın.',
     image: '/images/models/koleksiyonlar/yatak-golf.webp',
+    imageWidth: 1440,
+    imageHeight: 903,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Tasarımlar', item: '/tasarimlar/' },
@@ -233,8 +259,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Ergonomik Genç Odası & Dolap Modelleri | Yeşilay Mutfak',
     metaDescription: 'Çalışma masası, kitaplık ve geniş depolama dolaplarıyla özel ölçü genç odası tasarımları. E1 sertifikalı sağlıklı MDF gövde ile ücretsiz 3D keşif alın.',
     image: '/images/models/koleksiyonlar/genc-golf.webp',
+    imageWidth: 1356,
+    imageHeight: 935,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Tasarımlar', item: '/tasarimlar/' },
@@ -252,8 +280,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Montessori & Lake Çocuk Odası Modelleri | Yeşilay Mutfak',
     metaDescription: 'EN 71-3 su bazlı anti-alerjik lake boyalı, yuvarlatılmış güvenli köşeli ve Montessori uyumlu özel ölçü çocuk odası mobilyaları. Ücretsiz 3D keşif alın.',
     image: '/images/models/koleksiyonlar/cocuk-golf.webp',
+    imageWidth: 1440,
+    imageHeight: 852,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Tasarımlar', item: '/tasarimlar/' },
@@ -270,8 +300,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Çamaşır Odası & Kiler Dolabı Modelleri | Yeşilay Mutfak',
     metaDescription: 'Çamaşır ve kurutma makinesi kule kabinleri, gizli kirli sepeti ve neme dayanıklı boy kiler dolapları. İzmir geneli ücretsiz ölçü ve imalat teklifi alın.',
     image: '/images/models/koleksiyonlar/camasir-ana.webp',
+    imageWidth: 1559,
+    imageHeight: 935,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Tasarımlar', item: '/tasarimlar/' },
@@ -288,6 +320,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Tamamlanan Mutfak & Tadilat İşleri | Yeşilay Mutfak',
     metaDescription: '1998 yılından bugüne İzmir, Çeşme ve Urla genelinde teslim ettiğimiz 72+ gerçek mutfak, banyo ve villa tadilatı referans projesini fotoğraflarıyla inceleyin.',
     image: '/media/projeler/proje-01.webp',
+    imageWidth: 1200,
+    imageHeight: 676,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: [
@@ -308,6 +342,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Komple Mutfak Tadilatı & Yenileme | Yeşilay Mutfak',
     metaDescription: 'Kırım, sıhhi ve elektrik tesisatı, porselen tezgah, seramik ve özel ölçü dolap montajıyla anahtar teslim mutfak tadilatı. Sözleşmeli keşif teklifi alın.',
     image: '/media/real/yesilay-showroom-ic-mekan.webp',
+    imageWidth: 1920,
+    imageHeight: 1080,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: [
@@ -322,6 +358,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Banyo Tadilatı & Seramik Yenileme | Yeşilay Mutfak',
     metaDescription: 'Çift kat elastik su yalıtımı, 60x120 rektifiyeli porselen seramik, gömme rezervuar ve marin banyo dolabı imalatı. İzmir içi ücretsiz keşif randevusu alın.',
     image: '/media/real/yesilay-hilton-banyo-dolabi-luxury.webp',
+    imageWidth: 1920,
+    imageHeight: 1080,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: [
@@ -336,6 +374,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Komple Daire & Ev Tadilatı Hizmeti | Yeşilay Mutfak',
     metaDescription: 'Elektrik-su tesisatı, şap, parke, alçı-boya, lake iç kapı, mutfak ve banyo dahil sözleşmeli komple daire tadilatı. Mimarımızdan ücretsiz 3D keşif alın.',
     image: '/media/real/yesilay-mimari-danismanlik-toplanti-wide.webp',
+    imageWidth: 1200,
+    imageHeight: 675,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: [
@@ -350,6 +390,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Anahtar Teslim Tadilat İzmir – Sözleşmeli | Yeşilay Mutfak',
     metaDescription: 'İzmir, Çeşme ve Urla genelinde sabit bütçe ve gecikme tazminatı garantili anahtar teslim daire ve villa tadilatı. Ücretsiz mimari rölöve randevusu alın.',
     image: '/media/real/yesilay-tv-unitesi-somine-luxury-wide.webp',
+    imageWidth: 1200,
+    imageHeight: 675,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: [
@@ -364,8 +406,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Isıcamlı & Katlanır Cam Balkon | Yeşilay Mutfak',
     metaDescription: 'Şişecam Konfor ısıcamlı katlanır, eşiksiz sürme ve motorlu giyotin cam balkon sistemleri. Buca atölye güvencesiyle ücretsiz lazer ölçü randevusu alın.',
     image: '/media/cam-balkon/izmir-cambalkon.webp',
+    imageWidth: 600,
+    imageHeight: 450,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Cam Balkon Sistemleri', item: '/izmir-cam-balkon-sistemleri/' }
@@ -378,6 +422,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'İzmir Ticari Mekân Projelendirme Fit-Out | Yeşilay Mutfak',
     metaDescription: 'Ofis, klinik, mağaza ve kafe-restoranlar için 3D mimari tasarım, özel ahşap imalat ve anahtar teslim fit-out taahhüt. Kurumsal keşif görüşmesi talep edin.',
     image: '/images/projelendirme/hero/hero-01.webp',
+    imageWidth: 1920,
+    imageHeight: 1280,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
     breadcrumbs: [
@@ -391,8 +437,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: '2026 İzmir Mutfak Dolabı Fiyatları Rehberi | Yeşilay Mutfak',
     metaDescription: '2026 İzmir mutfak dolabı metretül hesaplama cetveli; akrilik, ipek mat lake ve porselen tezgah karşılaştırması. Atölyeden şeffaf keşif ve 3D teklif alın.',
     image: '/media/real/yesilay-mimari-danismanlik-toplanti-wide.webp',
+    imageWidth: 1200,
+    imageHeight: 675,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: '2026 Mutfak Dolabı Fiyatları Rehberi', item: '/2026-mutfak-dolabi-fiyatlari/' }
@@ -406,11 +454,64 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Buca Mutfak Tadilatı & Dolap İmalatı | Yeşilay Mutfak',
     metaDescription: 'Buca Adatepe imalat atölyemizden Şirinyer, Buca Koop ve tüm mahallelere aracısız fabrika fiyatıyla özel ölçü mutfak dolabı ve tadilat. Ücretsiz keşif alın.',
     image: '/media/real/yesilay-showroom-gece-cephe.webp',
+    imageWidth: 1672,
+    imageHeight: 941,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Buca Mutfak Tadilatı', item: '/hizmet-bolgeleri/buca/' }
+    ]
+  },
+  '/hizmet-bolgeleri/karsiyaka/': {
+    route: '/hizmet-bolgeleri/karsiyaka/',
+    role: 'service',
+    serviceType: 'Karşıyaka ve Bostanlı Özel Ölçü Mutfak Dolabı ve Tadilat',
+    areaServed: 'Karşıyaka, İzmir',
+    title: 'Karşıyaka & Bostanlı Mutfak Tadilatı | Yeşilay Mutfak',
+    metaDescription: 'Karşıyaka, Bostanlı ve Mavişehir dairelerine deniz nemine dayanıklı 18 mm MDF gövde, Blum donanım ve ada mutfak çözümleri. Ücretsiz 3D rölöve randevusu alın.',
+    image: '/media/projeler/proje-01.webp',
+    imageWidth: 1200,
+    imageHeight: 676,
+    publishedAt: UPDATED_AT,
+    modifiedAt: UPDATED_AT,
+    breadcrumbs: [
+      { name: 'Ana Sayfa', item: '/' },
+      { name: 'Karşıyaka Mutfak Tadilatı', item: '/hizmet-bolgeleri/karsiyaka/' }
+    ]
+  },
+  '/hizmet-bolgeleri/bornova/': {
+    route: '/hizmet-bolgeleri/bornova/',
+    role: 'service',
+    serviceType: 'Bornova ve Özkanlar Özel Ölçü Mutfak Dolabı ve Daire Tadilatı',
+    areaServed: 'Bornova, İzmir',
+    title: 'Bornova & Özkanlar Mutfak Tadilatı | Yeşilay Mutfak',
+    metaDescription: 'Bornova, Özkanlar, Evka ve Küçükpark konutlarına lake, akrilik mutfak dolabı ve anahtar teslim tadilat. Buca atölyesinden ücretsiz keşif randevusu alın.',
+    image: '/media/projeler/proje-03.webp',
+    imageWidth: 1200,
+    imageHeight: 675,
+    publishedAt: UPDATED_AT,
+    modifiedAt: UPDATED_AT,
+    breadcrumbs: [
+      { name: 'Ana Sayfa', item: '/' },
+      { name: 'Bornova Mutfak Tadilatı', item: '/hizmet-bolgeleri/bornova/' }
+    ]
+  },
+  '/hizmet-bolgeleri/konak/': {
+    route: '/hizmet-bolgeleri/konak/',
+    role: 'service',
+    serviceType: 'Konak ve Göztepe Tarihi & Modern Daire Mutfak Tadilatı',
+    areaServed: 'Konak, İzmir',
+    title: 'Konak & Göztepe Mutfak Tadilatı | Yeşilay Mutfak',
+    metaDescription: 'Konak, Göztepe, Alsancak ve Güzelyalı dairelerinin yüksek tavan ve farklı duvar ölçülerine özel 3D mimari mutfak dolabı ve komple tadilat keşfi alın.',
+    image: '/media/projeler/proje-04.webp',
+    imageWidth: 882,
+    imageHeight: 750,
+    publishedAt: UPDATED_AT,
+    modifiedAt: UPDATED_AT,
+    breadcrumbs: [
+      { name: 'Ana Sayfa', item: '/' },
+      { name: 'Konak Mutfak Tadilatı', item: '/hizmet-bolgeleri/konak/' }
     ]
   },
   '/hizmet-bolgeleri/cesme/': {
@@ -421,8 +522,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Çeşme & Alaçatı Villa Mutfak Tadilatı | Yeşilay Mutfak',
     metaDescription: 'Çeşme ve Alaçatı taş villalarına özel neme dayanıklı marin MDF mutfak dolabı, porselen tezgah ve yaz yasağı öncesi teslim garantili tadilat keşfi alın.',
     image: '/media/hero/hero-slide-2.webp',
+    imageWidth: 1920,
+    imageHeight: 977,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Çeşme & Alaçatı Mutfak Tadilatı', item: '/hizmet-bolgeleri/cesme/' }
@@ -436,8 +539,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Güzelbahçe & Yelki Villa Mutfak Tadilatı | Yeşilay Mutfak',
     metaDescription: 'Güzelbahçe, Yelki ve Kahramandere müstakil villalarına özel geniş ada mutfak, porselen tezgah ve anahtar teslim tadilat. Ücretsiz 3D keşif randevusu alın.',
     image: '/media/hero/hero-slide-3.webp',
+    imageWidth: 1920,
+    imageHeight: 977,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Güzelbahçe Villa Mutfak Tadilatı', item: '/hizmet-bolgeleri/guzelbahce/' }
@@ -451,8 +556,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Narlıdere & Sahilevleri Mutfak Tadilatı | Yeşilay Mutfak',
     metaDescription: 'Narlıdere ve Sahilevleri rezidans ile yalı dairelerine özel ipek mat fırın lake ada mutfak, Blum mekanizma ve sessiz şantiye yönetimli tadilat keşfi alın.',
     image: '/media/hero/hero-slide-4.webp',
+    imageWidth: 1024,
+    imageHeight: 642,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Narlıdere Mutfak Tadilatı', item: '/hizmet-bolgeleri/narlidere/' }
@@ -466,8 +573,10 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     title: 'Urla Taş Ev & Villa Mutfak Tadilatı | Yeşilay Mutfak',
     metaDescription: 'Urla, Kekliktepe ve İskele bağ villaları ile taş evlere özel doğal meşe kaplama, country lake mutfak dolabı ve anahtar teslim tadilat için keşif alın.',
     image: '/media/cinematic/klasik-mutfak.webp',
+    imageWidth: 960,
+    imageHeight: 960,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: UPDATED_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Urla Mutfak Tadilatı', item: '/hizmet-bolgeleri/urla/' }

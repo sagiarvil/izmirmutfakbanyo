@@ -34,8 +34,8 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
       <h1 class="text-3xl sm:text-5xl font-serif font-bold text-[#1E1810] tracking-tight">
         Özel İmalat Mutfak, Banyo ve Dolap Tasarımları
       </h1>
-      <p class="text-xs sm:text-sm text-stone-500 max-w-xl mx-auto font-normal">
-        Özel üretim mutfak, kapı, banyo ve gömme dolap portfolyomuz. Model numarası veya aradığınız tarzı yazarak anında bulabilirsiniz.
+      <p data-answer-capsule="true" class="text-xs sm:text-sm text-stone-600 max-w-2xl mx-auto font-normal leading-relaxed">
+        Yeşilay Mutfak Buca Adatepe imalat atölyesinden doğrudan evlere özel ölçüyle üretilen 137+ mutfak dolabı, lake iç kapı, giyinme dolabı, banyo ünitesi ve kahve köşesi portfolyomuzu inceleyin.
       </p>
 
       <!-- Model Numarası & Arama Çubuğu (Genişletilmiş Ticari Arama) -->
@@ -153,6 +153,20 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
 
   <!-- Yeşilay Mutfak Birebir KARE KUTULAR Portfolyo Galerisi (1:1 Aspect Ratio & 15px Boşluk) -->
   <section class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto min-h-[70vh]">
+    <div class="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-stone-200 pb-4">
+      <div>
+        <h2 id="ozel-imalat-mutfak-ve-dolap-koleksiyonu" class="text-2xl sm:text-3xl font-serif font-bold text-[#1E1810]">
+          Özel İmalat Mutfak, Kapı, Banyo ve Gömme Dolap Modelleri
+        </h2>
+        <p class="text-xs sm:text-sm text-stone-600 mt-1.5 max-w-2xl leading-relaxed">
+          Buca Adatepe tesisimizde 18 mm E1 sertifikalı neme dayanıklı MDF-Lam gövde ve Blum frenli mekanizmalarla milimetrik ölçüde üretilen {tasarimlar.length} modelimizi inceleyebilirsiniz.
+        </p>
+      </div>
+      <a href="/kahve-kosesi-modelleri/" class="shrink-0 inline-flex items-center gap-2 px-4 py-2 bg-[#006039] hover:bg-[#004e2e] text-white text-xs font-bold uppercase tracking-wider rounded-lg transition">
+        <span>Kahve Köşesi Ölçü Seçenekleri ({kahveCount}) →</span>
+      </a>
+    </div>
+
     <div id="modelsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[15px]">
       {tasarimlar.map((item, idx) => (
         <figure 
@@ -161,55 +175,23 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
           data-model={item.modelNo.toLowerCase()}
           data-title={item.title.toLowerCase()}
           data-keywords={item.keywords.join(" ").toLowerCase()}
-          data-desc={item.aiDescription.toLowerCase()}
+          data-desc={item.aiDescription}
           data-category-name={item.category}
           data-img={item.img}
           data-model-id={item.modelNo}
           data-title-raw={item.title}
-          itemscope 
-          itemtype="https://schema.org/ImageObject"
         >
-          <!-- 1:1 Tam Kare Görsel (İlk 6 Model Eager LCP, Sonraki 131 Model Gerçek IntersectionObserver + Data-Src) -->
-          {idx < 6 ? (
-            <img 
-              src={item.img} 
-              alt={item.altText} 
-              title={item.seoTitle}
-              loading="eager" 
-              decoding="async"
-              fetchpriority="high"
-              width="600"
-              height="600"
-              class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-106"
-              itemprop="contentUrl"
-            />
-          ) : (
-            <>
-              <img 
-                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3Crect width='100%25' height='100%25' fill='%23f5f5f4'/%3E%3C/svg%3E"
-                data-src={item.img} 
-                alt={item.altText} 
-                title={item.seoTitle}
-                loading="lazy" 
-                decoding="async"
-                fetchpriority="low"
-                width="600"
-                height="600"
-                class="lazy-progressive-img w-full h-full object-cover transition-all duration-700 ease-out group-hover:scale-106 opacity-0"
-                itemprop="contentUrl"
-              />
-              <noscript>
-                <img src={item.img} alt={item.altText} width="600" height="600" class="w-full h-full object-cover" />
-              </noscript>
-            </>
-          )}
-
-          <!-- Google & AI Botları İçin Semantik W3C sr-only Katmanı (Görsel Tasarımı Asla Bozmaz) -->
-          <div class="sr-only">
-            <h2 itemprop="name">{item.seoTitle}</h2>
-            <p itemprop="description">{item.aiDescription}</p>
-            <span itemprop="keywords">{item.keywords.join(", ")}</span>
-          </div>
+          <img 
+            src={item.img} 
+            alt={item.altText} 
+            title={item.seoTitle}
+            loading={idx < 6 ? "eager" : "lazy"} 
+            decoding={idx === 0 ? "sync" : "async"}
+            fetchpriority={idx === 0 ? "high" : "auto"}
+            width="600"
+            height="600"
+            class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-106"
+          />
 
           <!-- Sol Üst Köşe Model No Rozeti (Kullanıcı Her Zaman Görsün) -->
           <div class="absolute top-3 left-3 z-10 pointer-events-none">
@@ -234,6 +216,25 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
         </figure>
       ))}
     </div>
+
+    <!-- Arama Sonucu Bulunamadı -->
+    <div id="noResults" class="hidden text-center py-20 space-y-3">
+      <div class="w-12 h-12 bg-stone-100 text-stone-400 rounded-full flex items-center justify-center mx-auto text-xl font-serif">
+        &empty;
+      </div>
+      <h3 class="text-lg font-serif font-bold text-[#1E1810]">Aradığınız Model Bulunamadı</h3>
+      <p class="text-xs sm:text-sm text-stone-500 max-w-sm mx-auto">
+        Lütfen model numarası veya arama kelimesini kontrol edin.
+      </p>
+      <button 
+        type="button" 
+        id="resetBtn" 
+        class="px-4 py-2 bg-stone-900 text-white text-xs font-bold uppercase tracking-wider hover:bg-stone-800 transition"
+      >
+        Tüm Modelleri Göster
+      </button>
+    </div>
+  </section>
 
 
   <!-- ========================================================================= -->
@@ -286,20 +287,15 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
           <!-- Üst Medya ve Çoklu Görsel Slider Dots -->
           <div class="relative aspect-[4/3] bg-stone-100 overflow-hidden cursor-pointer" onclick={`openKahveModalDirect('${item.id}')`}>
             <div class="card-slider-wrapper w-full h-full relative" id={`slider-${item.id}`}>
-              {item.images.map((imgUrl, imgIdx) => (
-                <img 
-                  src={imgIdx === 0 ? imgUrl : "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 320'%3E%3Crect width='100%25' height='100%25' fill='%23f5f5f4'/%3E%3C/svg%3E"}
-                  data-src={imgUrl}
-                  alt={`${item.title} - Görsel ${imgIdx + 1}`}
-                  loading={idx === 0 && imgIdx === 0 ? "eager" : "lazy"}
-                  fetchpriority={idx === 0 && imgIdx === 0 ? "high" : "auto"}
-                  decoding={idx === 0 && imgIdx === 0 ? "sync" : "async"}
-                  width="480"
-                  height="320"
-                  class={`kahve-slide-img absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${imgIdx === 0 ? 'opacity-100 z-10' : 'opacity-0 z-0'}`}
-                  data-index={imgIdx}
-                />
-              ))}
+              <img 
+                src={item.images[0] || item.main_image}
+                alt={`${item.title} – Özel Ölçü Kahve Köşesi Dolabı`}
+                loading="lazy"
+                decoding="async"
+                width="480"
+                height="320"
+                class="kahve-slide-img w-full h-full object-cover transition-opacity duration-300 opacity-100"
+              />
             </div>
 
             <!-- Görsel Sayısı Rozeti -->
@@ -377,23 +373,59 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
 
   </section>
 
-
-    <!-- Arama Sonucu Bulunamadı -->
-    <div id="noResults" class="hidden text-center py-20 space-y-3">
-      <div class="w-12 h-12 bg-stone-100 text-stone-400 rounded-full flex items-center justify-center mx-auto text-xl font-serif">
-        &empty;
-      </div>
-      <h3 class="text-lg font-serif font-bold text-[#1E1810]">Aradığınız Model Bulunamadı</h3>
-      <p class="text-xs sm:text-sm text-stone-500 max-w-sm mx-auto">
-        Lütfen model numarası veya arama kelimesini kontrol edin.
+  <!-- ATÖLYE TEKNİK ÖZETİ & KATEGORİ MATRİSİ -->
+  <section id="atolye-teknik-standartlari" class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-stone-200 bg-[#FAF9F6]">
+    <div class="mb-6">
+      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-[#1E1810]">
+        Kategori Bazlı Atölye Üretim ve Malzeme Standartları
+      </h2>
+      <p class="text-xs sm:text-sm text-stone-600 mt-2 max-w-3xl leading-relaxed">
+        Kataloğumuzdaki tüm mobilya ve kapı modelleri hazır stok değil, 1998 yılından bu yana İzmir Buca atölyemizde milimetrik 3D lazer rölöve sonrası 18 mm E1 normunda MDF gövdeyle üretilir.
       </p>
-      <button 
-        type="button" 
-        id="resetBtn" 
-        class="px-4 py-2 bg-stone-900 text-white text-xs font-bold uppercase tracking-wider hover:bg-stone-800 transition"
-      >
-        Tüm Modelleri Göster
-      </button>
+    </div>
+    <div class="overflow-x-auto bg-white border border-stone-200 shadow-2xs">
+      <table class="w-full text-left border-collapse text-xs sm:text-sm">
+        <thead>
+          <tr class="bg-[#15231C] text-white">
+            <th scope="col" class="p-3.5 font-semibold">Koleksiyon Grubu</th>
+            <th scope="col" class="p-3.5 font-semibold">Model Adedi</th>
+            <th scope="col" class="p-3.5 font-semibold">Gövde &amp; Yüzey Standardı</th>
+            <th scope="col" class="p-3.5 font-semibold">Teslim Süresi &amp; İlgili Sayfa</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-stone-200 text-stone-700">
+          <tr>
+            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">Özel Ölçü Mutfak Dolapları</th>
+            <td class="p-3.5">{kitchenCount} model</td>
+            <td class="p-3.5">18 mm E1 MDF-Lam, İpek Mat Fırın Lake, Blum tandem ray</td>
+            <td class="p-3.5"><a href="/izmir-mutfak-dolabi-imalati/" class="text-[#006039] font-semibold underline underline-offset-2">20 iş günü · Mutfak Modelleri →</a></td>
+          </tr>
+          <tr class="bg-stone-50/70">
+            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">Barista Kahve Köşesi Dolapları</th>
+            <td class="p-3.5">{kahveCount} model</td>
+            <td class="p-3.5">Suya mukavim tezgah, gizli priz kanalı, alüminyum fluted cam</td>
+            <td class="p-3.5"><a href="/kahve-kosesi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-2">15 iş günü · Ölçü Seçenekleri →</a></td>
+          </tr>
+          <tr>
+            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">Gömme Dolap &amp; Giyinme Odası</th>
+            <td class="p-3.5">{wardrobeCount} model</td>
+            <td class="p-3.5">260 cm tavana sıfır tasarım, frenli sürme ve LED askılık</td>
+            <td class="p-3.5"><a href="/yatak-odasi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-2">18 iş günü · Gardırop Modelleri →</a></td>
+          </tr>
+          <tr class="bg-stone-50/70">
+            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">Hilton &amp; Marin Banyo Dolapları</th>
+            <td class="p-3.5">{bathCount} model</td>
+            <td class="p-3.5">Buhara dayanıklı yeşil marin MDF, akrilik/porselen lavabo</td>
+            <td class="p-3.5"><a href="/izmir-banyo-yenileme-seramik/" class="text-[#006039] font-semibold underline underline-offset-2">12 iş günü · Banyo Yenileme →</a></td>
+          </tr>
+          <tr>
+            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">CNC Lake &amp; Doğal Ahşap İç Kapılar</th>
+            <td class="p-3.5">{doorCount} model</td>
+            <td class="p-3.5">Poliüretan mat lake boya, ses contalı gizli menteşeli kasa</td>
+            <td class="p-3.5"><a href="/izmir-komple-daire-tadilati/" class="text-[#006039] font-semibold underline underline-offset-2">15 iş günü · Komple Daire →</a></td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
@@ -476,59 +508,7 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
       const modalDesc = document.getElementById("modalDesc");
       const modalWhatsappBtn = document.getElementById("modalWhatsappBtn");
 
-      // =========================================================================
-      // DİNAMİK INTERSECTION OBSERVER LAZY LOAD MOTORU (Preload Scanner Koruması)
-      // =========================================================================
-      const progressiveImages = document.querySelectorAll(".lazy-progressive-img");
-
-      function loadProgressiveImg(img) {
-        if (!img) return;
-        const realSrc = img.getAttribute("data-src");
-        if (!realSrc || img.src === realSrc) return;
-
-        const preloader = new Image();
-        preloader.onload = () => {
-          img.src = realSrc;
-          img.classList.remove("opacity-0");
-        };
-        preloader.src = realSrc;
-      }
-
-      let imageObserver = null;
-      if ("IntersectionObserver" in window) {
-        imageObserver = new IntersectionObserver((entries, observer) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              const targetImg = entry.target;
-              loadProgressiveImg(targetImg);
-              observer.unobserve(targetImg);
-            }
-          });
-        }, {
-          rootMargin: "250px 0px", // Kullanıcı yaklaşınca 250px önden yükleme
-          threshold: 0.01
-        });
-
-        progressiveImages.forEach((img) => imageObserver.observe(img));
-      } else {
-        // Fallback: Eski tarayıcılarda doğrudan yükle
-        progressiveImages.forEach(loadProgressiveImg);
-      }
-
-      // Filtreleme / arama yapıldığında ekrana yeni giren kartları anında tarayan tetikleyici
-      function checkVisibleLazyImages() {
-        if (!imageObserver) return;
-        progressiveImages.forEach((img) => {
-          const card = img.closest(".model-card");
-          if (card && card.style.display !== "none") {
-            const rect = card.getBoundingClientRect();
-            if (rect.top < window.innerHeight + 400 && rect.bottom > -200) {
-              loadProgressiveImg(img);
-              imageObserver.unobserve(img);
-            }
-          }
-        });
-      }
+      function checkVisibleLazyImages() {}
 
       const urlParams = new URLSearchParams(window.location.search);
       const initialCat = urlParams.get("kategori");
@@ -735,29 +715,19 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
     });
   </script>
 
-</Layout>
-
-
   <script is:inline>
     // Kahve Köşesi Kart Slider Görsel Değiştirme Fonksiyonu
     window.changeCardImage = function(cardId, targetIdx) {
+      const card = document.querySelector(`.kahve-card[data-id="${cardId}"]`);
       const slider = document.getElementById(`slider-${cardId}`);
-      if (!slider) return;
-      const images = slider.querySelectorAll(".kahve-slide-img");
+      if (!card || !slider) return;
+      let images = [];
+      try { images = JSON.parse(card.getAttribute("data-images") || "[]"); } catch {}
+      const sliderImg = slider.querySelector(".kahve-slide-img");
+      if (sliderImg && images[targetIdx]) {
+        sliderImg.src = images[targetIdx];
+      }
       const dots = document.querySelectorAll(`.slider-dot[data-card="${cardId}"]`);
-
-      images.forEach((img, i) => {
-        if (i === targetIdx) {
-          const realSrc = img.getAttribute("data-src");
-          if (realSrc && img.src !== realSrc) img.src = realSrc;
-          img.classList.remove("opacity-0", "z-0");
-          img.classList.add("opacity-100", "z-10");
-        } else {
-          img.classList.remove("opacity-100", "z-10");
-          img.classList.add("opacity-0", "z-0");
-        }
-      });
-
       dots.forEach((dot, i) => {
         if (i === targetIdx) {
           dot.className = "slider-dot w-4 h-2 rounded-full transition-all duration-200 bg-white";
@@ -812,3 +782,4 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
       }
     });
   </script>
+</Layout>

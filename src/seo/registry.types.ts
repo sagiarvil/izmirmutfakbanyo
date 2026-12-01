@@ -23,6 +23,8 @@ export interface SeoPageRecord {
   readonly title: string;
   readonly metaDescription: string;
   readonly image: string;
+  readonly imageWidth?: number;
+  readonly imageHeight?: number;
   readonly serviceType?: string;
   readonly areaServed?: string | readonly string[];
   readonly publishedAt: string;

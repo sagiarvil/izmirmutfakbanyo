@@ -1,8 +1,11 @@
+import fs from "node:fs";
+import path from "node:path";
+
 /**
  * REAL-SEO-2026 APEX v6.0 ABSOLUTE — Clean Astro Build-Time Postprocessor
  * Zero external dependencies. Preserves minimalist #FAF9F6 / #006039 aesthetic,
  * enforces container-wrapped unclipped TOC, capsule tagging, atomic H2 prose,
- * structured tables + Dataset schema, WebMCP forms, and CRO CTAs.
+ * structured tables + Dataset schema, WebMCP forms, and real-pixel srcset attributes.
  */
 
 const TR_MAP = {
@@ -11,6 +14,72 @@ const TR_MAP = {
 };
 
 const SITE_ORIGIN = "https://yesilaymutfak.com";
+const PUBLIC_DIR = path.resolve(process.cwd(), "public");
+const IMG_DIM_CACHE = new Map();
+
+function readImageDimensionsSync(filePath) {
+  if (IMG_DIM_CACHE.has(filePath)) return IMG_DIM_CACHE.get(filePath);
+  let dims = null;
+  try {
+    const fd = fs.openSync(filePath, "r");
+    const buf = Buffer.alloc(65536);
+    const bytesRead = fs.readSync(fd, buf, 0, buf.length, 0);
+    fs.closeSync(fd);
+    const b = buf.subarray(0, bytesRead);
+
+    // PNG: 89 50 4E 47, IHDR width/height at offsets 16..24
+    if (b.length >= 24 && b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4e && b[3] === 0x47) {
+      dims = { width: b.readUInt32BE(16), height: b.readUInt32BE(20) };
+    } else if (b.length >= 30 && b.toString("ascii", 0, 4) === "RIFF" && b.toString("ascii", 8, 12) === "WEBP") {
+      const chunk = b.toString("ascii", 12, 16);
+      if (chunk === "VP8X" && b.length >= 30) {
+        const w = 1 + (b[24] | (b[25] << 8) | (b[26] << 16));
+        const h = 1 + (b[27] | (b[28] << 8) | (b[29] << 16));
+        dims = { width: w, height: h };
+      } else if (chunk === "VP8 " && b.length >= 30 && b[23] === 0x9d && b[24] === 0x01 && b[25] === 0x2a) {
+        const w = b.readUInt16LE(26) & 0x3fff;
+        const h = b.readUInt16LE(28) & 0x3fff;
+        dims = { width: w, height: h };
+      } else if (chunk === "VP8L" && b.length >= 25 && b[20] === 0x2f) {
+        const bits = b.readUInt32LE(21);
+        const w = (bits & 0x3fff) + 1;
+        const h = ((bits >> 14) & 0x3fff) + 1;
+        dims = { width: w, height: h };
+      }
+    } else if (b.length >= 4 && b[0] === 0xff && b[1] === 0xd8) {
+      let i = 2;
+      while (i + 9 < b.length) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const marker = b[i + 1];
+        if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+          dims = { width: b.readUInt16BE(i + 7), height: b.readUInt16BE(i + 5) };
+          break;
+        }
+        if (marker === 0xd8 || marker === 0xd9 || (marker >= 0xd0 && marker <= 0xd7)) {
+          i += 2;
+          continue;
+        }
+        const segLen = b.readUInt16BE(i + 2);
+        if (segLen < 2) break;
+        i += 2 + segLen;
+      }
+    }
+  } catch {
+    dims = null;
+  }
+  IMG_DIM_CACHE.set(filePath, dims);
+  return dims;
+}
+
+function getPublicImageDims(srcUrl) {
+  if (!srcUrl || /^https?:\/\//i.test(srcUrl) || srcUrl.startsWith("data:")) return null;
+  const clean = srcUrl.split("?")[0].split("#")[0].replace(/^\/+/, "");
+  const candidate = path.join(PUBLIC_DIR, clean);
+  if (fs.existsSync(candidate)) {
+    return readImageDimensionsSync(candidate);
+  }
+  return null;
+}
 
 function toTurkishSlug(text) {
   return String(text || "")
@@ -23,8 +92,21 @@ function toTurkishSlug(text) {
     .replace(/-+$/, "");
 }
 
+function decodeHtmlEntities(text) {
+  return String(text || "")
+    .replace(/&amp;/gi, "&")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)));
+}
+
 function stripTags(html) {
-  return String(html || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  return decodeHtmlEntities(
+    String(html || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()
+  );
 }
 
 function escapeHtml(text) {
@@ -54,7 +136,8 @@ function ensureH2IdsAndCollect(mainHtml) {
     }
     used.add(unique);
     const cleanAttrs = attrs.replace(/\s*\bid=["'][^"']*["']/gi, "");
-    if (!/\bx-text=/i.test(attrs) && label && label !== "Lumina") {
+    const isHiddenHeading = /\bsr-only\b|\bkk-modal-title\b/i.test(attrs);
+    if (!/\bx-text=/i.test(attrs) && !isHiddenHeading && label && label !== "Lumina") {
       entries.push({ id: unique, label });
     }
     return `<h2 id="${unique}"${cleanAttrs}>${inner}</h2>`;
@@ -84,10 +167,11 @@ function normalizeImages(mainHtml) {
 
     const isLogo = /^\/(favicon|apple-touch-icon|logo|yesilay-mutfak-logo|emblem)/i.test(src) || /logo|emblem/i.test(attrs);
     const isDecorative = /aria-hidden=["']true["']|role=["']presentation["']/i.test(attrs);
+    const isModalThumb = /\bid=["']kk-modal-thumb["']/i.test(attrs);
 
-    if (!isLogo && !isDecorative && src && !src.startsWith("data:") && !src.endsWith(".svg")) {
+    if (!isLogo && !isDecorative && !isModalThumb && src && !src.startsWith("data:") && !src.endsWith(".svg")) {
       const altMatch = newAttrs.match(/\balt=["']([^"']*)["']/i);
-      let alt = altMatch ? altMatch[1].trim() : "Yeşilay Mutfak İzmir özel ölçü tasarım";
+      let alt = altMatch ? decodeHtmlEntities(altMatch[1]).trim() : "Yeşilay Mutfak İzmir özel ölçü tasarım";
       if (/^(resim|görsel|image|foto|img)\b/i.test(alt) || alt.length < 10) {
         alt = `Yeşilay Mutfak ${alt}`.trim();
         if (alt.length < 10) alt = "Yeşilay Mutfak İzmir özel ölçü imalat modeli";
@@ -108,11 +192,24 @@ function normalizeImages(mainHtml) {
         newAttrs += ` alt="${escapeHtml(uniqueAlt)}"`;
       }
 
+      const diskDims = getPublicImageDims(src);
+      const wMatch = newAttrs.match(/\bwidth=["']?(\d+)["']?/i);
+      const hMatch = newAttrs.match(/\bheight=["']?(\d+)["']?/i);
+      const realWidth = diskDims?.width || (wMatch ? Number(wMatch[1]) : 800);
+      const realHeight = diskDims?.height || (hMatch ? Number(hMatch[1]) : 600);
+
+      if (!wMatch && diskDims?.width) newAttrs += ` width="${diskDims.width}"`;
+      if (!hMatch && diskDims?.height) newAttrs += ` height="${diskDims.height}"`;
+      if (!wMatch && !diskDims) newAttrs += ` width="${realWidth}"`;
+      if (!hMatch && !diskDims) newAttrs += ` height="${realHeight}"`;
+
       if (!/\bsrcset=/i.test(newAttrs)) {
-        newAttrs += ` srcset="${src} 1200w"`;
+        newAttrs += ` srcset="${src} ${realWidth}w"`;
       }
       if (!/\bsizes=/i.test(newAttrs)) {
-        newAttrs += ` sizes="(max-width: 768px) 100vw, 1080px"`;
+        newAttrs += realWidth <= 600
+          ? ` sizes="(max-width: 640px) 100vw, ${realWidth}px"`
+          : ` sizes="(max-width: 768px) 100vw, ${Math.min(realWidth, 1200)}px"`;
       }
 
       if (imgIndex === 0) {
@@ -303,7 +400,7 @@ function ensureAtomicH2Paragraphs(mainHtml) {
     const segment = mainHtml.slice(h2End, nextStart);
     out += mainHtml.slice(cursor, h2End);
 
-    if (!/\bx-text=/i.test(m[1])) {
+    if (!/\bx-text=/i.test(m[1]) && !/\bsr-only\b|\bkk-modal-title\b/i.test(m[1])) {
       const pMatches = Array.from(segment.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi));
       const hasAtomic = pMatches.some((pm) => wordCount(pm[1]) >= 12);
       if (!hasAtomic) {

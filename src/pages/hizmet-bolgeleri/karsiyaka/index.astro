@@ -1,0 +1,199 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+
+const faqItems = [
+  {
+    question: "Karşıyaka, Bostanlı ve Mavişehir sahil şeridinde nemden şişmeyen mutfak dolabı nasıl üretilir?",
+    answer: "Körfez kıyısındaki Bostanlı, Aksoy ve Mavişehir dairelerinde yüksek bağıl neme karşı tüm dolap gövdelerini %100 18 mm E1 çift yüz neme dayanımlı MDF-Lam levhadan üretiyor, evye altlarını alüminyum su koruma tabanlığı ve PVC kenar bandıyla izole ediyoruz."
+  },
+  {
+    question: "Mavişehir ve Bostanlı sitelerinde tadilat çalışma saatleri ile asansör lojistiği nasıl yönetilir?",
+    answer: "Site yönetimlerinin belirlediği hafta içi 09:30–17:30 gürültülü çalışma izni ve yük asansörü koruma kurallarına uyuyoruz; modüller Buca Adatepe atölyemizde CNC ön kurulumdan geçirilip sahada hızlı ve sessiz şekilde monte edilir."
+  },
+  {
+    question: "Bostanlı ve Alaybey eski apartmanlarında kırım, tesisat ve komple mutfak tadilatı yapıyor musunuz?",
+    answer: "Evet. Eski galvaniz su borularının PPRC boruyla yenilenmesi, elektrik sigorta ve ankastre hatlarının ayrılması, zemin seramiği ve özel ölçü dolap montajı tek sözleşmeli ekip tarafından 18–22 iş gününde tamamlanır."
+  }
+];
+
+const seo = {
+  title: "Karşıyaka & Bostanlı Mutfak Tadilatı | Yeşilay Mutfak",
+  description: "Karşıyaka, Bostanlı ve Mavişehir dairelerine deniz nemine dayanıklı 18 mm MDF gövde, Blum donanım ve ada mutfak çözümleri. Ücretsiz 3D rölöve randevusu alın.",
+  canonical: "https://yesilaymutfak.com/hizmet-bolgeleri/karsiyaka/",
+  image: "/media/projeler/proje-01.webp",
+  serviceName: "Karşıyaka ve Bostanlı Özel Ölçü Mutfak Dolabı ve Tadilat",
+  breadcrumbs: [
+    { name: "Ana Sayfa", url: "/" },
+    { name: "Karşıyaka Mutfak Tadilatı", url: "/hizmet-bolgeleri/karsiyaka/" }
+  ],
+  faqList: faqItems
+};
+---
+
+<Layout seo={seo} activeService="Karşıyaka Mutfak Tadilatı">
+  <!-- HERO BÖLÜMÜ -->
+  <section class="relative bg-[#0E2017] text-white py-20 sm:py-28 overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center opacity-85" style="background-image: url('/media/projeler/proje-01.webp');"></div>
+    <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(10, 26, 18, 0.92), rgba(10, 26, 18, 0.50), rgba(10, 26, 18, 0.65));"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
+      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
+        <span>/</span>
+        <span class="text-emerald-400">Karşıyaka &amp; Bostanlı Mutfak</span>
+      </nav>
+
+      <span class="inline-block px-3.5 py-1.5 bg-emerald-950/80 border border-emerald-400/40 text-emerald-300 text-[11px] font-black tracking-[0.2em] uppercase shadow-lg">
+        BOSTANLI, MAVİŞEHİR, ALAYBEY, AKSOY &amp; GİRNE CADDESİ
+      </span>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-[1.15]" style="font-family: 'Playfair Display', Georgia, serif;">
+        Karşıyaka &amp; Bostanlı Mutfak Tadilatı <br /><span class="font-normal">Deniz İklimine Dayanıklı Özel İmalat</span>
+      </h1>
+
+      <p data-answer-capsule="true" class="text-sm sm:text-base text-stone-200 font-light leading-relaxed max-w-3xl">
+        Yeşilay Mutfak olarak Karşıyaka, Bostanlı ve Mavişehir konutları için Buca Adatepe atölyemizde 18 mm E1 neme dayanıklı MDF-Lam gövde, Blum sessiz mekanizmalar ve fırın poliüretan lake kapaklarla ücretsiz 3D rölöve sonrasında 10 yıl garantili mutfak dolabı ve anahtar teslim tadilat sunuyoruz.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-4 pt-2">
+        <a data-cro-cta="true" href="https://wa.me/905324261788?text=Merhaba,%20Karşıyaka%20Bostanlı%20bölgesindeki%20evim%20için%20ücretsiz%203D%20mutfak%20keşfi%20istiyorum." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shadow-lg inline-flex items-center gap-2">
+          <span>💬</span> <span>WhatsApp ile Karşıyaka Keşif İste</span>
+        </a>
+        <a href="tel:+902324411060" class="px-8 py-3.5 bg-transparent border border-stone-400 text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-stone-950 transition">
+          📞 0232 441 10 60
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KARŞIYAKA REFERANS PROJELERİ -->
+  <section class="py-16 sm:py-20 bg-stone-50 border-b border-[#E5DFD5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+      <div class="max-w-3xl space-y-3">
+        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#006039]">Doğrulanmış Karşıyaka &amp; Bostanlı İşlerimiz</div>
+        <h2 id="karsiyaka-bostanli-referans-projeleri" class="text-2xl sm:text-4xl font-light text-[#1D1D1F] tracking-tight" style="font-family: 'Playfair Display', Georgia, serif;">
+          Bostanlı ve Mavişehir’de Teslim Ettiğimiz <span class="font-bold">Gerçek Projeler</span>
+        </h2>
+        <p class="text-sm text-[#6E675F] leading-relaxed">
+          Cemal Gürsel Caddesi’nden Mavişehir site etaplarına kadar pek çok konutta kırım, elektrik-su tesisatı yenilemesi ve özel ölçü mobilya montajını sözleşmeli teslim ettik. Detaylı teknik referansları <a href="/yapilan-isler/" class="text-emerald-700 font-semibold underline underline-offset-4">tamamlanan işler portföyümüzde</a> ve <a href="/izmir-mutfak-dolabi-imalati/" class="text-emerald-700 font-semibold underline underline-offset-4">özel ölçü mutfak modellerimizde</a> görebilirsiniz.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="group bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="aspect-[16/10] overflow-hidden bg-stone-900 relative">
+            <img
+              src="/media/projeler/proje-01.webp"
+              alt="Karşıyaka Bostanlı Kaşmir Mat Lake Kulpsuz Gola Profil Ada Mutfak"
+              width="1200"
+              height="676"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="absolute top-3 left-3 px-3 py-1 bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider rounded">KARŞIYAKA / BOSTANLI</span>
+          </div>
+          <div class="p-6 space-y-2">
+            <h3 class="text-base font-bold text-stone-900">Bostanlı Kaşmir Mat Lake &amp; Calacatta Ada Mutfak</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">Yarım bölme duvar kaldırılarak kahvaltı barlı ada kurgusu oluşturuldu; kulpsuz Gola profil ve Blum Legrabox çekmecelerle 21 iş gününde teslim edildi.</p>
+          </div>
+        </div>
+
+        <div class="group bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="aspect-[16/10] overflow-hidden bg-stone-900 relative">
+            <img
+              src="/media/projeler/banyo-01.webp"
+              alt="Mavişehir Spa Banyo Tadilatı ve Marin Lake Banyo Dolabı"
+              width="540"
+              height="300"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="absolute top-3 left-3 px-3 py-1 bg-stone-900 text-emerald-400 border border-emerald-500/30 text-[10px] font-bold uppercase tracking-wider rounded">MAVİŞEHİR / BOSTANLI HATTINDA</span>
+          </div>
+          <div class="p-6 space-y-2">
+            <h3 class="text-base font-bold text-stone-900">Mavişehir 60×120 Porselen Banyo &amp; Marin Dolap</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">Çift kat sürme su yalıtımı, gömme rezervuar altyapısı ve kıyı nemine dayanıklı lake banyo dolabı uygulamasıyla 11 iş gününde anahtar teslim edildi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEKNİK ÇÖZÜM VE BÖLGE KARŞILAŞTIRMA TABLOSU -->
+  <section class="py-16 sm:py-24 bg-white border-b border-[#E5DFD5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-10">
+      <div class="max-w-3xl space-y-3">
+        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#006039]">Kıyı İklimi &amp; Apartman Lojistiği</div>
+        <h2 id="karsiyaka-konut-tiplerine-gore-imalat-standartlari" class="text-2xl sm:text-4xl font-light text-[#1D1D1F] tracking-tight" style="font-family: 'Playfair Display', Georgia, serif;">
+          Karşıyaka Konut Dokusuna Göre <span class="font-bold">Teknik Standartlarımız</span>
+        </h2>
+        <p class="text-sm text-[#6E675F] leading-relaxed">
+          Alaybey ve Aksoy’daki 30 yaş üstü apartmanlarda duvar şakul bozuklukları ve eski galvaniz su tesisatı öne çıkarken, Bostanlı sahil ve Mavişehir yüksek bloklarında deniz rüzgarının taşıdığı nem ve site yönetimi saat planlaması kritik önem taşır. Her yapı tipine özel üretim parametrelerimizi aşağıda özetledik.
+        </p>
+      </div>
+
+      <div class="overflow-x-auto bg-[#FAF9F6] border border-[#E5DFD5]">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-[#15231C] text-white">
+              <th scope="col" class="p-3.5 font-semibold">Bölge / Yapı Dokusu</th>
+              <th scope="col" class="p-3.5 font-semibold">Önerilen Sistem &amp; Malzeme</th>
+              <th scope="col" class="p-3.5 font-semibold">Tesisat &amp; Montaj Uygulaması</th>
+              <th scope="col" class="p-3.5 font-semibold">Ortalama Teslim</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#E5DFD5] text-[#4A443D]">
+            <tr class="bg-white">
+              <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Bostanlı &amp; Aksoy Yalı Daireleri</th>
+              <td class="p-3.5">18 mm neme dayanıklı MDF-Lam + Poliüretan Mat Lake</td>
+              <td class="p-3.5">Korozyona dirençli Blum menteşe, alüminyum evye tabanı</td>
+              <td class="p-3.5">18–21 iş günü · 10 yıl garanti</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Mavişehir Yüksek Katlı Siteler</th>
+              <td class="p-3.5">Kulpsuz Gola profil ada mutfak, kuvars/porselen tezgah</td>
+              <td class="p-3.5">Atölyede ön gönyeli CNC kesim, sessiz ve tozsuz saha montajı</td>
+              <td class="p-3.5">18–22 iş günü · 10 yıl garanti</td>
+            </tr>
+            <tr class="bg-white">
+              <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Alaybey &amp; Girne Eski Apartmanlar</th>
+              <td class="p-3.5">Komple kırım + PPRC tesisat + raylı köşe kiler dolapları</td>
+              <td class="p-3.5">Duvar düzeltme sıvaması, ankastre elektrik hattı yenileme</td>
+              <td class="p-3.5">22–28 iş günü · 10 yıl garanti</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-xs sm:text-sm text-[#6E675F] leading-relaxed">
+        Mutfak alanınızın devamında özel bir fincan istasyonu planlıyorsanız <a href="/kahve-kosesi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-4">60 modelli kahve köşesi sayfamızı</a> veya çevre ilçelerdeki işlerimiz için <a href="/hizmet-bolgeleri/bornova/" class="text-[#006039] font-semibold underline underline-offset-4">Bornova</a>, <a href="/hizmet-bolgeleri/konak/" class="text-[#006039] font-semibold underline underline-offset-4">Konak</a> ve <a href="/hizmet-bolgeleri/buca/" class="text-[#006039] font-semibold underline underline-offset-4">Buca atölye</a> sayfalarımızı inceleyebilirsiniz.
+      </p>
+    </div>
+  </section>
+
+  <!-- SSS -->
+  <section class="py-16 bg-[#FAF9F6]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-8">
+      <div class="text-center space-y-2">
+        <h2 id="karsiyaka-mutfak-tadilati-sss" class="text-2xl sm:text-3xl font-light text-[#1D1D1F]" style="font-family: 'Playfair Display', Georgia, serif;">
+          Karşıyaka Mutfak Tadilatı <span class="font-bold">Sıkça Sorulan Sorular</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-[#6E675F]">Karşıyaka, Bostanlı ve Mavişehir konut sahiplerinin kıyı nemi, site izni ve teslim takvimi hakkında en sık yönelttiği sorular.</p>
+      </div>
+
+      <div class="space-y-4">
+        {seo.faqList.map((faq) => (
+          <details class="p-5 bg-white border border-[#E5DFD5] space-y-2 group">
+            <summary class="text-sm font-bold text-[#1D1D1F] cursor-pointer list-none flex items-center justify-between gap-4">
+              <span>{faq.question}</span>
+              <span class="text-[#006039] font-light text-lg group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-xs text-[#6E675F] leading-relaxed pt-2 border-t border-[#E5DFD5]/60">{faq.answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -7,9 +7,18 @@ const fs = require('node:fs');
 const path = require('node:path');
 const https = require('node:https');
 
+const SEO_CFG_PATH = path.resolve(__dirname, '..', 'seo.config.json');
+let resolvedKey = '5a88f39eb8c2024fa40e73f916798cbf';
+try {
+  if (fs.existsSync(SEO_CFG_PATH)) {
+    const cfg = JSON.parse(fs.readFileSync(SEO_CFG_PATH, 'utf-8'));
+    if (cfg && cfg.indexNowKey) resolvedKey = String(cfg.indexNowKey).trim();
+  }
+} catch {}
+
 const CONFIG = {
   host: 'yesilaymutfak.com',
-  indexNowKey: '9d980417475ac56c8ad72ef2c743e1e5',
+  indexNowKey: resolvedKey,
   endpoints: [
     'https://api.indexnow.org/indexnow',
     'https://www.bing.com/indexnow',

@@ -33,6 +33,27 @@
             {
               "key": "CDN-Cache-Control",
               "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept"
+            },
+            {
+              "key": "Content-Signal",
+              "value": "ai-train=yes, search=yes, ai-input=yes"
+            }
+          ]
+        },
+        {
+          "source": "/404.html",
+          "headers": [
+            {
+              "key": "X-Robots-Tag",
+              "value": "noindex, follow"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=0, must-revalidate"
             }
           ]
         },
@@ -63,11 +84,66 @@
           ]
         },
         {
+          "source": "/feed.xml",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/atom+xml; charset=utf-8"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, stale-while-revalidate=86400"
+            }
+          ]
+        },
+        {
           "source": "/llms.txt",
           "headers": [
             {
               "key": "Content-Type",
               "value": "text/markdown; charset=utf-8"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, stale-while-revalidate=86400"
+            }
+          ]
+        },
+        {
+          "source": "/llms-full.txt",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "text/plain; charset=utf-8"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, stale-while-revalidate=86400"
+            }
+          ]
+        },
+        {
+          "source": "**/*.md",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "text/markdown; charset=utf-8"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept"
             },
             {
               "key": "Access-Control-Allow-Origin",
@@ -128,6 +204,21 @@
         {
           "source": "/buca-mutfak-tadilati",
           "destination": "/hizmet-bolgeleri/buca/",
+          "type": 301
+        },
+        {
+          "source": "/karsiyaka-mutfak-tadilati",
+          "destination": "/hizmet-bolgeleri/karsiyaka/",
+          "type": 301
+        },
+        {
+          "source": "/bornova-mutfak-tadilati",
+          "destination": "/hizmet-bolgeleri/bornova/",
+          "type": 301
+        },
+        {
+          "source": "/konak-mutfak-tadilati",
+          "destination": "/hizmet-bolgeleri/konak/",
           "type": 301
         },
         {
@@ -240,6 +331,27 @@
             {
               "key": "CDN-Cache-Control",
               "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept"
+            },
+            {
+              "key": "Content-Signal",
+              "value": "ai-train=yes, search=yes, ai-input=yes"
+            }
+          ]
+        },
+        {
+          "source": "/404.html",
+          "headers": [
+            {
+              "key": "X-Robots-Tag",
+              "value": "noindex, follow"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=0, must-revalidate"
             }
           ]
         },
@@ -270,11 +382,66 @@
           ]
         },
         {
+          "source": "/feed.xml",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/atom+xml; charset=utf-8"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, stale-while-revalidate=86400"
+            }
+          ]
+        },
+        {
           "source": "/llms.txt",
           "headers": [
             {
               "key": "Content-Type",
               "value": "text/markdown; charset=utf-8"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, stale-while-revalidate=86400"
+            }
+          ]
+        },
+        {
+          "source": "/llms-full.txt",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "text/plain; charset=utf-8"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, stale-while-revalidate=86400"
+            }
+          ]
+        },
+        {
+          "source": "**/*.md",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "text/markdown; charset=utf-8"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept"
             },
             {
               "key": "Access-Control-Allow-Origin",
@@ -335,6 +502,21 @@
         {
           "source": "/buca-mutfak-tadilati",
           "destination": "/hizmet-bolgeleri/buca/",
+          "type": 301
+        },
+        {
+          "source": "/karsiyaka-mutfak-tadilati",
+          "destination": "/hizmet-bolgeleri/karsiyaka/",
+          "type": 301
+        },
+        {
+          "source": "/bornova-mutfak-tadilati",
+          "destination": "/hizmet-bolgeleri/bornova/",
+          "type": 301
+        },
+        {
+          "source": "/konak-mutfak-tadilati",
+          "destination": "/hizmet-bolgeleri/konak/",
           "type": 301
         },
         {

@@ -1,6 +1,26 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import ModelSlider from "../../components/ModelSlider.astro";
+import WhatsAppInquiryForm from "../../components/WhatsAppInquiryForm.astro";
+
+const faqItems = [
+  {
+    question: "Büyük ekran TV'ler için asma duvar panelleri taşıyıcı güvenliği nasıl sağlanır?",
+    answer: "65 ile 85 inç arası televizyonların ağırlığına karşılık arka karkası güçlendirilmiş 18 mm MDF ile kuruyor, çelik dübel ve ankraj profilleriyle ana beton veya tuğla duvara sabitleyerek askı aparatı paylarını projeye dahil ediyoruz."
+  },
+  {
+    question: "TV ünitesindeki modem, uydu alıcı ve priz kabloları nasıl gizlenir?",
+    answer: "Üretim öncesi duvar priz noktalarının lazer rölövesini alarak panel arkasında servis geçişli gizli kablo şaftı ve çıkarılabilir bakım kapakları açıyoruz; tüm kumanda alıcıları kapalı modül içinde de çalışabilecek şekilde planlanır."
+  },
+  {
+    question: "Elektrikli veya biyoetanol şömine entegrasyonu ısıya karşı güvenli midir?",
+    answer: "Evet. Şömine kasetinin etrafı yanmaz alçıpan/mermer veya porselen plaka izolasyon çerçevesiyle ayrılır; ısı dağılımı üst ve alt havalandırma kanallarıyla yönlendirilerek lake boyalı dolap yüzeyleri korunur."
+  },
+  {
+    question: "Salon duvarı eğri veya kolon çıkıntılı ise TV ünitesi düzgün oturur mu?",
+    answer: "Buca atölyemizde lazer ölçüm sonrasında kolon çıkıntısına sıfır geçmeli modüller ve ayarlı duvar bitiş körleri kesilerek tesis dışı boşluksuz özel bir görüntü sağlanır."
+  }
+];
 
 const seo = {
   title: "Özel Ölçü Salon & TV Ünitesi Modelleri | Yeşilay Mutfak",
@@ -11,7 +31,8 @@ const seo = {
     { name: "Ana Sayfa", url: "/" },
     { name: "Tasarımlar", url: "/tasarimlar/" },
     { name: "Salon & TV Ünitesi Modelleri", url: "/salon-modelleri/" }
-  ]
+  ],
+  faqList: faqItems
 };
 
 const otherCollections = [
@@ -45,8 +66,8 @@ const arcadiaImages = ["/images/models/salon/arcadia/arcadia-01.webp", "/images/
         <h1 class="text-3xl sm:text-5xl font-bold text-[#15231C] tracking-tight leading-tight" style="font-family: 'Roboto', sans-serif;">
           Özel Ölçü Salon ve TV Ünitesi Modelleri
         </h1>
-        <p class="mt-3 text-xs sm:text-sm text-[#756E65] max-w-2xl leading-relaxed">
-          İzmir Buca Adatepe imalat atölyemizde salon duvarınızın net ölçüsüne göre üretilen 68 mimari TV ünitesi, kütüphane ve asma konsol tasarımı. Akustik ahşap paneller, gizli kablo kanalları ve şömine entegrasyonu.
+        <p data-answer-capsule="true" class="mt-3 text-xs sm:text-sm text-[#4A443D] max-w-3xl leading-relaxed">
+          Yeşilay Mutfak İzmir Buca Adatepe atölyesinde üretilen 68 özel ölçü salon ve TV ünitesi; bookmatch mermer duvar panelleri, akustik ahşap lambri, gizli kablo şaftı ve Blum frenli çekmecelerle 10 yıl garanti sunar.
         </p>
       </div>
 
@@ -75,11 +96,108 @@ const arcadiaImages = ["/images/models/salon/arcadia/arcadia-01.webp", "/images/
         />
       </div>
 
+      <!-- SALON TV ÜNİTESİ MİMARİ PLANLAMA REHBERİ -->
+      <section class="pt-12 border-t border-[#E5E2DA] space-y-6">
+        <div class="max-w-3xl">
+          <h2 id="salon-tv-unitesi-tasarim-ve-kabin-standartlari" class="text-2xl sm:text-3xl font-bold text-[#15231C] tracking-tight mb-3">
+            Salon TV Ünitesi, Akustik Panel ve Şömine Entegrasyonu Standartları
+          </h2>
+          <p class="text-xs sm:text-sm text-[#4A443D] leading-relaxed">
+            Salon duvarları evin odak noktasını oluşturur. Hazır TV sehpaları çoğu zaman oturma mesafesine uygun ekran kotunu tutturamaz, priz ve uydu çıkışlarını açıkta bırakır ya da iki duvar arasındaki kolon girintisini kapatamaz. Buca Adatepe tesisimizde medya duvarınızı 3D lazer ölçümle salon mimarinize birebir hizalıyoruz.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white border border-[#E5DFD5] p-6 space-y-2">
+            <h3 class="text-sm font-bold text-[#15231C]">Bookmatch Mermer &amp; Fluted Panel Arka Plan</h3>
+            <p class="text-xs text-[#4A443D] leading-relaxed">
+              Porselen veya doğal mermer görünümlü büyük ebat plakaları dikey CNC frezeli masif meşe akustik çubuklarla kombinleyerek salonda derinlik ve ses emiciliği sağlıyoruz; 2700K sıcak LED kanallarıyla gece ambiyansı yaratıyoruz.
+            </p>
+          </div>
+          <div class="bg-white border border-[#E5DFD5] p-6 space-y-2">
+            <h3 class="text-sm font-bold text-[#15231C]">Göz Hizası Ergonomisi &amp; Gizli Kablo Şaftı</h3>
+            <p class="text-xs text-[#4A443D] leading-relaxed">
+              Koltuk yüksekliğine göre televizyon merkez noktası genellikle yerden 95–105 cm kotunda ayarlanır. HDMI, fiber internet, soundbar güç kabloları duvar arkasındaki 5 cm tesisat boşluğundan sessiz alt modüllere iner.
+            </p>
+          </div>
+          <div class="bg-white border border-[#E5DFD5] p-6 space-y-2">
+            <h3 class="text-sm font-bold text-[#15231C]">Kütüphaneli Vitrin ve Konsol Depolama</h3>
+            <p class="text-xs text-[#4A443D] leading-relaxed">
+              Füme temperli cam kapaklar içerisinde gizli sensörlü raf aydınlatması, bas-aç (Tip-On) sistemli pürüzsüz alt çekmeceler ve yemek takımları için yüksek taşıma kapasiteli yan konsol üniteleri tek dilde üretilir.
+            </p>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto bg-white border border-[#E5DFD5]">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-[#15231C] text-white">
+                <th scope="col" class="p-3.5 font-semibold">Medya Duvarı Tipi</th>
+                <th scope="col" class="p-3.5 font-semibold">Önerilen Duvar &amp; Derinlik</th>
+                <th scope="col" class="p-3.5 font-semibold">Yüzey &amp; Donanım Kurgusu</th>
+                <th scope="col" class="p-3.5 font-semibold">Teslim &amp; Garanti</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[#E5DFD5] text-[#4A443D]">
+              <tr>
+                <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Asma Konsol &amp; Akustik TV Duvarı</th>
+                <td class="p-3.5">220–340 cm G × 40 cm D × 260 cm Y</td>
+                <td class="p-3.5">18 mm MDF mat lake konsol, gizli ankraj, LED lambri panel</td>
+                <td class="p-3.5">16 iş günü · 10 yıl garanti</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Şömineli Porselen/Mermer Medya Ünitesi</th>
+                <td class="p-3.5">260–420 cm G × 45–50 cm D × Tavan</td>
+                <td class="p-3.5">Isı korumalı niş çerçevesi, geniş format plaka, şömine kaseti</td>
+                <td class="p-3.5">20 iş günü · 10 yıl garanti</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Füme Cam Kütüphaneli Salon Duvarı</th>
+                <td class="p-3.5">300–450 cm G × 35–42 cm D × Tavan</td>
+                <td class="p-3.5">Alüminyum siyah çerçeveli cam kapak, 4000K gizli LED kanal</td>
+                <td class="p-3.5">20 iş günü · 10 yıl garanti</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-[#756E65] leading-relaxed">
+          Salona açık mutfak bağlantılı tasarımlarımız için <a href="/yasam-alanlari-mutfak-modelleri/" class="text-[#006039] font-semibold underline underline-offset-4">açık plan yaşam alanı modellerimizi</a> ve köşe keyif alanlarınız için <a href="/kahve-kosesi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-4">özel ölçü kahve köşesi ünitelerimizi</a> keşfedebilirsiniz.
+        </p>
+      </section>
+
+      <!-- SIKÇA SORULAN SORULAR -->
+      <section class="pt-10 border-t border-[#E5E2DA] space-y-6">
+        <div class="max-w-3xl">
+          <h2 id="salon-unitesi-sikca-sorulan-sorular" class="text-2xl sm:text-3xl font-bold text-[#15231C] tracking-tight mb-2">
+            Salon &amp; TV Ünitesi İmalatı Sıkça Sorulan Sorular
+          </h2>
+          <p class="text-xs sm:text-sm text-[#4A443D] leading-relaxed">
+            Asma dolap taşıyıcı gücü, kablo şaftı yerleşimi ve şömine izolasyonu hakkında merak edilen teknik yanıtlar aşağıdadır.
+          </p>
+        </div>
+        <div class="space-y-3 max-w-4xl">
+          {faqItems.map((item) => (
+            <details class="group bg-white border border-[#E5DFD5] p-5 transition">
+              <summary class="font-bold text-xs sm:text-sm text-[#15231C] cursor-pointer flex items-center justify-between list-none">
+                <span>{item.question}</span>
+                <span class="text-[#006039] text-lg transition-transform group-open:rotate-45">+</span>
+              </summary>
+              <p class="mt-3 pt-3 border-t border-[#E5DFD5] text-xs sm:text-sm text-[#4A443D] leading-relaxed">
+                {item.answer}
+              </p>
+            </details>
+          ))}
+        </div>
+      </section>
+
       <!-- DİĞER KOLEKSİYONLAR -->
       <div class="pt-12 sm:pt-16 border-t border-[#E5E2DA]">
-        <h2 class="text-xl sm:text-2xl font-bold text-[#15231C] tracking-tight mb-6" style="font-family: 'Roboto', sans-serif;">
+        <h2 class="text-xl sm:text-2xl font-bold text-[#15231C] tracking-tight mb-2" style="font-family: 'Roboto', sans-serif;">
           Diğer Koleksiyonlar
         </h2>
+        <p class="text-xs sm:text-sm text-[#756E65] mb-6 leading-relaxed max-w-2xl">
+          Salon dekorasyonunuzu evin diğer alanlarıyla bütünleştirmek için mutfak, yatak odası ve çocuk/genç odası serilerimizi inceleyebilirsiniz.
+        </p>
         <div class="flex flex-wrap gap-3 sm:gap-4">
           {otherCollections.map((c) => (
             <a 
@@ -92,41 +210,22 @@ const arcadiaImages = ["/images/models/salon/arcadia/arcadia-01.webp", "/images/
         </div>
       </div>
 
-      <!-- DAHA FAZLA BİLGİ ALIN (Locus Birebir Form) -->
+      <!-- DAHA FAZLA BİLGİ ALIN -->
       <div class="pt-10 sm:pt-14 pb-8 border-t border-[#E5E2DA]" id="bilgi-al">
         <div class="max-w-2xl">
           <h2 class="text-2xl sm:text-3xl font-bold text-[#15231C] tracking-tight mb-2" style="font-family: 'Roboto', sans-serif;">
-            Daha Fazla Bilgi Alın
+            Salon TV Ünitesi Ücretsiz 3D Keşif &amp; Teklif Formu
           </h2>
           <p class="text-xs sm:text-sm text-[#756E65] font-normal mb-8">
-            Salonunuzun ölçüleri veya ilgilendiğiniz koleksiyon hakkında mimari ekibimizden detaylı bilgi ve 3D tasarım teklifi alın.
+            Salonunuzun duvar ölçüleri veya beğendiğiniz TV ünitesi serisi hakkında mimari ekibimizden 3D çizim ve teklif alın.
           </p>
 
-          <form action="https://wa.me/905324261788" method="GET" target="_blank" class="space-y-4">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="adsoyad" class="block text-xs font-semibold text-[#15231C] mb-1.5">Ad Soyad*</label>
-                <input type="text" id="adsoyad" name="adsoyad" required placeholder="Adınız ve Soyadınız" class="w-full px-3.5 py-2.5 bg-white border border-[#D0CAC0] rounded-none text-xs text-[#15231C] focus:outline-none focus:border-[#15231C] transition" />
-              </div>
-              <div>
-                <label for="telefon" class="block text-xs font-semibold text-[#15231C] mb-1.5">Telefon*</label>
-                <input type="tel" id="telefon" name="telefon" required placeholder="05XX XXX XX XX" class="w-full px-3.5 py-2.5 bg-white border border-[#D0CAC0] rounded-none text-xs text-[#15231C] focus:outline-none focus:border-[#15231C] transition" />
-              </div>
-            </div>
-            <div>
-              <label for="email" class="block text-xs font-semibold text-[#15231C] mb-1.5">E-posta*</label>
-              <input type="email" id="email" name="email" required placeholder="ornek@email.com" class="w-full px-3.5 py-2.5 bg-white border border-[#D0CAC0] rounded-none text-xs text-[#15231C] focus:outline-none focus:border-[#15231C] transition" />
-            </div>
-            <div>
-              <label for="mesaj" class="block text-xs font-semibold text-[#15231C] mb-1.5">Mesajınız</label>
-              <textarea id="mesaj" name="mesaj" rows="3" placeholder="İlgilendiğiniz salon koleksiyonu veya özel istekleriniz..." class="w-full px-3.5 py-2.5 bg-white border border-[#D0CAC0] rounded-none text-xs text-[#15231C] focus:outline-none focus:border-[#15231C] transition"></textarea>
-            </div>
-            <div class="pt-2">
-              <button type="submit" class="w-full sm:w-auto px-8 py-3 bg-[#15231C] hover:bg-[#006039] text-white text-xs font-bold uppercase tracking-wider transition-colors duration-200 select-none">
-                Gönder
-              </button>
-            </div>
-          </form>
+          <WhatsAppInquiryForm
+            pageTitle="Özel Ölçü Salon & TV Ünitesi Modelleri"
+            toolname="yesilay-salon-unitesi-teklif"
+            tooldescription="Salon TV ünitesi, kütüphane ve asma konsol projeleri için 3D rölöve ve teklif talebi gönderir."
+            messagePlaceholder="Örn: 320 cm salon duvarı, şömineli porselen panel veya füme cam vitrinli kütüphane..."
+          />
         </div>
       </div>
 
