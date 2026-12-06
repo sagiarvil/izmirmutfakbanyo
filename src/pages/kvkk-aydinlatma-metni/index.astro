@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import WhatsappTopicQr from "../../components/WhatsappTopicQr.astro";
 import { siteConfig } from "../../data/siteConfig";
 
 const seo = {
@@ -43,6 +44,7 @@ const seo = {
         <p>
           KVKK’nın 11. maddesi kapsamındaki bilgi talep etme, düzeltme veya silme taleplerinizi <a href={`mailto:${siteConfig.email}`} class="text-[#006039] font-semibold underline">{siteConfig.email}</a> adresine e-posta göndererek ya da Buca showroom adresimize yazılı başvuruda bulunarak iletebilirsiniz.
         </p>
+        <WhatsappTopicQr topicKey="kvkk" theme="light" />
       </div>
     </div>
   </section>

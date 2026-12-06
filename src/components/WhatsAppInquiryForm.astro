@@ -1,4 +1,6 @@
 ---
+import WhatsappTopicQr from "./WhatsappTopicQr.astro";
+
 export interface Props {
   pageTitle: string;
   toolname: string;
@@ -14,6 +16,16 @@ const {
   messagePlaceholder = "İlgilendiğiniz model, duvar/oda ölçünüz veya özel talepleriniz...",
   submitLabel = "WhatsApp ile 3D Keşif & Teklif Al",
 } = Astro.props;
+
+const toolTopicMap: Record<string, string> = {
+  "yesilay-mutfak-dolabi-teklif": "ozel-imalat-mutfak",
+  "yesilay-camasir-odasi-teklif": "camasir-odasi",
+  "yesilay-cocuk-odasi-teklif": "cocuk-odasi",
+  "yesilay-genc-odasi-teklif": "genc-odasi",
+  "yesilay-salon-unitesi-teklif": "salon-mobilya",
+  "yesilay-yatak-odasi-teklif": "yatak-odasi",
+};
+const resolvedQrTopic = toolTopicMap[toolname] || "ana-sayfa";
 
 const fallbackText = `Merhaba Yeşilay Mutfak, ${pageTitle} için ücretsiz 3D keşif ve özel ölçü imalat teklifi almak istiyorum.`;
 const directWaHref = `https://wa.me/905324261788?text=${encodeURIComponent(fallbackText)}`;
@@ -116,6 +128,8 @@ const uid = toolname.replace(/[^a-z0-9_-]/gi, "-");
       0532 426 17 88
     </a>
   </div>
+
+  <WhatsappTopicQr topicKey={resolvedQrTopic} theme="light" />
 </form>
 
 <script is:inline>

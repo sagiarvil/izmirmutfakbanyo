@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import WhatsappTopicQr from "../../components/WhatsappTopicQr.astro";
 import { siteConfig } from "../../data/siteConfig";
 
 const googleMapsUrl = "https://share.google/C0WRDJ4gisVAQIAzr";
@@ -90,6 +91,7 @@ const seo = {
           <a href="https://wa.me/905324261788" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#006039] hover:underline pt-2">
             <span>WhatsApp Sohbeti Başlatın</span> <span>→</span>
           </a>
+          <WhatsappTopicQr topicKey="iletisim" theme="light" />
         </div>
 
         <!-- Kart 3: Canlı Navigasyon & Konum -->

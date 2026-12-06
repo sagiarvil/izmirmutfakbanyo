@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import WhatsappTopicQr from "../../components/WhatsappTopicQr.astro";
 import tasarimlar from "../../data/tasarimlarData.json";
 import kahveKosesiData from "../../data/kahveKosesiData.json";
 
@@ -271,6 +272,7 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
             <span>Hazır ölçü değil, terzi usulü mekanınıza tam uyum</span>
           </span>
         </div>
+        <WhatsappTopicQr topicKey="tasarimlar" theme="dark" />
       </div>
     </div>
 
