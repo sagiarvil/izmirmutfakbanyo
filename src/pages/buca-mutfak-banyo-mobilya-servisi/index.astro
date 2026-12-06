@@ -39,136 +39,183 @@ const { contact, pricingSettings, channels, jobs } = bucaServisConfig;
 const directServiceWaHref = `${contact.whatsappUrl}?text=${encodeURIComponent(
   'Merhaba Yeşilay Mutfak, bölgenizdeki mutfak/banyo/mobilya servisiniz için fotoğraf gönderip fiyat almak istiyorum.'
 )}`;
+
+const channelMedia: Record<
+  string,
+  { src: string; width: number; height: number; alt: string; label: string }
+> = {
+  yerinde_tamir: {
+    src: '/media/real/yesilay-aluminyum-fluted-cam-kapak-square.webp',
+    width: 800,
+    height: 800,
+    alt: 'Alüminyum çerçeveli dolap kapağı menteşe ve mekanizma kontrolü',
+    label: 'Yerinde tamir',
+  },
+  ozel_olcu_atolye: {
+    src: '/media/real/yesilay-banyo-secimi-musteri-wide.webp',
+    width: 1200,
+    height: 675,
+    alt: 'Showroomda müşteriyle yerinde ölçü ve malzeme planlama görüşmesi',
+    label: 'Ölçü ve atölye',
+  },
+  showroom_hazir_montaj: {
+    src: '/media/real/yesilay-showroom-karsilama-giris.webp',
+    width: 1920,
+    height: 1080,
+    alt: 'Buca Gaziler Yeşilay Mutfak showroom girişi ve hazır dolap vitrini',
+    label: 'Showroomdan kurulum',
+  },
+};
 ---
 
 <Layout seo={seo} activeService="Tamir Servis">
-  <!-- 1. ÜST KARŞILAMA: 5 SANİYEDE NE, NASIL, TEK NUMARA -->
+  <!-- 1. TEMİZ KARŞILAMA VE GERÇEK SHOWROOM GÖRSELİ -->
   <section class="bs-hero">
-    <div class="bs-container bs-hero-grid">
-      <div class="bs-hero-copy">
-        <nav class="bs-breadcrumb" aria-label="Breadcrumb">
+    <div class="bs-wrap bs-hero-inner">
+      <div class="bs-hero-head">
+        <nav class="bs-crumbs" aria-label="Breadcrumb">
           <a href="/">Ana Sayfa</a>
-          <span>/</span>
-          <span class="bs-bc-active">Tamir &amp; Montaj Servisi</span>
+          <span aria-hidden="true">/</span>
+          <span>Tamir &amp; Montaj Servisi</span>
         </nav>
 
-        <div class="bs-eyebrow">
-          <span>TEK NUMARA SERVİS HATTI • {contact.singlePhoneFormatted}</span>
-        </div>
+        <p class="bs-kicker">Yeşilay Mutfak Servis Hattı · {contact.singlePhoneFormatted}</p>
 
         <h1 class="bs-h1">
-          Mutfak, Banyo &amp; Mobilya Tamir ve Montaj Servisi
+          Mutfak ve banyo tamirinde tek fotoğrafla randevulu çözüm
         </h1>
 
         <p data-answer-capsule="true" class="bs-capsule">
-          Yeşilay Mutfak Servisi; dolabınız şiştiğinde, çekmeceniz bozulduğunda veya kapağınız sarktığında 0532 426 17 88’den WhatsApp fotoğrafı alır, fiyatı baştan söyler ve randevuyla gelip yerinde çözer.
+          Yeşilay Mutfak Servisi; çekmece rayı, sarkan kapak, şişen gövde veya banyo dolabı arızalarında 0532 426 17 88 üzerinden WhatsApp fotoğrafı alır, bedeli yola çıkmadan bildirip randevuyla yerinde onarır.
         </p>
 
-        <div class="bs-hero-ctas">
+        <div class="bs-hero-actions">
           <a
             href={directServiceWaHref}
             target="_blank"
             rel="noopener noreferrer"
             data-cro-cta="true"
             data-conversion-event="buca_servis_whatsapp"
-            class="bs-cta-primary"
+            class="bs-btn-wa"
           >
-            <span>💬 WhatsApp’tan Fotoğraf Gönder ({contact.singlePhoneFormatted})</span>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span>WhatsApp ile Fotoğraf Gönder</span>
           </a>
+
           <a
             href={`tel:${contact.singlePhoneE164}`}
             data-conversion-event="phone_call"
-            class="bs-cta-secondary"
+            class="bs-btn-tel"
           >
-            <span>📞 Hemen Ara: {contact.singlePhoneFormatted}</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>{contact.singlePhoneFormatted}</span>
           </a>
         </div>
       </div>
 
-      <div class="bs-hero-media">
+      <figure class="bs-hero-frame">
         <img
           src="/media/real/yesilay-showroom-ic-mekan.webp"
-          alt="Yeşilay Mutfak showroom ve randevulu tamir montaj servis merkezi"
+          alt="Gaziler Mahallesi Yeşilay Mutfak showroom iç mekan ve montaj merkezi"
           width="1920"
           height="1080"
           fetchpriority="high"
           decoding="sync"
-          class="bs-hero-img"
+          class="bs-hero-photo"
         />
-      </div>
+      </figure>
     </div>
   </section>
 
-  <!-- 2. HIZLI MENÜ -->
-  <nav aria-label="İçindekiler" data-toc="true" class="bs-toc-bar">
-    <div class="bs-container bs-toc-inner">
-      <span class="bs-toc-label">Hızlı Geçiş:</span>
-      <a href="#nasil-calisir" class="bs-toc-pill">Nasıl Çalışır?</a>
-      <a href="#fotograf-gonder" class="bs-toc-pill">Fotoğraf Gönder</a>
-      <a href="#bolgenizde-en-sik-10-is" class="bs-toc-pill">En Sık 10 İş</a>
-      <a href="#showroom-hazir-urunler" class="bs-toc-pill">Hazır Ürün + Montaj</a>
-      <a href="#kisa-sorular" class="bs-toc-pill">Sık Sorulanlar</a>
+  <!-- 2. SAKİN İÇERİK ŞERİDİ -->
+  <nav aria-label="İçindekiler" data-toc="true" class="bs-subnav">
+    <div class="bs-wrap bs-subnav-inner">
+      <a href="#nasil-calisir">Süreç</a>
+      <a href="#fotograf-gonder">Fotoğraf Gönder</a>
+      <a href="#bolgenizde-en-sik-10-is">Sık Yapılan 10 İş</a>
+      <a href="#showroom-hazir-urunler">Hazır Modüller</a>
+      <a href="#kisa-sorular">Sık Sorulanlar</a>
     </div>
   </nav>
 
-  <!-- 3. NASIL ÇALIŞIR? (3 KISA KUTU) -->
-  <section class="bs-section bs-bg-white">
-    <div class="bs-container bs-stack">
-      <div class="bs-head">
-        <h2 id="nasil-calisir" class="bs-h2">3 Adımda Nasıl Çalışıyoruz?</h2>
+  <!-- 3. GERÇEK FOTOĞRAFLARLA 3 NET ÇÖZÜM YOLU -->
+  <section class="bs-band bs-band-white">
+    <div class="bs-wrap bs-band-inner">
+      <header class="bs-section-head">
+        <h2 id="nasil-calisir" class="bs-h2">İşin durumuna göre üç net çözüm</h2>
         <p class="bs-lead">
-          Fotoğrafı {contact.singlePhoneFormatted}’e atın, kapsam ve bedeli baştan söyleyelim. İşin durumuna göre üç yoldan birini uyguluyoruz.
+          Fotoğrafınızı {contact.singlePhoneFormatted} numarasına gönderdiğinizde 1998’den beri süren 28 yılı aşkın atölye tecrübemizle tamir, kapak yenileme veya hazır kurulum yollarından hangisinin uygun olduğunu baştan bildiriyoruz.
         </p>
-      </div>
+      </header>
 
-      <div class="bs-grid-3">
-        {channels.map((ch) => (
-          <article class="bs-card">
-            <span class="bs-badge">{ch.badge}</span>
-            <h3 class="bs-h3">{ch.title}</h3>
-            <p class="bs-text">{ch.summary}</p>
-            <strong class="bs-card-foot">{ch.paymentRule}</strong>
-          </article>
-        ))}
+      <div class="bs-editorial-grid">
+        {channels.map((ch) => {
+          const media = channelMedia[ch.id] || channelMedia.yerinde_tamir;
+          return (
+            <article class="bs-editorial-item">
+              <div class="bs-editorial-photo-wrap">
+                <img
+                  src={media.src}
+                  alt={media.alt}
+                  width={media.width}
+                  height={media.height}
+                  loading="lazy"
+                  decoding="async"
+                  class="bs-editorial-photo"
+                />
+              </div>
+              <div class="bs-editorial-copy">
+                <p class="bs-editorial-kicker">{media.label}</p>
+                <h3 class="bs-h3">{ch.title}</h3>
+                <p class="bs-body-copy">{ch.summary}</p>
+                <p class="bs-rule-copy">{ch.paymentRule}</p>
+              </div>
+            </article>
+          );
+        })}
       </div>
     </div>
   </section>
 
-  <!-- 4. SORUNU SEÇ & WHATSAPP'TAN FOTOĞRAF GÖNDER -->
-  <section class="bs-section bs-bg-cream">
-    <div class="bs-container bs-stack">
-      <div class="bs-head">
-        <h2 id="fotograf-gonder" class="bs-h2">Sorununuzu Seçin, Fotoğraf Gönderin</h2>
+  <!-- 4. İNTERAKTİF SORUN SEÇİCİ & WHATSAPP -->
+  <section class="bs-band bs-band-tinted">
+    <div class="bs-wrap bs-band-inner">
+      <header class="bs-section-head">
+        <h2 id="fotograf-gonder" class="bs-h2">Sorununuzu seçin, mesajınız hazır açılsın</h2>
         <p class="bs-lead">
-          Arızayı ve bölgenizi seçtiğinizde WhatsApp mesajınız hazır olur; fotoğrafı ekleyip bize tek tıkla gönderebilirsiniz.
+          Yaşadığınız arızayı ve bulunduğunuz bölgeyi seçtiğinizde WhatsApp mesajınız eksiksiz hazırlanır; tek dokunuşla fotoğraf ekleyip gönderebilirsiniz.
         </p>
-      </div>
+      </header>
 
       <BucaServisTriage />
     </div>
   </section>
 
-  <!-- 5. BÖLGENİZDE EN SIK KARŞILAŞILAN 10 İŞ -->
-  <section class="bs-section bs-bg-white">
-    <div class="bs-container bs-stack">
-      <div class="bs-head">
+  <!-- 5. APPLE SPEC SHEET DİSİPLİNİYLE EN SIK 10 İŞ -->
+  <section class="bs-band bs-band-white">
+    <div class="bs-wrap bs-band-inner">
+      <header class="bs-section-head">
         <h2 id="bolgenizde-en-sik-10-is" class="bs-h2">
           Bölgenizde En Sık Karşılaşılan 10 Mutfak, Banyo ve Mobilya İşi
         </h2>
         <p class="bs-lead">
-          Tüm işlerde 18 mm E1 sertifikalı MDF-Lam ve Blum/Samet donanım standardı kullanılır; süre ve bedel yola çıkmadan bildirilir.
+          Tüm onarım ve yenileme uygulamalarında 18 mm E1 sertifikalı MDF-Lam gövde ve Blum veya Samet marka frenli donanım standartlarını uygular, süreyi ve bedeli ekip çıkmadan paylaşırız.
         </p>
-      </div>
+      </header>
 
-      <div class="bs-table-wrap">
-        <table class="bs-table">
+      <div class="bs-spec-table-wrap">
+        <table class="bs-spec-table">
           <thead>
             <tr>
-              <th scope="col">#</th>
-              <th scope="col">Yapılan İş</th>
-              <th scope="col">Süreç</th>
-              <th scope="col">Tahmini Süre</th>
-              <th scope="col">Fiyat Durumu</th>
+              <th scope="col" class="bs-col-num">No</th>
+              <th scope="col">Yapılan İş ve Kapsam</th>
+              <th scope="col" class="bs-col-hide-sm">Uygulama</th>
+              <th scope="col">Süre</th>
+              <th scope="col" class="bs-col-right">Fiyat</th>
             </tr>
           </thead>
           <tbody>
@@ -176,11 +223,14 @@ const directServiceWaHref = `${contact.whatsappUrl}?text=${encodeURIComponent(
               const priceInfo = calculateJobPriceDisplay(job, pricingSettings);
               return (
                 <tr>
-                  <th scope="row" class="bs-td-num">{job.order}</th>
-                  <td class="bs-td-name">{job.title}</td>
-                  <td><span class="bs-pill">{job.channelLabel}</span></td>
-                  <td class="bs-td-nowrap">{job.durationMinutesMin}–{job.durationMinutesMax} dk</td>
-                  <td class="bs-td-price">{priceInfo.label}</td>
+                  <th scope="row" class="bs-row-num">{job.order}</th>
+                  <td>
+                    <span class="bs-job-name">{job.title}</span>
+                    <span class="bs-job-sub">{job.partsSummary}</span>
+                  </td>
+                  <td class="bs-col-hide-sm bs-muted-cell">{job.channelLabel}</td>
+                  <td class="bs-nowrap-cell">{job.durationMinutesMin}–{job.durationMinutesMax} dk</td>
+                  <td class="bs-price-cell">{priceInfo.label}</td>
                 </tr>
               );
             })}
@@ -190,40 +240,40 @@ const directServiceWaHref = `${contact.whatsappUrl}?text=${encodeURIComponent(
     </div>
   </section>
 
-  <!-- 6. SHOWROOM HAZIR ÜRÜN + MONTAJ -->
-  <section class="bs-section bs-bg-cream">
-    <div class="bs-container bs-stack">
-      <div class="bs-head">
-        <h2 id="showroom-hazir-urunler" class="bs-h2">Showroom Hazır Ürün + Montaj</h2>
+  <!-- 6. SHOWROOM HAZIR MODÜLLER + MONTAJ -->
+  <section class="bs-band bs-band-tinted">
+    <div class="bs-wrap bs-band-inner">
+      <header class="bs-section-head">
+        <h2 id="showroom-hazir-urunler" class="bs-h2">Showroomdan montaja hazır dolaplar</h2>
         <p class="bs-lead">
-          Beklemek istemiyorsanız showroomdaki hazır dolapları 3–5 iş günü içinde montajıyla birlikte adresinize kuruyoruz.
+          Tamir yerine yeni bir dolap tercih ettiğinizde Gaziler Showroom’daki hazır mutfak, banyo ve kahve köşesi modüllerini 3–5 iş günü içinde montajıyla teslim ediyoruz.
         </p>
-      </div>
+      </header>
 
       <ShowroomHazirVitrin />
     </div>
   </section>
 
-  <!-- 7. KISA SORULAR & DİĞER SAYFALAR -->
-  <section class="bs-section bs-bg-white">
-    <div class="bs-container bs-stack">
-      <div class="bs-head">
-        <h2 id="kisa-sorular" class="bs-h2">Kısa Sorular</h2>
+  <!-- 7. ÇİZGİLİ YALIN SORU-CEVAP & ALT YÖNLENDİRME -->
+  <section class="bs-band bs-band-white">
+    <div class="bs-wrap bs-band-inner">
+      <header class="bs-section-head">
+        <h2 id="kisa-sorular" class="bs-h2">Sık sorulanlar</h2>
         <p class="bs-lead">
-          Fiyat öğrenme, ödeme şekli ve hizmet bölgesi hakkında en çok sorulan üç sorunun kısa cevabı.
+          Fiyat öğrenme, ödeme düzeni ve hizmet bölgelerimiz hakkında en çok sorulan üç sorunun açık yanıtları aşağıda yer alıyor.
         </p>
-      </div>
+      </header>
 
-      <div class="bs-grid-3">
+      <div class="bs-faq-list">
         {seo.faqList.map((faq) => (
-          <div class="bs-faq-card">
-            <h3 class="bs-faq-q">{faq.question}</h3>
-            <p class="bs-faq-a">{faq.answer}</p>
+          <div class="bs-faq-row">
+            <h3 class="bs-faq-question">{faq.question}</h3>
+            <p class="bs-faq-answer">{faq.answer}</p>
           </div>
         ))}
       </div>
 
-      <div class="bs-hub-row">
+      <div class="bs-directory-row">
         <a href="/">Ana Sayfa</a>
         <a href="/izmir-mutfak-dolabi-imalati/">Özel Ölçü Mutfak</a>
         <a href="/hazir-mutfak-modelleri-izmir/">Hazır Mutfak</a>
@@ -235,326 +285,418 @@ const directServiceWaHref = `${contact.whatsappUrl}?text=${encodeURIComponent(
 </Layout>
 
 <style>
-  .bs-container {
-    max-width: 75rem;
+  .bs-wrap {
+    max-width: 72rem;
     margin: 0 auto;
-    padding: 0 16px;
+    padding: 0 20px;
     box-sizing: border-box;
   }
   @media (min-width: 640px) {
-    .bs-container {
-      padding: 0 32px;
+    .bs-wrap {
+      padding: 0 36px;
     }
   }
+
+  /* Hero */
   .bs-hero {
-    background: #FAF9F6;
-    border-bottom: 1px solid #E5DFD5;
-    padding: 20px 0 28px;
+    background: #FFFFFF;
+    padding: 24px 0 40px;
   }
   @media (min-width: 768px) {
     .bs-hero {
-      padding: 36px 0 42px;
+      padding: 44px 0 60px;
     }
   }
-  .bs-hero-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 24px;
-    align-items: center;
-  }
-  @media (min-width: 1024px) {
-    .bs-hero-grid {
-      grid-template-columns: 1.25fr 0.95fr;
-      gap: 36px;
-    }
-  }
-  .bs-hero-copy {
+  .bs-hero-inner {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 28px;
   }
-  .bs-breadcrumb {
+  .bs-hero-head {
+    max-width: 48rem;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .bs-crumbs {
     display: flex;
     align-items: center;
-    gap: 6px;
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: #6E675F;
+    gap: 8px;
+    font-size: 12px;
+    color: #6E6E73;
   }
-  .bs-breadcrumb a {
-    color: #6E675F;
+  .bs-crumbs a {
+    color: #6E6E73;
     text-decoration: none;
   }
-  .bs-bc-active {
-    color: #006039;
+  .bs-crumbs a:hover {
+    color: #1D1D1F;
   }
-  .bs-eyebrow {
-    display: inline-flex;
-    align-self: flex-start;
-    padding: 5px 12px;
-    background: #EEF6F2;
-    border: 1px solid #CBE3D6;
-    border-radius: 999px;
-    font-size: 11.5px;
-    font-weight: 700;
+  .bs-kicker {
+    margin: 4px 0 0;
+    font-size: 12.5px;
+    font-weight: 600;
     color: #006039;
+    letter-spacing: 0.02em;
   }
   .bs-h1 {
     margin: 0;
-    font-size: 28px;
-    line-height: 1.15;
-    font-weight: 800;
-    color: #15231C;
-  }
-  @media (min-width: 640px) {
-    .bs-h1 {
-      font-size: 38px;
-    }
+    font-size: clamp(1.85rem, 4.2vw, 3.1rem);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    color: #1D1D1F;
   }
   .bs-capsule {
-    margin: 0;
-    font-size: 15px;
-    line-height: 1.55;
+    margin: 4px 0 0;
+    max-width: 43rem;
+    font-size: clamp(15px, 1.5vw, 17.5px);
+    line-height: 1.58;
     color: #424245;
   }
-  .bs-hero-ctas {
+  .bs-hero-actions {
+    margin-top: 8px;
     display: flex;
     flex-direction: column;
     gap: 10px;
-    padding-top: 4px;
   }
   @media (min-width: 640px) {
-    .bs-hero-ctas {
+    .bs-hero-actions {
       flex-direction: row;
-      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
     }
   }
-  .bs-cta-primary {
+  .bs-btn-wa {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 13px 22px;
+    gap: 9px;
+    min-height: 48px;
+    padding: 0 24px;
     background: #006039;
     color: #ffffff;
     border-radius: 10px;
-    font-size: 13.5px;
-    font-weight: 700;
+    font-size: 14.5px;
+    font-weight: 600;
     text-decoration: none;
+    transition: background-color 0.16s ease;
   }
-  .bs-cta-primary:hover {
+  .bs-btn-wa:hover {
     background: #00482B;
   }
-  .bs-cta-secondary {
+  .bs-btn-tel {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 13px 20px;
-    background: #ffffff;
-    color: #15231C;
-    border: 1px solid #D0CAC0;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 22px;
+    background: #FFFFFF;
+    color: #1D1D1F;
+    border: 1px solid #D2D2D7;
     border-radius: 10px;
-    font-size: 13.5px;
-    font-weight: 700;
+    font-size: 14.5px;
+    font-weight: 600;
     text-decoration: none;
+    transition: border-color 0.16s ease;
   }
-  .bs-cta-secondary:hover {
-    border-color: #006039;
-    color: #006039;
+  .bs-btn-tel:hover {
+    border-color: #1D1D1F;
   }
-  .bs-hero-media {
-    border-radius: 14px;
+  .bs-hero-frame {
+    margin: 4px 0 0;
+    border-radius: 20px;
     overflow: hidden;
-    border: 1px solid #E5DFD5;
+    background: #F5F5F7;
   }
-  .bs-hero-img {
+  .bs-hero-photo {
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 9;
+    max-height: 540px;
     object-fit: cover;
     display: block;
   }
-  .bs-toc-bar {
-    background: #FAF9F6;
-    border-bottom: 1px solid #E5DFD5;
-    padding: 10px 0;
+
+  /* Quiet Sub-nav */
+  .bs-subnav {
+    border-top: 1px solid #EAEAEA;
+    border-bottom: 1px solid #EAEAEA;
+    background: #FFFFFF;
   }
-  .bs-toc-inner {
+  .bs-subnav-inner {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 8px;
+    gap: 18px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-top: 12px;
+    padding-bottom: 12px;
     font-size: 12.5px;
+    white-space: nowrap;
   }
-  .bs-toc-label {
-    font-weight: 700;
-    color: #15231C;
+  .bs-subnav-inner::-webkit-scrollbar {
+    display: none;
   }
-  .bs-toc-pill {
-    padding: 4px 12px;
-    border-radius: 999px;
-    background: #ffffff;
-    border: 1px solid #E5DFD5;
-    color: #15231C;
-    font-weight: 600;
+  .bs-subnav-inner a {
+    flex-shrink: 0;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #6E6E73;
     text-decoration: none;
+    padding: 4px 0;
+    transition: color 0.15s ease;
   }
-  .bs-toc-pill:hover {
-    border-color: #006039;
-    color: #006039;
+  .bs-subnav-inner a:hover {
+    color: #1D1D1F;
   }
-  .bs-section {
-    padding: 40px 0;
-    border-bottom: 1px solid #E5DFD5;
+
+  /* Alternating Clean Bands */
+  .bs-band {
+    padding: 56px 0;
   }
-  .bs-bg-white {
-    background: #ffffff;
+  @media (min-width: 768px) {
+    .bs-band {
+      padding: 84px 0;
+    }
   }
-  .bs-bg-cream {
-    background: #FAF9F6;
+  .bs-band-white {
+    background: #FFFFFF;
   }
-  .bs-stack {
+  .bs-band-tinted {
+    background: #F5F5F7;
+  }
+  .bs-band-inner {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 36px;
   }
-  .bs-head {
+  .bs-section-head {
+    max-width: 44rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .bs-h2 {
+    margin: 0;
+    font-size: clamp(1.5rem, 2.7vw, 2.15rem);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    color: #1D1D1F;
+  }
+  .bs-lead {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.58;
+    color: #6E6E73;
+  }
+
+  /* 3 Editorial Photo Channels */
+  .bs-editorial-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  @media (min-width: 768px) {
+    .bs-editorial-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+  }
+  .bs-editorial-item {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .bs-editorial-photo-wrap {
+    aspect-ratio: 4 / 3;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #F5F5F7;
+  }
+  .bs-editorial-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .bs-editorial-copy {
     display: flex;
     flex-direction: column;
     gap: 6px;
   }
-  .bs-h2 {
+  .bs-editorial-kicker {
     margin: 0;
-    font-size: 23px;
-    line-height: 1.25;
-    font-weight: 800;
-    color: #15231C;
-  }
-  @media (min-width: 640px) {
-    .bs-h2 {
-      font-size: 28px;
-    }
-  }
-  .bs-lead {
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.55;
-    color: #55504A;
-  }
-  .bs-grid-3 {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
-  @media (min-width: 768px) {
-    .bs-grid-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-  .bs-card,
-  .bs-faq-card {
-    background: #FAF9F6;
-    border: 1px solid #E5DFD5;
-    border-radius: 12px;
-    padding: 18px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .bs-badge {
-    align-self: flex-start;
-    font-size: 10.5px;
-    font-weight: 800;
-    color: #006039;
-    background: #EEF6F2;
-    padding: 3px 9px;
-    border-radius: 999px;
-  }
-  .bs-h3,
-  .bs-faq-q {
-    margin: 0;
-    font-size: 15.5px;
-    font-weight: 700;
-    color: #15231C;
-  }
-  .bs-text,
-  .bs-faq-a {
-    margin: 0;
-    font-size: 13px;
-    line-height: 1.5;
-    color: #4A443D;
-  }
-  .bs-card-foot {
-    margin-top: auto;
-    padding-top: 8px;
-    border-top: 1px solid #E5DFD5;
     font-size: 12px;
+    font-weight: 600;
     color: #006039;
+    letter-spacing: 0.02em;
   }
-  .bs-table-wrap {
-    width: 100%;
+  .bs-h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    color: #1D1D1F;
+  }
+  .bs-body-copy {
+    margin: 2px 0 0;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: #424245;
+  }
+  .bs-rule-copy {
+    margin: 4px 0 0;
+    font-size: 13px;
+    font-weight: 500;
+    color: #6E6E73;
+  }
+
+  /* Hairline Spec Table */
+  .bs-spec-table-wrap {
+    border-top: 1px solid #EAEAEA;
     overflow-x: auto;
-    border: 1px solid #E5DFD5;
-    border-radius: 12px;
-    background: #ffffff;
   }
-  .bs-table {
+  .bs-spec-table {
     width: 100%;
     border-collapse: collapse;
+    font-size: 14px;
     text-align: left;
-    font-size: 13px;
   }
-  .bs-table thead tr {
-    background: #15231C;
-    color: #ffffff;
-  }
-  .bs-table th,
-  .bs-table td {
-    padding: 12px 14px;
-    border-bottom: 1px solid #E5DFD5;
-  }
-  .bs-td-num {
-    font-weight: 800;
-    color: #006039;
-  }
-  .bs-td-name {
-    font-weight: 600;
-    color: #15231C;
-  }
-  .bs-pill {
-    display: inline-block;
-    padding: 3px 8px;
-    background: #FAF9F6;
-    border: 1px solid #E5DFD5;
-    border-radius: 6px;
-    font-size: 11.5px;
-    font-weight: 600;
-    color: #15231C;
-    white-space: nowrap;
-  }
-  .bs-td-nowrap {
-    white-space: nowrap;
-    color: #4A443D;
-  }
-  .bs-td-price {
-    font-weight: 700;
-    color: #006039;
-    white-space: nowrap;
-  }
-  .bs-hub-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .bs-hub-row a {
-    padding: 6px 12px;
-    border-radius: 8px;
-    background: #FAF9F6;
-    border: 1px solid #E5DFD5;
-    color: #006039;
+  .bs-spec-table thead th {
+    padding: 14px 12px;
     font-size: 12px;
     font-weight: 600;
-    text-decoration: none;
+    color: #6E6E73;
+    border-bottom: 1px solid #D2D2D7;
+    background: #FFFFFF;
+  }
+  .bs-spec-table tbody tr {
+    border-bottom: 1px solid #EAEAEA;
+  }
+  .bs-spec-table tbody th,
+  .bs-spec-table tbody td {
+    padding: 16px 12px;
+    vertical-align: top;
+  }
+  .bs-col-num,
+  .bs-row-num {
+    width: 36px;
+    font-weight: 500;
+    color: #6E6E73;
+  }
+  .bs-job-name {
+    display: block;
+    font-weight: 600;
+    color: #1D1D1F;
+    line-height: 1.4;
+  }
+  .bs-job-sub {
+    display: block;
+    margin-top: 3px;
+    font-size: 12.5px;
+    color: #6E6E73;
+    line-height: 1.45;
+  }
+  .bs-muted-cell {
+    color: #424245;
+    font-size: 13.5px;
+    white-space: nowrap;
+  }
+  .bs-nowrap-cell {
+    color: #424245;
+    font-size: 13.5px;
+    white-space: nowrap;
+  }
+  .bs-col-right,
+  .bs-price-cell {
+    text-align: right;
+    white-space: nowrap;
+  }
+  .bs-price-cell {
+    font-weight: 600;
+    color: #006039;
+    font-size: 13.5px;
+  }
+  @media (max-width: 639px) {
+    .bs-col-hide-sm {
+      display: none;
+    }
+    .bs-spec-table thead th,
+    .bs-spec-table tbody th,
+    .bs-spec-table tbody td {
+      padding: 13px 6px;
+    }
+    .bs-col-num,
+    .bs-row-num {
+      width: 22px;
+    }
+    .bs-nowrap-cell {
+      white-space: nowrap;
+      font-size: 12.5px;
+    }
+    .bs-price-cell {
+      white-space: normal;
+      font-size: 12px;
+      line-height: 1.35;
+      max-width: 105px;
+    }
+  }
+
+  /* Hairline FAQ List */
+  .bs-faq-list {
+    border-top: 1px solid #EAEAEA;
+  }
+  .bs-faq-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 24px 0;
+    border-bottom: 1px solid #EAEAEA;
+  }
+  @media (min-width: 768px) {
+    .bs-faq-row {
+      grid-template-columns: 1fr 1.6fr;
+      gap: 40px;
+      padding: 28px 0;
+      align-items: baseline;
+    }
+  }
+  .bs-faq-question {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #1D1D1F;
+  }
+  .bs-faq-answer {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #424245;
+  }
+
+  /* Quiet Bottom Directory */
+  .bs-directory-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    padding-top: 8px;
+  }
+  .bs-directory-row a {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #424245;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: #D2D2D7;
+    padding: 6px 0;
+  }
+  .bs-directory-row a:hover {
+    color: #006039;
+    text-decoration-color: #006039;
   }
 </style>

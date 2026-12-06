@@ -7,11 +7,35 @@ import {
 } from '../utils/bucaServisPricing';
 
 const hasLiveItems = showroomHazirCatalog.items.length > 0;
+
+const standardModuleMedia: Record<
+  string,
+  { src: string; width: number; height: number; alt: string }
+> = {
+  'HZR-MUTF-ALT': {
+    src: '/media/real/yesilay-showroom-gece-cephe.webp',
+    width: 1672,
+    height: 941,
+    alt: 'Gaziler showroom vitrininde sergilenen standart modüler mutfak dolabı seti',
+  },
+  'HZR-BNY-HLT': {
+    src: '/media/real/yesilay-hilton-banyo-dolabi-luxury.webp',
+    width: 1920,
+    height: 1080,
+    alt: 'Showroomda montaja hazır hilton banyo dolabı ve LED aydınlatmalı ayna',
+  },
+  'HZR-KHV-MOD': {
+    src: '/media/real/yesilay-tv-unitesi-somine-luxury-wide.webp',
+    width: 1200,
+    height: 675,
+    alt: 'Hazır kahve köşesi servis dolabı ve duvar paneli showroom örneği',
+  },
+};
 ---
 
-<div class="sh-vitrin-wrap">
+<div class="sh-gallery-wrap">
   {hasLiveItems ? (
-    <div class="sh-cards-grid">
+    <div class="sh-gallery-grid">
       {showroomHazirCatalog.items.map((item) => {
         const total = calculateShowroomTotalDisplay(item);
         const waHref = buildBucaServisWhatsAppUrl({
@@ -20,33 +44,37 @@ const hasLiveItems = showroomHazirCatalog.items.length > 0;
           channelLabel: 'Montaj Dahil',
         });
         return (
-          <article class="sh-card">
+          <article class="sh-shelf-card">
             {item.image && (
-              <div class="sh-card-media">
+              <div class="sh-shelf-media">
                 <img
                   src={item.image}
                   alt={`${item.title} showroom hazır ürün montaj dahil`}
                   width="800"
-                  height="600"
+                  height="450"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
             )}
-            <div class="sh-card-body">
-              <span class="sh-cat">{item.category} · {item.code}</span>
-              <h3 class="sh-card-title">{item.title}</h3>
-              <p class="sh-card-meta">Ölçü: {item.dimensionsText} · {item.deliveryDays}</p>
-              <div class="sh-card-price-row">
-                <strong class="sh-price-val">{total.label}</strong>
+            <div class="sh-shelf-body">
+              <p class="sh-shelf-kicker">{item.category} · {item.code}</p>
+              <h3 class="sh-shelf-title">{item.title}</h3>
+              <p class="sh-shelf-spec">{item.dimensionsText} · {item.deliveryDays}</p>
+              <div class="sh-shelf-foot">
+                <strong class="sh-shelf-price">{total.label}</strong>
                 <a
                   href={waHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   data-conversion-event="showroom_ready_order"
-                  class="sh-card-cta"
+                  class="sh-shelf-link"
                 >
-                  Montajlı Sipariş Sor →
+                  <span>Montajlı Sipariş Sor</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
                 </a>
               </div>
             </div>
@@ -55,30 +83,45 @@ const hasLiveItems = showroomHazirCatalog.items.length > 0;
       })}
     </div>
   ) : (
-    <div class="sh-cards-grid">
+    <div class="sh-gallery-grid">
       {showroomHazirCatalog.standardModules.map((mod) => {
         const waHref = buildBucaServisWhatsAppUrl({
           jobTitle: `Showroom Hazır Ürün: ${mod.title}`,
           neighborhood: 'İzmir',
           channelLabel: 'Montaj Dahil',
         });
+        const media = standardModuleMedia[mod.code] || standardModuleMedia['HZR-MUTF-ALT'];
         return (
-          <article class="sh-card">
-            <div class="sh-card-body">
-              <span class="sh-cat">{mod.category}</span>
-              <h3 class="sh-card-title">{mod.title}</h3>
-              <p class="sh-card-meta">Ölçü: {mod.dimensionsText}</p>
-              <p class="sh-card-meta">Teslimat: {mod.deliveryDays}</p>
-              <div class="sh-card-price-row">
-                <a href={mod.href} class="sh-link-detail">Modülleri Gör</a>
+          <article class="sh-shelf-card">
+            <div class="sh-shelf-media">
+              <img
+                src={media.src}
+                alt={media.alt}
+                width={media.width}
+                height={media.height}
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="sh-shelf-body">
+              <p class="sh-shelf-kicker">{mod.category}</p>
+              <h3 class="sh-shelf-title">{mod.title}</h3>
+              <p class="sh-shelf-spec">{mod.dimensionsText}</p>
+              <p class="sh-shelf-spec">{mod.deliveryDays}</p>
+              <div class="sh-shelf-foot">
+                <a href={mod.href} class="sh-shelf-secondary">Modülleri İncele</a>
                 <a
                   href={waHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   data-conversion-event="showroom_ready_order"
-                  class="sh-card-cta"
+                  class="sh-shelf-link"
                 >
-                  Stok &amp; Montaj Sor →
+                  <span>Stok &amp; Montaj Sor</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
                 </a>
               </div>
             </div>
@@ -88,108 +131,141 @@ const hasLiveItems = showroomHazirCatalog.items.length > 0;
     </div>
   )}
 
-  <p class="sh-foot-line">
-    Showroom Adresi: {showroomHazirCatalog.showroomAddress} · Tek Hat: <a href={`tel:${bucaServisConfig.contact.singlePhoneE164}`}>{bucaServisConfig.contact.singlePhoneFormatted}</a>
+  <p class="sh-address-note">
+    {showroomHazirCatalog.showroomAddress} · Doğrudan hat:{' '}
+    <a href={`tel:${bucaServisConfig.contact.singlePhoneE164}`}>
+      {bucaServisConfig.contact.singlePhoneFormatted}
+    </a>
   </p>
 </div>
 
 <style>
-  .sh-vitrin-wrap {
+  .sh-gallery-wrap {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 20px;
   }
-  .sh-cards-grid {
+  .sh-gallery-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 14px;
+    gap: 24px;
   }
   @media (min-width: 768px) {
-    .sh-cards-grid {
+    .sh-gallery-grid {
       grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
     }
   }
-  .sh-card {
+  .sh-shelf-card {
     background: #ffffff;
-    border: 1px solid #E5DFD5;
-    border-radius: 12px;
+    border-radius: 18px;
     overflow: hidden;
+    border: 1px solid #EAEAEA;
     display: flex;
     flex-direction: column;
+    transition: border-color 0.2s ease, transform 0.2s ease;
   }
-  .sh-card-media img {
+  .sh-shelf-card:hover {
+    border-color: #C7C7CC;
+  }
+  .sh-shelf-media {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #F5F5F7;
+  }
+  .sh-shelf-media img {
     width: 100%;
-    height: 180px;
+    height: 100%;
     object-fit: cover;
     display: block;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
   }
-  .sh-card-body {
-    padding: 16px;
+  .sh-shelf-card:hover .sh-shelf-media img {
+    transform: scale(1.025);
+  }
+  .sh-shelf-body {
+    padding: 22px 24px 24px;
     display: flex;
     flex-direction: column;
     gap: 6px;
     flex: 1;
   }
-  .sh-cat {
-    font-size: 11px;
-    font-weight: 700;
-    color: #006039;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-  }
-  .sh-card-title {
-    margin: 2px 0;
-    font-size: 15px;
-    font-weight: 700;
-    color: #15231C;
-    line-height: 1.35;
-  }
-  .sh-card-meta {
+  .sh-shelf-kicker {
     margin: 0;
-    font-size: 12.5px;
-    color: #55504A;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #6E6E73;
+    letter-spacing: 0.03em;
   }
-  .sh-card-price-row {
+  .sh-shelf-title {
+    margin: 2px 0 4px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #1D1D1F;
+    line-height: 1.32;
+    letter-spacing: -0.015em;
+  }
+  .sh-shelf-spec {
+    margin: 0;
+    font-size: 13.5px;
+    color: #6E6E73;
+    line-height: 1.5;
+  }
+  .sh-shelf-foot {
     margin-top: auto;
-    padding-top: 12px;
-    border-top: 1px solid #E5DFD5;
+    padding-top: 18px;
+    border-top: 1px solid #F0F0F2;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
+    gap: 12px;
   }
-  .sh-price-val {
+  .sh-shelf-price {
     font-size: 15px;
-    font-weight: 800;
-    color: #006039;
+    font-weight: 600;
+    color: #1D1D1F;
   }
-  .sh-link-detail {
-    font-size: 12.5px;
-    font-weight: 700;
-    color: #15231C;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  .sh-card-cta {
-    display: inline-block;
-    padding: 8px 12px;
-    background: #006039;
-    color: #ffffff;
-    font-size: 12px;
-    font-weight: 700;
-    border-radius: 8px;
+  .sh-shelf-secondary {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #6E6E73;
     text-decoration: none;
+    padding: 6px 0;
   }
-  .sh-card-cta:hover {
-    background: #00482B;
+  .sh-shelf-secondary:hover {
+    color: #1D1D1F;
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
-  .sh-foot-line {
-    margin: 0;
-    font-size: 12.5px;
-    color: #55504A;
-  }
-  .sh-foot-line a {
+  .sh-shelf-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13.5px;
+    font-weight: 600;
     color: #006039;
-    font-weight: 700;
+    text-decoration: none;
+    padding: 6px 0;
+  }
+  .sh-shelf-link:hover {
+    color: #00482B;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .sh-address-note {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #6E6E73;
+    line-height: 1.55;
+  }
+  .sh-address-note a {
+    color: #1D1D1F;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #D2D2D7;
+  }
+  .sh-address-note a:hover {
+    color: #006039;
+    border-bottom-color: #006039;
   }
 </style>
