@@ -36,13 +36,10 @@ const seo = {
 };
 
 const { contact, pricingSettings, channels, jobs } = bucaServisConfig;
-const directServiceWaHref = `${contact.whatsappUrl}?text=${encodeURIComponent(
-  'Merhaba Yeşilay Mutfak, bölgenizdeki mutfak/banyo/mobilya servisiniz için fotoğraf gönderip fiyat almak istiyorum.'
-)}`;
 
 const channelMedia: Record<
   string,
-  { src: string; width: number; height: number; alt: string; label: string }
+  { src: string; width: number; height: number; alt: string; label: string; objectPos?: string }
 > = {
   yerinde_tamir: {
     src: '/media/real/yesilay-aluminyum-fluted-cam-kapak-square.webp',
@@ -50,6 +47,7 @@ const channelMedia: Record<
     height: 800,
     alt: 'Alüminyum çerçeveli dolap kapağı menteşe ve mekanizma kontrolü',
     label: 'Yerinde tamir',
+    objectPos: 'center 75%',
   },
   ozel_olcu_atolye: {
     src: '/media/real/yesilay-banyo-secimi-musteri-wide.webp',
@@ -57,6 +55,7 @@ const channelMedia: Record<
     height: 675,
     alt: 'Showroomda müşteriyle yerinde ölçü ve malzeme planlama görüşmesi',
     label: 'Ölçü ve atölye',
+    objectPos: 'center 25%',
   },
   showroom_hazir_montaj: {
     src: '/media/real/yesilay-showroom-karsilama-giris.webp',
@@ -64,78 +63,65 @@ const channelMedia: Record<
     height: 1080,
     alt: 'Buca Gaziler Yeşilay Mutfak showroom girişi ve hazır dolap vitrini',
     label: 'Showroomdan kurulum',
+    objectPos: 'center center',
   },
 };
 ---
 
 <Layout seo={seo} activeService="Tamir Servis">
-  <!-- 1. TEMİZ KARŞILAMA VE GERÇEK SHOWROOM GÖRSELİ -->
+  <!-- 1. HERO + HEMEN ALTINDA KOLAY ERİŞİMLİ FORM (İNSAN ALIŞKANLIĞINA GÖRE İLK EKRAN) -->
   <section class="bs-hero">
-    <div class="bs-wrap bs-hero-inner">
-      <div class="bs-hero-head">
-        <nav class="bs-crumbs" aria-label="Breadcrumb">
-          <a href="/">Ana Sayfa</a>
-          <span aria-hidden="true">/</span>
-          <span>Tamir &amp; Montaj Servisi</span>
-        </nav>
+    <div class="bs-wrap bs-hero-flow">
+      <div class="bs-hero-top-grid">
+        <div class="bs-hero-head">
+          <nav class="bs-crumbs" aria-label="Breadcrumb">
+            <a href="/">Ana Sayfa</a>
+            <span aria-hidden="true">/</span>
+            <span>Tamir &amp; Montaj Servisi</span>
+          </nav>
 
-        <p class="bs-kicker">Yeşilay Mutfak Servis Hattı · {contact.singlePhoneFormatted}</p>
+          <p class="bs-kicker">Yeşilay Mutfak Servis Hattı · {contact.singlePhoneFormatted}</p>
 
-        <h1 class="bs-h1">
-          Mutfak ve banyo tamirinde tek fotoğrafla randevulu çözüm
-        </h1>
+          <h1 class="bs-h1">
+            Mutfak ve banyo tamirinde tek fotoğrafla randevulu çözüm
+          </h1>
 
-        <p data-answer-capsule="true" class="bs-capsule">
-          Yeşilay Mutfak Servisi; çekmece rayı, sarkan kapak, şişen gövde veya banyo dolabı arızalarında 0532 426 17 88 üzerinden WhatsApp fotoğrafı alır, bedeli yola çıkmadan bildirip randevuyla yerinde onarır.
-        </p>
-
-        <div class="bs-hero-actions">
-          <a
-            href={directServiceWaHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-cro-cta="true"
-            data-conversion-event="buca_servis_whatsapp"
-            class="bs-btn-wa"
-          >
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-            </svg>
-            <span>WhatsApp ile Fotoğraf Gönder</span>
-          </a>
-
-          <a
-            href={`tel:${contact.singlePhoneE164}`}
-            data-conversion-event="phone_call"
-            class="bs-btn-tel"
-          >
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
-            </svg>
-            <span>{contact.singlePhoneFormatted}</span>
-          </a>
+          <p data-answer-capsule="true" class="bs-capsule">
+            Yeşilay Mutfak Servisi; çekmece rayı, sarkan kapak, şişen gövde veya banyo dolabı arızalarında 0532 426 17 88 üzerinden WhatsApp fotoğrafı alır, bedeli yola çıkmadan bildirip randevuyla yerinde onarır.
+          </p>
         </div>
+
+        <figure class="bs-hero-frame">
+          <img
+            src="/media/real/yesilay-showroom-ic-mekan.webp"
+            alt="Gaziler Mahallesi Yeşilay Mutfak showroom iç mekan ve montaj merkezi"
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+            decoding="sync"
+            class="bs-hero-photo"
+          />
+        </figure>
       </div>
 
-      <figure class="bs-hero-frame">
-        <img
-          src="/media/real/yesilay-showroom-ic-mekan.webp"
-          alt="Gaziler Mahallesi Yeşilay Mutfak showroom iç mekan ve montaj merkezi"
-          width="1920"
-          height="1080"
-          fetchpriority="high"
-          decoding="sync"
-          class="bs-hero-photo"
-        />
-      </figure>
+      <div class="bs-hero-form-block">
+        <header class="bs-section-head">
+          <h2 id="fotograf-gonder" class="bs-h2">Sorununuzu seçin, mesajınız hazır açılsın</h2>
+          <p class="bs-lead">
+            Aşağıdan arızanızı ve ilçenizi tek dokunuşla seçin; hangi fotoğrafı çekmeniz gerektiği hemen görünsün, tek tuşla WhatsApp’a geçin.
+          </p>
+        </header>
+
+        <BucaServisTriage />
+      </div>
     </div>
   </section>
 
   <!-- 2. SAKİN İÇERİK ŞERİDİ -->
   <nav aria-label="İçindekiler" data-toc="true" class="bs-subnav">
     <div class="bs-wrap bs-subnav-inner">
-      <a href="#nasil-calisir">Süreç</a>
       <a href="#fotograf-gonder">Fotoğraf Gönder</a>
+      <a href="#nasil-calisir">Süreç</a>
       <a href="#bolgenizde-en-sik-10-is">Sık Yapılan 10 İş</a>
       <a href="#showroom-hazir-urunler">Hazır Modüller</a>
       <a href="#kisa-sorular">Sık Sorulanlar</a>
@@ -165,6 +151,7 @@ const channelMedia: Record<
                   height={media.height}
                   loading="lazy"
                   decoding="async"
+                  style={media.objectPos ? `object-position: ${media.objectPos};` : undefined}
                   class="bs-editorial-photo"
                 />
               </div>
@@ -181,22 +168,8 @@ const channelMedia: Record<
     </div>
   </section>
 
-  <!-- 4. İNTERAKTİF SORUN SEÇİCİ & WHATSAPP -->
+  <!-- 4. APPLE SPEC SHEET DİSİPLİNİYLE EN SIK 10 İŞ -->
   <section class="bs-band bs-band-tinted">
-    <div class="bs-wrap bs-band-inner">
-      <header class="bs-section-head">
-        <h2 id="fotograf-gonder" class="bs-h2">Sorununuzu seçin, mesajınız hazır açılsın</h2>
-        <p class="bs-lead">
-          Yaşadığınız arızayı ve bulunduğunuz bölgeyi seçtiğinizde WhatsApp mesajınız eksiksiz hazırlanır; tek dokunuşla fotoğraf ekleyip gönderebilirsiniz.
-        </p>
-      </header>
-
-      <BucaServisTriage />
-    </div>
-  </section>
-
-  <!-- 5. APPLE SPEC SHEET DİSİPLİNİYLE EN SIK 10 İŞ -->
-  <section class="bs-band bs-band-white">
     <div class="bs-wrap bs-band-inner">
       <header class="bs-section-head">
         <h2 id="bolgenizde-en-sik-10-is" class="bs-h2">
@@ -240,8 +213,8 @@ const channelMedia: Record<
     </div>
   </section>
 
-  <!-- 6. SHOWROOM HAZIR MODÜLLER + MONTAJ -->
-  <section class="bs-band bs-band-tinted">
+  <!-- 5. SHOWROOM HAZIR MODÜLLER + MONTAJ -->
+  <section class="bs-band bs-band-white">
     <div class="bs-wrap bs-band-inner">
       <header class="bs-section-head">
         <h2 id="showroom-hazir-urunler" class="bs-h2">Showroomdan montaja hazır dolaplar</h2>
@@ -254,8 +227,8 @@ const channelMedia: Record<
     </div>
   </section>
 
-  <!-- 7. ÇİZGİLİ YALIN SORU-CEVAP & ALT YÖNLENDİRME -->
-  <section class="bs-band bs-band-white">
+  <!-- 6. ÇİZGİLİ YALIN SORU-CEVAP & ALT YÖNLENDİRME -->
+  <section class="bs-band bs-band-tinted">
     <div class="bs-wrap bs-band-inner">
       <header class="bs-section-head">
         <h2 id="kisa-sorular" class="bs-h2">Sık sorulanlar</h2>
@@ -288,7 +261,7 @@ const channelMedia: Record<
   .bs-wrap {
     max-width: 72rem;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 18px;
     box-sizing: border-box;
   }
   @media (min-width: 640px) {
@@ -297,26 +270,42 @@ const channelMedia: Record<
     }
   }
 
-  /* Hero */
+  /* Hero + Hemen Altında Form */
   .bs-hero {
-    background: #FFFFFF;
-    padding: 24px 0 40px;
+    background: #FAF9F6;
+    padding: 18px 0 36px;
   }
   @media (min-width: 768px) {
     .bs-hero {
-      padding: 44px 0 60px;
+      padding: 36px 0 56px;
     }
   }
-  .bs-hero-inner {
+  .bs-hero-flow {
     display: flex;
     flex-direction: column;
-    gap: 28px;
+    gap: 22px;
+  }
+  @media (min-width: 768px) {
+    .bs-hero-flow {
+      gap: 32px;
+    }
+  }
+  .bs-hero-top-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    align-items: center;
+  }
+  @media (min-width: 1024px) {
+    .bs-hero-top-grid {
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 36px;
+    }
   }
   .bs-hero-head {
-    max-width: 48rem;
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 10px;
   }
   .bs-crumbs {
     display: flex;
@@ -333,7 +322,7 @@ const channelMedia: Record<
     color: #1D1D1F;
   }
   .bs-kicker {
-    margin: 4px 0 0;
+    margin: 2px 0 0;
     font-size: 12.5px;
     font-weight: 600;
     color: #006039;
@@ -341,82 +330,44 @@ const channelMedia: Record<
   }
   .bs-h1 {
     margin: 0;
-    font-size: clamp(1.85rem, 4.2vw, 3.1rem);
+    font-size: clamp(1.65rem, 3.6vw, 2.7rem);
     font-weight: 600;
-    line-height: 1.1;
+    line-height: 1.12;
     letter-spacing: -0.025em;
     color: #1D1D1F;
   }
   .bs-capsule {
-    margin: 4px 0 0;
-    max-width: 43rem;
-    font-size: clamp(15px, 1.5vw, 17.5px);
-    line-height: 1.58;
+    margin: 2px 0 0;
+    font-size: clamp(14.5px, 1.35vw, 16px);
+    line-height: 1.55;
     color: #424245;
   }
-  .bs-hero-actions {
-    margin-top: 8px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  @media (min-width: 640px) {
-    .bs-hero-actions {
-      flex-direction: row;
-      align-items: center;
-      gap: 14px;
-    }
-  }
-  .bs-btn-wa {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-    min-height: 48px;
-    padding: 0 24px;
-    background: #006039;
-    color: #ffffff;
-    border-radius: 10px;
-    font-size: 14.5px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: background-color 0.16s ease;
-  }
-  .bs-btn-wa:hover {
-    background: #00482B;
-  }
-  .bs-btn-tel {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    min-height: 48px;
-    padding: 0 22px;
-    background: #FFFFFF;
-    color: #1D1D1F;
-    border: 1px solid #D2D2D7;
-    border-radius: 10px;
-    font-size: 14.5px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: border-color 0.16s ease;
-  }
-  .bs-btn-tel:hover {
-    border-color: #1D1D1F;
-  }
   .bs-hero-frame {
-    margin: 4px 0 0;
-    border-radius: 20px;
+    margin: 0;
+    border-radius: 16px;
     overflow: hidden;
-    background: #F5F5F7;
+    background: #EAEAEA;
   }
   .bs-hero-photo {
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 9;
-    max-height: 540px;
+    max-height: 168px;
     object-fit: cover;
     display: block;
+  }
+  @media (min-width: 768px) {
+    .bs-hero-photo {
+      aspect-ratio: 16 / 10;
+      max-height: 290px;
+    }
+  }
+  .bs-hero-form-block {
+    padding-top: 20px;
+    border-top: 1px solid #E5E5E0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
   }
 
   /* Quiet Sub-nav */
@@ -454,11 +405,11 @@ const channelMedia: Record<
 
   /* Alternating Clean Bands */
   .bs-band {
-    padding: 56px 0;
+    padding: 52px 0;
   }
   @media (min-width: 768px) {
     .bs-band {
-      padding: 84px 0;
+      padding: 76px 0;
     }
   }
   .bs-band-white {
@@ -470,17 +421,17 @@ const channelMedia: Record<
   .bs-band-inner {
     display: flex;
     flex-direction: column;
-    gap: 36px;
+    gap: 32px;
   }
   .bs-section-head {
     max-width: 44rem;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
   }
   .bs-h2 {
     margin: 0;
-    font-size: clamp(1.5rem, 2.7vw, 2.15rem);
+    font-size: clamp(1.38rem, 2.5vw, 2rem);
     font-weight: 600;
     line-height: 1.18;
     letter-spacing: -0.02em;
@@ -488,8 +439,8 @@ const channelMedia: Record<
   }
   .bs-lead {
     margin: 0;
-    font-size: 15.5px;
-    line-height: 1.58;
+    font-size: 15px;
+    line-height: 1.56;
     color: #6E6E73;
   }
 
@@ -497,7 +448,7 @@ const channelMedia: Record<
   .bs-editorial-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 28px;
   }
   @media (min-width: 768px) {
     .bs-editorial-grid {
@@ -508,7 +459,7 @@ const channelMedia: Record<
   .bs-editorial-item {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 14px;
   }
   .bs-editorial-photo-wrap {
     aspect-ratio: 4 / 3;
@@ -557,8 +508,16 @@ const channelMedia: Record<
 
   /* Hairline Spec Table */
   .bs-spec-table-wrap {
-    border-top: 1px solid #EAEAEA;
+    border-top: 1px solid #D2D2D7;
+    background: #FFFFFF;
+    border-radius: 14px;
+    padding: 0 12px;
     overflow-x: auto;
+  }
+  @media (min-width: 640px) {
+    .bs-spec-table-wrap {
+      padding: 0 20px;
+    }
   }
   .bs-spec-table {
     width: 100%;
@@ -567,7 +526,7 @@ const channelMedia: Record<
     text-align: left;
   }
   .bs-spec-table thead th {
-    padding: 14px 12px;
+    padding: 14px 10px;
     font-size: 12px;
     font-weight: 600;
     color: #6E6E73;
@@ -577,14 +536,17 @@ const channelMedia: Record<
   .bs-spec-table tbody tr {
     border-bottom: 1px solid #EAEAEA;
   }
+  .bs-spec-table tbody tr:last-child {
+    border-bottom: 0;
+  }
   .bs-spec-table tbody th,
   .bs-spec-table tbody td {
-    padding: 16px 12px;
+    padding: 15px 10px;
     vertical-align: top;
   }
   .bs-col-num,
   .bs-row-num {
-    width: 36px;
+    width: 32px;
     font-weight: 500;
     color: #6E6E73;
   }
@@ -648,20 +610,20 @@ const channelMedia: Record<
 
   /* Hairline FAQ List */
   .bs-faq-list {
-    border-top: 1px solid #EAEAEA;
+    border-top: 1px solid #D2D2D7;
   }
   .bs-faq-row {
     display: grid;
     grid-template-columns: 1fr;
     gap: 8px;
-    padding: 24px 0;
-    border-bottom: 1px solid #EAEAEA;
+    padding: 22px 0;
+    border-bottom: 1px solid #D2D2D7;
   }
   @media (min-width: 768px) {
     .bs-faq-row {
       grid-template-columns: 1fr 1.6fr;
       gap: 40px;
-      padding: 28px 0;
+      padding: 26px 0;
       align-items: baseline;
     }
   }
