@@ -1,0 +1,195 @@
+---
+import {
+  bucaServisConfig,
+  showroomHazirCatalog,
+  calculateShowroomTotalDisplay,
+  buildBucaServisWhatsAppUrl,
+} from '../utils/bucaServisPricing';
+
+const hasLiveItems = showroomHazirCatalog.items.length > 0;
+---
+
+<div class="sh-vitrin-wrap">
+  {hasLiveItems ? (
+    <div class="sh-cards-grid">
+      {showroomHazirCatalog.items.map((item) => {
+        const total = calculateShowroomTotalDisplay(item);
+        const waHref = buildBucaServisWhatsAppUrl({
+          jobTitle: `Showroom Hazır Ürün: ${item.title} (${item.code})`,
+          neighborhood: 'Showroom Hazır Ürün',
+          channelLabel: 'Montaj Dahil',
+        });
+        return (
+          <article class="sh-card">
+            {item.image && (
+              <div class="sh-card-media">
+                <img
+                  src={item.image}
+                  alt={`${item.title} showroom hazır ürün montaj dahil`}
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            )}
+            <div class="sh-card-body">
+              <span class="sh-cat">{item.category} · {item.code}</span>
+              <h3 class="sh-card-title">{item.title}</h3>
+              <p class="sh-card-meta">Ölçü: {item.dimensionsText} · {item.deliveryDays}</p>
+              <div class="sh-card-price-row">
+                <strong class="sh-price-val">{total.label}</strong>
+                <a
+                  href={waHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-conversion-event="showroom_ready_order"
+                  class="sh-card-cta"
+                >
+                  Montajlı Sipariş Sor →
+                </a>
+              </div>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  ) : (
+    <div class="sh-cards-grid">
+      {showroomHazirCatalog.standardModules.map((mod) => {
+        const waHref = buildBucaServisWhatsAppUrl({
+          jobTitle: `Showroom Hazır Ürün: ${mod.title}`,
+          neighborhood: 'İzmir',
+          channelLabel: 'Montaj Dahil',
+        });
+        return (
+          <article class="sh-card">
+            <div class="sh-card-body">
+              <span class="sh-cat">{mod.category}</span>
+              <h3 class="sh-card-title">{mod.title}</h3>
+              <p class="sh-card-meta">Ölçü: {mod.dimensionsText}</p>
+              <p class="sh-card-meta">Teslimat: {mod.deliveryDays}</p>
+              <div class="sh-card-price-row">
+                <a href={mod.href} class="sh-link-detail">Modülleri Gör</a>
+                <a
+                  href={waHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-conversion-event="showroom_ready_order"
+                  class="sh-card-cta"
+                >
+                  Stok &amp; Montaj Sor →
+                </a>
+              </div>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  )}
+
+  <p class="sh-foot-line">
+    Showroom Adresi: {showroomHazirCatalog.showroomAddress} · Tek Hat: <a href={`tel:${bucaServisConfig.contact.singlePhoneE164}`}>{bucaServisConfig.contact.singlePhoneFormatted}</a>
+  </p>
+</div>
+
+<style>
+  .sh-vitrin-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .sh-cards-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  @media (min-width: 768px) {
+    .sh-cards-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  .sh-card {
+    background: #ffffff;
+    border: 1px solid #E5DFD5;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .sh-card-media img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+  }
+  .sh-card-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+  }
+  .sh-cat {
+    font-size: 11px;
+    font-weight: 700;
+    color: #006039;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .sh-card-title {
+    margin: 2px 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: #15231C;
+    line-height: 1.35;
+  }
+  .sh-card-meta {
+    margin: 0;
+    font-size: 12.5px;
+    color: #55504A;
+  }
+  .sh-card-price-row {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid #E5DFD5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .sh-price-val {
+    font-size: 15px;
+    font-weight: 800;
+    color: #006039;
+  }
+  .sh-link-detail {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #15231C;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .sh-card-cta {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #006039;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+  .sh-card-cta:hover {
+    background: #00482B;
+  }
+  .sh-foot-line {
+    margin: 0;
+    font-size: 12.5px;
+    color: #55504A;
+  }
+  .sh-foot-line a {
+    color: #006039;
+    font-weight: 700;
+  }
+</style>

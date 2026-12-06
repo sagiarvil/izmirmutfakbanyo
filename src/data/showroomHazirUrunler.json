@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "pending_catalog",
+  "showroomName": "Yeşilay Mutfak Gaziler Showroom",
+  "showroomAddress": "Gaziler Mahallesi 1084/2 Sokak No: 1/A (Gazi Osman Paşa Cd. Köşesi), Buca / İzmir",
+  "installationPolicy": "Gaziler Showroom'da sergilenen hazır mutfak, banyo dolabı ve kahve istasyonu modülleri Buca ve İzmir geneli profesyonel ekip montajıyla birlikte teslim edilir.",
+  "standardDeliveryDays": "3–5 iş günü",
+  "pendingNotice": "Showroom hazır stok ürün listesi ve montaj dahil paket fiyatları yönetici onayıyla güncellenmektedir. Mevcut standart modüller ve hazır teslim seçenekleri için tek hattımızdan anında bilgi alabilirsiniz.",
+  "standardModules": [
+    {
+      "code": "HZR-MUTF-ALT",
+      "title": "Standart Modüler Mutfak Dolabı Seti (40–60–80 cm)",
+      "category": "Hazır Mutfak",
+      "dimensionsText": "40 / 60 / 80 cm modüler kombinasyon",
+      "materialSpec": "18 mm E1 neme dayanıklı MDF-Lam gövde + Blum/Samet frenli donanım",
+      "deliveryDays": "3–5 iş günü + 1 gün yerinde montaj",
+      "href": "/hazir-mutfak-modelleri-izmir/"
+    },
+    {
+      "code": "HZR-BNY-HLT",
+      "title": "Showroom Hazır Hilton Banyo Dolabı & LED Ayna Ünitesi",
+      "category": "Hazır Banyo",
+      "dimensionsText": "65 / 80 / 100 cm standart genişlik seçenekleri",
+      "materialSpec": "Suya dayanıklı marin/MDF gövde + seramik lavabo + paslanmaz menteşe",
+      "deliveryDays": "Stoktan hızlı teslim + duvar montajı dahil",
+      "href": "/izmir-banyo-yenileme-seramik/"
+    },
+    {
+      "code": "HZR-KHV-MOD",
+      "title": "Hazır & Modüler Kahve Köşesi Servis Dolabı",
+      "category": "Hazır Mobilya",
+      "dimensionsText": "80 / 100 / 120 cm hazır veya uyarlanabilir ölçü",
+      "materialSpec": "18 mm E1 MDF-Lam gövde + teleskopik çekmece + priz/LED hazır",
+      "deliveryDays": "3–5 iş günü kurulum",
+      "href": "/kahve-kosesi-modelleri/"
+    }
+  ],
+  "items": []
+}

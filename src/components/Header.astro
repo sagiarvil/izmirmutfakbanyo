@@ -11,7 +11,9 @@ const { activeService } = Astro.props;
 let dynamicWaText = "Merhaba, Yeşilay Mutfak'tan keşif ve teklif almak istiyorum.";
 if (activeService) {
   const norm = activeService.toLowerCase();
-  if (norm.includes("hazır mutfak") || norm.includes("modüler") || norm.includes("hazir")) {
+  if (norm.includes("buca servis") || norm.includes("tamir") || norm.includes("servis")) {
+    dynamicWaText = "Merhaba, Buca randevulu mutfak, banyo ve mobilya servisi için fotoğraf gönderip bilgi almak istiyorum.";
+  } else if (norm.includes("hazır mutfak") || norm.includes("modüler") || norm.includes("hazir")) {
     dynamicWaText = "Merhaba, hazır mutfak modelleriniz ve teslim seçenekleriniz hakkında bilgi almak istiyorum.";
   } else if (norm.includes("mutfak dolabı") || norm.includes("komple mutfak") || norm.includes("mutfak")) {
     dynamicWaText = "Merhaba, mutfak dolabı veya komple mutfak tadilatı için teklif almak istiyorum.";
@@ -52,9 +54,9 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
         <span class="text-[#756E65]">Pzt - Cmt: 09:00 - 19:30</span>
       </div>
       <div class="flex items-center gap-4 font-medium">
-        <span class="text-[#756E65]">Mimari Danışma Hattı:</span>
+        <span class="text-[#756E65]">Tek Hat (Arama & WhatsApp):</span>
         <a 
-          href="tel:+902324411060" 
+          href="tel:+905324261788" 
           class="text-[#15231C] hover:text-[#C5A880] font-bold tracking-tight transition flex items-center gap-1.5"
           data-track="contact_start"
           data-category="telefon"
@@ -63,7 +65,7 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
           <svg class="w-3 h-3 text-[#C5A880] fill-current" viewBox="0 0 24 24">
             <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.44-5.15-3.75-6.59-6.59l1.97-1.57c.28-.27.36-.67.25-1.02A11.36 11.36 0 019 4.31a1 1 0 00-1-1H4.5c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/>
           </svg>
-          <span>0232 441 10 60</span>
+          <span>0532 426 17 88</span>
         </a>
       </div>
     </div>
@@ -126,6 +128,11 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
           role="menu"
         >
           <div class="bg-white rounded-lg shadow-[0_12px_36px_rgba(21,35,28,0.12)] border border-[#E5E2DA] py-2 divide-y divide-[#F3EFEA]">
+            <!-- Tamir & Montaj Servisi -->
+            <a href="/buca-mutfak-banyo-mobilya-servisi/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal" role="menuitem" data-track="nav_click" data-category="hizmetlerimiz" data-label="tamir_servis">
+              <div class="font-bold text-[#006039]">Tamir &amp; Montaj Servisi</div>
+              <div class="text-[11px] text-[#756E65]">Randevulu Dolap Tamiri, Kapak Yenileme &amp; Hazır Montaj</div>
+            </a>
             <!-- Mutfak -->
             <a href="/izmir-komple-mutfak-tadilati/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal" role="menuitem" data-track="nav_click" data-category="hizmetlerimiz" data-label="mutfak">
               <div class="font-bold text-[#15231C]">Mutfak</div>
@@ -154,6 +161,18 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
           </div>
         </div>
       </div>
+
+      <!-- 2. TAMİR & SERVİS (Tek Numara Randevulu Tamir & Montaj) -->
+      <a 
+        href="/buca-mutfak-banyo-mobilya-servisi/" 
+        class="px-2.5 py-1.5 rounded-md text-[#006039] hover:text-[#15231C] hover:bg-[#F3EFEA]/60 transition duration-200 flex items-center gap-1.5 font-bold"
+        data-track="nav_click"
+        data-category="tamir_servis"
+        data-label="header_top_tamir_servis"
+      >
+        <span>TAMİR &amp; SERVİS</span>
+        <span class="px-1.5 py-0.2 bg-[#006039]/10 border border-[#006039]/30 text-[#006039] text-[9.5px] rounded font-bold">RANDEVULU</span>
+      </a>
 
       <!-- 4. MODELLER DROPDOWN -->
       <div 
@@ -263,15 +282,15 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
       
       <!-- Masaüstü Doğrudan Telefon Butonu (Kompakt) -->
       <a 
-        href="tel:+902324411060" 
+        href="tel:+905324261788" 
         class="hidden sm:inline-flex xl:hidden items-center gap-1.5 px-3 py-2 text-xs font-bold text-[#15231C] border border-[#E5E2DA] rounded-lg hover:bg-[#F3EFEA] transition"
-        aria-label="Showroom Telefonu"
+        aria-label="Showroom Tek Hat Telefonu"
         data-track="contact_start"
         data-category="telefon"
         data-type="header_compact_phone"
       >
         <span class="text-[#C5A880]">📞</span>
-        <span>0232 441 10 60</span>
+        <span>0532 426 17 88</span>
       </a>
 
       <!-- BİRİNCİL CTA: KEŞİF & TEKLİF AL (WhatsApp & Akıllı Teklif Hattı) -->
@@ -337,6 +356,19 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
         ANA SAYFA
       </a>
 
+      <!-- Tamir & Servis Doğrudan Link -->
+      <a 
+        href="/buca-mutfak-banyo-mobilya-servisi/" 
+        class="py-2.5 px-3 rounded-lg bg-[#EEF6F2] text-[#006039] border border-[#CBE3D6] hover:bg-[#E1EFE7] transition font-bold flex items-center justify-between"
+        @click="mobileOpen = false"
+        data-track="nav_click"
+        data-category="tamir_servis"
+        data-label="mobile_top_tamir_servis"
+      >
+        <span>TAMİR &amp; SERVİS</span>
+        <span class="px-2 py-0.5 bg-[#006039] text-white text-[10px] rounded font-bold">RANDEVULU</span>
+      </a>
+
       <!-- HİZMETLERİMİZ Accordion -->
       <div class="border-b border-[#E5E2DA]/80 pb-1.5">
         <button 
@@ -351,6 +383,10 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
           </svg>
         </button>
         <div x-show="accHizmetlerimiz" class="pl-4 pr-2 py-1.5 space-y-1.5 text-xs text-[#4A443D] border-l-2 border-[#C5A880] ml-3 mt-1" style="display: none;">
+          <a href="/buca-mutfak-banyo-mobilya-servisi/" class="block py-2 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-medium" @click="mobileOpen = false">
+            <span class="font-bold block text-[#006039]">Tamir &amp; Montaj Servisi</span>
+            <span class="text-[11px] text-[#756E65]">Randevulu Tamir, Kapak Yenileme &amp; Hazır Montaj</span>
+          </a>
           <a href="/izmir-komple-mutfak-tadilati/" class="block py-2 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-medium" @click="mobileOpen = false">
             <span class="font-bold block text-[#15231C]">Mutfak</span>
             <span class="text-[11px] text-[#756E65]">Özel Ölçü Mutfak Dolabı & Tadilat</span>
@@ -449,8 +485,8 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
         <a href="/iletisim/" class="block py-2 px-3 text-[#4A443D] hover:text-[#15231C] font-medium" @click="mobileOpen = false">
           📍 Showroom & Atölye: Buca / İzmir
         </a>
-        <a href="tel:+902324411060" class="block py-2 px-3 text-[#15231C] font-bold bg-[#F3EFEA] rounded-lg">
-          📞 0232 441 10 60 — Hemen Arayın
+        <a href="tel:+905324261788" class="block py-2 px-3 text-[#15231C] font-bold bg-[#F3EFEA] rounded-lg">
+          📞 0532 426 17 88 — Tek Hat Ara
         </a>
       </div>
 
@@ -479,7 +515,7 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
 <div class="xl:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#FAF9F6]/95 backdrop-blur-md border-t border-[#E5E2DA] px-3 py-2 shadow-[0_-4px_16px_rgba(0,0,0,0.06)] flex items-center justify-between gap-2.5">
   <!-- Telefonla Ara -->
   <a 
-    href="tel:+902324411060" 
+    href="tel:+905324261788" 
     class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 bg-[#F3EFEA] hover:bg-[#EAE4DC] text-[#15231C] text-xs font-bold rounded-lg border border-[#E5E2DA] transition active:scale-95"
     data-track="contact_start"
     data-category="mobil_alt_bar"
@@ -488,7 +524,7 @@ const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWa
     <svg class="w-3.5 h-3.5 text-[#006039] fill-current" viewBox="0 0 24 24">
       <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.44-5.15-3.75-6.59-6.59l1.97-1.57c.28-.27.36-.67.25-1.02A11.36 11.36 0 019 4.31a1 1 0 00-1-1H4.5c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/>
     </svg>
-    <span>0232 441 10 60</span>
+    <span>0532 426 17 88</span>
   </a>
 
   <!-- WhatsApp Teklif Al -->

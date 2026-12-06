@@ -10,7 +10,9 @@ const { service } = Astro.props;
 let dynamicWaText = "Merhaba, Yeşilay Mutfak'tan keşif ve teklif almak istiyorum.";
 if (service) {
   const norm = service.toLowerCase();
-  if (norm.includes('hazır mutfak') || norm.includes('modüler')) {
+  if (norm.includes('buca servis') || norm.includes('tamir') || norm.includes('servis')) {
+    dynamicWaText = 'Merhaba, Buca mutfak/banyo/mobilya servisi için fotoğraf paylaşıp randevu ve bedel bilgisi almak istiyorum.';
+  } else if (norm.includes('hazır mutfak') || norm.includes('modüler')) {
     dynamicWaText = 'Merhaba, hazır mutfak modelleriniz ve teslim seçenekleriniz hakkında bilgi almak istiyorum.';
   } else if (norm.includes('mutfak dolabı') || norm.includes('komple mutfak') || norm.includes('mutfak')) {
     dynamicWaText = 'Merhaba, mutfak dolabı veya komple mutfak tadilatı için teklif almak istiyorum.';

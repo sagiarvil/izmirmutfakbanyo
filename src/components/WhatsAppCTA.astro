@@ -25,7 +25,7 @@ const defaultUrl = buildWhatsAppUrl({ service });
       <p class="cta-subtitle">{subtitle}</p>
     </div>
 
-    <form class="cta-form" action="https://wa.me/905324261788" method="GET" target="_blank" rel="noopener noreferrer">
+    <form class="cta-form" action={siteConfig.whatsappUrl} method="GET" target="_blank" rel="noopener noreferrer">
       <input type="hidden" name="phone" value={siteConfig.phoneRaw} />
       
       <div class="form-row">

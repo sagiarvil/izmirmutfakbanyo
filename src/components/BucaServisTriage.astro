@@ -1,0 +1,365 @@
+---
+import {
+  bucaServisConfig,
+  calculateJobPriceDisplay,
+  buildBucaServisWhatsAppUrl,
+} from '../utils/bucaServisPricing';
+
+export interface Props {
+  defaultJobId?: string;
+}
+
+const { defaultJobId = 'BJC-01' } = Astro.props;
+
+const jobsPayload = bucaServisConfig.jobs.map((job) => {
+  const priceInfo = calculateJobPriceDisplay(job, bucaServisConfig.pricingSettings);
+  return {
+    id: job.id,
+    order: job.order,
+    title: job.title,
+    channelLabel: job.channelLabel,
+    durationText: `${job.durationMinutesMin}–${job.durationMinutesMax} dk`,
+    photoInstruction: job.photoInstruction,
+    priceLabel: priceInfo.label,
+  };
+});
+
+const initialJob = jobsPayload.find((j) => j.id === defaultJobId) || jobsPayload[0];
+const initialRegion = bucaServisConfig.neighborhoods[0] || 'Buca';
+const initialWaHref = buildBucaServisWhatsAppUrl({
+  jobTitle: initialJob.title,
+  neighborhood: initialRegion,
+  channelLabel: initialJob.channelLabel,
+});
+---
+
+<div class="bs-triage-shell">
+  <script type="application/json" id="bs-triage-jobs-data" set:html={JSON.stringify(jobsPayload)}></script>
+
+  <form
+    id="bs-triage-form"
+    action={bucaServisConfig.contact.whatsappUrl}
+    method="GET"
+    target="_blank"
+    rel="noopener noreferrer"
+    data-seo-interactive="true"
+    data-ym-servis-form="true"
+    toolname="buca-servis-fiyat-ve-randevu-triyaj"
+    tooldescription="Mutfak, banyo ve mobilya arızaları için sorun ve bölge seçimine göre tahmini süre, çekilecek fotoğraf ve WhatsApp mesajı hazırlar."
+    class="bs-triage-form"
+  >
+    <input
+      type="hidden"
+      name="text"
+      id="bs-hidden-text"
+      value={`Merhaba Yeşilay Mutfak, ${initialRegion} bölgesinden yazıyorum. İhtiyacım: ${initialJob.title}. Fotoğrafı ekliyorum.`}
+    />
+
+    <div class="bs-triage-grid">
+      <div class="bs-field">
+        <label for="bs-job-select" class="bs-label">1. Sorununuz ne?</label>
+        <select id="bs-job-select" name="jobId" class="bs-control">
+          {jobsPayload.map((job) => (
+            <option value={job.id} selected={job.id === initialJob.id}>
+              {job.order}. {job.title}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div class="bs-field">
+        <label for="bs-neighborhood-select" class="bs-label">2. Hangi bölgedesiniz?</label>
+        <select id="bs-neighborhood-select" name="neighborhood" class="bs-control">
+          {bucaServisConfig.neighborhoods.map((m) => (
+            <option value={m} selected={m === initialRegion}>{m}</option>
+          ))}
+        </select>
+      </div>
+
+      <div class="bs-field bs-field-full">
+        <label for="bs-note-input" class="bs-label">3. Kısa not (isteğe bağlı)</label>
+        <input
+          type="text"
+          id="bs-note-input"
+          name="note"
+          maxlength="140"
+          placeholder="Örn: Sağ kapak menteşesi koptu, bugün veya yarın uygunum"
+          class="bs-control"
+        />
+      </div>
+    </div>
+
+    <div class="bs-summary-bar" aria-live="polite">
+      <div class="bs-summary-row">
+        <div class="bs-summary-cell">
+          <span>İş Türü</span>
+          <strong id="bs-out-channel">{initialJob.channelLabel}</strong>
+        </div>
+        <div class="bs-summary-cell">
+          <span>Tahmini Süre</span>
+          <strong id="bs-out-duration">{initialJob.durationText}</strong>
+        </div>
+        <div class="bs-summary-cell">
+          <span>Fiyat</span>
+          <strong id="bs-out-price" class="bs-accent">{initialJob.priceLabel}</strong>
+        </div>
+      </div>
+      <div class="bs-photo-line">
+        <strong>📷 Çekilecek fotoğraf:</strong>
+        <span id="bs-out-photo">{initialJob.photoInstruction}</span>
+      </div>
+    </div>
+
+    <div class="bs-actions-row">
+      <a
+        id="bs-wa-cta-link"
+        href={initialWaHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-cro-cta="true"
+        data-conversion-event="buca_servis_whatsapp"
+        class="bs-btn-primary"
+      >
+        <span>💬 WhatsApp’tan Fotoğraf Gönder ({bucaServisConfig.contact.singlePhoneFormatted})</span>
+      </a>
+      <a
+        href={`tel:${bucaServisConfig.contact.singlePhoneE164}`}
+        data-conversion-event="phone_call"
+        class="bs-btn-secondary"
+      >
+        <span>📞 Hemen Ara: {bucaServisConfig.contact.singlePhoneFormatted}</span>
+      </a>
+    </div>
+  </form>
+</div>
+
+<script is:inline>
+  (function () {
+    if (window.__ymBucaTriageBound) return;
+    window.__ymBucaTriageBound = true;
+
+    function initBucaTriage() {
+      var dataEl = document.getElementById('bs-triage-jobs-data');
+      var jobSelect = document.getElementById('bs-job-select');
+      var hoodSelect = document.getElementById('bs-neighborhood-select');
+      var noteInput = document.getElementById('bs-note-input');
+      var hiddenText = document.getElementById('bs-hidden-text');
+      var ctaLink = document.getElementById('bs-wa-cta-link');
+      var form = document.getElementById('bs-triage-form');
+
+      if (!dataEl || !jobSelect || !hoodSelect || !ctaLink || !form) return;
+
+      var jobs = [];
+      try {
+        jobs = JSON.parse(dataEl.textContent || '[]');
+      } catch (e) {
+        return;
+      }
+
+      var outChannel = document.getElementById('bs-out-channel');
+      var outPrice = document.getElementById('bs-out-price');
+      var outDuration = document.getElementById('bs-out-duration');
+      var outPhoto = document.getElementById('bs-out-photo');
+
+      function updateTriage() {
+        var selectedId = jobSelect.value;
+        var selectedJob = jobs[0];
+        for (var i = 0; i < jobs.length; i++) {
+          if (jobs[i].id === selectedId) {
+            selectedJob = jobs[i];
+            break;
+          }
+        }
+        if (!selectedJob) return;
+
+        var hood = hoodSelect.value || 'İzmir';
+        var note = noteInput ? String(noteInput.value || '').trim() : '';
+
+        if (outChannel) outChannel.textContent = selectedJob.channelLabel;
+        if (outPrice) outPrice.textContent = selectedJob.priceLabel;
+        if (outDuration) outDuration.textContent = selectedJob.durationText;
+        if (outPhoto) outPhoto.textContent = selectedJob.photoInstruction;
+
+        var msg =
+          'Merhaba Yeşilay Mutfak, ' +
+          hood +
+          ' bölgesinden yazıyorum. İhtiyacım: ' +
+          selectedJob.title +
+          ' (' +
+          selectedJob.channelLabel +
+          ').' +
+          (note ? ' Not: ' + note + '.' : '') +
+          ' Fotoğrafı ekliyorum; kapsam ve fiyat bilgisi rica ederim.';
+
+        if (hiddenText) hiddenText.value = msg;
+        ctaLink.href = 'https://wa.me/905324261788?text=' + encodeURIComponent(msg);
+      }
+
+      jobSelect.addEventListener('change', updateTriage);
+      hoodSelect.addEventListener('change', updateTriage);
+      if (noteInput) noteInput.addEventListener('input', updateTriage);
+      form.addEventListener('submit', function (evt) {
+        evt.preventDefault();
+        updateTriage();
+        window.open(ctaLink.href, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initBucaTriage);
+    } else {
+      initBucaTriage();
+    }
+  })();
+</script>
+
+<style>
+  .bs-triage-shell {
+    background: #ffffff;
+    border: 1px solid #E5DFD5;
+    border-radius: 14px;
+    padding: 18px;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  @media (min-width: 640px) {
+    .bs-triage-shell {
+      padding: 24px;
+    }
+  }
+  .bs-triage-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .bs-triage-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  @media (min-width: 768px) {
+    .bs-triage-grid {
+      grid-template-columns: 1.5fr 1fr;
+    }
+    .bs-field-full {
+      grid-column: 1 / -1;
+    }
+  }
+  .bs-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+  }
+  .bs-label {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #15231C;
+  }
+  .bs-control {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #D0CAC0;
+    border-radius: 8px;
+    background: #FAF9F6;
+    color: #15231C;
+    font-size: 13.5px;
+  }
+  .bs-control:focus {
+    outline: 2px solid rgba(0, 96, 57, 0.25);
+    border-color: #006039;
+    background: #ffffff;
+  }
+  .bs-summary-bar {
+    background: #FAF9F6;
+    border: 1px solid #E5DFD5;
+    border-radius: 10px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .bs-summary-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 640px) {
+    .bs-summary-row {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  .bs-summary-cell {
+    background: #ffffff;
+    border: 1px solid #E5DFD5;
+    border-radius: 8px;
+    padding: 8px 12px;
+  }
+  .bs-summary-cell span {
+    display: block;
+    font-size: 11px;
+    color: #6E675F;
+  }
+  .bs-summary-cell strong {
+    font-size: 13.5px;
+    color: #15231C;
+  }
+  .bs-accent {
+    color: #006039 !important;
+  }
+  .bs-photo-line {
+    font-size: 13px;
+    color: #15231C;
+    background: #EEF6F2;
+    border: 1px solid #CBE3D6;
+    border-radius: 8px;
+    padding: 9px 12px;
+  }
+  .bs-actions-row {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  @media (min-width: 640px) {
+    .bs-actions-row {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  }
+  .bs-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 22px;
+    background: #006039;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+  }
+  .bs-btn-primary:hover {
+    background: #00482B;
+  }
+  .bs-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    background: #ffffff;
+    color: #15231C;
+    border: 1px solid #D0CAC0;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+  }
+  .bs-btn-secondary:hover {
+    border-color: #006039;
+    color: #006039;
+  }
+</style>

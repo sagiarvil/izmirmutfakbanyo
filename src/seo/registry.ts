@@ -40,7 +40,7 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     route: '/iletisim/',
     role: 'contact',
     title: 'İletişim & Buca Showroom Yol Tarifi | Yeşilay Mutfak',
-    metaDescription: 'İzmir Buca Gaziler showroomumuza ve Adatepe imalat atölyemize yol tarifi alın. Ücretsiz lazer rölöve ve 3D keşif için 0232 441 10 60 hattımızı arayın.',
+    metaDescription: 'İzmir Buca Gaziler showroomumuza ve Adatepe imalat atölyemize yol tarifi alın. Tek hat ve WhatsApp keşif için 0532 426 17 88 üzerinden bize ulaşın.',
     image: '/media/real/yesilay-showroom-gece-cephe.webp',
     imageWidth: 1672,
     imageHeight: 941,
@@ -444,6 +444,23 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: '2026 Mutfak Dolabı Fiyatları Rehberi', item: '/2026-mutfak-dolabi-fiyatlari/' }
+    ]
+  },
+  '/buca-mutfak-banyo-mobilya-servisi/': {
+    route: '/buca-mutfak-banyo-mobilya-servisi/',
+    role: 'service',
+    serviceType: 'Randevulu Mutfak, Banyo ve Mobilya Tamir & Montaj Servisi',
+    areaServed: 'İzmir',
+    title: 'Mutfak, Banyo & Mobilya Servisi | Yeşilay Mutfak',
+    metaDescription: 'Bölgenizde randevulu mutfak dolabı tamiri, çekmece ray değişimi, kapak yenileme ve showroom montajı. Tek hat 0532 426 17 88 üzerinden fotoğraf atın.',
+    image: '/media/real/yesilay-showroom-ic-mekan.webp',
+    imageWidth: 1920,
+    imageHeight: 1080,
+    publishedAt: UPDATED_AT,
+    modifiedAt: UPDATED_AT,
+    breadcrumbs: [
+      { name: 'Ana Sayfa', item: '/' },
+      { name: 'Tamir & Montaj Servisi', item: '/buca-mutfak-banyo-mobilya-servisi/' }
     ]
   },
   '/hizmet-bolgeleri/buca/': {
