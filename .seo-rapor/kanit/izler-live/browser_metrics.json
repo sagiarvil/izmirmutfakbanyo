@@ -1,0 +1,661 @@
+{
+  "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+  "e2e_flows": {
+    "home_whatsapp_cta": {
+      "passed": true,
+      "href_has_primary": true,
+      "event_logged": true
+    },
+    "kahve_kosesi_configurator": {
+      "passed": true,
+      "modal_wa": "https://wa.me/905324261788"
+    },
+    "projelendirme_lead_form": {
+      "fail_guard_ok": true,
+      "success_emit_ok": true,
+      "pii_clean": true
+    }
+  },
+  "metrics": [
+    {
+      "viewport": "mobile_390x844",
+      "path": "/2026-mutfak-dolabi-fiyatlari/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 280,
+      "cls": 0.0,
+      "domWords": 994,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/buca-mutfak-banyo-mobilya-servisi/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 141.8,
+      "cls": 0.0,
+      "domWords": 1159,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/camasir-odasi-modelleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 172.5,
+      "cls": 0.0,
+      "domWords": 844,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/cocuk-odasi-modelleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 172.5,
+      "cls": 0.0,
+      "domWords": 822,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/genc-odasi-modelleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 172.5,
+      "cls": 0.0,
+      "domWords": 854,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hakkimizda/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 326.9,
+      "cls": 0.0,
+      "domWords": 1249,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hazir-mutfak-modelleri-izmir/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 272,
+      "cls": 0.0,
+      "domWords": 993,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hizmet-bolgeleri/bornova/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 712,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hizmet-bolgeleri/buca/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 272.5,
+      "cls": 0.0,
+      "domWords": 869,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hizmet-bolgeleri/cesme/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 808,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hizmet-bolgeleri/guzelbahce/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 272,
+      "cls": 0.0,
+      "domWords": 807,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hizmet-bolgeleri/karsiyaka/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 734,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hizmet-bolgeleri/konak/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 691,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hizmet-bolgeleri/narlidere/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 803,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/hizmet-bolgeleri/urla/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 803,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/iletisim/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 240,
+      "cls": 0.0,
+      "domWords": 992,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 141,
+      "cls": 0.0005,
+      "domWords": 1529,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/izmir-anahtar-teslim-tadilat/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 1427,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/izmir-banyo-yenileme-seramik/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 888,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/izmir-cam-balkon-sistemleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 299,
+      "cls": 0.0,
+      "domWords": 1095,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/izmir-komple-daire-tadilati/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 890,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/izmir-komple-mutfak-tadilati/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 949,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/izmir-mutfak-dolabi-imalati/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 156.5,
+      "cls": 0.0,
+      "domWords": 984,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/kahve-kosesi-modelleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 299,
+      "cls": 0.0,
+      "domWords": 4507,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/klasik-country-mutfak-modelleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 272,
+      "cls": 0.0,
+      "domWords": 1435,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/modern-mutfak-modelleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 272,
+      "cls": 0.0,
+      "domWords": 1539,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/projelendirme/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 187,
+      "cls": 0.0,
+      "domWords": 1770,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/salon-modelleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 172.5,
+      "cls": 0.0,
+      "domWords": 898,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/tasarimlar/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 117,
+      "cls": 0.0,
+      "domWords": 5208,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/yapilan-isler/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 324,
+      "cls": 0.0,
+      "domWords": 5852,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/yasam-alanlari-mutfak-modelleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 272,
+      "cls": 0.0,
+      "domWords": 1513,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/yatak-odasi-modelleri/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 172.5,
+      "cls": 0.0,
+      "domWords": 903,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/2026-mutfak-dolabi-fiyatlari/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 1045,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/buca-mutfak-banyo-mobilya-servisi/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 199.2,
+      "cls": 0.0,
+      "domWords": 1236,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/camasir-odasi-modelleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 244,
+      "cls": 0.0,
+      "domWords": 894,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/cocuk-odasi-modelleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 244,
+      "cls": 0.0,
+      "domWords": 873,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/genc-odasi-modelleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 244,
+      "cls": 0.0,
+      "domWords": 903,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hakkimizda/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 457.1,
+      "cls": 0.0,
+      "domWords": 1299,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hazir-mutfak-modelleri-izmir/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 1042,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hizmet-bolgeleri/bornova/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 761,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hizmet-bolgeleri/buca/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 919,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hizmet-bolgeleri/cesme/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 859,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hizmet-bolgeleri/guzelbahce/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 856,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hizmet-bolgeleri/karsiyaka/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 783,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hizmet-bolgeleri/konak/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 740,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hizmet-bolgeleri/narlidere/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 851,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/hizmet-bolgeleri/urla/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 854,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/iletisim/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 295,
+      "cls": 0.0,
+      "domWords": 1058,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 834.5,
+      "cls": 0.0001,
+      "domWords": 1581,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/izmir-anahtar-teslim-tadilat/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 1478,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/izmir-banyo-yenileme-seramik/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 939,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/izmir-cam-balkon-sistemleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 354.5,
+      "cls": 0.0,
+      "domWords": 1145,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/izmir-komple-daire-tadilati/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 939,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/izmir-komple-mutfak-tadilati/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 1000,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/izmir-mutfak-dolabi-imalati/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 228,
+      "cls": 0.0,
+      "domWords": 1035,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/kahve-kosesi-modelleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 354.5,
+      "cls": 0.0,
+      "domWords": 4569,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/klasik-country-mutfak-modelleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 327,
+      "cls": 0.0,
+      "domWords": 1485,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/modern-mutfak-modelleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 327,
+      "cls": 0.0,
+      "domWords": 1589,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/projelendirme/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 1082.5,
+      "cls": 0.0,
+      "domWords": 1869,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/salon-modelleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 244,
+      "cls": 0.0,
+      "domWords": 949,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/tasarimlar/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 164.5,
+      "cls": 0.0,
+      "domWords": 5257,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/yapilan-isler/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 5899,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/yasam-alanlari-mutfak-modelleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 327,
+      "cls": 0.0,
+      "domWords": 1564,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/yatak-odasi-modelleri/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 244,
+      "cls": 0.0,
+      "domWords": 954,
+      "badLocalCount": 0
+    }
+  ]
+}

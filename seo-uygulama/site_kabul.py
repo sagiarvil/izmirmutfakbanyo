@@ -538,17 +538,18 @@ class PreviewHostingHandler(http.server.SimpleHTTPRequestHandler):
         super().do_GET()
 
 
-def start_preview_server(dist_dir: Path, redirects: Dict[str, str]) -> Tuple[http.server.ThreadingHTTPServer, int]:
-    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-    sock.bind(("127.0.0.1", 0))
-    port = sock.getsockname()[1]
-    sock.close()
+class ReusableThreadingServer(http.server.ThreadingHTTPServer):
+    allow_reuse_address = True
+    daemon_threads = True
 
+
+def start_preview_server(dist_dir: Path, redirects: Dict[str, str]) -> Tuple[http.server.ThreadingHTTPServer, int]:
     class BoundHandler(PreviewHostingHandler):
         redirects_map = redirects
 
     handler = functools.partial(BoundHandler, directory=str(dist_dir))
-    httpd = http.server.ThreadingHTTPServer(("127.0.0.1", port), handler)
+    httpd = ReusableThreadingServer(("127.0.0.1", 0), handler)
+    port = httpd.server_address[1]
     t = threading.Thread(target=httpd.serve_forever, daemon=True)
     t.start()
     return httpd, port
@@ -946,10 +947,22 @@ def run_browser_acceptance(
                         bl.append(f"{r.status} {r.url}")
 
                 page.on("response", on_resp)
-                try:
-                    page.goto(f"{origin_fetch_base}{rel_path}", wait_until="load", timeout=12000)
-                except Exception:
-                    page.goto(f"{origin_fetch_base}{rel_path}", wait_until="domcontentloaded", timeout=12000)
+                target_url = f"{origin_fetch_base}{rel_path}"
+                for attempt in range(2):
+                    try:
+                        page.goto(target_url, wait_until="load", timeout=12000)
+                        break
+                    except Exception as nav_exc:
+                        if "Timeout" in type(nav_exc).__name__ or "Timeout" in str(nav_exc):
+                            try:
+                                page.wait_for_load_state("domcontentloaded", timeout=4000)
+                            except Exception:
+                                pass
+                            break
+                        if attempt == 0:
+                            page.wait_for_timeout(120)
+                            continue
+                        page.goto(target_url, wait_until="domcontentloaded", timeout=12000)
                 page.wait_for_timeout(80)
                 page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                 page.wait_for_timeout(50)

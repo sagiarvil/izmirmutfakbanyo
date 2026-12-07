@@ -28,7 +28,7 @@
     "gbp": false,
     "crm": false,
     "crux": false,
-    "indexNowSent": false
+    "indexNowSent": true
   },
   "competitionObservations": [],
   "economicsInputs": {
