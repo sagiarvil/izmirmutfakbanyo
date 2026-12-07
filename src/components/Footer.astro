@@ -186,10 +186,10 @@ const canonicalPageUrl = `${siteConfig.siteUrl.replace(/\/$/, "")}${normalizedPa
       </div>
     </div>
 
-    <aside data-backlink-magnet="true" class="pt-4 border-t border-[#E5DFD5]/70 flex flex-col sm:flex-row items-center justify-between gap-2 text-[10.5px] text-[#756E65]">
-      <span>Son doğrulama: <time datetime={isoDate}>{humanDate}</time> · İzmir Buca Adatepe İmalat Atölyesi</span>
-      <span>Kaynak linki: <a href={canonicalPageUrl} class="hover:text-[#006039] underline underline-offset-2">{canonicalPageUrl}</a></span>
-    </aside>
+    <div class="pt-4 border-t border-[#E5DFD5]/70 flex flex-col sm:flex-row items-center justify-between gap-2 text-[10.5px] text-[#756E65]">
+      <span>Son içerik güncellemesi: <time datetime={isoDate}>{humanDate}</time> · İzmir Buca Adatepe İmalat Atölyesi</span>
+      <span>Kanonik adres: <span class="text-[#282421]">{canonicalPageUrl}</span></span>
+    </div>
 
   </div>
 </footer>

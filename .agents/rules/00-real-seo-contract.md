@@ -1,10 +1,10 @@
 ---
-description: REAL-SEO-2026 APEX v6.0 ABSOLUTE — 100 Kapılı (100/100) Gelir, Görsel, Pasif Backlink, GEO ve Render Sözleşmesi
+description: SEO_AEO_GEO Sürüm 2.0 (7 Aralık 2026) — Site Geneli K01–K16 ve 7 Aşamalı Kabul Sözleşmesi
 alwaysApply: true
 ---
 
-# ZORUNLU UYGULAMA SÖZLEŞMESİ (APEX v6.0 ABSOLUTE — 100/100)
+# ZORUNLU UYGULAMA SÖZLEŞMESİ (SEO_AEO_GEO Sürüm 2.0)
 
-1. Kök dizindeki `AGENTS.md` sözleşmesinin 100 atomik kapısını (`G001`–`G100`) ve `.agents/skills/real-seo-omega/SKILL.md` şablonlarını uygula.
-2. Görev sonunda `python3 seo_enforcer.py --build-ai-pack <build_dir>` ve `python3 seo_enforcer.py --audit <build_dir> <domain>` çalıştır.
-3. Skor **100/100** olmadan (`99/100` dahi reddedilir) görevi teslim etme; raporlanan `[ÇÖZÜM]` adımlarını otonom uygula.
+1. Kök dizindeki `SEO_AEO_GEO.md` ve `AGENTS.md` sözleşmelerine uy; yapay SEO şişirmesi (sahte araç, sahte kapsül, sahte `lastmod`, blanket `/*` prerender) ekleme.
+2. Her değişiklik sonrası `npm run build`, `npm run test:acceptance`, `python3 -m unittest discover -s seo-uygulama -p 'test_*.py' -v` ve `python3 seo-uygulama/site_kabul.py --mode preview ...` çalıştır.
+3. Yürütülmeyen canlı/platform/ekonomi kontrollerini açık ve eksik olarak raporla; sahte 100/100 üretme.

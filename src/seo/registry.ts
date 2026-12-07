@@ -7,6 +7,7 @@ export const SITE_URL = 'https://yesilaymutfak.com';
 const PUBLISHED_AT = '2024-01-15T09:00:00+03:00';
 const MODIFIED_AT = '2026-11-26T12:00:00+03:00';
 const UPDATED_AT = '2026-12-01T14:00:00+03:00';
+const DEC6_AT = '2026-12-06T19:34:00+03:00';
 
 export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
   '/': {
@@ -18,7 +19,7 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     imageWidth: 1920,
     imageHeight: 977,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: DEC6_AT,
     breadcrumbs: []
   },
   '/hakkimizda/': {
@@ -30,7 +31,7 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     imageWidth: 1280,
     imageHeight: 720,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: DEC6_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Hakkımızda', item: '/hakkimizda/' }
@@ -45,7 +46,7 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     imageWidth: 1672,
     imageHeight: 941,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: DEC6_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'İletişim', item: '/iletisim/' }
@@ -425,7 +426,7 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     imageWidth: 1920,
     imageHeight: 1280,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: MODIFIED_AT,
+    modifiedAt: DEC6_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Ticari Mekân Projelendirme', item: '/projelendirme/' }
@@ -440,7 +441,7 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     imageWidth: 1200,
     imageHeight: 675,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: UPDATED_AT,
+    modifiedAt: DEC6_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: '2026 Mutfak Dolabı Fiyatları Rehberi', item: '/2026-mutfak-dolabi-fiyatlari/' }
@@ -456,8 +457,8 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     image: '/media/real/yesilay-showroom-ic-mekan.webp',
     imageWidth: 1920,
     imageHeight: 1080,
-    publishedAt: UPDATED_AT,
-    modifiedAt: UPDATED_AT,
+    publishedAt: DEC6_AT,
+    modifiedAt: DEC6_AT,
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Tamir & Montaj Servisi', item: '/buca-mutfak-banyo-mobilya-servisi/' }

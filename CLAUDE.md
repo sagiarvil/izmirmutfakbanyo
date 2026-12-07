@@ -1,6 +1,9 @@
+@SEO_AEO_GEO.md
 @AGENTS.md
 
-## Zorunlu Teslim Kapısı (REAL-SEO-2026 APEX v6.0 ABSOLUTE — 100 Atomik Kapı = 100/100)
-- Referans kod blokları için `.agents/skills/real-seo-omega/SKILL.md` dosyasını incele.
-- Her değişiklik sonrası `python3 seo_enforcer.py --build-ai-pack <build_dizini>` ve ardından `python3 seo_enforcer.py --audit <build_dizini> <https://domain.com>` çalıştır.
-- Skor **`100/100` (100/100 kapı; `99/100` dahi `exit 1` ile reddedilir)** olmadan görevi teslim etme.
+## Zorunlu Teslim Kapısı (SEO_AEO_GEO Sürüm 2.0)
+- Her değişiklik sonrası:
+  1. `python3 -m unittest discover -s seo-uygulama -p 'test_*.py' -v`
+  2. `npm run build && npm run test:acceptance && python3 verify_seo.py`
+  3. `python3 seo-uygulama/site_kabul.py --project .seo-rapor/proje.json --expected .seo-rapor/beklenen-kanonik.csv --report .seo-rapor/kabul.json --mode preview --dist ./dist --trace-dir .seo-rapor/kanit/izler`
+- Önizleme testini canlı skor (`LIVE_VERIFIED`) olarak raporlama.

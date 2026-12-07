@@ -8,6 +8,13 @@ export interface Props {
 }
 
 const { name, desc, images, categoryLabel = "Özel Ölçü", priorityFirst = false } = Astro.props;
+
+function buildAlt(index: number): string {
+  const num = index + 1;
+  const full = `${name} — ${categoryLabel} (Görsel ${num}) | Yeşilay Mutfak`;
+  if (full.length <= 122) return full;
+  return `${name.slice(0, 82).trim()} — Görsel ${num} | Yeşilay Mutfak`;
+}
 ---
 
 <section class="space-y-4 sm:space-y-6">
@@ -59,7 +66,7 @@ const { name, desc, images, categoryLabel = "Özel Ölçü", priorityFirst = fal
           >
             <img 
               src={imgSrc} 
-              alt={`Yeşilay Mutfak ${categoryLabel} ${name} Koleksiyonu Özel Ölçü Tasarım – Görsel ${idx + 1}`}
+              alt={buildAlt(idx)}
               class="w-full h-full object-cover brightness-100 contrast-100"
               loading={isPriority ? "eager" : "lazy"}
               fetchpriority={isPriority ? "high" : "auto"}

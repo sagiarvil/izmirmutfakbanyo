@@ -10,6 +10,9 @@
     "preview": "astro preview",
     "verify:seo": "python3 verify_seo.py",
     "audit:apex": "python3 seo_enforcer.py --audit ./dist https://yesilaymutfak.com",
+    "test:unit": "python3 -m unittest discover -s seo-uygulama -p 'test_*.py' -v",
+    "test:acceptance": "node tests/dist-acceptance.test.mjs && node tests/buca-servis-pricing.test.mjs && node tests/lead.test.mjs && node tests/worker-api.test.mjs",
+    "test:seo": "python3 seo-uygulama/site_kabul.py --write-inventory --project .seo-rapor/proje.json --expected .seo-rapor/beklenen-kanonik.csv --report .seo-rapor/kabul.json --mode preview --dist ./dist --trace-dir .seo-rapor/kanit/izler",
     "indexnow": "node scripts/notify-indexnow.cjs"
   },
   "dependencies": {

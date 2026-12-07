@@ -186,7 +186,7 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
             src={item.img} 
             alt={item.altText} 
             title={item.seoTitle}
-            loading={idx < 6 ? "eager" : "lazy"} 
+            loading={idx === 0 ? "eager" : "lazy"} 
             decoding={idx === 0 ? "sync" : "async"}
             fetchpriority={idx === 0 ? "high" : "auto"}
             width="600"

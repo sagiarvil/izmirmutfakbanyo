@@ -1,12 +1,11 @@
 ---
-description: REAL-SEO-2026 APEX v6.0 ABSOLUTE — 100/100 Otonom Uygulama, AI Paketi Üretimi ve Öz-Onarım İş Akışı
+description: SEO_AEO_GEO Sürüm 2.0 (7 Aralık 2026) — K01–K16 Otonom Uygulama, Envanter ve Gerçek Tarayıcı Kabul İş Akışı
 ---
 
-# `/seo-100-uygula` — Otonom 100/100 SEO, GEO ve Gelir Mimarisi İş Akışı
+# `/seo-100-uygula` — SEO, AEO ve GEO Sürüm 2.0 İş Akışı
 
-1. Kök dizinde `seo.config.json` yoksa `python3 seo_enforcer.py --init --domain https://hedefdomain.com` çalıştır; proje dosyalarındaki doğrulanmış şirket/iletişim verilerini işle, eksik gerçek verileri uydurmadan kullanıcıya sor.
-2. `.agents/skills/real-seo-omega/SKILL.md` ve `AGENTS.md` şablonlarını referans alarak merkezi layout, `<head>`, `@graph` JSON-LD (`Dataset` + `ImageObject`), BOFU para sayfaları, `#id` İçindekiler, Query Fan-Out pasajları, WebMCP interaktif hesaplayıcı ve `data-backlink-magnet="true"` bileşenlerini kodla.
-3. Projeyi derle (statik HTML ise `.`, Astro ise `npm run build` -> `./dist`, Next.js ise `./out`).
-4. `python3 seo_enforcer.py --build-ai-pack <build_dizini>` komutunu çalıştırarak `.md` ikizlerini, `/llms.txt`, `/llms-full.txt`, `/feed.xml`, `/sitemap.xml`, `/robots.txt`, `/404.html` ve `/.well-known/security.txt` dosyalarını üret.
-5. `python3 seo_enforcer.py --audit <build_dizini> <https://hedefdomain.com>` komutunu çalıştır.
-6. Skor `100/100` (`100/100` kapı) olana kadar her başarısız kapının altındaki `[ÇÖZÜM]` talimatını kaynak kodda uygula ve 4–5. adımları tekrarla.
+1. Kök dizindeki `SEO_AEO_GEO.md` ve `AGENTS.md` sözleşmelerini incele.
+2. `npm run test:unit` ile izole hata yakalama ve K16 ekonomi birim testlerini doğrula.
+3. `npm run build` ile Astro statik çıktısını ve senkron `sitemap.xml`, `robots.txt`, `feed.xml`, `llms.txt` ve `.md` dosyalarını üret.
+4. `npm run test:acceptance && npm run verify:seo && npm run test:seo && npm run audit:apex` komutlarını çalıştır; oluşan sapmaları düzelt.
+5. Önizleme sonucunu `TEST_VERIFIED`, canlı origin + bağımsız imza + platform verisi eksikse `INCOMPLETE` olarak dürüstçe raporla ve `.seo-rapor/TESLIM.md` dosyasını güncelle.

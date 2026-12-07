@@ -21,7 +21,7 @@ export function buildCompleteJsonLdGraph(
   const pageUrl = page.route === '/' ? `${origin}/` : `${origin}${page.route}`;
   const pageImage = ensureAbsoluteHttps(page.image, origin);
   const datePublished = (page.publishedAt || '2024-01-15').slice(0, 10);
-  const dateModified = (page.modifiedAt || '2026-12-01').slice(0, 10);
+  const dateModified = (page.modifiedAt || '2026-12-06').slice(0, 10);
   const cleanPageName = page.title.split('|')[0].trim();
 
   const areaServedDefault = [
@@ -224,7 +224,7 @@ export function buildCompleteJsonLdGraph(
     };
 
     graph.push({
-      '@type': 'ItemPage',
+      '@type': ['WebPage', 'ItemPage'],
       ...commonWebPageFields,
       breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
       mainEntity: { '@id': `${pageUrl}#service` }

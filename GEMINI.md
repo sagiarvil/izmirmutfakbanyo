@@ -1,10 +1,9 @@
-@AGENTS.md
+@/Users/macair1/projects/cem-yesilay/SEO_AEO_GEO.md
+@/Users/macair1/projects/cem-yesilay/AGENTS.md
 
-# GOOGLE ANTIGRAVITY ("GRAVITY") & GEMINI CLI ZORUNLU MİMARİ KİLİDİ (APEX v6.0 ABSOLUTE)
+# GOOGLE ANTIGRAVITY & GEMINI CLI PROJE KILAVUZU (SEO_AEO_GEO Sürüm 2.0)
 
-1. Bu çalışma alanında `AGENTS.md` (100 Atomik Kapı = `100/100`) ve `.agents/skills/real-seo-omega/SKILL.md` içindeki üretim şablonları **kesin bağlayıcıdır**.
-2. `seo.config.json` içindeki gerçek veriler dışında hiçbir ticari bilgi, fiyat, telefon, adres veya müşteri puanı uydurulamaz.
-3. Her geliştirme veya sayfa üretimi sonunda terminalde sırasıyla şu iki komutu çalıştır:
-   - `python3 seo_enforcer.py --build-ai-pack <build_dizini>`
-   - `python3 seo_enforcer.py --audit <build_dizini> <https://domain.com>`
-4. Gerçek Headless Chromium render kapıları dahil **`SKOR: 100/100 (100/100 KAPI)`** alınmadan (`99/100` dahi reddedilir) görevi tamamlama; raporlanan her `[ÇÖZÜM]` reçetesini otonom olarak uygula.
+1. Bu projede [SEO_AEO_GEO.md](./SEO_AEO_GEO.md) (**Sürüm 2.0 · 7 Aralık 2026**) ve [AGENTS.md](./AGENTS.md) sözleşmeleri esastır.
+2. Doğrulanmış şirket/iletişim verileri dışında ticari veri, fiyat, yorum veya tarih uydurulamaz.
+3. Önizleme ve kod kabulü için `python3 -m unittest discover -s seo-uygulama -p 'test_*.py' -v`, `npm run build`, `npm run test:acceptance`, `python3 verify_seo.py` ve `python3 seo-uygulama/site_kabul.py --mode preview ...` çalıştırılır.
+4. Canlı yayın ve bağımsız imza anahtarı olmadan `LIVE_VERIFIED` iddiası üretilmez; eksik hesap/işletme verileri açık iş olarak raporlanır.

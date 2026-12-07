@@ -11,7 +11,7 @@
       "trailingSlash": true,
       "headers": [
         {
-          "source": "**/projelendirme/**",
+          "source": "/",
           "headers": [
             {
               "key": "Cache-Control",
@@ -20,6 +20,35 @@
             {
               "key": "CDN-Cache-Control",
               "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept"
+            },
+            {
+              "key": "Content-Signal",
+              "value": "ai-train=yes, search=yes, ai-input=yes"
+            }
+          ]
+        },
+        {
+          "source": "**/",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "CDN-Cache-Control",
+              "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept"
+            },
+            {
+              "key": "Content-Signal",
+              "value": "ai-train=yes, search=yes, ai-input=yes"
             }
           ]
         },
@@ -46,6 +75,19 @@
         },
         {
           "source": "/404.html",
+          "headers": [
+            {
+              "key": "X-Robots-Tag",
+              "value": "noindex, follow"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=0, must-revalidate"
+            }
+          ]
+        },
+        {
+          "source": "/offline.html",
           "headers": [
             {
               "key": "X-Robots-Tag",
@@ -101,6 +143,32 @@
           ]
         },
         {
+          "source": "/robots.txt",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "text/plain; charset=utf-8"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, must-revalidate"
+            }
+          ]
+        },
+        {
+          "source": "/.well-known/security.txt",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "text/plain; charset=utf-8"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, must-revalidate"
+            }
+          ]
+        },
+        {
           "source": "/llms.txt",
           "headers": [
             {
@@ -149,6 +217,15 @@
               "key": "Access-Control-Allow-Origin",
               "value": "*"
             },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, stale-while-revalidate=86400"
+            }
+          ]
+        },
+        {
+          "source": "/assets/**",
+          "headers": [
             {
               "key": "Cache-Control",
               "value": "public, max-age=3600, stale-while-revalidate=86400"
@@ -309,7 +386,7 @@
       "trailingSlash": true,
       "headers": [
         {
-          "source": "**/projelendirme/**",
+          "source": "/",
           "headers": [
             {
               "key": "Cache-Control",
@@ -318,6 +395,35 @@
             {
               "key": "CDN-Cache-Control",
               "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept"
+            },
+            {
+              "key": "Content-Signal",
+              "value": "ai-train=yes, search=yes, ai-input=yes"
+            }
+          ]
+        },
+        {
+          "source": "**/",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "CDN-Cache-Control",
+              "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "Vary",
+              "value": "Accept"
+            },
+            {
+              "key": "Content-Signal",
+              "value": "ai-train=yes, search=yes, ai-input=yes"
             }
           ]
         },
@@ -344,6 +450,19 @@
         },
         {
           "source": "/404.html",
+          "headers": [
+            {
+              "key": "X-Robots-Tag",
+              "value": "noindex, follow"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=0, must-revalidate"
+            }
+          ]
+        },
+        {
+          "source": "/offline.html",
           "headers": [
             {
               "key": "X-Robots-Tag",
@@ -399,6 +518,32 @@
           ]
         },
         {
+          "source": "/robots.txt",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "text/plain; charset=utf-8"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, must-revalidate"
+            }
+          ]
+        },
+        {
+          "source": "/.well-known/security.txt",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "text/plain; charset=utf-8"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, must-revalidate"
+            }
+          ]
+        },
+        {
           "source": "/llms.txt",
           "headers": [
             {
@@ -447,6 +592,15 @@
               "key": "Access-Control-Allow-Origin",
               "value": "*"
             },
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=3600, stale-while-revalidate=86400"
+            }
+          ]
+        },
+        {
+          "source": "/assets/**",
+          "headers": [
             {
               "key": "Cache-Control",
               "value": "public, max-age=3600, stale-while-revalidate=86400"

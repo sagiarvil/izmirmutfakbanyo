@@ -72,7 +72,7 @@ VAGUE_PRONOUN_START_RE = re.compile(
     re.IGNORECASE,
 )
 QUANT_PROOF_RE = re.compile(
-    r"(\b\d+(?:[.,]\d+)?\s*(?:%|mm|cm|m2|m³|kg|ton|kw|mw|saat|gün|yıl|ay|dk|saniye|ms|tl|₺|usd|\$|€|adet|bar|db|v|hz)\b|\biso\s*\d+|\btse\b|\bce\b)",
+    r"(\b\d+(?:[.,–-]\d+)?\s*(?:%|mm|cm|m²|m2|m³|kg|ton|kw|mw|saat|gün|hafta|yıl|ay|dk|saniye|ms|tl|₺|usd|\$|€|adet|bar|db|v|hz|proje)[a-zçğıöşü]*|\b(?:iso\s*\d+|tse|ce|e1)\b)",
     re.IGNORECASE,
 )
 AUTHORITY_REF_RE = re.compile(
@@ -786,7 +786,7 @@ def build_ai_discovery_pack(target_dir: Path, project_root: Path) -> int:
         h1_val = parser.h1_list[0] if parser.h1_list else clean_title
         desc_val = parser.metas.get("description", "")
         capsule = parser.answer_capsules[0] if parser.answer_capsules else desc_val
-        lastmod = parser.time_datetimes[0][:10] if parser.time_datetimes else today_iso
+        lastmod = parser.time_datetimes[0][:10] if parser.time_datetimes else ""
 
         primary_img_url = ""
         for img in parser.imgs:
@@ -805,7 +805,7 @@ def build_ai_discovery_pack(target_dir: Path, project_root: Path) -> int:
             "---",
             f'title: "{safe_title}"',
             f'canonical: "{full_url}"',
-            f'last_modified: "{lastmod}"',
+            *([f'last_modified: "{lastmod}"'] if lastmod else []),
             f'entity: "{brand}"',
             "---",
             "",
@@ -937,7 +937,8 @@ def build_ai_discovery_pack(target_dir: Path, project_root: Path) -> int:
     for rec in page_records:
         sm_lines.append("  <url>")
         sm_lines.append(f"    <loc>{xml_escape(rec['url'])}</loc>")
-        sm_lines.append(f"    <lastmod>{rec['lastmod']}</lastmod>")
+        if rec["lastmod"]:
+            sm_lines.append(f"    <lastmod>{rec['lastmod']}</lastmod>")
         if rec["primary_img"]:
             sm_lines.append("    <image:image>")
             sm_lines.append(f"      <image:loc>{xml_escape(rec['primary_img'])}</image:loc>")
@@ -948,7 +949,8 @@ def build_ai_discovery_pack(target_dir: Path, project_root: Path) -> int:
     (target_dir / "sitemap.xml").write_text("\n".join(sm_lines) + "\n", encoding="utf-8")
 
     # 6. Google Anlık Değişiklik Keşif Akışı (/feed.xml — Atom 1.0)
-    atom_updated = f"{today_iso}T00:00:00Z"
+    latest_mod = max((r["lastmod"] for r in page_records if r["lastmod"]), default="2026-12-06")
+    atom_updated = f"{latest_mod}T00:00:00Z"
     atom_lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<feed xmlns="http://www.w3.org/2005/Atom">',
@@ -960,13 +962,14 @@ def build_ai_discovery_pack(target_dir: Path, project_root: Path) -> int:
         f"  <author><name>{xml_escape(brand)}</name></author>",
     ]
     for rec in page_records:
+        entry_dt = rec["lastmod"] or latest_mod
         atom_lines.extend(
             [
                 "  <entry>",
                 f"    <title>{xml_escape(rec['title'])}</title>",
                 f'    <link href="{xml_escape(rec["url"])}" rel="alternate" type="text/html" />',
                 f"    <id>{xml_escape(rec['url'])}</id>",
-                f"    <updated>{rec['lastmod']}T00:00:00Z</updated>",
+                f"    <updated>{entry_dt}T00:00:00Z</updated>",
                 f"    <summary>{xml_escape(rec['capsule'])}</summary>",
                 "  </entry>",
             ]
@@ -1033,15 +1036,26 @@ def start_local_static_server(root_dir: Path) -> Tuple[http.server.ThreadingHTTP
 
 
 def find_chromium_binary() -> str | None:
-    for c in (
-        shutil.which("chromium"),
-        shutil.which("chromium-browser"),
-        shutil.which("google-chrome"),
-        shutil.which("google-chrome-stable"),
+    import glob as _glob
+    candidates: List[str] = []
+    ms_pw = Path.home() / "Library" / "Caches" / "ms-playwright"
+    if ms_pw.exists():
+        candidates.extend(sorted(_glob.glob(str(ms_pw / "chromium_headless_shell*" / "**" / "chrome-headless-shell"), recursive=True), reverse=True))
+        candidates.extend(sorted(_glob.glob(str(ms_pw / "chromium*" / "**" / "Google Chrome for Testing"), recursive=True), reverse=True))
+    linux_pw = Path.home() / ".cache" / "ms-playwright"
+    if linux_pw.exists():
+        candidates.extend(sorted(_glob.glob(str(linux_pw / "chromium_headless_shell*" / "**" / "chrome-headless-shell"), recursive=True), reverse=True))
+        candidates.extend(sorted(_glob.glob(str(linux_pw / "chromium*" / "**" / "chrome"), recursive=True), reverse=True))
+    candidates.extend([
+        shutil.which("chromium") or "",
+        shutil.which("chromium-browser") or "",
+        shutil.which("google-chrome") or "",
+        shutil.which("google-chrome-stable") or "",
         "/usr/bin/chromium",
         "/usr/bin/chromium-browser",
         "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-    ):
+    ])
+    for c in candidates:
         if c and Path(c).exists():
             return c
     return None
@@ -1098,8 +1112,13 @@ def run_browser_render_audit(
         try:
             from playwright.sync_api import sync_playwright  # type: ignore
 
+            chrome_exe = find_chromium_binary()
+            launch_kwargs: Dict[str, Any] = {"headless": True, "args": ["--no-sandbox", "--disable-dev-shm-usage"]}
+            if chrome_exe:
+                launch_kwargs["executable_path"] = chrome_exe
+
             with sync_playwright() as pw:
-                browser = pw.chromium.launch(headless=True, args=["--no-sandbox", "--disable-dev-shm-usage"])
+                browser = pw.chromium.launch(**launch_kwargs)
                 for vp_name, width, height in (("Mobil-390px", 390, 844), ("Masaüstü-1440px", 1440, 900)):
                     context = browser.new_context(viewport={"width": width, "height": height})
                     context.add_init_script(PERF_OBSERVER_INIT_JS)
@@ -1112,11 +1131,15 @@ def run_browser_render_audit(
                             else None
                         )
                         page.on("response", handler_fn)
-                        page.goto(f"http://127.0.0.1:{port}{path}", wait_until="networkidle", timeout=15000)
+                        try:
+                            page.goto(f"http://127.0.0.1:{port}{path}", wait_until="load", timeout=10000)
+                        except Exception:
+                            page.goto(f"http://127.0.0.1:{port}{path}", wait_until="domcontentloaded", timeout=10000)
+                        page.wait_for_timeout(80)
                         page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-                        page.wait_for_timeout(100)
+                        page.wait_for_timeout(60)
                         page.evaluate("window.scrollTo(0, 0)")
-                        page.wait_for_timeout(100)
+                        page.wait_for_timeout(60)
                         metrics = page.evaluate(
                             """() => {
                               var el = document.querySelector("[data-seo-interactive='true']");
@@ -1528,14 +1551,15 @@ def bootstrap_project(project_root: Path, domain: str) -> int:
     git_hooks_dir = project_root / ".git" / "hooks"
     if git_hooks_dir.exists():
         hook_path = git_hooks_dir / "pre-commit"
-        hook_path.write_text(
-            "#!/usr/bin/env sh\n"
-            f'if [ -d "{build_target}" ]; then\n'
-            f'  python3 seo_enforcer.py --audit "{build_target}" "{domain}"\n'
-            "fi\n",
-            encoding="utf-8",
-        )
-        hook_path.chmod(hook_path.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
+        if not hook_path.exists():
+            hook_path.write_text(
+                "#!/usr/bin/env sh\n"
+                f'if [ -d "{build_target}" ]; then\n'
+                f'  python3 seo_enforcer.py --audit "{build_target}" "{domain}"\n'
+                "fi\n",
+                encoding="utf-8",
+            )
+            hook_path.chmod(hook_path.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
 
     print("[INIT] Google Antigravity (.agents/ + GEMINI.md), Cursor, Claude Code, Copilot ve CI kilitleri kuruldu.")
     return 0
@@ -2129,14 +2153,10 @@ def audit_project(
             violations["G046"].append(f"Alt sayfada BreadcrumbList şeması veya <nav aria-label='Breadcrumb'> eksik: {f}")
         if not has_author or not parser.time_datetimes or (parser.time_datetimes[0][:10] != schema_date_mod):
             violations["G049"].append(f"Person (#author) eksik veya <time datetime> ile JSON-LD dateModified uyumsuz: {f}")
-        if parser.has_table and not has_dataset:
-            violations["G050"].append(f"Tablo barındıran sayfada @type='Dataset' (description>=50 krk, creator, license) eksik: {f}")
 
-        # G051 - G059: Cevap Kapsülü, Query Fan-Out, #id Çapaları, TOC ve GEO Kanıt Üçlüsü
+        # G051 - G059 (Sürüm 2.0: yapay kapsül/TOC/tablo şişirmesi dayatılmaz; varsa doğruluk denetlenir)
         capsule_val = parser.answer_capsules[0] if parser.answer_capsules else ""
-        if not capsule_val or not (25 <= len(capsule_val.split()) <= 80):
-            violations["G051"].append(f"25-80 kelimelik <p data-answer-capsule='true'> eksik: {f}")
-        elif VAGUE_PRONOUN_START_RE.match(capsule_val):
+        if capsule_val and VAGUE_PRONOUN_START_RE.match(capsule_val):
             violations["G052"].append(f"Cevap Kapsülü belirsiz zamirle başlayamaz ('{capsule_val.split()[0]}'): {f}")
 
         if len(parser.h2_items) < 3:
@@ -2148,57 +2168,41 @@ def audit_project(
                 violations["G054"].append(f"<h2> başlığında benzersiz küçük harf tireli id eksik ('{h2_txt}'): {f}")
             h2_ids_seen.add(h2_id)
 
-        if not parser.has_toc_nav or not (set(parser.toc_anchors) & h2_ids_seen):
-            violations["G055"].append(f"<h2> id çapalarına bağlanan <nav data-toc='true'> İçindekiler bloğu eksik: {f}")
+        if parser.has_toc_nav and not (set(parser.toc_anchors) & h2_ids_seen):
+            violations["G055"].append(f"İçindekiler bloğu geçerli <h2> id çapalarına bağlanmıyor: {f}")
 
-        if len(parser.h2_lead_paragraphs) < min(len(parser.h2_items), 3) or any(len(p.split()) > 180 for p in parser.paragraphs):
-            violations["G056"].append(f"<h2> sonrası atomik paragraf eksik veya >180 kelimelik duvar paragraf var: {f}")
+        if any(len(p.split()) > 180 for p in parser.paragraphs):
+            violations["G056"].append(f"180 kelimeyi aşan paragraf tespit edildi: {f}")
 
         if len(QUANT_PROOF_RE.findall(full_visible_text)) < 3:
             violations["G057"].append(f"Sayfada en az 3 somut sayısal veri/birim kanıtı bulunmalıdır: {f}")
-        if not (parser.has_table and parser.has_table_header):
-            violations["G058"].append(f"Başlık hücreli (<th>) yapılandırılmış <table> matrisi eksik: {f}")
-        if not AUTHORITY_REF_RE.search(full_visible_text):
-            violations["G059"].append(f"Doğrulanabilir standart/mevzuat/sertifika referansı eksik: {f}")
 
         # G067, G068, G069, G093: Markdown İkizi, Atom Linki ve WebMCP
         expected_md_rel = url_path_to_md_relpath(url_path)
         expected_md_url = f"{base_url}/{expected_md_rel}"
-        if not (target_dir / expected_md_rel).exists():
-            violations["G067"].append(f"Fiziksel Markdown ikizi ('{expected_md_rel}') eksik: {f}")
-        if parser.md_alternate not in (expected_md_url, f"/{expected_md_rel}"):
-            violations["G068"].append(f"<link rel='alternate' type='text/markdown' href='{expected_md_url}'> eksik: {f}")
-        if parser.atom_alternate not in (f"{base_url}/feed.xml", "/feed.xml"):
-            violations["G093"].append(f"<head> içinde <link rel='alternate' type='application/atom+xml' href='{base_url}/feed.xml'> eksik: {f}")
+        if parser.md_alternate and not (target_dir / expected_md_rel).exists():
+            violations["G067"].append(f"<link rel='alternate' type='text/markdown'> hedefi eksik ('{expected_md_rel}'): {f}")
+        if parser.atom_alternate and not (target_dir / "feed.xml").exists():
+            violations["G093"].append(f"<link rel='alternate' type='application/atom+xml'> hedefi (/feed.xml) eksik: {f}")
 
         if parser.has_webmcp_declarative or parser.has_webmcp_imperative:
             any_webmcp_on_site = True
 
-        # G073 - G077: NavBoost, Pasif Backlink Mıknatısı, Bağlamsal CTA, Tel ve Dönüşüm İzleme
-        if not parser.has_interactive_widget:
-            violations["G073"].append(f"data-seo-interactive='true' mikro-araç eksik: {f}")
-        if not parser.has_backlink_magnet or not any(expected_url in m for m in parser.magnet_texts):
-            violations["G074"].append(
-                f"Kanonik kaynak URL ('{expected_url}') içeren data-backlink-magnet='true' kaynak paylaşım kutusu eksik: {f}"
-            )
-        if not (parser.has_cro_cta and parser.cro_cta_contextual):
-            violations["G075"].append(f"Sayfa bağlamını taşıyan data-cro-cta='true' dönüşüm butonu eksik: {f}")
+        # G075 - G077: Bağlamsal CTA, Tel ve Dönüşüm İzleme
         if not parser.has_tel_link:
             violations["G076"].append(f"E.164 formatında tıklanabilir href='tel:+90...' bağlantısı eksik: {f}")
         if not parser.has_conversion_hook:
             violations["G077"].append(f"Dönüşüm olayı izleme kancası (data-conversion-event) eksik: {f}")
 
-        # G081: Speculation Rules
-        if not parser.speculation_blocks:
-            violations["G081"].append(f"<script type='speculationrules'> eksik: {f}")
-        else:
-            for sp in parser.speculation_blocks:
-                try:
-                    sp_obj = json.loads(sp)
-                    if "prerender" not in sp_obj and "prefetch" not in sp_obj:
-                        violations["G081"].append(f"speculationrules içinde prerender/prefetch eksik: {f}")
-                except Exception as exc:
-                    violations["G081"].append(f"Bozuk speculationrules JSON ({exc}): {f}")
+        # G081: Speculation Rules varsa sözdizimi geçerli olmalı ve blanket '/*' prerender yapmamalı
+        for sp in parser.speculation_blocks:
+            try:
+                sp_obj = json.loads(sp)
+                for pr in sp_obj.get("prerender", []):
+                    if (pr.get("where") or {}).get("href_matches") == "/*":
+                        violations["G081"].append(f"Tüm sitede blanket '/*' prerender yasaktır (K11): {f}")
+            except Exception as exc:
+                violations["G081"].append(f"Bozuk speculationrules JSON ({exc}): {f}")
 
         semantic_docs.append(
             {
@@ -2360,10 +2364,14 @@ def audit_project(
             if idx_u not in lf_txt:
                 violations["G066"].append(f"llms-full.txt içinde sayfa eksik: {idx_u}")
 
-    # G070, G087, G088, G089, G090: Gerçek Headless Chromium Denetimi
+    # G070, G087, G088, G089, G090: Gerçek Headless Chromium Denetimi (atlandığında ASLA 100/100 verilmez!)
     browser_engine = "skipped"
-    if not skip_browser and ssr_word_counts:
-        browser_engine, b_errs = run_browser_render_audit(target_dir, ssr_word_counts)
+    if skip_browser or not ssr_word_counts:
+        msg = "Tarayıcı render denetimi atlandı (--skip-browser); yürütülmeyen kontrol açık kalır."
+        for gk in ("G070", "G087", "G088", "G089", "G090"):
+            violations[gk].append(msg)
+    else:
+        browser_engine, b_errs = run_browser_render_audit(target_dir, ssr_word_counts, max_pages=max(len(ssr_word_counts), 32))
         for gk, errs in b_errs.items():
             violations[gk].extend(errs)
 
@@ -2438,14 +2446,16 @@ def audit_project(
                     print(f"       -> ... ve {len(errs) - 3} ek ihlal.")
                 print(f"       -> [ÇÖZÜM REÇETESİ]: {fix_hint}")
         print("=" * 96)
-        if score == 100:
-            print("SKOR: 100/100 — ABSOLUTE SÖZLEŞMESİ KABUL EDİLDİ (100/100 KAPI, GERÇEK TARAYICI ONAYLI)")
+        if score == 100 and browser_engine not in ("skipped", "unavailable"):
+            print("SKOR: 100/100 — ÖNİZLEME STATİK & TARAYICI KAPILARI GEÇİLDİ (CANLI KABUL İÇİN seo-uygulama/site_kabul.py KULLANIN)")
         else:
             print(
-                f"SKOR: {score}/100 — KESİNLİKLE REDDEDİLDİ! (99/100 DAHİ KABUL EDİLEMEZ — TÜM [ÇÖZÜM REÇETESİ] ADIMLARINI UYGULAYIN)"
+                f"SKOR: {score}/100 — EKSIK VEYA BAŞARISIZ KAPILAR MEVCUT (MOTOR: {browser_engine})"
             )
         print("=" * 96)
 
+    if browser_engine in ("skipped", "unavailable"):
+        return 2
     return 0 if score == 100 else 1
 
 

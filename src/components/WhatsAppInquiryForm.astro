@@ -181,6 +181,13 @@ const uid = toolname.replace(/[^a-z0-9_-]/gi, "-");
       }
 
       var waUrl = "https://wa.me/905324261788?text=" + encodeURIComponent(compiled);
+      if (typeof window.__ymEmitEvent === "function") {
+        window.__ymEmitEvent("whatsapp_click", {
+          channel: "whatsapp",
+          target_line: "primary",
+          cta_intent: form.getAttribute("toolname") || "inquiry_form"
+        });
+      }
       window.open(waUrl, "_blank", "noopener,noreferrer");
     });
   }

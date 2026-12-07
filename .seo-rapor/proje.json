@@ -1,0 +1,44 @@
+{
+  "contractVersion": "SEO_AEO_GEO_v2.0_2026-12-07",
+  "projectName": "Yeşilay Mutfak",
+  "legalName": "Yeşilay Mutfak & İç Mekân Tasarımı İmalat Atölyesi",
+  "canonicalOrigin": "https://yesilaymutfak.com",
+  "distDir": "dist",
+  "defaultLanguage": "tr",
+  "approvedPhonesDigits": [
+    "905324261788",
+    "905446348344"
+  ],
+  "approvedWhatsAppDigits": [
+    "905324261788",
+    "905446348344"
+  ],
+  "legacyForbiddenPhoneDigits": [
+    "902324411060",
+    "2324411060"
+  ],
+  "notes": [
+    "Merkez Tek Hat: +905324261788 (0532 426 17 88)",
+    "Ticari Projelendirme B2B Hattı (/projelendirme/): +905446348344 (0544 634 83 44) — mevcut kullanıcı akışı korunarak ayrı hat olarak izlenir."
+  ],
+  "platformAccess": {
+    "gsc": false,
+    "bing": false,
+    "ga4": false,
+    "gbp": false,
+    "crm": false,
+    "crux": false,
+    "indexNowSent": false
+  },
+  "competitionObservations": [],
+  "economicsInputs": {
+    "annualUniqueDemand": null,
+    "reachableVisitShare": null,
+    "baselineRelevantVisits": null,
+    "qualifiedLeadRate": null,
+    "closeRate": null,
+    "contributionPerSale": null,
+    "extraProgramCost": null,
+    "extraSalesCapacity": null
+  }
+}

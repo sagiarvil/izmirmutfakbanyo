@@ -51,18 +51,6 @@ const resolvedModifiedDate =
     <meta name="format-detection" content="telephone=yes" />
     <meta name="theme-color" content="#FAF9F6" />
 
-    <!-- Speculation Rules API (0 ms Anında Geçiş & bfcache Uyumu) -->
-    <script type="speculationrules" is:inline>
-      {
-        "prerender": [
-          {
-            "where": { "href_matches": "/*" },
-            "eagerness": "moderate"
-          }
-        ]
-      }
-    </script>
-
     <!-- Alpine.js 3.x with Collapse Plugin (Declarative Reactive UI Engine) -->
     <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.14.8/dist/cdn.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.8/dist/cdn.min.js"></script>
@@ -129,29 +117,112 @@ const resolvedModifiedDate =
         }
       });
     </script>
-    <!-- Conversion Event Listener (G077) -->
-    <script is:inline>
-      document.addEventListener('click', function(e) {
-        var t = e.target && e.target.closest ? e.target.closest('[data-conversion-event]') : null;
-        if (!t) return;
-        var evName = t.getAttribute('data-conversion-event');
-        if (window.dataLayer) { window.dataLayer.push({ event: evName, page: location.pathname }); }
-      }, { passive: true });
-    </script>
-    <!-- Google tag (gtag.js) Deferred Until After Initial Paint -->
+    <!-- Google tag (gtag.js) Deferred Until After Initial Paint & PII-Free Event Contract (K13) -->
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      window.addEventListener('load', function() {
-        setTimeout(function() {
-          var s = document.createElement('script');
-          s.async = true;
-          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4BK4ZYZ9ET';
-          document.head.appendChild(s);
-          gtag('js', new Date());
-          gtag('config', 'G-4BK4ZYZ9ET');
-        }, 2500);
-      });
+      (function() {
+        var lastClickAt = new WeakMap();
+        var allowedUtm = ['utm_source', 'utm_medium', 'utm_campaign'];
+
+        function getSanitizedUtm() {
+          try {
+            var sp = new URLSearchParams(location.search || '');
+            var out = {};
+            for (var i = 0; i < allowedUtm.length; i++) {
+              var k = allowedUtm[i];
+              var v = sp.get(k);
+              if (v) out[k] = String(v).replace(/[^a-zA-Z0-9._-]/g, '').slice(0, 64);
+            }
+            return out;
+          } catch (_) {
+            return {};
+          }
+        }
+
+        function getReferrerHost() {
+          try {
+            if (!document.referrer) return '';
+            var u = new URL(document.referrer);
+            return u.hostname && u.hostname !== location.hostname ? u.hostname.toLowerCase() : '';
+          } catch (_) {
+            return '';
+          }
+        }
+
+        function emitAnalyticsEvent(eventName, params) {
+          var payload = Object.assign({ page_path: location.pathname || '/' }, params || {});
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', eventName, payload);
+          } else {
+            window.dataLayer.push(Object.assign({ event: eventName }, payload));
+          }
+        }
+        window.__ymEmitEvent = emitAnalyticsEvent;
+
+        document.addEventListener('click', function(e) {
+          var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+          var customEl = e.target && e.target.closest ? e.target.closest('[data-conversion-event]') : null;
+          var targetEl = a || customEl;
+          if (!targetEl) return;
+
+          var now = Date.now();
+          var prev = lastClickAt.get(targetEl) || 0;
+          if (now - prev < 1500) return;
+
+          var href = a ? (a.getAttribute('href') || '').trim() : '';
+          var lowHref = href.toLowerCase();
+          var intent = (targetEl.getAttribute('data-conversion-event') || targetEl.getAttribute('data-type') || '').trim();
+
+          if (lowHref.indexOf('https://wa.me/') === 0 || lowHref.indexOf('https://api.whatsapp.com/') === 0) {
+            lastClickAt.set(targetEl, now);
+            var targetLine = lowHref.indexOf('905446348344') !== -1 ? 'b2b_project' : 'primary';
+            emitAnalyticsEvent('whatsapp_click', {
+              channel: 'whatsapp',
+              target_line: targetLine,
+              cta_intent: intent || 'whatsapp_cta'
+            });
+          } else if (lowHref.indexOf('tel:') === 0) {
+            lastClickAt.set(targetEl, now);
+            var phoneLine = lowHref.indexOf('5446348344') !== -1 ? 'b2b_project' : 'primary';
+            emitAnalyticsEvent('phone_click', {
+              channel: 'phone',
+              target_line: phoneLine,
+              cta_intent: intent || 'phone_call'
+            });
+          } else if (lowHref.indexOf('mailto:') === 0) {
+            lastClickAt.set(targetEl, now);
+            emitAnalyticsEvent('email_click', {
+              channel: 'email',
+              cta_intent: intent || 'email_link'
+            });
+          } else if (customEl) {
+            lastClickAt.set(targetEl, now);
+            emitAnalyticsEvent(intent, { channel: 'interaction' });
+          }
+        }, { passive: true });
+
+        window.addEventListener('load', function() {
+          var refHost = getReferrerHost();
+          var utm = getSanitizedUtm();
+          if (refHost || utm.utm_source) {
+            emitAnalyticsEvent('landing_attribution', Object.assign({
+              referrer_host: refHost || 'direct'
+            }, utm));
+          }
+          setTimeout(function() {
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4BK4ZYZ9ET';
+            document.head.appendChild(s);
+            gtag('js', new Date());
+            gtag('config', 'G-4BK4ZYZ9ET', {
+              anonymize_ip: true,
+              page_path: location.pathname || '/'
+            });
+          }, 2500);
+        });
+      })();
     </script>
   </body>
 </html>

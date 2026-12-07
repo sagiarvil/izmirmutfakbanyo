@@ -1,7 +1,7 @@
-name: SEO-2026-APEX-v6-ABSOLUTE-100-Gate
+name: SEO-AEO-GEO-v2-Acceptance-Gate
 on: [push, pull_request]
 jobs:
-  seo_absolute_audit:
+  seo_v2_preview_gate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -11,9 +11,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install Dependencies & Build Astro Site
-        run: npm install && npm run build && python3 seo_enforcer.py --build-ai-pack "./dist"
-      - name: Install Playwright Chromium
-        run: pip install playwright && playwright install --with-deps chromium
-      - name: Run 100-Gate 100/100 SEO ABSOLUTE Audit
-        run: python3 seo_enforcer.py --audit "./dist" "https://yesilaymutfak.com"
+      - name: Install Dependencies & Playwright Chromium
+        run: npm ci && pip install playwright && playwright install --with-deps chromium
+      - name: Run SEO Acceptance Unit & Failure-Injection Tests
+        run: python3 -m unittest discover -s seo-uygulama -p 'test_*.py' -v
+      - name: Build Astro Site & Run Unit/Acceptance Tests
+        run: npm run build && npm run test:acceptance && python3 verify_seo.py
+      - name: Run Site Kabul Preview Gate (HTTP + Headless Chromium)
+        run: python3 seo-uygulama/site_kabul.py --write-inventory --project .seo-rapor/proje.json --expected .seo-rapor/beklenen-kanonik.csv --report .seo-rapor/kabul.json --mode preview --dist ./dist --trace-dir .seo-rapor/kanit/izler
+      - name: Run Enforcer Sanity Check
+        run: python3 seo_enforcer.py --audit ./dist https://yesilaymutfak.com

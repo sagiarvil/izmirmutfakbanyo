@@ -1,0 +1,373 @@
+{
+  "contract": "SEO_AEO_GEO_v2.0_2026-12-07",
+  "run_id": "6679eb595b55",
+  "utc": "2026-12-07T19:25:28+00:00",
+  "mode": "preview",
+  "canonical_origin": "https://yesilaymutfak.com",
+  "outcome": "TEST_VERIFIED",
+  "verified_score": null,
+  "preview_verified": true,
+  "stages": {
+    "release_before": {
+      "status": "ENGELLİ",
+      "release_id": "local-untagged"
+    },
+    "http": {
+      "status": "GEÇTİ",
+      "counts": {
+        "E": 32,
+        "S": 32,
+        "H": 32,
+        "reachable_from_root": 32
+      },
+      "set_diffs": {
+        "E_minus_S": [],
+        "S_minus_E": [],
+        "E_minus_H": []
+      }
+    },
+    "browser": {
+      "status": "GEÇTİ",
+      "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+      "tested_count": 32,
+      "e2e_flows": {
+        "home_whatsapp_cta": {
+          "passed": true,
+          "href_has_primary": true,
+          "event_logged": true
+        },
+        "kahve_kosesi_configurator": {
+          "passed": true,
+          "modal_wa": "https://wa.me/905324261788"
+        },
+        "projelendirme_lead_form": {
+          "fail_guard_ok": true,
+          "success_emit_ok": true,
+          "pii_clean": true
+        }
+      }
+    },
+    "competition": {
+      "status": "ENGELLİ",
+      "note": "GSC/Bing/AI sorgu seti ve sahip onayı bekleniyor"
+    },
+    "economics": {
+      "status": "VERİ BEKLENİYOR",
+      "note": "Gerçek kâr marjı, nitelikli talep ve kapanış oranları işletme CRM/muhasebe verisi gerektiriyor"
+    },
+    "independent": {
+      "status": "ENGELLİ",
+      "detail": "Güvenilen CI açık anahtarı (--trusted-key) veya kanıt imzası sağlanmadı."
+    },
+    "release_after": {
+      "status": "GEÇTİ_ONIZLEME"
+    }
+  },
+  "coverage": {
+    "equations": {
+      "E": 32,
+      "S": 32,
+      "H": 32,
+      "E_minus_S": [],
+      "S_minus_E": [],
+      "E_minus_H": []
+    },
+    "template_locale_matrix": [
+      {
+        "template": "about_article",
+        "locale": "tr",
+        "expected": 1,
+        "in_sitemap": 1,
+        "http_passed": 1,
+        "nav_reachable": 1,
+        "browser_tested": 1,
+        "missing": 0
+      },
+      {
+        "template": "b2b_commercial",
+        "locale": "tr",
+        "expected": 1,
+        "in_sitemap": 1,
+        "http_passed": 1,
+        "nav_reachable": 1,
+        "browser_tested": 1,
+        "missing": 0
+      },
+      {
+        "template": "collection_catalog",
+        "locale": "tr",
+        "expected": 12,
+        "in_sitemap": 12,
+        "http_passed": 12,
+        "nav_reachable": 12,
+        "browser_tested": 12,
+        "missing": 0
+      },
+      {
+        "template": "contact",
+        "locale": "tr",
+        "expected": 1,
+        "in_sitemap": 1,
+        "http_passed": 1,
+        "nav_reachable": 1,
+        "browser_tested": 1,
+        "missing": 0
+      },
+      {
+        "template": "home",
+        "locale": "tr",
+        "expected": 1,
+        "in_sitemap": 1,
+        "http_passed": 1,
+        "nav_reachable": 1,
+        "browser_tested": 1,
+        "missing": 0
+      },
+      {
+        "template": "local_district",
+        "locale": "tr",
+        "expected": 8,
+        "in_sitemap": 8,
+        "http_passed": 8,
+        "nav_reachable": 8,
+        "browser_tested": 8,
+        "missing": 0
+      },
+      {
+        "template": "pricing_guide",
+        "locale": "tr",
+        "expected": 1,
+        "in_sitemap": 1,
+        "http_passed": 1,
+        "nav_reachable": 1,
+        "browser_tested": 1,
+        "missing": 0
+      },
+      {
+        "template": "service_page",
+        "locale": "tr",
+        "expected": 6,
+        "in_sitemap": 6,
+        "http_passed": 6,
+        "nav_reachable": 6,
+        "browser_tested": 6,
+        "missing": 0
+      },
+      {
+        "template": "service_triage",
+        "locale": "tr",
+        "expected": 1,
+        "in_sitemap": 1,
+        "http_passed": 1,
+        "nav_reachable": 1,
+        "browser_tested": 1,
+        "missing": 0
+      }
+    ]
+  },
+  "errors": {
+    "http": [],
+    "head": [],
+    "schema": [],
+    "links": [],
+    "contact": [],
+    "sitemap": [],
+    "robots": [],
+    "boundary": [],
+    "browser": []
+  },
+  "k01_k16_controls": [
+    {
+      "kontrol": "K01-A",
+      "baslik": "URL envanteri mutabakatı (E−S, S−E, E−H)",
+      "durum": "GEÇTİ",
+      "kanit": "E=32, S=32, H=32"
+    },
+    {
+      "kontrol": "K01-B",
+      "baslik": "Hariç URL sınıfları (redirect/noindex/private/pattern)",
+      "durum": "GEÇTİ",
+      "kanit": ".seo-rapor/envanter.csv"
+    },
+    {
+      "kontrol": "K02-A",
+      "baslik": "Merkezi şablon üretimi (SEO_REGISTRY + Layout)",
+      "durum": "GEÇTİ",
+      "kanit": "src/seo/registry.ts; src/components/SEO.astro"
+    },
+    {
+      "kontrol": "K02-B",
+      "baslik": "Derleme olayı sonrası senkron sitemap/feed/md",
+      "durum": "GEÇTİ",
+      "kanit": "astro.config.mjs; scripts/build-seo-outputs.mjs"
+    },
+    {
+      "kontrol": "K03-A",
+      "baslik": "HTTP 200 ve self-canonical hedef eşliği",
+      "durum": "GEÇTİ",
+      "kanit": "H=32"
+    },
+    {
+      "kontrol": "K03-B",
+      "baslik": "URL yaşam döngüsü (301 redirect, 404, UTM sınır testi)",
+      "durum": "GEÇTİ",
+      "kanit": "boundary_errors=0"
+    },
+    {
+      "kontrol": "K04-A",
+      "baslik": "İç bağlantı hedefleri ve yönlendirme linki yasağı",
+      "durum": "GEÇTİ",
+      "kanit": "link_errors=0"
+    },
+    {
+      "kontrol": "K04-B",
+      "baslik": "Yetim sayfalar (kökten erişim)",
+      "durum": "GEÇTİ",
+      "kanit": "32/32"
+    },
+    {
+      "kontrol": "K05-A",
+      "baslik": "Tek dil (tr) politikası ve html lang",
+      "durum": "GEÇTİ",
+      "kanit": "lang=tr"
+    },
+    {
+      "kontrol": "K05-B",
+      "baslik": "Karşılıklı hreflang dil eşleri",
+      "durum": "UYGULANMAZ",
+      "kanit": "Site yalnızca Türkçe (tr) yayın yapmaktadır."
+    },
+    {
+      "kontrol": "K06-A",
+      "baslik": "Benzersiz title, H1, meta description ve canonical",
+      "durum": "GEÇTİ",
+      "kanit": "head_errors=0"
+    },
+    {
+      "kontrol": "K06-B",
+      "baslik": "Open Graph / Twitter raster önizleme",
+      "durum": "GEÇTİ",
+      "kanit": "og:image HTTPS raster"
+    },
+    {
+      "kontrol": "K07-A",
+      "baslik": "JSON-LD şema ve görünür FAQ/gerçeklik eşliği",
+      "durum": "GEÇTİ",
+      "kanit": "schema_errors=0"
+    },
+    {
+      "kontrol": "K07-B",
+      "baslik": "Desteklenen arama zengin sonuç ayrımı (7 Mayıs 2026 FAQ notu dahil)",
+      "durum": "GEÇTİ",
+      "kanit": "LocalBusiness/BreadcrumbList/Article ayrıştırıldı; sahte Product/aggregateRating yok"
+    },
+    {
+      "kontrol": "K08-A",
+      "baslik": "Satın alma sorusu / URL eşlemesi",
+      "durum": "GEÇTİ",
+      "kanit": "BOFU hizmet, fiyat rehberi, servis triyaj ve karşılaştırma sayfaları eşlendi"
+    },
+    {
+      "kontrol": "K08-B",
+      "baslik": "Birinci el kanıt & GSC/AI gözlemi",
+      "durum": "ENGELLİ",
+      "kanit": "Atölye fotoğrafları ve tarife kuralları mevcut; canlı GSC/AI sorgu ölçümü için erişim bekleniyor"
+    },
+    {
+      "kontrol": "K09-A",
+      "baslik": "Sitemap kapsamı (E−S = ∅, gerçek lastmod)",
+      "durum": "GEÇTİ",
+      "kanit": "S=32"
+    },
+    {
+      "kontrol": "K09-B",
+      "baslik": "Değişiklik bildirimi (IndexNow + Atom feed.xml)",
+      "durum": "GEÇTİ",
+      "kanit": "scripts/notify-indexnow.cjs + /feed.xml"
+    },
+    {
+      "kontrol": "K10-A",
+      "baslik": "Arama ve atıf botlarına robots.txt erişimi",
+      "durum": "GEÇTİ",
+      "kanit": "robots.txt ayrılmış arama vs eğitim politikası"
+    },
+    {
+      "kontrol": "K10-B",
+      "baslik": "Etkili Google Search generative AI mülk tercihi",
+      "durum": "ENGELLİ",
+      "kanit": "Search Console mülk erişimi henüz bağlı değil"
+    },
+    {
+      "kontrol": "K11-A",
+      "baslik": "Mobil & masaüstü tarayıcı müşteri yolu",
+      "durum": "GEÇTİ",
+      "kanit": "tested=32/32"
+    },
+    {
+      "kontrol": "K11-B",
+      "baslik": "Laboratuvar CLS/overflow ve saha CrUX performansı",
+      "durum": "GEÇTİ",
+      "kanit": "Laboratuvar CLS/overflow geçti; saha CrUX 28 gün bekleniyor"
+    },
+    {
+      "kontrol": "K12-A",
+      "baslik": "İşletme kimliği ve iletişim doğruluğu",
+      "durum": "GEÇTİ",
+      "kanit": "contact_errors=0"
+    },
+    {
+      "kontrol": "K12-B",
+      "baslik": "İşe uygun dış kanal (Google Business Profile & B2B)",
+      "durum": "ENGELLİ",
+      "kanit": "GBP panel erişimi eksik; projelendirme 0544 hattı teyidi açık"
+    },
+    {
+      "kontrol": "K13-A",
+      "baslik": "Doğru alıcıya geçiş ve PII-siz tıklama ölçümü",
+      "durum": "GEÇTİ",
+      "kanit": "e2e_flows.home_whatsapp_cta"
+    },
+    {
+      "kontrol": "K13-B",
+      "baslik": "Alıcıda tek kayıt ve sunucu doğrulamalı generate_lead",
+      "durum": "GEÇTİ",
+      "kanit": "e2e_flows.projelendirme_lead_form"
+    },
+    {
+      "kontrol": "K14-A",
+      "baslik": "Gerçek başlangıç ölçümü (GSC / GA4 / Bing)",
+      "durum": "ENGELLİ",
+      "kanit": "GSC/GA4/Bing erişimi bekleniyor"
+    },
+    {
+      "kontrol": "K14-B",
+      "baslik": "İzleme alarmı ve ilk canlı rapor çalışması",
+      "durum": "ENGELLİ",
+      "kanit": "Canlı dağıtım ve zamanlanmış izleme anahtarı gerekiyor"
+    },
+    {
+      "kontrol": "K15-A",
+      "baslik": "Dışarıdan sürüm okuması ve canlı doğrulama",
+      "durum": "ENGELLİ",
+      "kanit": "mode=preview"
+    },
+    {
+      "kontrol": "K15-B",
+      "baslik": "Hata yakalama provası (izole unittest) & geri alma planı",
+      "durum": "GEÇTİ",
+      "kanit": "seo-uygulama/test_site_kabul.py + firebase hosting rollback"
+    },
+    {
+      "kontrol": "K16-A",
+      "baslik": "Adreslenebilir talep ve kapasite girdileri",
+      "durum": "VERİ BEKLENİYOR",
+      "kanit": "Model kodu hazır; gerçek oranlar bekleniyor"
+    },
+    {
+      "kontrol": "K16-B",
+      "baslik": "100.000 USD ek net katkı hesabı",
+      "durum": "VERİ BEKLENİYOR",
+      "kanit": "CRM/muhasebe verisi bekleniyor"
+    }
+  ]
+}

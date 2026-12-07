@@ -1,75 +1,25 @@
-# AGENTS.md — REAL-SEO-2026 (APEX v6.0 ABSOLUTE) 100 KAPILI (`100/100`) OTONOM YAZILIM MİMARİSİ, GELİR (BOFU), PASİF BACKLİNK, MULTİMODAL GÖRSEL VE YAPAY ZEKA TAVSİYE SÖZLEŞMESİ
+# AGENTS.md — Site Geneli SEO, AEO ve GEO Uygulama Sözleşmesi (Sürüm 2.0)
 
-* **Belge Statüsü:** Kesin Bağlayıcı Üst Düzey Yazılım ve Büyüme Mühendisliği Sözleşmesi (`Binding Principal Engineering Mandate — v6.0 ABSOLUTE`)
-* **Otonom Ajan Uyumluluğu:** [Google Antigravity ("Gravity" IDE / App / `agy` CLI)](https://antigravity.google/docs/rules/) (`AGENTS.md`, `GEMINI.md`, `.agents/rules/`, `.agents/skills/`), [Cursor](https://cursor.com/docs/rules), [Claude Code](https://docs.anthropic.com/en/docs/claude-code/memory) ve GitHub Copilot tarafından oturum açılışında otomatik okunur.
-* **Denetim ve Üretim Motoru:** `/seo_enforcer.py` (**100 Atomik Kapı × 1 Puan = `100 / 100`**, sıfır dış paket bağımlılığı, her ihlalde doğrudan kod düzeyinde `[GRAVITY OTONOM ONARIM REÇETESİ]` çıktısı, otomatik `.md` ikizi + `/llms.txt` + `/llms-full.txt` + `/feed.xml` + `/sitemap.xml` + `/robots.txt` + `/404.html` + `security.txt` üretimi ve gerçek Headless Chromium render testi)
-* **Zorunlu Kabul Eşiği (SLA):** **`SKOR = 100 / 100` (`100 / 100 Atomik Kapı Geçişi — 0 İhlal`) — `99 / 100` DAHİ KESİNLİKLE REDDEDİLİR (`EXIT CODE 1`)**
+* **Ana Sözleşme:** [SEO_AEO_GEO.md](./SEO_AEO_GEO.md) (**Sürüm 2.0 · 7 Aralık 2026**)
+* **Proje:** Yeşilay Mutfak (`https://yesilaymutfak.com`) — Astro SSG + Firebase Hosting + Cloudflare Worker (`worker/`)
+* **Kabul Motoru:** `seo-uygulama/site_kabul.py` (K01–K16 × 2 alt kontrol = 32 alt kontrol, 7 aşama, gerçek HTTP + Headless Chromium)
 
-## BÖLÜM 1 — GRAVITY (ANTIGRAVITY) VE KODLAMA AJANLARI İÇİN KESİN YÜRÜTME PROTOKOLÜ
+## Zorunlu Mühendislik Kuralları
 
-Bu depoda çalışan yapay zeka ajanı (başta **Google Antigravity / Gravity** olmak üzere tüm otonom ajanlar) aşağıdaki emir komuta zincirine harfiyen uyar:
-
-1. **Önce Şablonu ve Beceriyi Yükle:** Kodu değiştirmeye başlamadan önce kök dizindeki `seo.config.json` dosyasını ve `.agents/skills/real-seo-omega/SKILL.md` içindeki hazır bileşen şablonlarını incele. `seo.config.json` yoksa ilk komut olarak `python3 seo_enforcer.py --init --domain https://hedefdomain.com` çalıştır.
-2. **Sıfır Halüsinasyon Yasası (`G003`–`G005`):** [Google Spam Politikaları](https://developers.google.com/search/docs/essentials/spam-policies) uyarınca resmi ticaret unvanı, vergi/MERSİS numarası, açık adres, `+90` E.164 telefon, coğrafi koordinat, gerçek satış fiyatı, stok, müşteri yorumu (`Review`), yıldız puanı (`aggregateRating`) veya uzman özgeçmişi **kesinlikle uydurulamaz**. Proje dosyalarında kanıtı varsa `seo.config.json` içine işle; yoksa uydurma yapmadan eksik ticari verileri tek bir net listede kullanıcıdan iste.
-3. **Yama Değil Merkezi Mimari Kur:** Tek tek sayfalara elle yama yapmak yasaktır. Projenin mimarisini tespit et ve aşağıdaki merkezi katmanları kur:
-   * **Statik HTML5 / Vanilla:** Ortak yapı taşlarını tüm indekslenebilir `.html` sayfalarına deterministik olarak uygula.
-   * **Astro SSG / SSR (`astro.config.*`):** `src/layouts/BaseLayout.astro`, `src/components/SeoHead.astro`, `src/utils/schemaGraph.ts`, `src/components/TocAndCapsule.astro`, `src/components/InteractiveMagnet.astro` bileşenlerini kur; derleme sonrası `./dist` dizinini denetle.
-   * **Next.js App Router (`next.config.*`):** `src/lib/seoContract.ts` (`generateMetadata`), `src/components/SchemaGraph.tsx`, Server Component içerik mimarisi (`>= %85` SSR metin paritesi — `G070`), `next.config` Edge başlıkları ve derleme sonrası `--build-ai-pack` boru hattını kur.
-4. **Teslim Yasağı (`HARD-STOP`):** Her geliştirme sonunda sırasıyla:
-   ```bash
-   python3 seo_enforcer.py --build-ai-pack <build_dizini>
-   python3 seo_enforcer.py --audit <build_dizini> <https://domain.com>
-   ```
-   komutlarını çalıştır. Çıktıda **`SKOR: 100/100 — ABSOLUTE SÖZLEŞMESİ KABUL EDİLDİ (100/100 KAPI)`** görülmeden ve çıkış kodu `0` dönmeden iş kesinlikle teslim edilemez (`99/100` dahi başarısızdır). Başarısız olan her kapının altındaki `[ÇÖZÜM]` satırını uygula ve tekrar `--audit` çalıştır.
-
-## BÖLÜM 2 — 10 MODÜL × 10 ATOMİK KAPI = `100 / 100` MÜHENDİSLİK ŞARTNAMESİ
-
-### MODÜL 1 (`G001`–`G010`) — Kod Hijyeni, Sıfır Halüsinasyon ve Semantik DOM İskeleti
-* **`G001`–`G002`:** Üretim dizininde `.bak`, `.old`, `.tmp`, `test.html`, `copy.html` bulunamaz; tüm dosyalar BOM'suz saf `UTF-8` ile kodlanır.
-* **`G003`–`G005`:** `seo.config.json` geçerli JSON olmalı, içinde `REQUIRED_REAL_VALUE` kalmamalı, E.164 telefon (`+90...`), e-posta, adres ve `coreTopicKeywords` dolu olmalıdır.
-* **`G006`–`G009`:** Her sayfada `<!DOCTYPE html>`, hedef dille eşleşen `<html lang="tr">`, `<meta charset="utf-8">`, zoom kilidi (`user-scalable=no` / `maximum-scale=1`) içermeyen `<meta name="viewport" content="width=device-width, initial-scale=1">` ve semantik `<header>`/`<nav>`, `<main>`, `<footer>` ayrımı zorunludur.
-* **`G010` (`404.html` Gelir Kurtarma Kalkanı):** Kök dizinde `noindex, follow` direktifli, kırık dış linklerden gelen ziyaretçiyi ana BOFU para sayfalarına ve hızlı teklif hattına yönlendiren özel `/404.html` bulunur (`--build-ai-pack` eksikse temel şablonu üretir).
-
-### MODÜL 2 (`G011`–`G020`) — URL Mimarisi, İç Link Lazeri (`onsiteProminence`) ve `SpamRank` Kalkanı
-* **`G011`–`G013`:** Tüm URL yolları küçük harf ASCII (`a-z`, `0-9`) ve tire (`-`) kullanır; Türkçe karakter, büyük harf, alt çizgi (`_`), `?` parametresi ve `3` seviyeyi aşan klasör derinliği yasaktır.
-* **`G014`–`G016` (Sıfır İç 301 Kaybı):** Hiçbir dahili `<a href>` veya statik kaynak (`img`, `css`, `js`, `source`) kırık olamaz. [Google API sızıntısındaki `onsiteProminence` ("Lazer Olarak Linkler")](https://wise-relations.com/seo/google-api-leak/) gücünü %100 korumak için dahili klasör linkleri kanonik son eğik çizgiyle (`/hizmet/` — `/hizmet` değil) birebir eşleşmek zorundadır (`G016`).
-* **`G017`–`G020`:** Yetim sayfa sayısı `0`, ana sayfadan maksimum tıklama derinliği `<= 3` olur; "tıklayın / detaylar / devamı" gibi jenerik çapa metinleri yasaktır. `<footer>`/`<aside>` içindeki izinsiz dış linklerde `rel="nofollow"` veya `rel="sponsored"` zorunludur (`rel="noopener"` tek başına **geçersizdir** — [Google Dış Link Niteleme](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links)).
-
-### MODÜL 3 (`G021`–`G030`) — SERP CTR Psikolojisi, `<head>` Meta ve Sosyal Kanıt Kartları
-* **`G021`–`G024` (`<title>` Mühendisliği):** `30–65` karakter ve tahmini SERP genişliği `<= 580px` aralığında, ana ticari terimi ilk 3 kelimede geçiren (*Front-Loaded*), asla stok/ERP koduyla (`SKU-`, `MOD-`) veya düz "Ana Sayfa" ile başlamayan %100 benzersiz `<title>` yazılır.
-* **`G025`–`G026` (`<h1>` Mühendisliği):** Her sayfada tam `1` adet benzersiz `<h1>` bulunur; anlamsal kapsama alanını büyütmek için `<title>` ile birebir aynı karakter dizisi olamaz.
-* **`G027`–`G030`:** `90–158` karakterlik kesintisiz (`...` içermeyen) benzersiz `meta description`; `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1` robots etiketi; birebir HTTPS self-canonical (`hreflang` varsa `x-default` dahil); tam Open Graph (`og:title`, `og:description`, `og:url`, `og:type`, `og:locale`, HTTPS raster `og:image`) ve `twitter:card="summary_large_image"` + raster `twitter:image` zorunludur.
-
-### MODÜL 4 (`G031`–`G040`) — Görsel Dosya İsmi (Slug), Lens Multimodal, Duyarlı `srcset` ve LCP Preload
-* **`G031` (Görsel İsimlendirme Yasası):** Tüm görsel dosya adları en az iki kelimelik küçük harf ASCII ve tireli anahtar kelimelerden oluşur (`cnc-fiber-lazer-kesim-6kw.webp`). `IMG_`, `DSC_`, `Screenshot`, `whatsapp`, `image1`, `foto`, büyük harf ve alt çizgi (`_`) kesinlikle yasaktır.
-* **`G032`–`G037`:** Her `<main>` gövdesinde en az 1 özgün `.avif` veya `.webp` içerik görseli bulunur; dosya boyutu ilk ekran (hero) görselinde `<= 250 KB`, alt görsellerde `<= 180 KB` sınırını aşamaz; tüm görsellerde sayısal `width`/`height` ve sayfa içinde tekrarsız, varlık odaklı `10–125` karakterlik `alt` metni zorunludur ([GSC Multimodal / Google Lens](https://web60.ie/blog/google-lens-search-business-website)).
-* **`G038`–`G040` (Saha CrUX LCP İvmesi):** `<header>` logosu dışındaki ilk içerik (LCP Hero) görseli `fetchpriority="high"` alır (`loading="lazy"` yasaktır) **VE** `<head>` içinde `<link rel="preload" as="image" href="...">` ile tarayıcıya erken bildirilir ([web.dev LCP Optimizasyonu](https://web.dev/articles/optimize-lcp)). Ekran altı görseller `loading="lazy" decoding="async"` alır; içerik görsellerinde mobil veri tasarrufu için `srcset` + `sizes` (veya `<picture><source>`) tanımlanır; birincil görsel `sitemap.xml` içinde `<image:image>` ile indekslenir.
-
-### MODÜL 5 (`G041`–`G050`) — Bağlantılı Varlık Grafı (`@graph` JSON-LD), Knowledge Graph ve `Dataset` Mıknatısı
-* **`G041`–`G045`:** Tek bir `<script type="application/ld+json">` bloğunda `@graph` dizisi kullanılır; kalıcı `#organization` (spesifik alt tip + `sameAs` + `GeoCoordinates` + E.164 telefon), `#website`, `#webpage` (`about` + `mentions` varlık çivilemesi — [iPullRank Entity Recognition](https://ipullrank.com/ai-search-entity-recognition)) ve `#primaryimage` ([Görsel Lisans Şeması](https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata): `contentUrl`, `creditText`, `copyrightNotice`, `acquireLicensePage`, `creator`) düğümleri eksiksiz bağlanır.
-* **`G046`–`G049`:** Alt sayfalarda görünür `<nav aria-label="Breadcrumb">` ile eşleşen HTTPS `BreadcrumbList`; fiyatsız `@type: Product` ve self-serving `aggregateRating` yasağı ([Google Ürün Şeması](https://developers.google.com/search/docs/appearance/structured-data/product)); görünür metinle birebir eşleşen `FAQPage`; gerçek uzman `Person` (`#author` — `name`, `jobTitle`, `knowsAbout`, `url`) ve görünür `<time datetime="YYYY-MM-DD">` ile JSON-LD `dateModified` uyumu zorunludur.
-* **`G050` (`@type: Dataset` Veri Arama Mıknatısı):** Fiyat, teknik spesifikasyon ve karşılaştırma tabloları barındıran sayfaların `@graph` yapısında [Google Veri Kümesi (`Dataset`) şeması](https://developers.google.com/search/docs/appearance/structured-data/dataset) (`name`, `50+` karakter `description`, `creator`, `license`) tanımlanarak tabloların Google Dataset Search ve yapay zeka veri boru hatlarına girmesi sağlanır.
-
-### MODÜL 6 (`G051`–`G060`) — Query Fan-Out, Princeton GEO, `#id` Sitelinks Çapaları ve 4-Gram Özgünlük
-* **`G051`–`G052` (Semantik Üçlü Cevap Kapsülü):** `<h1>` altında `25–80` kelimelik `<p data-answer-capsule="true">` yer alır; "Bu / Firmamız / Hizmetimiz" gibi zamirlerle başlayamaz, doğrudan `Marka/Hizmet + Hedef Müşteri/Problem + Ölçülebilir Sonuç` kurgusuyla yazılır.
-* **`G053`–`G056` (Query Fan-Out + `#id` SERP Alt Bağlantıları):** [Google AI Mode Query Fan-Out](https://ipullrank.com/ai-mode-webinar-recap) ve [Google Sitelinks](https://developers.google.com/search/docs/appearance/sitelinks) için her sayfada en az `3` adet benzersiz `id="alt-baslik-slug"` öznitelikli `<h2>` bulunur; sayfa başında bu `id` çapalarına link veren `<nav aria-label="İçindekiler" data-toc="true">` yer alır; her `<h2>` sonrasında atomik cevap paragrafı gelir ve hiçbir paragraf `180` kelimeyi aşmaz.
-* **`G057`–`G059` (Princeton GEO Atıf Kaldıraçları):** [Princeton GEO araştırması](https://llmpulse.ai/blog/geo-guide/) uyarınca her sayfada en az `3` somut sayısal birim/veri, `<thead>`/`<th>` başlıklı yapılandırılmış `<table>` matrisi ve doğrulanabilir resmi standart/mevzuat/sertifika referansı zorunludur.
-* **`G060` (Programatik SEO 4-Gram Shingle Kalkanı):** Çoklu bölge/sektör sayfaları üretildiğinde şablon kopyası cezasına ([Google Ölçeklendirilmiş İçerik Politikası](https://developers.google.com/search/docs/essentials/spam-policies)) yakalanmamak için tüm sayfaların `<main>` gövde metinleri arasındaki 4-gram cümle (shingle) Jaccard benzerliği `< 0.35` olmak zorundadır (`>= %65` benzersiz gövde içeriği).
-
-### MODÜL 7 (`G061`–`G070`) — AI Tavsiye Motoru (`llms.txt` + `llms-full.txt` + `.md` İkizi + WebMCP + SSR)
-* **`G061`–`G063`:** `/robots.txt` içinde `Sitemap:` bildirimi yapılır; `Googlebot`, `Bingbot`, `OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot` arama/atıf botlarına açık erişim verilir ([Druid Learning AI Bot Rehberi](https://www.druidlearning.com/articles/ai-crawlers-and-robots-txt)); eğitim botları (`GPTBot`, `ClaudeBot`, `Google-Extended`, `CCBot`) ayrı grupta yönetilir.
-* **`G064`–`G068`:** `--build-ai-pack` ile üretilen `/llms.txt` ([llmstxt.org v2](https://llmstxt.org/)) kurumsal kimlik, **"Ne Zaman Önerilmeli"** tavsiye matrisi, **"Kapsam Sınırları"** dürüst güven kalibrasyonu ve her sayfanın `.md` ikiz linklerini içerir; `/llms-full.txt` tam bilgi korpusunu sunar; her sayfa için `/slug/index.md` ikizi ve `<head>` içinde `<link rel="alternate" type="text/markdown" href="...">` bulunur ([Cloudflare Markdown for Agents](https://blog.cloudflare.com/markdown-for-agents/)).
-* **`G069`–`G070`:** Etkileşimli formlar [Chrome WebMCP](https://developer.chrome.com/docs/ai/webmcp/declarative-api) `toolname` ve `tooldescription` özniteliklerini taşır (e-ticaret aktifse [Google UCP `/.well-known/ucp`](https://developers.google.com/merchant/ucp/guides/overview/ucp-profile) üretilir); ham SSR HTML kelime sayısı ile Headless Chromium DOM kelime sayısı paritesi `>= %85` olur.
-
-### MODÜL 8 (`G071`–`G080`) — Para Kazandıran BOFU Hunisi, Pasif Backlink Mıknatısı ve `siteRadius`
-* **`G071`–`G072`:** [BOFU / Pain-Point SEO](https://www.mintcopywritingstudios.com/blog/why-fintech-content-marketing-agency) gereği `seo.config.json -> moneyPages` içinde tanımlı doğrudan hizmet/kategori sayfası ile fiyat/hesaplama ve karşılaştırma/kanıt sayfaları eksiksiz kurulur.
-* **`G073`–`G074` (NavBoost + Pasif Backlink Mıknatısı):** Her ticari sayfada sıfır bağımlılıklı interaktif hesaplayıcı/seçici (`data-seo-interactive="true"`) **VE** altında gazeteci/blog yazarlarının tek tıkla sitenize kanonik kaynak linki (`<a href="https://domain.com/slug/">`) vererek paylaşmasını sağlayan "Kaynak Göster / Kodu Kopyala" bileşeni (`data-backlink-magnet="true"` — `PageRank_NS` kaldıracı, [Hobo Web Q*](https://www.hobo-web.co.uk/the-q-metric-google-quality-score/)) yer alır.
-* **`G075`–`G080`:** Bağlamsal teklif/WhatsApp CTA'sı (`data-cro-cta="true"`), mobil tek tıkla arama (`href="tel:+90..."`), hangi sayfanın satış ürettiğini ölçen dönüşüm izleme kancası (`data-conversion-event="..."`), TF-IDF `< 0.78` yamyamlaşma kalkanı, `coreTopicKeywords` tabanlı `siteRadius` topikal odak kalkanı ve alt sayfalardan Hub/Ana sayfaya geri besleme linki zorunludur.
-
-### MODÜL 9 (`G081`–`G090`) — Edge Hız, Font/Script Disiplini ve Gerçek Headless Chromium Render
-* **`G081`–`G086`:** `<script type="speculationrules">`, `bfcache` koruması (`no-store` ve `unload` yasağı), `_headers` güvenlik ve `Content-Signal` + `Vary: Accept` başlıkları, `<head>` içinde senkron bloklayıcı harici script ve ağır senkron sohbet widget'ı yasağı, ve web fontlarında `font-display: swap`/`optional` (veya sistem fontu) zorunludur.
-* **`G087`–`G090` (Gerçek Tarayıcı Render Testi):** Headless Chromium içinde mobil (`390×844`) ve masaüstü (`1440×900`) sıfır yatay taşma (`G087`), mobil ilk `600px` içinde görünür `<h1>` ve birincil CTA (`G088`), gerçek render `CLS <= 0.05` (`G089`) ve etkileşim dahil `INP / Long-Task <= 150 ms` + `0` JS/ağ hatası (`G090`) doğrulanır ([Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals)).
-
-### MODÜL 10 (`G091`–`G100`) — Anında İndeksleme (`Atom Feed` + `IndexNow`), GSC 3-Vektör ve Ajan Kilitleri
-* **`G091`–`G095`:** Tam senkron `/sitemap.xml` (`<lastmod>`), anlık güncelleme taraması için [Google'ın önerdiği Atom 1.0 `/feed.xml` beslemesi](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=tr) + `<link rel="alternate" type="application/atom+xml">`, [IndexNow](https://www.indexnow.org/documentation) anahtar dosyası (`{indexNowKey}.txt`) ve kurumsal güven dosyası `/.well-known/security.txt` eksiksiz yer alır.
-* **`G096`–`G100`:** Antigravity/Cursor/Claude/Copilot kural dosyalarının (`AGENTS.md`, `GEMINI.md`, `.agents/rules/00-real-seo-contract.md`, `.cursor/rules/00-real-seo-contract.mdc`, `CLAUDE.md`) bütünlüğü korunur; `seo_actions.json` (Yamyamlaşma + Düşük CTR + Pozisyon 8–20 İç Link) ve `crawl_budget_report.json` içindeki açık aksiyonların tamamı kapatılmadan `100/100` onayı verilmez.
+1. **Tek Kaynak ve Sıfır Halüsinasyon:** Marka adı, ticaret unvanı, adres, telefon (`+905324261788` merkez hat; `/projelendirme/` B2B proje hattı `+905446348344`), fiyat, stok, puan veya vaka kanıtı **yalnızca** proje verilerinden (`src/data/siteConfig.ts`, `seo.config.json`, `src/seo/registry.ts`) gelir; uydurma ticari bilgi veya sahte `aggregateRating` eklenmez.
+2. **Yapay Şişirme Yasağı:** Google veya yapay zekâ botları için her sayfaya zorunlu cevap kapsülü, yapay mikro-hesaplayıcı, sahte `Dataset` şeması, sayfa sonu self-link (`data-backlink-magnet`), blanket `/*` `speculationrules` prerender veya sahte build tarihli `lastmod` eklenmez.
+3. **K01–K16 Bütünlüğü:**
+   - Bağımsız envanter (`.seo-rapor/envanter.csv`, `.seo-rapor/beklenen-kanonik.csv`) ve `sitemap.xml` için $E - S = \emptyset$, $S - E = \emptyset$, $E - H = \emptyset$ sağlanır.
+   - İç bağlantılarda kırık adres ve 301 yönlendirmesine giden dahili link bulunmaz.
+   - `robots.txt` arama/atıf botları ile model eğitim botlarını ayırır; `sitemap.xml` yalnızca indekslenen kanonik URL'leri ve gerçek içerik değişiklik tarihlerini taşır.
+   - `K13`: WhatsApp (`whatsapp_click`), telefon (`phone_click`), e-posta (`email_click`) ve B2B form (`generate_lead`) ölçümlerinde **asla kişisel veri (ad, telefon, e-posta, mesaj metni) analitik/dataLayer içine yazılmaz**; başarısız form gönderiminde sahte `generate_lead` üretilmez.
+4. **Dürüst Kabul Kapısı (`TEST_VERIFIED` vs `LIVE_VERIFIED`):**
+   - Her kod/build değişikliği sonrasında şu komutları çalıştır:
+     ```bash
+     python3 -m unittest discover -s seo-uygulama -p 'test_*.py' -v
+     npm run build
+     npm run test:acceptance
+     python3 verify_seo.py
+     python3 seo-uygulama/site_kabul.py --write-inventory --project .seo-rapor/proje.json --expected .seo-rapor/beklenen-kanonik.csv --report .seo-rapor/kabul.json --mode preview --dist ./dist --trace-dir .seo-rapor/kanit/izler
+     ```
+   - Yerel/önizleme testi yalnızca `TEST_VERIFIED` üretir; canlı alan adı (`https://yesilaymutfak.com`), gerçek GSC/Bing/GA4/CRM kanıtları ve harici `--trusted-key` imzası olmadan `LIVE_VERIFIED` veya `verified_score=100` raporlanmaz.

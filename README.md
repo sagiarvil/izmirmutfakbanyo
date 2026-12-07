@@ -1,44 +1,32 @@
-# İzmir Mutfak Banyo Tadilatı & Özel İmalat (izmirmutfakbanyo.com.tr)
+# Yeşilay Mutfak (`https://yesilaymutfak.com`)
 
-100/100 Core Web Vitals, sıfır hata ve maksimum dönüşüm odaklı Astro SSG + Firebase Hosting altyapısı.
+Astro SSG + Firebase Hosting altyapısı ve [SEO_AEO_GEO.md](./SEO_AEO_GEO.md) (**Sürüm 2.0 · 7 Aralık 2026**) teknik sözleşmesi.
 
-## 📌 Altyapı Özellikleri
-- **Framework:** Astro 5.x (Static Site Generation - SSG)
-- **Dil:** TypeScript (Strict Mode)
-- **Hosting / CDN:** Firebase Hosting (`dilekce-7956e` / site: `mutfak`)
-- **SEO & Yapısal Veri:**
-  - Full Schema.org JSON-LD (`HomeAndConstructionBusiness`, `Organization`, `Service`, `BreadcrumbList`, `FAQPage`)
-  - Otomatik sitemap oluşturma (`sitemap-index.xml`)
-  - AI & LLM Arama Ajanı Motoru (`public/llms.txt`)
-  - Canonical trailing slash standartı (`trailingSlash: always`)
-- **Dönüşüm Odaklı İletişim:**
-  - WhatsApp: `0539 333 33 03` (905393333303)
-  - Dinamik ilçe ve hizmet filtreli tek tıkla mesajlaşma
+## Altyapı Özellikleri
+- **Framework:** Astro 5.x (Static Site Generation — SSG)
+- **Hosting / CDN:** Firebase Hosting (`yesilay-finans-kokpit` / target: `cem-yesilay`) + `/api/lead-projelendirme` Cloudflare Worker (`worker/`)
+- **SEO / AEO / GEO Tek Kaynak:** `seo.config.json` + `src/seo/registry.ts` + `scripts/build-seo-outputs.mjs` (`sitemap.xml`, `robots.txt`, `feed.xml`, `/llms.txt`, `/llms-full.txt`, sayfa bazlı `index.md` ikizleri)
+- **İletişim:** Merkez hat `+905324261788` (`0532 426 17 88`) · Ticari Projelendirme B2B (`/projelendirme/`) `+905446348344`
 
-## 🚀 Komutlar
+## Komutlar
 ```bash
-# Geliştirme sunucusu
+# Yerel geliştirme sunucusu
 npm run dev
 
-# 100/100 Statik Derleme (dist/)
+# Statik üretim ve SEO derleme çıktıları (dist/)
 npm run build
 
-# Yerel Önizleme
-npm run preview
+# Birim, kabul ve önizleme SEO testleri (TEST_VERIFIED)
+npm run test:unit
+npm run test:acceptance
+npm run verify:seo
+npm run test:seo
+npm run audit:apex
 
-# Firebase Hosting Dağıtımı
-firebase deploy --only hosting:mutfak
+# Canlı dağıtım (Firebase Hosting — yesilay-finans-kokpit)
+npx firebase-tools@latest deploy --only hosting:cem-yesilay --project yesilay-finans-kokpit --non-interactive
+
+# Canlı sonrası hızlı HTTP duman testi ve IndexNow bildirimi
+node tests/live-smoke.mjs
+node scripts/notify-indexnow.cjs
 ```
-
-## 📂 Sayfa Mimarisi
-- `/` — Ana Sayfa (İzmir mutfak dolabı ve tadilat)
-- `/mutfak-dolabi/` — Mutfak dolabı özel imalat (Akrilik, Lake, Membran)
-- `/mutfak-tadilati/` — Komple mutfak yenileme (kırım, tesisat, tezgâh)
-- `/banyo-tadilati/` — Banyo tadilatı, su yalıtımı ve duşakabin
-- `/ev-tadilati/` — Komple daire yenileme ve iç mimari
-- `/anahtar-teslim-tadilat/` — Sözleşmeli anahtar teslim tadilat
-- `/mutfak-dolabi-fiyatlari/` — 2026 metretül fiyat rehberi
-- `/hazir-mutfak/` — Hazır mutfak çözümleri
-- `/projeler/` — Referans işler ve portföy
-- `/iletisim/` — İletişim ve harita bilgileri
-- `404.html` — Özel hata sayfası

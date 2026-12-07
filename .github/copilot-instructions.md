@@ -1,5 +1,7 @@
+@SEO_AEO_GEO.md
 @AGENTS.md
 
-## Zorunlu Teslim Kapısı (APEX v6.0 ABSOLUTE — 100 Atomik Kapı = 100/100)
-- Her değişiklik sonrası `python3 seo_enforcer.py --build-ai-pack <build_dir>` ve `python3 seo_enforcer.py --audit <build_dir> <domain>` çalıştır.
-- Skor `100/100` olmadan (`99/100` dahi reddedilir) görevi teslim etme.
+## Zorunlu Teslim Kapısı (SEO_AEO_GEO Sürüm 2.0)
+- `python3 -m unittest discover -s seo-uygulama -p 'test_*.py' -v`
+- `npm run build && npm run test:acceptance && python3 verify_seo.py`
+- `python3 seo-uygulama/site_kabul.py --project .seo-rapor/proje.json --expected .seo-rapor/beklenen-kanonik.csv --report .seo-rapor/kabul.json --mode preview --dist ./dist`

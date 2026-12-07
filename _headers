@@ -1,32 +1,57 @@
 /*
   X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
   Content-Signal: ai-train=yes, search=yes, ai-input=yes
   Vary: Accept
 
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /404.html
   X-Robots-Tag: noindex, follow
+  Cache-Control: public, max-age=0, must-revalidate
+
+/offline.html
+  X-Robots-Tag: noindex, follow
+  Cache-Control: public, max-age=0, must-revalidate
 
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
 
 /*.md
   Content-Type: text/markdown; charset=utf-8
-  Cache-Control: public, max-age=300, must-revalidate
+  Vary: Accept
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /llms.txt
-  Content-Type: text/plain; charset=utf-8
-  Cache-Control: public, max-age=300, must-revalidate
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
-  Cache-Control: public, max-age=300, must-revalidate
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /feed.xml
   Content-Type: application/atom+xml; charset=utf-8
-  Cache-Control: public, max-age=300, must-revalidate
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/.well-known/security.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
 
 /assets/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/_astro/*
   Cache-Control: public, max-age=31536000, immutable

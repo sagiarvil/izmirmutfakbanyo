@@ -176,6 +176,11 @@ def run_verification():
             if not target_path or target_path == "/":
                 continue
 
+            # Reject internal links pointing to legacy 301 redirect stubs
+            norm_redir = "/" + target_path.strip("/") + "/"
+            if norm_redir in NOINDEX_ROUTES and norm_redir != "/kvkk-aydinlatma-metni/":
+                report.error("S1", f"Internal link points to redirect/noindex stub in {route}: '{href}'")
+
             # Check if target exists in dist
             cleaned_target = target_path.strip("/")
             candidate1 = os.path.join(DIST_DIR, cleaned_target, "index.html")
@@ -386,6 +391,9 @@ def run_verification():
                 alt_val = re.search(r'alt=["\']([^"\']*)["\']', img)
                 if not alt_val or not alt_val.group(1).strip():
                     report.error("S10", f"Empty alt attribute on image in {route}: '{img[:70]}'")
+
+        if "4411060" in re.sub(r"\D", "", html):
+            report.error("S1", f"Deprecated phone trace (0232 441 10 60) found in {route}")
 
         # Word count check (all indexed canonical pages >= 600 words)
         words = len(re.findall(r'\b\w+\b', body_text))
