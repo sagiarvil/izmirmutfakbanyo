@@ -210,6 +210,15 @@ const canonicalPageUrl = `${siteConfig.siteUrl.replace(/\/$/, "")}${normalizedPa
 
     <div class="pt-4 border-t border-[#E5DFD5]/70 flex flex-col sm:flex-row items-center justify-between gap-2 text-[10.5px] text-[#756E65]">
       <span>Son içerik güncellemesi: <time datetime={isoDate}>{humanDate}</time> · İzmir Buca Adatepe İmalat Atölyesi</span>
+      <nav aria-label="Yapay Zeka ve Arama Motoru Dizinleri" class="flex flex-wrap items-center justify-center gap-2 font-medium text-[#282421]">
+        <a href="/llms.txt" type="text/plain" title="Yeşilay Mutfak LLMs.txt Marka Dizini (TR)" class="hover:text-[#006039] underline-offset-2 hover:underline transition">LLMs.txt Marka Dizini</a>
+        <span class="text-[#C5A880]" aria-hidden="true">·</span>
+        <a href="/llms-en.txt" type="text/plain" title="Yeşilay Mutfak English AI Index" class="hover:text-[#006039] underline-offset-2 hover:underline transition">LLMs-EN</a>
+        <span class="text-[#C5A880]" aria-hidden="true">·</span>
+        <a href="/llms-full.txt" type="text/plain" title="Yeşilay Mutfak Tam İçerik Dizini" class="hover:text-[#006039] underline-offset-2 hover:underline transition">LLMs-Full</a>
+        <span class="text-[#C5A880]" aria-hidden="true">·</span>
+        <a href="/sitemap.xml" type="application/xml" title="Yeşilay Mutfak XML Site Haritası" class="hover:text-[#006039] underline-offset-2 hover:underline transition">XML Site Haritası</a>
+      </nav>
       <span>Kanonik adres: <span class="text-[#282421]">{canonicalPageUrl}</span></span>
     </div>
 
