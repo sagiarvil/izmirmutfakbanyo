@@ -31,12 +31,16 @@
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /llms.txt
-  Content-Type: text/markdown; charset=utf-8
-  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/llms-en.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400, must-revalidate
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
-  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Cache-Control: public, max-age=86400, must-revalidate
 
 /feed.xml
   Content-Type: application/atom+xml; charset=utf-8
@@ -44,7 +48,7 @@
 
 /robots.txt
   Content-Type: text/plain; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
+  Cache-Control: public, max-age=86400, must-revalidate
 
 /.well-known/security.txt
   Content-Type: text/plain; charset=utf-8
