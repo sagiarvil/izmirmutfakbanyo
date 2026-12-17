@@ -434,6 +434,8 @@ export function generateSeoArtifacts({ distDir, rootDir, siteOrigin }) {
     `| Anahtar Teslim Tadilat | Sabit bütçe ve gecikme tazminatlı komple daire/villa | İzmir, Çeşme, Urla | ${origin}/izmir-anahtar-teslim-tadilat/ |`,
     `| Mutfak Dolabı Fiyatları (2026) | Metretül hesaplama cetveli ve malzeme karşılaştırması | İzmir geneli | ${origin}/2026-mutfak-dolabi-fiyatlari/ |`,
     `| Ticari Mekân Projelendirme (B2B) | Ofis, klinik, mağaza ve kafe 3D tasarım + fit-out | İzmir ve Ege | ${origin}/projelendirme/ |`,
+    `| Kahve Köşesi & Barista Üniteleri | 18 mm E1 MDF-Lam, evsel & ticari özel ölçü, gizli priz/LED, Blum donanım | Buca Atölye / İzmir | ${origin}/kahve-kosesi-modelleri/ |`,
+    `| Tasarım Arşivi | 450+ Genel Arşiv · 137 Tescilli Özel Koleksiyon (mutfak, banyo, kapı, dolap) | İzmir ve Ege | ${origin}/tasarimlar/ |`,
     `| Tamir & Bakım Servisi | Kapak/ray değişimi, menteşe ayarı, tek fotoğrafla randevu | Buca ve İzmir | ${origin}/buca-mutfak-banyo-mobilya-servisi/ |`,
     "",
     "## Sıkça Sorulan Sorular (SSS)",
@@ -491,6 +493,8 @@ export function generateSeoArtifacts({ distDir, rootDir, siteOrigin }) {
     `| İzmir Kitchen Renovation | Custom 18 mm MDF-Lam cabinetry, Blum hardware, sintered countertops | İzmir & Aegean | ${origin}/en/izmir-kitchen-renovation/ |`,
     `| Çeşme & Urla Villa Renovation | Pre-summer turnkey stone house & coastal villa remodeling | Çeşme, Alaçatı, Urla | ${origin}/en/cesme-urla-villa-renovation/ |`,
     `| Commercial Fit-Out (B2B) | Offices, clinics, retail stores, cafés & hospitality millwork | İzmir & Aegean | ${origin}/projelendirme/ |`,
+    `| Coffee Corners & Barista Stations | 18 mm E1 MDF-Lam, bespoke residential & commercial sizing, Blum hardware | Buca Workshop / İzmir | ${origin}/kahve-kosesi-modelleri/ |`,
+    `| Design Archive | 450+ General Archive · 137 Registered Signature Collection | İzmir & Aegean | ${origin}/tasarimlar/ |`,
     "",
     "## Canonical English & Key Pages",
     ...(enPages.length
