@@ -110,6 +110,10 @@ const preloadHref = heroPreload || resolvedImageRel;
   <link rel="alternate" hreflang={alt.hreflang} href={alt.href.startsWith("http") ? alt.href : `${siteUrl}${alt.href}`} />
 ))}
 {!noindex && <link rel="alternate" type="text/markdown" href={mdAlternateUrl} />}
+{!noindex && <link rel="alternate" type="text/plain" title="LLMs.txt Marka Dizini (TR)" href={`${siteUrl}/llms.txt`} />}
+{!noindex && <link rel="alternate" type="text/plain" title="English AI Index (llms-en.txt)" href={`${siteUrl}/llms-en.txt`} />}
+{!noindex && <link rel="alternate" type="text/plain" title="Tam İçerik Dizini (llms-full.txt)" href={`${siteUrl}/llms-full.txt`} />}
+{!noindex && <link rel="sitemap" type="application/xml" title="XML Site Haritası" href={`${siteUrl}/sitemap.xml`} />}
 {!noindex && <link rel="alternate" type="application/atom+xml" title="Yeşilay Mutfak Güncellemeler" href={`${siteUrl}/feed.xml`} />}
 {!noindex && preloadHref && <link rel="preload" as="image" href={preloadHref} fetchpriority="high" />}
 
