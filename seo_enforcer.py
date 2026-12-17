@@ -1888,7 +1888,8 @@ def audit_project(
         # G006, G007, G008, G009: Temel HTML5 & Erişilebilirlik
         if not parser.has_doctype:
             violations["G006"].append(f"<!DOCTYPE html> eksik: {f}")
-        if not parser.html_lang or not parser.html_lang.lower().startswith(expected_lang):
+        route_expected_lang = "en" if url_path.startswith("/en/") or url_path == "/en" else expected_lang
+        if not parser.html_lang or not parser.html_lang.lower().startswith(route_expected_lang):
             violations["G007"].append(f"<html lang='{parser.html_lang}'> uyumsuz: {f}")
         vp_low = parser.viewport_content.lower().replace(" ", "")
         if not parser.has_charset_utf8 or "width=device-width" not in vp_low or "user-scalable=no" in vp_low or "maximum-scale=1" in vp_low:

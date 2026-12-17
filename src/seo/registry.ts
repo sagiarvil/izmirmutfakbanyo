@@ -20,6 +20,11 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     imageHeight: 977,
     publishedAt: PUBLISHED_AT,
     modifiedAt: DEC6_AT,
+    alternates: [
+      { hreflang: 'tr', href: '/' },
+      { hreflang: 'en', href: '/en/' },
+      { hreflang: 'x-default', href: '/' }
+    ],
     breadcrumbs: []
   },
   '/hakkimizda/': {
@@ -62,6 +67,11 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     imageHeight: 560,
     publishedAt: PUBLISHED_AT,
     modifiedAt: UPDATED_AT,
+    alternates: [
+      { hreflang: 'tr', href: '/izmir-mutfak-dolabi-imalati/' },
+      { hreflang: 'en', href: '/en/izmir-kitchen-renovation/' },
+      { hreflang: 'x-default', href: '/izmir-mutfak-dolabi-imalati/' }
+    ],
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Mutfak Dolabı Modelleri', item: '/izmir-mutfak-dolabi-imalati/' }
@@ -395,6 +405,11 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     imageHeight: 675,
     publishedAt: PUBLISHED_AT,
     modifiedAt: MODIFIED_AT,
+    alternates: [
+      { hreflang: 'tr', href: '/izmir-anahtar-teslim-tadilat/' },
+      { hreflang: 'en', href: '/en/cesme-urla-villa-renovation/' },
+      { hreflang: 'x-default', href: '/izmir-anahtar-teslim-tadilat/' }
+    ],
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Anahtar Teslim Tadilat', item: '/izmir-anahtar-teslim-tadilat/' }
@@ -598,6 +613,131 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
     breadcrumbs: [
       { name: 'Ana Sayfa', item: '/' },
       { name: 'Urla Mutfak Tadilatı', item: '/hizmet-bolgeleri/urla/' }
+    ]
+  },
+  '/rehber/lake-vs-akrilik-mutfak-dolabi/': {
+    route: '/rehber/lake-vs-akrilik-mutfak-dolabi/',
+    role: 'article',
+    title: 'Lake vs Akrilik vs Membran Mutfak Dolabı Rehberi | Yeşilay Mutfak',
+    metaDescription: 'Lake, UV akrilik ve membran mutfak dolabı kapaklarının çizilme, nem, sararma ve maliyet karşılaştırması. İzmir atölyesinden teknik seçim rehberi.',
+    image: '/media/cinematic/modern-mutfak.webp',
+    imageWidth: 960,
+    imageHeight: 960,
+    publishedAt: '2026-12-10T10:00:00+03:00',
+    modifiedAt: '2026-12-10T10:00:00+03:00',
+    breadcrumbs: [
+      { name: 'Ana Sayfa', item: '/' },
+      { name: 'Lake vs Akrilik Rehberi', item: '/rehber/lake-vs-akrilik-mutfak-dolabi/' }
+    ]
+  },
+  '/rehber/porselen-vs-kuvars-tezgah/': {
+    route: '/rehber/porselen-vs-kuvars-tezgah/',
+    role: 'article',
+    title: 'Porselen vs Kuvars Mutfak Tezgahı Rehberi | Yeşilay Mutfak',
+    metaDescription: 'Porselen (Laminam/Neolith) ve kuvars (Çimstone/Belenco) mutfak tezgahlarının ısı, leke, darbe ve maliyet karşılaştırması. Teknik seçim rehberi.',
+    image: '/images/models/mutfak/mutfak-iconica.webp',
+    imageWidth: 1000,
+    imageHeight: 560,
+    publishedAt: '2026-12-10T10:00:00+03:00',
+    modifiedAt: '2026-12-10T10:00:00+03:00',
+    breadcrumbs: [
+      { name: 'Ana Sayfa', item: '/' },
+      { name: 'Porselen vs Kuvars Tezgah', item: '/rehber/porselen-vs-kuvars-tezgah/' }
+    ]
+  },
+  '/rehber/mutfak-tadilati-sureci-kontrol-listesi/': {
+    route: '/rehber/mutfak-tadilati-sureci-kontrol-listesi/',
+    role: 'article',
+    title: 'Mutfak Tadilatı Süreci & Şantiye Kontrol Listesi | Yeşilay Mutfak',
+    metaDescription: 'Adım adım mutfak tadilatı takvimi: kırım, tesisat, elektrik, şap, lazer rölöve, dolap montajı ve tezgah teslimi kontrol listesi.',
+    image: '/media/real/yesilay-showroom-ic-mekan.webp',
+    imageWidth: 1280,
+    imageHeight: 720,
+    publishedAt: '2026-12-10T10:00:00+03:00',
+    modifiedAt: '2026-12-10T10:00:00+03:00',
+    breadcrumbs: [
+      { name: 'Ana Sayfa', item: '/' },
+      { name: 'Mutfak Tadilatı Kontrol Listesi', item: '/rehber/mutfak-tadilati-sureci-kontrol-listesi/' }
+    ]
+  },
+  '/rehber/izmir-banyo-su-yalitimi-rehberi/': {
+    route: '/rehber/izmir-banyo-su-yalitimi-rehberi/',
+    role: 'article',
+    title: 'İzmir Banyo Su Yalıtımı & Marin Dolap Rehberi | Yeşilay Mutfak',
+    metaDescription: 'Banyo yenilemede çift kat elastik su yalıtımı, eğim şapı, 60x120 seramik ve suya dayanıklı marin banyo dolabı teknik standartları.',
+    image: '/media/real/yesilay-hilton-banyo-dolabi-luxury.webp',
+    imageWidth: 1280,
+    imageHeight: 720,
+    publishedAt: '2026-12-10T10:00:00+03:00',
+    modifiedAt: '2026-12-10T10:00:00+03:00',
+    breadcrumbs: [
+      { name: 'Ana Sayfa', item: '/' },
+      { name: 'Banyo Su Yalıtımı Rehberi', item: '/rehber/izmir-banyo-su-yalitimi-rehberi/' }
+    ]
+  },
+  '/en/': {
+    route: '/en/',
+    role: 'home',
+    lang: 'en',
+    title: 'Bespoke Kitchens & Villa Renovation İzmir | Yeşilay Mutfak',
+    metaDescription: 'Direct-from-workshop custom kitchen cabinets, luxury bathroom vanities, and turnkey villa renovation in İzmir, Çeşme, and Urla since 1998. Book a 3D survey.',
+    image: '/media/hero/hero-slide-1.webp',
+    imageWidth: 1920,
+    imageHeight: 977,
+    publishedAt: '2026-12-10T10:00:00+03:00',
+    modifiedAt: '2026-12-10T10:00:00+03:00',
+    alternates: [
+      { hreflang: 'tr', href: '/' },
+      { hreflang: 'en', href: '/en/' },
+      { hreflang: 'x-default', href: '/' }
+    ],
+    breadcrumbs: [
+      { name: 'Home', item: '/' },
+      { name: 'English', item: '/en/' }
+    ]
+  },
+  '/en/izmir-kitchen-renovation/': {
+    route: '/en/izmir-kitchen-renovation/',
+    role: 'service',
+    lang: 'en',
+    serviceType: 'Custom Kitchen Renovation and Architectural Cabinetry in İzmir',
+    title: 'Custom Kitchen Renovation & Cabinets İzmir | Yeşilay Mutfak',
+    metaDescription: 'Bespoke lacquer, UV acrylic, and solid oak kitchen cabinets manufactured in İzmir. 3D laser survey, Blum hardware, and porcelain countertops.',
+    image: '/images/models/mutfak/mutfak-sakura.webp',
+    imageWidth: 1000,
+    imageHeight: 560,
+    publishedAt: '2026-12-10T10:00:00+03:00',
+    modifiedAt: '2026-12-10T10:00:00+03:00',
+    alternates: [
+      { hreflang: 'tr', href: '/izmir-mutfak-dolabi-imalati/' },
+      { hreflang: 'en', href: '/en/izmir-kitchen-renovation/' },
+      { hreflang: 'x-default', href: '/izmir-mutfak-dolabi-imalati/' }
+    ],
+    breadcrumbs: [
+      { name: 'English', item: '/en/' },
+      { name: 'İzmir Kitchen Renovation', item: '/en/izmir-kitchen-renovation/' }
+    ]
+  },
+  '/en/cesme-urla-villa-renovation/': {
+    route: '/en/cesme-urla-villa-renovation/',
+    role: 'service',
+    lang: 'en',
+    serviceType: 'Turnkey Villa Renovation in Çeşme, Alaçatı and Urla',
+    title: 'Çeşme & Urla Turnkey Villa Renovation | Yeşilay Mutfak',
+    metaDescription: 'Full villa remodeling, stone-house kitchens, and waterproofed bathrooms in Çeşme, Alaçatı, Urla, and Güzelbahçe. Fixed-price contract & 10-year warranty.',
+    image: '/media/real/yesilay-showroom-ic-mekan.webp',
+    imageWidth: 1280,
+    imageHeight: 720,
+    publishedAt: '2026-12-10T10:00:00+03:00',
+    modifiedAt: '2026-12-10T10:00:00+03:00',
+    alternates: [
+      { hreflang: 'tr', href: '/izmir-anahtar-teslim-tadilat/' },
+      { hreflang: 'en', href: '/en/cesme-urla-villa-renovation/' },
+      { hreflang: 'x-default', href: '/izmir-anahtar-teslim-tadilat/' }
+    ],
+    breadcrumbs: [
+      { name: 'English', item: '/en/' },
+      { name: 'Çeşme & Urla Villa Renovation', item: '/en/cesme-urla-villa-renovation/' }
     ]
   }
 };

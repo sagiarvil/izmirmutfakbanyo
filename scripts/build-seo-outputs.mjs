@@ -357,6 +357,10 @@ export function generateSeoArtifacts({ distDir, rootDir, siteOrigin }) {
     "",
   ];
   fs.writeFileSync(path.join(distDir, "robots.txt"), robotsLines.join("\n"), "utf-8");
+  const publicDir = path.join(rootDir, "public");
+  if (fs.existsSync(publicDir)) {
+    fs.writeFileSync(path.join(publicDir, "robots.txt"), robotsLines.join("\n"), "utf-8");
+  }
 
   // 3. dist/feed.xml (Atom 1.0 using real per-page dates)
   const latestLastmod = pageRecords
@@ -450,6 +454,9 @@ export function generateSeoArtifacts({ distDir, rootDir, siteOrigin }) {
     "",
   ];
   fs.writeFileSync(path.join(distDir, "llms.txt"), llmsLines.join("\n"), "utf-8");
+  if (fs.existsSync(publicDir)) {
+    fs.writeFileSync(path.join(publicDir, "llms.txt"), llmsLines.join("\n"), "utf-8");
+  }
 
   const enPages = pageRecords.filter((r) => r.relPath === "/en/" || r.relPath.startsWith("/en/"));
   const llmsEnLines = [
@@ -503,6 +510,9 @@ export function generateSeoArtifacts({ distDir, rootDir, siteOrigin }) {
     "",
   ];
   fs.writeFileSync(path.join(distDir, "llms-en.txt"), llmsEnLines.join("\n"), "utf-8");
+  if (fs.existsSync(publicDir)) {
+    fs.writeFileSync(path.join(publicDir, "llms-en.txt"), llmsEnLines.join("\n"), "utf-8");
+  }
 
   const fullLines = [
     `# ${brand} — Tam İçerik Dizini`,

@@ -1,0 +1,142 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { siteConfig } from "../../../data/siteConfig";
+
+const faqItems = [
+  {
+    question: "Porselen tezgah mı yoksa kuvars (Çimstone / Belenco) tezgah mı daha dayanıklıdır?",
+    answer: "Laminam ve Neolith gibi 12 mm–20 mm sinterlenmiş porselen tezgahlar 250°C üzeri doğrudan sıcak tencere temasına ve UV güneş ışığına tam dayanıklıdır; kuvars tezgahlar ise darbe esnekliği yüksek olsa da ani sıcak tencere temasında termal şok riski taşır."
+  },
+  {
+    question: "Porselen mutfak tezgahı kenarından çatlar mı?",
+    answer: "Porselen çok sert bir malzeme olduğu için evye kesimi, ocak boşluğu ve 45 derece gönyeburun birleşimlerinde doğru destek profili ve CNC su jeti kesimi yapılmazsa kenar darbesine hassas olabilir. Atölyemizde porselen tezgahlar alt tam destek karkası ile monte edilir."
+  },
+  {
+    question: "Açık hava barbekü ve Çeşme-Urla yazlık mutfaklarında hangi tezgah kullanılmalıdır?",
+    answer: "Dış mekân veya yoğun güneş alan verandalarda kuvars reçinesi UV ışınla sararabileceği için mutlaka UV dayanımlı sinterlenmiş porselen tezgah tercih edilmelidir."
+  }
+];
+
+const seo = {
+  title: "Porselen vs Kuvars Mutfak Tezgahı Rehberi | Yeşilay Mutfak",
+  description: "Porselen (Laminam/Neolith) ve kuvars (Çimstone/Belenco) mutfak tezgahlarının ısı, leke, darbe ve maliyet karşılaştırması. Teknik seçim rehberi.",
+  canonical: "https://yesilaymutfak.com/rehber/porselen-vs-kuvars-tezgah/",
+  type: "article" as const,
+  image: "/images/models/mutfak/mutfak-iconica.webp",
+  breadcrumbs: [
+    { name: "Ana Sayfa", url: "/" },
+    { name: "Porselen vs Kuvars Tezgah", url: "/rehber/porselen-vs-kuvars-tezgah/" }
+  ],
+  faqList: faqItems
+};
+---
+
+<Layout seo={seo} activeService="Mutfak Tezgahı Rehberi">
+  <section class="relative bg-[#0E2017] text-white py-16 sm:py-24 overflow-hidden">
+    <img src="/images/models/mutfak/mutfak-iconica.webp" alt="Porselen ve kuvars mutfak tezgahı karşılaştırması" width="1000" height="560" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-35" />
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-8 space-y-5">
+      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
+        <span>/</span>
+        <span class="text-emerald-400">Tezgah Mühendislik Rehberi</span>
+      </nav>
+      <div class="text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-300">
+        Güncelleme: <time datetime="2026-12-10">10 Aralık 2026</time> • Yazar: Cem Yeşilay
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-light text-white tracking-tight leading-[1.15]" style="font-family: 'Playfair Display', Georgia, serif;">
+        Porselen Tezgah mı, Kuvars Tezgah mı? <span class="font-normal">2026 Teknik Karşılaştırma</span>
+      </h1>
+      <p class="text-sm sm:text-base text-stone-200 max-w-3xl leading-relaxed">
+        Özel ölçü mutfak dolabı projesinde bütçenin ve kullanım ömrünün belirleyici kalemlerinden biri tezgah seçimidir. Laminam/Neolith sınıfı sinterlenmiş porselen ile Çimstone/Belenco sınıfı kuvars tezgahları ısı, leke, darbe ve montaj detaylarıyla analiz ettik.
+      </p>
+    </div>
+  </section>
+
+  <article class="py-14 sm:py-20 bg-[#FAF9F6] text-[#1D1D1F]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-8 space-y-12">
+      <section class="space-y-4">
+        <h2 id="tezgah-karsilastirma" class="text-2xl sm:text-3xl font-serif font-bold text-[#1E1810]">
+          Sinterlenmiş Porselen ve Kuvars Tezgah Karşılaştırması
+        </h2>
+        <div class="overflow-x-auto bg-white border border-stone-200 shadow-xs">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead class="bg-[#0E2017] text-white uppercase tracking-wider text-[11px]">
+              <tr>
+                <th class="p-4">Teknik Kriter</th>
+                <th class="p-4">Sinterlenmiş Porselen (Laminam / Neolith)</th>
+                <th class="p-4">Kuvars Kompozit (Çimstone / Belenco)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stone-200 text-[#282421]">
+              <tr>
+                <td class="p-4 font-bold">Doğrudan Isı Dayanımı</td>
+                <td class="p-4">Çok Yüksek: Fırından çıkan sıcak tencere doğrudan konulabilir (sıfır reçine).</td>
+                <td class="p-4">Orta: %7–10 polimer reçine içerdiği için nihale kullanımı zorunludur.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold">Leke &amp; Asit Direnci</td>
+                <td class="p-4">Gözeneksiz (%0.05 su emme); limon, kahve, şarap ve yağ lekesi tutmaz.</td>
+                <td class="p-4">Gözeneksiz yapı; güçlü asit/çamaşır suyu uzun süre bekletilmemelidir.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold">Çizilme &amp; Bıçak Teması</td>
+                <td class="p-4">Mohs 7+ sertlik; yüzeyde bıçak izi kalmaz.</td>
+                <td class="p-4">Yüksek sertlik; ancak kesme tahtası kullanılması önerilir.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold">Güneş / UV Dayanımı</td>
+                <td class="p-4">Tam UV dayanımlı; Çeşme/Urla dış mekân mutfaklarına uygundur.</td>
+                <td class="p-4">İç mekân içindir; doğrudan yoğun güneşte ton değişimi yapabilir.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold">Maliyet &amp; İşçilik</td>
+                <td class="p-4">Üst segment; özel elmas bıçak ve tam karkas destek gerektirir.</td>
+                <td class="p-4">Orta-Üst segment; daha esnek kenar profili ve kolay işçilik.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white p-6 border border-stone-200 space-y-3">
+          <h2 id="ada-mutfaklarda-secim" class="text-xl font-serif font-bold text-[#006039]">Ada Mutfak ve Tezgah Altı Evyede Dikkat Edilmesi Gerekenler</h2>
+          <p class="text-sm text-[#4A443D] leading-relaxed">
+            Geniş ada tezgahlı <a href="/yasam-alanlari-mutfak-modelleri/" class="text-[#006039] font-semibold underline">açık plan yaşam alanı mutfaklarında</a> 30 cm ve üzeri bar çıkıntılarında tezgahın altından çelik destek konsolu geçilmesi şarttır. Tezgah altı evye seçiminde ise porselen tezgahlarda 45° pahlı veya paslanmaz destekli montaj uygulayarak tencere çarpmalarına karşı kenar güvenliği sağlıyoruz.
+          </p>
+        </div>
+        <div class="bg-white p-6 border border-stone-200 space-y-3">
+          <h2 id="butce-ve-teslim" class="text-xl font-serif font-bold text-[#006039]">Bütçe Optimizasyonu ve Tek Elden Teslimat</h2>
+          <p class="text-sm text-[#4A443D] leading-relaxed">
+            Mutfak dolabı ve tezgahın farklı firmalara yaptırılması şantiye takvimini uzatır ve evye/ankastre ölçülerinde uyumsuzluğa yol açar. <a href="/izmir-komple-mutfak-tadilati/" class="text-[#006039] font-semibold underline">Komple mutfak tadilatı</a> hizmetimizde dolap montajının hemen ardından lazer şablon ölçüsü alıp 5–7 iş günü içinde tezgahı tek elden teslim ediyoruz. Güncel metretül rehberi için <a href="/2026-mutfak-dolabi-fiyatlari/" class="text-[#006039] font-semibold underline">fiyat rehberimizi</a> inceleyin.
+          </p>
+        </div>
+      </section>
+
+      <section class="space-y-4">
+        <h2 id="sss" class="text-2xl font-serif font-bold text-[#1E1810]">Sık Sorulan Sorular</h2>
+        <div class="space-y-3">
+          {faqItems.map((item) => (
+            <details class="bg-white border border-stone-200 p-5">
+              <summary class="font-bold text-sm sm:text-base text-[#1E1810] cursor-pointer list-none flex justify-between items-center">
+                <span>{item.question}</span>
+                <span class="text-[#006039] font-bold">+</span>
+              </summary>
+              <p class="mt-3 text-sm text-[#4A443D] leading-relaxed">{item.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <section class="bg-[#0E2017] text-white p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div class="space-y-2">
+          <h2 id="teklif-al" class="text-xl sm:text-2xl font-serif font-bold">Mutfak Planınıza Göre Tezgah &amp; Dolap Teklifi Alın</h2>
+          <p class="text-xs sm:text-sm text-stone-300">Ücretsiz lazer rölöve ve 3D çizim için tek hattan bize ulaşın.</p>
+        </div>
+        <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shrink-0">
+          WhatsApp ile Sor
+        </a>
+      </section>
+    </div>
+  </article>
+</Layout>

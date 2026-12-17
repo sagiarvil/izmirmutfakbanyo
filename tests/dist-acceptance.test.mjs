@@ -70,6 +70,19 @@ check('P1-28: /llms.txt projelendirme ve Markdown bağlantılarını içerir', (
   const text = fs.readFileSync(llmsTxtPath, 'utf-8');
   assert.ok(text.includes('/projelendirme/'));
   assert.ok(text.includes('/projelendirme/index.md'));
+  assert.ok(text.includes('/llms-en.txt'));
+});
+
+check('P1-29: /llms-en.txt, /llms-full.txt, /robots.txt, /sitemap.xml mevcut ve BOM-suz UTF-8', () => {
+  for (const name of ['llms.txt', 'llms-en.txt', 'llms-full.txt', 'robots.txt', 'sitemap.xml']) {
+    const p = path.join(DIST, name);
+    assert.ok(fs.existsSync(p), `${name} missing`);
+    const buf = fs.readFileSync(p);
+    assert.ok(!(buf[0] === 0xef && buf[1] === 0xbb && buf[2] === 0xbf), `${name} has UTF-8 BOM`);
+  }
+  const enText = fs.readFileSync(path.join(DIST, 'llms-en.txt'), 'utf-8');
+  assert.ok(enText.includes('https://yesilaymutfak.com/en/'));
+  assert.ok(enText.includes('https://yesilaymutfak.com/llms.txt'));
 });
 
 check('P0-32: B2B Keşif & Proje Görüşmesi formu mevcut', () => {

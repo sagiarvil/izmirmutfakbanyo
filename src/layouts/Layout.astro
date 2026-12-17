@@ -20,10 +20,11 @@ const normalizedRoute = rawPathname.endsWith(".html")
     : `${rawPathname.replace(/\/$/, "")}/`;
 const resolvedModifiedDate =
   SEO_REGISTRY[normalizedRoute]?.modifiedAt || seo.modifiedTime || "2026-12-01";
+const resolvedLang = SEO_REGISTRY[normalizedRoute]?.lang || seo.lang || "tr";
 ---
 
 <!doctype html>
-<html lang="tr" class="scroll-smooth overflow-x-hidden bg-[#FAF9F6] text-[#1D1D1F]">
+<html lang={resolvedLang} class="scroll-smooth overflow-x-hidden bg-[#FAF9F6] text-[#1D1D1F]">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, minimum-scale=1, maximum-scale=5" />
@@ -51,9 +52,9 @@ const resolvedModifiedDate =
     <meta name="format-detection" content="telephone=yes" />
     <meta name="theme-color" content="#FAF9F6" />
 
-    <!-- Alpine.js 3.x with Collapse Plugin (Declarative Reactive UI Engine) -->
-    <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.14.8/dist/cdn.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.8/dist/cdn.min.js"></script>
+    <!-- Alpine.js 3.x with Collapse Plugin (Local Self-Hosted Bundle) -->
+    <script defer src="/assets/alpine-collapse.min.js"></script>
+    <script defer src="/assets/alpine.min.js"></script>
   </head>
   <body class="min-h-screen flex flex-col font-sans architect-grid-bg text-[#1D1D1F] overflow-x-hidden antialiased selection:bg-[#006039] selection:text-white">
     <Header activeService={activeService} />

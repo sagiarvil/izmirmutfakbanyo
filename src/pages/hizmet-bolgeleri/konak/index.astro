@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import DistrictTechnicalMatrix from "../../../components/DistrictTechnicalMatrix.astro";
 import WhatsappTopicQr from "../../../components/WhatsappTopicQr.astro";
 
 const faqItems = [
@@ -34,7 +35,7 @@ const seo = {
 <Layout seo={seo} activeService="Konak Mutfak Tadilatı">
   <!-- HERO BÖLÜMÜ -->
   <section class="relative bg-[#0E2017] text-white py-20 sm:py-28 overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center opacity-85" style="background-image: url('/media/projeler/proje-04.webp');"></div>
+    <img src="/media/projeler/proje-04.webp" alt="Konak & Göztepe Mutfak Tadilatı" width="882" height="750" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-85" />
     <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(10, 26, 18, 0.92), rgba(10, 26, 18, 0.50), rgba(10, 26, 18, 0.65));"></div>
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
@@ -52,7 +53,7 @@ const seo = {
         Konak &amp; Göztepe Mutfak Tadilatı <br /><span class="font-normal">Yüksek Tavan ve Koridor Planlara Özel İmalat</span>
       </h1>
 
-      <p data-answer-capsule="true" class="text-sm sm:text-base text-stone-200 font-light leading-relaxed max-w-3xl">
+      <p class="text-sm sm:text-base text-stone-200 font-light leading-relaxed max-w-3xl">
         Yeşilay Mutfak olarak Konak, Göztepe, Alsancak ve Güzelyalı dairelerinin yüksek tavanlı, kolon çıkıntılı ve dar koridorlu mimarisine özel 18 mm E1 neme dayanıklı MDF-Lam dolapları Buca atölyemizde CNC gönyeli üretiyor, tesisat dahil 10 yıl garantili teslim ediyoruz.
       </p>
 
@@ -198,4 +199,5 @@ const seo = {
       </div>
     </div>
   </section>
+  <DistrictTechnicalMatrix districtKey="konak" />
 </Layout>

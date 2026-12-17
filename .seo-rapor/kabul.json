@@ -1,7 +1,7 @@
 {
   "contract": "SEO_AEO_GEO_v2.0_2026-12-07",
-  "run_id": "6679eb595b55",
-  "utc": "2026-12-07T19:25:28+00:00",
+  "run_id": "d582db92332e",
+  "utc": "2026-12-17T18:38:42+00:00",
   "mode": "preview",
   "canonical_origin": "https://yesilaymutfak.com",
   "outcome": "TEST_VERIFIED",
@@ -15,10 +15,10 @@
     "http": {
       "status": "GEÇTİ",
       "counts": {
-        "E": 32,
-        "S": 32,
-        "H": 32,
-        "reachable_from_root": 32
+        "E": 39,
+        "S": 39,
+        "H": 39,
+        "reachable_from_root": 39
       },
       "set_diffs": {
         "E_minus_S": [],
@@ -28,8 +28,8 @@
     },
     "browser": {
       "status": "GEÇTİ",
-      "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-mac-arm64/chrome-headless-shell",
-      "tested_count": 32,
+      "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+      "tested_count": 39,
       "e2e_flows": {
         "home_whatsapp_cta": {
           "passed": true,
@@ -65,9 +65,9 @@
   },
   "coverage": {
     "equations": {
-      "E": 32,
-      "S": 32,
-      "H": 32,
+      "E": 39,
+      "S": 39,
+      "H": 39,
       "E_minus_S": [],
       "S_minus_E": [],
       "E_minus_H": []
@@ -146,11 +146,11 @@
       {
         "template": "service_page",
         "locale": "tr",
-        "expected": 6,
-        "in_sitemap": 6,
-        "http_passed": 6,
-        "nav_reachable": 6,
-        "browser_tested": 6,
+        "expected": 13,
+        "in_sitemap": 13,
+        "http_passed": 13,
+        "nav_reachable": 13,
+        "browser_tested": 13,
         "missing": 0
       },
       {
@@ -181,7 +181,7 @@
       "kontrol": "K01-A",
       "baslik": "URL envanteri mutabakatı (E−S, S−E, E−H)",
       "durum": "GEÇTİ",
-      "kanit": "E=32, S=32, H=32"
+      "kanit": "E=39, S=39, H=39"
     },
     {
       "kontrol": "K01-B",
@@ -205,7 +205,7 @@
       "kontrol": "K03-A",
       "baslik": "HTTP 200 ve self-canonical hedef eşliği",
       "durum": "GEÇTİ",
-      "kanit": "H=32"
+      "kanit": "H=39"
     },
     {
       "kontrol": "K03-B",
@@ -223,7 +223,7 @@
       "kontrol": "K04-B",
       "baslik": "Yetim sayfalar (kökten erişim)",
       "durum": "GEÇTİ",
-      "kanit": "32/32"
+      "kanit": "39/39"
     },
     {
       "kontrol": "K05-A",
@@ -277,7 +277,7 @@
       "kontrol": "K09-A",
       "baslik": "Sitemap kapsamı (E−S = ∅, gerçek lastmod)",
       "durum": "GEÇTİ",
-      "kanit": "S=32"
+      "kanit": "S=39"
     },
     {
       "kontrol": "K09-B",
@@ -301,7 +301,7 @@
       "kontrol": "K11-A",
       "baslik": "Mobil & masaüstü tarayıcı müşteri yolu",
       "durum": "GEÇTİ",
-      "kanit": "tested=32/32"
+      "kanit": "tested=39/39"
     },
     {
       "kontrol": "K11-B",

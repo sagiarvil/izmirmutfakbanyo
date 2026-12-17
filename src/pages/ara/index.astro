@@ -1,0 +1,158 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import tasarimlar from "../../data/tasarimlarData.json";
+import coffeeProducts from "../../data/coffee-products.json";
+import { SEO_REGISTRY } from "../../seo/registry";
+
+const seo = {
+  title: "Site İçi Arama | Yeşilay Mutfak",
+  description: "Yeşilay Mutfak özel ölçü mutfak dolabı modelleri, kahve köşeleri, hizmet bölgeleri ve teknik rehberler içinde arama yapın.",
+  canonical: "https://yesilaymutfak.com/ara/",
+  noindex: true
+};
+
+const searchIndex = [
+  ...Object.values(SEO_REGISTRY)
+    .filter((p) => p.role !== "noindex")
+    .map((p) => ({
+      title: p.title.split("|")[0].trim(),
+      description: p.metaDescription,
+      url: p.route,
+      type: p.lang === "en" ? "English" : "Sayfa & Rehber",
+      image: p.image
+    })),
+  ...tasarimlar.map((t) => ({
+    title: `${t.modelNo} — ${t.fullTitle ? t.fullTitle.split("(")[0].trim() : t.title}`,
+    description: `${t.category} • ${t.specs}`,
+    url: `/tasarimlar/?q=${encodeURIComponent(t.modelNo)}`,
+    type: t.category,
+    image: t.img
+  })),
+  ...coffeeProducts.map((c) => ({
+    title: `${c.id} — ${c.title}`,
+    description: `${c.categoryLabel} • ${c.architectureNote}`,
+    url: `/kahve-kosesi-modelleri/#${c.anchor}`,
+    type: "Kahve Köşesi",
+    image: c.main_image
+  }))
+];
+---
+
+<Layout seo={seo} activeService="Arama">
+  <section class="bg-[#F8F7F3] border-b border-stone-200 py-14 px-4 sm:px-8">
+    <div class="max-w-4xl mx-auto text-center space-y-4">
+      <nav class="flex items-center justify-center gap-2 text-xs font-semibold text-stone-500 uppercase tracking-widest" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-[#006039] transition">Ana Sayfa</a>
+        <span>/</span>
+        <span class="text-[#006039]">Site İçi Arama</span>
+      </nav>
+      <h1 class="text-3xl sm:text-5xl font-serif font-bold text-[#1E1810] tracking-tight">
+        Mutfak, Banyo &amp; Tadilat Arama Motoru
+      </h1>
+      <p class="text-sm text-stone-600 max-w-2xl mx-auto">
+        137+ özel imalat tasarım modeli, 60 kahve köşesi ünitesi, 8 İzmir hizmet bölgesi ve teknik rehberlerimiz arasında anında arama yapın.
+      </p>
+
+      <form id="siteSearchForm" action="/ara/" method="get" class="max-w-xl mx-auto pt-3 flex gap-2">
+        <input
+          type="search"
+          id="siteSearchInput"
+          name="q"
+          placeholder="Örn: Ada mutfak, Bornova, Lake, MODEL-1-3, Porselen..."
+          class="flex-1 px-4 py-3 bg-white border border-stone-300 text-sm text-stone-900 focus:outline-none focus:border-[#006039]"
+        />
+        <button type="submit" class="px-6 py-3 bg-[#006039] text-white text-xs font-bold uppercase tracking-widest hover:bg-[#00482B] transition">
+          Ara
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <section class="py-12 px-4 sm:px-8 bg-white min-h-[45vh]">
+    <div class="max-w-5xl mx-auto space-y-6">
+      <div id="searchSummary" class="text-xs font-semibold uppercase tracking-widest text-stone-500"></div>
+      <div id="searchResults" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </div>
+  </section>
+
+  <script id="search-index-data" type="application/json" set:html={JSON.stringify(searchIndex)}></script>
+  <script is:inline>
+    (function () {
+      const raw = document.getElementById("search-index-data");
+      if (!raw) return;
+      const items = JSON.parse(raw.textContent || "[]");
+      const input = document.getElementById("siteSearchInput");
+      const summary = document.getElementById("searchSummary");
+      const container = document.getElementById("searchResults");
+
+      function norm(s) {
+        return String(s || "")
+          .replace(/İ/g, "i")
+          .replace(/I/g, "ı")
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "");
+      }
+
+      function render(q) {
+        const nq = norm(q.trim());
+        const matches = nq
+          ? items.filter((it) => norm(it.title + " " + it.description + " " + it.type).includes(nq))
+          : items.slice(0, 12);
+
+        summary.textContent = nq
+          ? `"${q}" için ${matches.length} sonuç bulundu`
+          : `Öne çıkan ${matches.length} sayfa ve model`;
+
+        container.innerHTML = "";
+        if (!matches.length) {
+          container.innerHTML = '<p class="text-sm text-stone-600 col-span-2">Eşleşen sonuç bulunamadı. Farklı bir anahtar kelime deneyin veya 0532 426 17 88 üzerinden doğrudan mimarımıza ulaşın.</p>';
+          return;
+        }
+        matches.slice(0, 30).forEach((m) => {
+          const card = document.createElement("a");
+          card.href = m.url;
+          card.className = "flex gap-4 p-4 border border-stone-200 hover:border-[#006039] bg-[#FAF9F6] transition group";
+
+          const img = document.createElement("img");
+          img.src = m.image;
+          img.alt = m.title;
+          img.width = 96;
+          img.height = 72;
+          img.loading = "lazy";
+          img.className = "w-24 h-18 object-cover shrink-0 bg-stone-200";
+
+          const body = document.createElement("div");
+          body.className = "min-w-0 space-y-1";
+
+          const badge = document.createElement("span");
+          badge.className = "text-[10px] font-bold uppercase tracking-widest text-[#006039]";
+          badge.textContent = m.type;
+
+          const h2 = document.createElement("h2");
+          h2.className = "text-sm font-bold text-[#1E1810] group-hover:text-[#006039] truncate";
+          h2.textContent = m.title;
+
+          const p = document.createElement("p");
+          p.className = "text-xs text-stone-600 line-clamp-2";
+          p.textContent = m.description;
+
+          body.appendChild(badge);
+          body.appendChild(h2);
+          body.appendChild(p);
+          card.appendChild(img);
+          card.appendChild(body);
+          container.appendChild(card);
+        });
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const qInit = params.get("q") || "";
+      if (input) {
+        input.value = qInit;
+        input.addEventListener("input", () => render(input.value));
+      }
+      render(qInit);
+    })();
+  </script>
+</Layout>

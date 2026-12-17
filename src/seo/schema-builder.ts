@@ -85,14 +85,22 @@ export function buildCompleteJsonLdGraph(
     sameAs: [siteConfig.socials.instagram, siteConfig.googleMapsUrl]
   };
 
-  // 2. WebSite
+  // 2. WebSite (with SearchAction for Sitelinks Searchbox)
   const websiteNode: Record<string, unknown> = {
     '@type': 'WebSite',
     '@id': `${origin}/#website`,
     url: `${origin}/`,
     name: siteConfig.name,
     publisher: { '@id': `${origin}/#organization` },
-    inLanguage: 'tr-TR'
+    inLanguage: page.lang === 'en' ? 'en-US' : 'tr-TR',
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: `${origin}/ara/?q={search_term_string}`
+      },
+      'query-input': 'required name=search_term_string'
+    }
   };
 
   // 3. Primary ImageObject (Google Lens & License Metadata)
@@ -166,7 +174,7 @@ export function buildCompleteJsonLdGraph(
     ],
     datePublished,
     dateModified,
-    inLanguage: 'tr-TR'
+    inLanguage: page.lang === 'en' ? 'en-US' : 'tr-TR'
   };
 
   // 7. Sayfa Rolüne Göre Ana Şema
@@ -248,7 +256,7 @@ export function buildCompleteJsonLdGraph(
       author: { '@id': `${origin}/#author` },
       publisher: { '@id': `${origin}/#organization` },
       mainEntityOfPage: { '@id': `${pageUrl}#webpage` },
-      inLanguage: 'tr-TR'
+      inLanguage: page.lang === 'en' ? 'en-US' : 'tr-TR'
     });
   }
 

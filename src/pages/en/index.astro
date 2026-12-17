@@ -1,0 +1,136 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { siteConfig } from "../../data/siteConfig";
+
+const faqItems = [
+  {
+    question: "Do you manufacture custom kitchen cabinets directly in İzmir without intermediaries?",
+    answer: "Yes. Since 1998, Yeşilay Mutfak has manufactured custom-sized kitchen cabinets, bathroom vanities, and built-in wardrobes in our own Buca Adatepe workshop using 18 mm E1 moisture-resistant MDF-Lam and Austrian Blum soft-close hardware."
+  },
+  {
+    question: "Do you provide turnkey villa renovation for foreign homeowners in Çeşme, Urla, and Güzelbahçe?",
+    answer: "Yes. We manage the entire renovation lifecycle—3D architectural design, plumbing and electrical rewiring, porcelain tiling, custom cabinetry, and sintered stone countertops—under a fixed-budget, fixed-timeline contract with a 10-year workshop warranty."
+  },
+  {
+    question: "How does the 3D laser survey and quotation process work?",
+    answer: "Our in-house interior architect visits your property in İzmir, Çeşme, or Urla for a complimentary laser measurement, prepares photorealistic 3D renders, and provides an itemized transparent proposal before production begins."
+  }
+];
+
+const seo = {
+  lang: "en" as const,
+  title: "Bespoke Kitchens & Villa Renovation İzmir | Yeşilay Mutfak",
+  description: "Direct-from-workshop custom kitchen cabinets, luxury bathroom vanities, and turnkey villa renovation in İzmir, Çeşme, and Urla since 1998. Book a 3D survey.",
+  canonical: "https://yesilaymutfak.com/en/",
+  image: "/media/hero/hero-slide-1.webp",
+  alternates: [
+    { hreflang: "tr", href: "/" },
+    { hreflang: "en", href: "/en/" },
+    { hreflang: "x-default", href: "/" }
+  ],
+  breadcrumbs: [
+    { name: "Home", url: "/" },
+    { name: "English", url: "/en/" }
+  ],
+  faqList: faqItems
+};
+---
+
+<Layout seo={seo} activeService="English Consultation">
+  <section class="relative bg-[#0E2017] text-white py-20 sm:py-28 overflow-hidden">
+    <img src="/media/hero/hero-slide-1.webp" alt="Bespoke kitchen cabinets and architectural interior renovation in İzmir" width="1920" height="977" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-40" />
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-8 space-y-6">
+      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition">Türkçe</a>
+        <span>/</span>
+        <span class="text-emerald-400">English</span>
+      </nav>
+      <span class="inline-block px-3.5 py-1.5 bg-emerald-950/80 border border-emerald-400/40 text-emerald-300 text-[11px] font-black tracking-[0.2em] uppercase">
+        ESTABLISHED 1998 • DIRECT WORKSHOP MANUFACTURING IN İZMİR
+      </span>
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-[1.15]" style="font-family: 'Playfair Display', Georgia, serif;">
+        Bespoke Kitchen Cabinets &amp; <span class="font-normal">Turnkey Villa Renovation in İzmir</span>
+      </h1>
+      <p class="text-sm sm:text-base text-stone-200 max-w-3xl leading-relaxed">
+        Yeşilay Mutfak designs, manufactures, and installs architectural kitchens, marine-grade bathroom vanities, and full residential renovations across İzmir, Çeşme, Alaçatı, Urla, Güzelbahçe, and Karşıyaka—directly from our Buca Adatepe factory with zero middleman markups.
+      </p>
+      <div class="flex flex-wrap gap-4 pt-2">
+        <a href="https://wa.me/905324261788?text=Hello%2C%20I%20would%20like%20to%20request%20a%203D%20kitchen%20or%20villa%20renovation%20consultation%20in%20Izmir." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition">
+          WhatsApp Consultation
+        </a>
+        <a href="tel:+905324261788" class="px-8 py-3.5 border border-stone-400 text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-stone-950 transition">
+          +90 532 426 17 88
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 sm:py-20 bg-[#FAF9F6] text-[#1D1D1F]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 space-y-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-7 border border-stone-200 space-y-3">
+          <h2 id="custom-kitchens" class="text-xl font-serif font-bold text-[#006039]">Custom Kitchen Manufacturing</h2>
+          <p class="text-sm text-[#4A443D] leading-relaxed">
+            Precision CNC-cut 18 mm E1 moisture-resistant MDF-Lam carcasses, two-component Italian polyurethane silk-matte lacquer or UV scratch-resistant acrylic fronts, and Austrian Blum soft-close hinges and drawer runners.
+          </p>
+          <a href="/en/izmir-kitchen-renovation/" class="inline-block text-xs font-bold uppercase tracking-wider text-[#006039] underline">Explore Kitchen Specs →</a>
+        </div>
+        <div class="bg-white p-7 border border-stone-200 space-y-3">
+          <h2 id="villa-renovation" class="text-xl font-serif font-bold text-[#006039]">Çeşme &amp; Urla Villa Renovation</h2>
+          <p class="text-sm text-[#4A443D] leading-relaxed">
+            End-to-end summer home and stone villa remodeling before seasonal construction bans take effect. Fixed-price contracts covering plumbing, electrical, waterproofing, 60×120 porcelain ceramics, and custom millwork.
+          </p>
+          <a href="/en/cesme-urla-villa-renovation/" class="inline-block text-xs font-bold uppercase tracking-wider text-[#006039] underline">Explore Villa Turnkey →</a>
+        </div>
+        <div class="bg-white p-7 border border-stone-200 space-y-3">
+          <h2 id="commercial-fitout" class="text-xl font-serif font-bold text-[#006039]">Commercial Fit-Out (B2B)</h2>
+          <p class="text-sm text-[#4A443D] leading-relaxed">
+            Architectural millwork, reception counters, and turnkey interior fit-out for clinics, boutiques, offices, and cafés across İzmir. Dedicated commercial project line: +90 544 634 83 44.
+          </p>
+          <a href="/projelendirme/" class="inline-block text-xs font-bold uppercase tracking-wider text-[#006039] underline">View Commercial Portfolio →</a>
+        </div>
+      </div>
+
+      <section class="bg-white p-8 border border-stone-200 space-y-4">
+        <h2 id="engineering-standards" class="text-2xl font-serif font-bold text-[#1E1810]">
+          Engineering &amp; Material Standards Built for Aegean Coastal Humidity
+        </h2>
+        <p class="text-sm sm:text-base text-[#4A443D] leading-relaxed">
+          Coastal homes in Çeşme, Alaçatı, Urla, Narlıdere, and Bostanlı face high summer humidity and winter thermal shifts. Standard particleboard (chipboard) cabinets swell rapidly around sinks and dishwashers. At Yeşilay Mutfak, every cabinet is built from E1-certified 18 mm MDF-Lam (with green marine-grade MDF in wet zones), aluminum sink-base drip shields, and sintered porcelain (Laminam/Neolith) or quartz (Çimstone/Belenco) countertops.
+        </p>
+        <div class="overflow-x-auto pt-2">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead class="bg-[#0E2017] text-white uppercase tracking-wider text-[11px]">
+              <tr>
+                <th class="p-3.5">Component</th>
+                <th class="p-3.5">Yeşilay Mutfak Standard</th>
+                <th class="p-3.5">Warranty</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stone-200">
+              <tr><td class="p-3.5 font-bold">Cabinet Carcass</td><td class="p-3.5">18 mm E1 Moisture-Resistant MDF-Lam &amp; Marine MDF</td><td class="p-3.5">10 Years Workshop Warranty</td></tr>
+              <tr><td class="p-3.5 font-bold">Hardware</td><td class="p-3.5">Blum Soft-Close Hinges &amp; Concealed Tandembox Runners</td><td class="p-3.5">Manufacturer Lifetime Spec</td></tr>
+              <tr><td class="p-3.5 font-bold">Front Finishes</td><td class="p-3.5">2K Polyurethane Silk-Matte Lacquer, UV Acrylic, Solid Oak</td><td class="p-3.5">UV Non-Yellowing Spec</td></tr>
+              <tr><td class="p-3.5 font-bold">Showroom &amp; Factory</td><td class="p-3.5">Gaziler Mah. 1084/2 Sk. No: 1/A, Buca, İzmir ({siteConfig.email})</td><td class="p-3.5">Mon–Sat 09:00–19:30</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="space-y-4">
+        <h2 id="faq" class="text-2xl font-serif font-bold text-[#1E1810]">Frequently Asked Questions</h2>
+        <div class="space-y-3">
+          {faqItems.map((item) => (
+            <details class="bg-white border border-stone-200 p-5">
+              <summary class="font-bold text-sm sm:text-base text-[#1E1810] cursor-pointer list-none flex justify-between items-center">
+                <span>{item.question}</span>
+                <span class="text-[#006039] font-bold">+</span>
+              </summary>
+              <p class="mt-3 text-sm text-[#4A443D] leading-relaxed">{item.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    </div>
+  </section>
+</Layout>

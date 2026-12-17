@@ -694,7 +694,8 @@ def run_http_and_content_audit(
         if "noindex" in robots_meta:
             http_errors.append(f"{can_url} içinde beklenmeyen noindex etiketi")
 
-        if not parser.has_doctype or not parser.has_utf8 or not parser.html_lang.lower().startswith("tr"):
+        expected_html_lang = "en" if urlparse(can_url).path.startswith("/en") else "tr"
+        if not parser.has_doctype or not parser.has_utf8 or not parser.html_lang.lower().startswith(expected_html_lang):
             head_errors.append(f"{can_url} DOCTYPE/UTF-8/lang eksik")
         vp = parser.viewport.lower().replace(" ", "")
         if "width=device-width" not in vp or "user-scalable=no" in vp or "maximum-scale=1" in vp:

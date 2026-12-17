@@ -1,0 +1,147 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { siteConfig } from "../../../data/siteConfig";
+
+const faqItems = [
+  {
+    question: "Komple mutfak tadilatı toplamda kaç iş günü sürer?",
+    answer: "Kırım, sıhhi/elektrik tesisat revizyonu, şap, duvar-zemin seramik ve alçı-boya işleri ortalama 10–14 iş günü sürer. Atölyemizde eşzamanlı üretilen özel ölçü dolapların montajı 2–3 gün, porselen/kuvars tezgah ölçüm ve montajı ise 5–7 gün içinde tamamlanır."
+  },
+  {
+    question: "Dolap ölçüsü kırımdan önce mi yoksa sıva ve seramikten sonra mı alınır?",
+    answer: "Ön bütçe ve 3D yerleşim kırımdan önce planlanır; ancak milimetrik CNC kesim için nihai lazer rölöve mutlaka duvar alçısı, sıva ve zemin şap/seramik kotları bittikten sonra alınır."
+  },
+  {
+    question: "Eski mutfakta priz ve su gideri yerleri değişebilir mi?",
+    answer: "Evet. Ankastre fırın, bulaşık makinesi, davlumbaz ve kahve köşesi gizli priz hatları 3D projeye göre yeniden çekilir; her cihaz için bağımsız sigorta ve topraklama hattı planlanır."
+  }
+];
+
+const seo = {
+  title: "Mutfak Tadilatı Süreci & Şantiye Kontrol Listesi | Yeşilay Mutfak",
+  description: "Adım adım mutfak tadilatı takvimi: kırım, tesisat, elektrik, şap, lazer rölöve, dolap montajı ve tezgah teslimi kontrol listesi.",
+  canonical: "https://yesilaymutfak.com/rehber/mutfak-tadilati-sureci-kontrol-listesi/",
+  type: "article" as const,
+  image: "/media/real/yesilay-showroom-ic-mekan.webp",
+  breadcrumbs: [
+    { name: "Ana Sayfa", url: "/" },
+    { name: "Mutfak Tadilatı Kontrol Listesi", url: "/rehber/mutfak-tadilati-sureci-kontrol-listesi/" }
+  ],
+  faqList: faqItems
+};
+---
+
+<Layout seo={seo} activeService="Mutfak Tadilatı Süreci">
+  <section class="relative bg-[#0E2017] text-white py-16 sm:py-24 overflow-hidden">
+    <img src="/media/real/yesilay-showroom-ic-mekan.webp" alt="Anahtar teslim mutfak tadilatı şantiye kontrol süreci" width="1280" height="720" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-35" />
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-8 space-y-5">
+      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
+        <span>/</span>
+        <span class="text-emerald-400">Şantiye Süreç Rehberi</span>
+      </nav>
+      <div class="text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-300">
+        Güncelleme: <time datetime="2026-12-10">10 Aralık 2026</time> • Yazar: Cem Yeşilay
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-light text-white tracking-tight leading-[1.15]" style="font-family: 'Playfair Display', Georgia, serif;">
+        Mutfak Tadilatı Süreci: <span class="font-normal">Adım Adım Şantiye Kontrol Listesi</span>
+      </h1>
+      <p class="text-sm sm:text-base text-stone-200 max-w-3xl leading-relaxed">
+        Mutfak yenilemede gecikmelerin ve ek maliyetlerin %80'i yanlış iş sıralamasından kaynaklanır. İzmir'de 2.850+ projede uyguladığımız sözleşmeli şantiye takvimini ve her aşamada kontrol etmeniz gereken kritik teknik noktaları paylaşıyoruz.
+      </p>
+    </div>
+  </section>
+
+  <article class="py-14 sm:py-20 bg-[#FAF9F6] text-[#1D1D1F]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-8 space-y-12">
+      <section class="space-y-4">
+        <h2 id="asama-takvimi" class="text-2xl sm:text-3xl font-serif font-bold text-[#1E1810]">
+          6 Aşamalı Anahtar Teslim Mutfak Tadilatı Takvimi
+        </h2>
+        <div class="overflow-x-auto bg-white border border-stone-200 shadow-xs">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead class="bg-[#0E2017] text-white uppercase tracking-wider text-[11px]">
+              <tr>
+                <th class="p-4">Aşama</th>
+                <th class="p-4">Yapılan İşler</th>
+                <th class="p-4">Kritik Kontrol Noktası</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stone-200 text-[#282421]">
+              <tr>
+                <td class="p-4 font-bold">1. 3D Proje &amp; Sözleşme</td>
+                <td class="p-4">Ön rölöve, ankastre yerleşimi, malzeme ve sabit bütçe sözleşmesi.</td>
+                <td class="p-4">Buzdolabı, fırın ve bulaşık makinesi net kasa ölçüleri projeye işlenir.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold">2. Kırım &amp; Moloz Tahliyesi</td>
+                <td class="p-4">Eski dolap, tezgah, fayans ve zemin kaplamalarının sökümü.</td>
+                <td class="p-4">Bina asansör/merdiven koruma örtüsü ve belediye moloz çuvalı prosedürü.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold">3. Sıhhi &amp; Elektrik Tesisatı</td>
+                <td class="p-4">PPRC temiz su, PVC gider, topraklı priz ve LED şerit trafosu hatları.</td>
+                <td class="p-4">Bulaşık makinesi arkası değil yan dolap içine vana/priz yerleşimi (sıfır çıkıntı).</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold">4. Şap, Sıva &amp; Zemin</td>
+                <td class="p-4">Lazer terazi ile şap, duvar gönyeleme, seramik veya parke uygulaması.</td>
+                <td class="p-4">90° köşe gönyesi ve terazi kontrolü sonrası nihai CNC lazer ölçüsü alınır.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold">5. Dolap İmalatı &amp; Montaj</td>
+                <td class="p-4">Buca Adatepe atölyesinde CNC kesim, bantlama, boya ve yerinde montaj.</td>
+                <td class="p-4">Blum fren ayarları, duvar ankrajı ve tezgah altı karkas terazisi.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold">6. Tezgah &amp; Son Teslim</td>
+                <td class="p-4">Porselen/kuvars tezgah montajı, evye silikonu ve ankastre bağlantısı.</td>
+                <td class="p-4">10 yıl atölye garanti belgesi ve su/elektrik sızdırmazlık testi.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white p-6 border border-stone-200 space-y-3">
+          <h2 id="tesisat-hatalari" class="text-xl font-serif font-bold text-[#006039]">En Sık Yapılan Tesisat Hataları</h2>
+          <p class="text-sm text-[#4A443D] leading-relaxed">
+            Piyasadaki tadilatların önemli bir kısmında prizler ve su vanaları doğrudan bulaşık makinesi veya ankastre fırının tam arkasına denk getirilir; bu durum cihazların 4–5 cm öne taşmasına yol açar. <a href="/izmir-komple-mutfak-tadilati/" class="text-[#006039] font-semibold underline">Komple mutfak tadilatı</a> projelerimizde tüm vana ve prizleri evye alt dolabı içine alarak cihazların dolap yüzeyiyle sıfır hizalanmasını sağlıyoruz.
+          </p>
+        </div>
+        <div class="bg-white p-6 border border-stone-200 space-y-3">
+          <h2 id="sabit-butce" class="text-xl font-serif font-bold text-[#006039]">Sözleşmeli ve Gecikme Tazminatlı Sistem</h2>
+          <p class="text-sm text-[#4A443D] leading-relaxed">
+            Tüm tadilat kalemlerini tek bir teknik ekipte topladığımız için taşeronlar arası bekleme süresi oluşmaz. Büyük ölçekli daire ve villa dönüşümleri için <a href="/izmir-anahtar-teslim-tadilat/" class="text-[#006039] font-semibold underline">anahtar teslim tadilat</a> ve <a href="/izmir-komple-daire-tadilati/" class="text-[#006039] font-semibold underline">komple daire yenileme</a> sayfalarımızı inceleyebilirsiniz.
+          </p>
+        </div>
+      </section>
+
+      <section class="space-y-4">
+        <h2 id="sss" class="text-2xl font-serif font-bold text-[#1E1810]">Sık Sorulan Sorular</h2>
+        <div class="space-y-3">
+          {faqItems.map((item) => (
+            <details class="bg-white border border-stone-200 p-5">
+              <summary class="font-bold text-sm sm:text-base text-[#1E1810] cursor-pointer list-none flex justify-between items-center">
+                <span>{item.question}</span>
+                <span class="text-[#006039] font-bold">+</span>
+              </summary>
+              <p class="mt-3 text-sm text-[#4A443D] leading-relaxed">{item.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <section class="bg-[#0E2017] text-white p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div class="space-y-2">
+          <h2 id="kesif-randevu" class="text-xl sm:text-2xl font-serif font-bold">Ücretsiz Şantiye Keşfi ve Takvim Planlaması</h2>
+          <p class="text-xs sm:text-sm text-stone-300">Mutfak planınızı gönderin, net iş takvimi ve kalem kalem bütçe çıkaralım.</p>
+        </div>
+        <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shrink-0">
+          WhatsApp Keşif İste
+        </a>
+      </section>
+    </div>
+  </article>
+</Layout>

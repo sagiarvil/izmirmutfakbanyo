@@ -17,9 +17,15 @@ export interface FaqInput {
   readonly answer: string;
 }
 
+export interface AlternateLinkInput {
+  readonly hreflang: string;
+  readonly href: string;
+}
+
 export interface SeoPageRecord {
   readonly route: string;
   readonly role: PageSchemaRole;
+  readonly lang?: 'tr' | 'en';
   readonly title: string;
   readonly metaDescription: string;
   readonly image: string;
@@ -31,4 +37,5 @@ export interface SeoPageRecord {
   readonly modifiedAt: string;
   readonly breadcrumbs: readonly BreadcrumbInput[];
   readonly catalogItems?: readonly CatalogItemInput[];
+  readonly alternates?: readonly AlternateLinkInput[];
 }

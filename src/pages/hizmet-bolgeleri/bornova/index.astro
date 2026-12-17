@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import DistrictTechnicalMatrix from "../../../components/DistrictTechnicalMatrix.astro";
 import WhatsappTopicQr from "../../../components/WhatsappTopicQr.astro";
 
 const faqItems = [
@@ -34,7 +35,7 @@ const seo = {
 <Layout seo={seo} activeService="Bornova Mutfak Tadilatı">
   <!-- HERO BÖLÜMÜ -->
   <section class="relative bg-[#0E2017] text-white py-20 sm:py-28 overflow-hidden">
-    <div class="absolute inset-0 bg-cover bg-center opacity-85" style="background-image: url('/media/projeler/proje-03.webp');"></div>
+    <img src="/media/projeler/proje-03.webp" alt="Bornova & Özkanlar Mutfak Tadilatı" width="1200" height="675" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-85" />
     <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(10, 26, 18, 0.92), rgba(10, 26, 18, 0.50), rgba(10, 26, 18, 0.65));"></div>
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
@@ -52,7 +53,7 @@ const seo = {
         Bornova &amp; Özkanlar Mutfak Tadilatı <br /><span class="font-normal">Açık Plan Mutfak ve Komple Ev Renovasyonu</span>
       </h1>
 
-      <p data-answer-capsule="true" class="text-sm sm:text-base text-stone-200 font-light leading-relaxed max-w-3xl">
+      <p class="text-sm sm:text-base text-stone-200 font-light leading-relaxed max-w-3xl">
         Yeşilay Mutfak olarak Bornova, Özkanlar ve Evka 3’teki apartman ve dubleks konutlara Buca Adatepe imalat tesisimizden doğrudan 18 mm E1 MDF-Lam gövdeli, Blum donanımlı özel ölçü mutfak dolapları, TV üniteleri ve anahtar teslim daire tadilatı hizmeti veriyoruz.
       </p>
 
@@ -198,4 +199,5 @@ const seo = {
       </div>
     </div>
   </section>
+  <DistrictTechnicalMatrix districtKey="bornova" />
 </Layout>

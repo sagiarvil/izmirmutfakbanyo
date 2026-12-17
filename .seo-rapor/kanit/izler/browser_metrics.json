@@ -1,5 +1,5 @@
 {
-  "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+  "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell",
   "e2e_flows": {
     "home_whatsapp_cta": {
       "passed": true,
@@ -24,7 +24,7 @@
       "innerWidth": 390,
       "h1Top": 280,
       "cls": 0.0,
-      "domWords": 994,
+      "domWords": 1029,
       "badLocalCount": 0
     },
     {
@@ -34,7 +34,7 @@
       "innerWidth": 390,
       "h1Top": 141.8,
       "cls": 0.0,
-      "domWords": 1159,
+      "domWords": 1194,
       "badLocalCount": 0
     },
     {
@@ -44,7 +44,7 @@
       "innerWidth": 390,
       "h1Top": 172.5,
       "cls": 0.0,
-      "domWords": 844,
+      "domWords": 879,
       "badLocalCount": 0
     },
     {
@@ -54,7 +54,37 @@
       "innerWidth": 390,
       "h1Top": 172.5,
       "cls": 0.0,
-      "domWords": 822,
+      "domWords": 857,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/en/cesme-urla-villa-renovation/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 181,
+      "cls": 0.0,
+      "domWords": 580,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/en/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 256,
+      "cls": 0.0,
+      "domWords": 663,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/en/izmir-kitchen-renovation/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 181,
+      "cls": 0.0,
+      "domWords": 625,
       "badLocalCount": 0
     },
     {
@@ -64,7 +94,7 @@
       "innerWidth": 390,
       "h1Top": 172.5,
       "cls": 0.0,
-      "domWords": 854,
+      "domWords": 889,
       "badLocalCount": 0
     },
     {
@@ -74,7 +104,7 @@
       "innerWidth": 390,
       "h1Top": 326.9,
       "cls": 0.0,
-      "domWords": 1249,
+      "domWords": 1284,
       "badLocalCount": 0
     },
     {
@@ -84,7 +114,7 @@
       "innerWidth": 390,
       "h1Top": 272,
       "cls": 0.0,
-      "domWords": 993,
+      "domWords": 1028,
       "badLocalCount": 0
     },
     {
@@ -94,7 +124,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 712,
+      "domWords": 885,
       "badLocalCount": 0
     },
     {
@@ -104,7 +134,7 @@
       "innerWidth": 390,
       "h1Top": 272.5,
       "cls": 0.0,
-      "domWords": 869,
+      "domWords": 1040,
       "badLocalCount": 0
     },
     {
@@ -114,7 +144,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 808,
+      "domWords": 976,
       "badLocalCount": 0
     },
     {
@@ -124,7 +154,7 @@
       "innerWidth": 390,
       "h1Top": 272,
       "cls": 0.0,
-      "domWords": 807,
+      "domWords": 977,
       "badLocalCount": 0
     },
     {
@@ -134,7 +164,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 734,
+      "domWords": 903,
       "badLocalCount": 0
     },
     {
@@ -144,7 +174,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 691,
+      "domWords": 859,
       "badLocalCount": 0
     },
     {
@@ -154,7 +184,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 803,
+      "domWords": 970,
       "badLocalCount": 0
     },
     {
@@ -164,7 +194,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 803,
+      "domWords": 970,
       "badLocalCount": 0
     },
     {
@@ -174,7 +204,7 @@
       "innerWidth": 390,
       "h1Top": 240,
       "cls": 0.0,
-      "domWords": 992,
+      "domWords": 1027,
       "badLocalCount": 0
     },
     {
@@ -184,7 +214,7 @@
       "innerWidth": 390,
       "h1Top": 141,
       "cls": 0.0,
-      "domWords": 1529,
+      "domWords": 1564,
       "badLocalCount": 0
     },
     {
@@ -194,7 +224,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 1427,
+      "domWords": 1462,
       "badLocalCount": 0
     },
     {
@@ -204,7 +234,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 888,
+      "domWords": 923,
       "badLocalCount": 0
     },
     {
@@ -214,7 +244,7 @@
       "innerWidth": 390,
       "h1Top": 299,
       "cls": 0.0,
-      "domWords": 1095,
+      "domWords": 1130,
       "badLocalCount": 0
     },
     {
@@ -224,7 +254,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 890,
+      "domWords": 925,
       "badLocalCount": 0
     },
     {
@@ -234,7 +264,7 @@
       "innerWidth": 390,
       "h1Top": 256,
       "cls": 0.0,
-      "domWords": 949,
+      "domWords": 984,
       "badLocalCount": 0
     },
     {
@@ -244,7 +274,7 @@
       "innerWidth": 390,
       "h1Top": 156.5,
       "cls": 0.0,
-      "domWords": 984,
+      "domWords": 1019,
       "badLocalCount": 0
     },
     {
@@ -254,7 +284,7 @@
       "innerWidth": 390,
       "h1Top": 299,
       "cls": 0.0,
-      "domWords": 4507,
+      "domWords": 4542,
       "badLocalCount": 0
     },
     {
@@ -264,7 +294,7 @@
       "innerWidth": 390,
       "h1Top": 272,
       "cls": 0.0,
-      "domWords": 1435,
+      "domWords": 1470,
       "badLocalCount": 0
     },
     {
@@ -274,7 +304,7 @@
       "innerWidth": 390,
       "h1Top": 272,
       "cls": 0.0,
-      "domWords": 1539,
+      "domWords": 1574,
       "badLocalCount": 0
     },
     {
@@ -284,7 +314,47 @@
       "innerWidth": 390,
       "h1Top": 187,
       "cls": 0.0,
-      "domWords": 1770,
+      "domWords": 1805,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/rehber/izmir-banyo-su-yalitimi-rehberi/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 218,
+      "cls": 0.0,
+      "domWords": 650,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/rehber/lake-vs-akrilik-mutfak-dolabi/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 218,
+      "cls": 0.0,
+      "domWords": 812,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/rehber/mutfak-tadilati-sureci-kontrol-listesi/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 218,
+      "cls": 0.0,
+      "domWords": 693,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "mobile_390x844",
+      "path": "/rehber/porselen-vs-kuvars-tezgah/",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h1Top": 218,
+      "cls": 0.0,
+      "domWords": 674,
       "badLocalCount": 0
     },
     {
@@ -294,7 +364,7 @@
       "innerWidth": 390,
       "h1Top": 172.5,
       "cls": 0.0,
-      "domWords": 898,
+      "domWords": 933,
       "badLocalCount": 0
     },
     {
@@ -304,7 +374,7 @@
       "innerWidth": 390,
       "h1Top": 117,
       "cls": 0.0,
-      "domWords": 5208,
+      "domWords": 5243,
       "badLocalCount": 0
     },
     {
@@ -314,7 +384,7 @@
       "innerWidth": 390,
       "h1Top": 324,
       "cls": 0.0,
-      "domWords": 5852,
+      "domWords": 5887,
       "badLocalCount": 0
     },
     {
@@ -324,7 +394,7 @@
       "innerWidth": 390,
       "h1Top": 272,
       "cls": 0.0,
-      "domWords": 1513,
+      "domWords": 1548,
       "badLocalCount": 0
     },
     {
@@ -334,7 +404,7 @@
       "innerWidth": 390,
       "h1Top": 172.5,
       "cls": 0.0,
-      "domWords": 903,
+      "domWords": 938,
       "badLocalCount": 0
     },
     {
@@ -344,7 +414,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 1045,
+      "domWords": 1080,
       "badLocalCount": 0
     },
     {
@@ -354,7 +424,7 @@
       "innerWidth": 1440,
       "h1Top": 199.2,
       "cls": 0.0,
-      "domWords": 1236,
+      "domWords": 1271,
       "badLocalCount": 0
     },
     {
@@ -364,7 +434,7 @@
       "innerWidth": 1440,
       "h1Top": 244,
       "cls": 0.0,
-      "domWords": 894,
+      "domWords": 929,
       "badLocalCount": 0
     },
     {
@@ -374,7 +444,37 @@
       "innerWidth": 1440,
       "h1Top": 244,
       "cls": 0.0,
-      "domWords": 873,
+      "domWords": 908,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/en/cesme-urla-villa-renovation/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 236.5,
+      "cls": 0.0,
+      "domWords": 612,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/en/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 311,
+      "cls": 0.0,
+      "domWords": 695,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/en/izmir-kitchen-renovation/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 236.5,
+      "cls": 0.0,
+      "domWords": 657,
       "badLocalCount": 0
     },
     {
@@ -384,7 +484,7 @@
       "innerWidth": 1440,
       "h1Top": 244,
       "cls": 0.0,
-      "domWords": 903,
+      "domWords": 938,
       "badLocalCount": 0
     },
     {
@@ -394,7 +494,7 @@
       "innerWidth": 1440,
       "h1Top": 457.1,
       "cls": 0.0,
-      "domWords": 1299,
+      "domWords": 1334,
       "badLocalCount": 0
     },
     {
@@ -404,7 +504,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 1042,
+      "domWords": 1077,
       "badLocalCount": 0
     },
     {
@@ -414,7 +514,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 761,
+      "domWords": 934,
       "badLocalCount": 0
     },
     {
@@ -424,7 +524,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 919,
+      "domWords": 1090,
       "badLocalCount": 0
     },
     {
@@ -434,7 +534,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 859,
+      "domWords": 1027,
       "badLocalCount": 0
     },
     {
@@ -444,7 +544,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 856,
+      "domWords": 1026,
       "badLocalCount": 0
     },
     {
@@ -454,7 +554,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 783,
+      "domWords": 952,
       "badLocalCount": 0
     },
     {
@@ -464,7 +564,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 740,
+      "domWords": 908,
       "badLocalCount": 0
     },
     {
@@ -474,7 +574,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 851,
+      "domWords": 1018,
       "badLocalCount": 0
     },
     {
@@ -484,7 +584,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 854,
+      "domWords": 1021,
       "badLocalCount": 0
     },
     {
@@ -494,7 +594,7 @@
       "innerWidth": 1440,
       "h1Top": 295,
       "cls": 0.0,
-      "domWords": 1058,
+      "domWords": 1093,
       "badLocalCount": 0
     },
     {
@@ -504,7 +604,7 @@
       "innerWidth": 1440,
       "h1Top": 834.5,
       "cls": 0.0,
-      "domWords": 1581,
+      "domWords": 1616,
       "badLocalCount": 0
     },
     {
@@ -514,7 +614,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 1478,
+      "domWords": 1513,
       "badLocalCount": 0
     },
     {
@@ -524,7 +624,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 939,
+      "domWords": 974,
       "badLocalCount": 0
     },
     {
@@ -534,7 +634,7 @@
       "innerWidth": 1440,
       "h1Top": 354.5,
       "cls": 0.0,
-      "domWords": 1145,
+      "domWords": 1180,
       "badLocalCount": 0
     },
     {
@@ -544,7 +644,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 939,
+      "domWords": 974,
       "badLocalCount": 0
     },
     {
@@ -554,7 +654,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 1000,
+      "domWords": 1035,
       "badLocalCount": 0
     },
     {
@@ -564,7 +664,7 @@
       "innerWidth": 1440,
       "h1Top": 228,
       "cls": 0.0,
-      "domWords": 1035,
+      "domWords": 1070,
       "badLocalCount": 0
     },
     {
@@ -574,7 +674,7 @@
       "innerWidth": 1440,
       "h1Top": 354.5,
       "cls": 0.0,
-      "domWords": 4569,
+      "domWords": 4604,
       "badLocalCount": 0
     },
     {
@@ -584,7 +684,7 @@
       "innerWidth": 1440,
       "h1Top": 327,
       "cls": 0.0,
-      "domWords": 1485,
+      "domWords": 1520,
       "badLocalCount": 0
     },
     {
@@ -594,7 +694,7 @@
       "innerWidth": 1440,
       "h1Top": 327,
       "cls": 0.0,
-      "domWords": 1589,
+      "domWords": 1624,
       "badLocalCount": 0
     },
     {
@@ -604,7 +704,47 @@
       "innerWidth": 1440,
       "h1Top": 1082.5,
       "cls": 0.0,
-      "domWords": 1820,
+      "domWords": 1855,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/rehber/izmir-banyo-su-yalitimi-rehberi/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 273,
+      "cls": 0.0,
+      "domWords": 682,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/rehber/lake-vs-akrilik-mutfak-dolabi/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 273,
+      "cls": 0.0,
+      "domWords": 844,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/rehber/mutfak-tadilati-sureci-kontrol-listesi/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 273,
+      "cls": 0.0,
+      "domWords": 725,
+      "badLocalCount": 0
+    },
+    {
+      "viewport": "desktop_1440x900",
+      "path": "/rehber/porselen-vs-kuvars-tezgah/",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h1Top": 273,
+      "cls": 0.0,
+      "domWords": 706,
       "badLocalCount": 0
     },
     {
@@ -614,7 +754,7 @@
       "innerWidth": 1440,
       "h1Top": 244,
       "cls": 0.0,
-      "domWords": 949,
+      "domWords": 984,
       "badLocalCount": 0
     },
     {
@@ -624,7 +764,7 @@
       "innerWidth": 1440,
       "h1Top": 164.5,
       "cls": 0.0,
-      "domWords": 5257,
+      "domWords": 5292,
       "badLocalCount": 0
     },
     {
@@ -634,7 +774,7 @@
       "innerWidth": 1440,
       "h1Top": 311,
       "cls": 0.0,
-      "domWords": 5899,
+      "domWords": 5934,
       "badLocalCount": 0
     },
     {
@@ -644,7 +784,7 @@
       "innerWidth": 1440,
       "h1Top": 327,
       "cls": 0.0,
-      "domWords": 1564,
+      "domWords": 1599,
       "badLocalCount": 0
     },
     {
@@ -654,7 +794,7 @@
       "innerWidth": 1440,
       "h1Top": 244,
       "cls": 0.0,
-      "domWords": 954,
+      "domWords": 989,
       "badLocalCount": 0
     }
   ]

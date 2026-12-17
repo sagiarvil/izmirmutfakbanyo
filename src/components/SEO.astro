@@ -18,6 +18,8 @@ export interface Props {
   publishedTime?: string;
   modifiedTime?: string;
   heroPreload?: string;
+  lang?: "tr" | "en";
+  alternates?: Array<{ hreflang: string; href: string }>;
 }
 
 const {
@@ -33,7 +35,9 @@ const {
   serviceName,
   publishedTime = "2024-01-15T09:00:00+03:00",
   modifiedTime = "2026-11-26T12:00:00+03:00",
-  heroPreload
+  heroPreload,
+  lang,
+  alternates
 } = Astro.props;
 
 const siteUrl = siteConfig.siteUrl.replace(/\/$/, "");
@@ -91,6 +95,9 @@ if (!noindex) {
     catalogItemsOverride: catalogItems.length > 0 ? catalogItems : undefined
   });
 }
+const resolvedLang = registeredPage?.lang || lang || "tr";
+const resolvedAlternates = registeredPage?.alternates || alternates || [];
+const ogLocale = resolvedLang === "en" ? "en_US" : "tr_TR";
 const mdAlternateUrl = `${siteUrl}${normalizedRoute === "/" ? "/index.md" : `${normalizedRoute}index.md`}`;
 const preloadHref = heroPreload || resolvedImageRel;
 ---
@@ -99,6 +106,9 @@ const preloadHref = heroPreload || resolvedImageRel;
 <meta name="description" content={resolvedDescription} />
 <link rel="canonical" href={canonicalUrl} />
 <meta name="robots" content={robotsContent} />
+{!noindex && resolvedAlternates.map((alt) => (
+  <link rel="alternate" hreflang={alt.hreflang} href={alt.href.startsWith("http") ? alt.href : `${siteUrl}${alt.href}`} />
+))}
 {!noindex && <link rel="alternate" type="text/markdown" href={mdAlternateUrl} />}
 {!noindex && <link rel="alternate" type="application/atom+xml" title="Yeşilay Mutfak Güncellemeler" href={`${siteUrl}/feed.xml`} />}
 {!noindex && preloadHref && <link rel="preload" as="image" href={preloadHref} fetchpriority="high" />}
@@ -111,7 +121,7 @@ const preloadHref = heroPreload || resolvedImageRel;
 <meta property="og:title" content={resolvedTitle} />
 <meta property="og:description" content={resolvedDescription} />
 <meta property="og:image" content={imageUrl} />
-<meta property="og:locale" content="tr_TR" />
+<meta property="og:locale" content={ogLocale} />
 <meta property="og:site_name" content="Yeşilay Mutfak" />
 
 <!-- Twitter Card -->

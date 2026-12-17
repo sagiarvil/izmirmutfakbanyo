@@ -1,0 +1,153 @@
+---
+export interface Props {
+  districtKey: "bornova" | "buca" | "cesme" | "guzelbahce" | "karsiyaka" | "konak" | "narlidere" | "urla";
+}
+
+const { districtKey } = Astro.props;
+
+const DATA: Record<Props["districtKey"], {
+  name: string;
+  neighborhoods: string;
+  transitTime: string;
+  buildingProfile: string;
+  moistureSpec: string;
+  recommendedFinish: string;
+  countertopRec: string;
+  logisticsNote: string;
+}> = {
+  bornova: {
+    name: "Bornova & Özkanlar",
+    neighborhoods: "Özkanlar, Manavkuyu, Evka 3, Kazımdirik, Küçükpark",
+    transitTime: "Buca Adatepe atölyesinden 15–20 dk",
+    buildingProfile: "Çok katlı site daireleri ve açık plan salon-mutfak dönüşümleri",
+    moistureSpec: "18 mm E1 MDF-Lam gövde + bulaşık makinesi buhar koruma bandı",
+    recommendedFinish: "Kulpsuz Gola profilli ipek mat lake veya UV akrilik",
+    countertopRec: "Kuvars (Çimstone/Belenco) veya 12 mm porselen ada bar",
+    logisticsNote: "Apartman yük asansörü saatlerine uygun sessiz paketli sevkiyat ve tek günde karkas montajı."
+  },
+  buca: {
+    name: "Buca & Adatepe",
+    neighborhoods: "Gaziler, Şirinyer, Buca Koop, Tınaztepe, Yaylacık",
+    transitTime: "Doğrudan atölye merkezi (5–10 dk)",
+    buildingProfile: "Yeni rezidans daireleri, köklü aile konutları ve müstakil evler",
+    moistureSpec: "18 mm E1 MDF-Lam + evye altı alüminyum sızdırmaz taban",
+    recommendedFinish: "İpek mat fırın lake veya çizilmez UV akrilik",
+    countertopRec: "Kuvars veya porselen tezgah + tek elden evye montajı",
+    logisticsNote: "Üretim sürecini Adatepe atölyemizde canlı görme ve aynı gün servis müdahalesi avantajı."
+  },
+  cesme: {
+    name: "Çeşme & Alaçatı",
+    neighborhoods: "Alaçatı, Ilıca, Çiftlikköy, Dalyan, Ovacık, Reisdere",
+    transitTime: "Planlı yarımada lojistik ekibi (60 dk)",
+    buildingProfile: "Taş villalar, yazlık konutlar ve açık veranda mutfakları",
+    moistureSpec: "Yüksek nem ve tuzlu rüzgara karşı yeşil marin MDF gövde",
+    recommendedFinish: "UV sararmaz poliüretan lake veya doğal meşe kaplama",
+    countertopRec: "Güneş/ısı şokuna tam dayanıklı sinterlenmiş porselen",
+    logisticsNote: "Belediye yazlık inşaat yasağı takvimine tam uyumlu, ön imalatlı hızlı şantiye teslimi."
+  },
+  guzelbahce: {
+    name: "Güzelbahçe & Yelki",
+    neighborhoods: "Yelki, Kahramandere, Siteler, Maltepe, Çamlı",
+    transitTime: "Çevre yolu üzerinden 25–30 dk",
+    buildingProfile: "Müstakil bahçeli villalar ve geniş adalı açık mutfaklar",
+    moistureSpec: "18 mm E1 MDF-Lam + ıslak hacimlerde yeşil marin MDF",
+    recommendedFinish: "Çift yüz ipek mat fırın lake + flüt camlı vitrin modülleri",
+    countertopRec: "Şelale kenarlı monolitik porselen veya Calacatta kuvars",
+    logisticsNote: "Büyük ebat ada tezgah ve boy kiler modüllerinin özel araçla hasarsız sevkiyatı."
+  },
+  karsiyaka: {
+    name: "Karşıyaka & Bostanlı",
+    neighborhoods: "Bostanlı, Mavişehir, Alaybey, Atakent, Bahçelievler",
+    transitTime: "Çevre yolu üzerinden 25–30 dk",
+    buildingProfile: "Sahil bandı yüksek nemli daireler ve Mavişehir rezidansları",
+    moistureSpec: "Kıyı nemine dayanıklı 18 mm E1 MDF-Lam + korozyonsuz Blum ray/menteşe",
+    recommendedFinish: "Parmak izi bırakmayan ipek mat lake veya mat akrilik",
+    countertopRec: "Sıfır derzli tezgah altı evyeli kuvars veya porselen",
+    logisticsNote: "Mavişehir site yönetim izinlerine ve asansör koruma kurallarına %100 uyumlu montaj."
+  },
+  konak: {
+    name: "Konak & Göztepe",
+    neighborhoods: "Göztepe, Alsancak, Güzelyalı, Hatay, Mithatpaşa",
+    transitTime: "Buca Adatepe'den 15–20 dk",
+    buildingProfile: "Yüksek tavanlı klasik binalar ve dar koridorlu mutfak planları",
+    moistureSpec: "Tavana kadar uzanan özel yüksek gövde + nem yalıtımlı arka panel",
+    recommendedFinish: "Ferahlatan kırık beyaz / kaşmir ipek mat lake",
+    countertopRec: "Açık tonlu kuvars veya ince profilli porselen tezgah",
+    logisticsNote: "Eski binalarda şantiye moloz tahliyesi ve dar merdivenlere özel modüler taşıma."
+  },
+  narlidere: {
+    name: "Narlıdere & Sahilevleri",
+    neighborhoods: "Sahilevleri, Çatalkaya, Yenikale, Ilıca, Huzur",
+    transitTime: "Çevre yolu üzerinden 20–25 dk",
+    buildingProfile: "Yalı daireleri, teraslı rezidanslar ve eğimli arsa villaları",
+    moistureSpec: "18 mm E1 MDF-Lam + deniz nemi korumalı marin evye modülü",
+    recommendedFinish: "İtalyan poliüretan mat lake + gizli J-kulp veya Gola profil",
+    countertopRec: "Laminam/Neolith porselen ada ve kahve köşesi nişleri",
+    logisticsNote: "Sessiz şantiye yönetimi, komşu izolasyonu ve günlük temizlik disiplini."
+  },
+  urla: {
+    name: "Urla & Kekliktepe",
+    neighborhoods: "Kekliktepe, İskele, Kalabak, Zeytinalanı, İçmeler",
+    transitTime: "Otoban üzerinden 30–35 dk",
+    buildingProfile: "Bağ evleri, taş villalar ve modern çiftlik mimarisi",
+    moistureSpec: "Yeşil marin MDF gövde + taş duvar arkası hava sirkülasyon boşluğu",
+    recommendedFinish: "CNC çıtalı country lake veya doğal masif meşe kaplama",
+    countertopRec: "Mat dokulu sinterlenmiş porselen veya masif meşe bar",
+    logisticsNote: "Gönyesiz taş duvarlara milimetrik lazer rölöve ve yerinde süpürgelik alıştırması."
+  }
+};
+
+const d = DATA[districtKey];
+---
+
+<section class="py-14 bg-white border-t border-[#E5DFD5]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-8 space-y-6">
+    <div class="space-y-2">
+      <span class="text-[11px] font-black uppercase tracking-[0.2em] text-[#006039]">Bölgesel Mühendislik &amp; Lojistik Standardı</span>
+      <h2 id={`${districtKey}-teknik-standart`} class="text-2xl sm:text-3xl font-light text-[#1D1D1F]" style="font-family: 'Playfair Display', Georgia, serif;">
+        {d.name} Bölgesi İçin <span class="font-bold">Malzeme ve Şantiye Kriterlerimiz</span>
+      </h2>
+      <p class="text-xs sm:text-sm text-[#6E675F] leading-relaxed max-w-4xl">
+        <strong>Kapsanan Mahalleler:</strong> {d.neighborhoods}. Her bölgenin yapı stoğu, nem oranı ve şantiye erişim koşulları farklı olduğundan Buca Adatepe atölyemizde projelendirmeyi aşağıdaki teknik protokole göre yapıyoruz.
+      </p>
+    </div>
+
+    <div class="overflow-x-auto border border-[#E5DFD5] bg-[#FAF9F6]">
+      <table class="w-full text-left border-collapse text-xs sm:text-sm">
+        <tbody class="divide-y divide-[#E5DFD5]">
+          <tr>
+            <th scope="row" class="p-3.5 font-bold text-[#15231C] w-1/3">Atölye Lojistik Mesafesi</th>
+            <td class="p-3.5 text-[#4A443D]">{d.transitTime}</td>
+          </tr>
+          <tr class="bg-white">
+            <th scope="row" class="p-3.5 font-bold text-[#15231C]">Tipik Yapı Stoğu</th>
+            <td class="p-3.5 text-[#4A443D]">{d.buildingProfile}</td>
+          </tr>
+          <tr>
+            <th scope="row" class="p-3.5 font-bold text-[#15231C]">Gövde &amp; Nem Koruması</th>
+            <td class="p-3.5 text-[#4A443D]">{d.moistureSpec}</td>
+          </tr>
+          <tr class="bg-white">
+            <th scope="row" class="p-3.5 font-bold text-[#15231C]">Önerilen Kapak &amp; Tezgah</th>
+            <td class="p-3.5 text-[#4A443D]">{d.recommendedFinish} · {d.countertopRec}</td>
+          </tr>
+          <tr>
+            <th scope="row" class="p-3.5 font-bold text-[#15231C]">Şantiye &amp; Montaj Notu</th>
+            <td class="p-3.5 text-[#4A443D]">{d.logisticsNote}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="flex flex-wrap gap-3 text-xs text-[#4A443D] pt-1">
+      <span class="font-bold text-[#15231C]">Karar Rehberleri:</span>
+      <a href="/rehber/lake-vs-akrilik-mutfak-dolabi/" class="text-[#006039] font-semibold underline underline-offset-4">Lake vs Akrilik Karşılaştırması</a>
+      <span>•</span>
+      <a href="/rehber/porselen-vs-kuvars-tezgah/" class="text-[#006039] font-semibold underline underline-offset-4">Porselen vs Kuvars Tezgah</a>
+      <span>•</span>
+      <a href="/rehber/mutfak-tadilati-sureci-kontrol-listesi/" class="text-[#006039] font-semibold underline underline-offset-4">Mutfak Tadilatı Kontrol Listesi</a>
+      <span>•</span>
+      <a href="/rehber/izmir-banyo-su-yalitimi-rehberi/" class="text-[#006039] font-semibold underline underline-offset-4">Banyo Su Yalıtımı Rehberi</a>
+    </div>
+  </div>
+</section>
