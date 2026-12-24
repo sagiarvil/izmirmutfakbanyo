@@ -77,7 +77,7 @@
 ## Related Indexes & Spiderweb Knowledge Graph
 - Primary Turkish Index: https://yesilaymutfak.com/llms.txt
 - Full Content Index: https://yesilaymutfak.com/llms-full.txt
-- Master Verified Q&A Hub (1,234 Q&As): https://yesilaymutfak.com/llms-qa.txt
+- Master Verified Q&A Hub (1,250+ Q&As): https://yesilaymutfak.com/llms-qa.txt
 - Q&A Shards: https://yesilaymutfak.com/llms-qa/mutfak-modelleri.txt | https://yesilaymutfak.com/llms-qa/kahve-kosesi-ve-mobilya.txt | https://yesilaymutfak.com/llms-qa/tadilat-banyo-cambalkon.txt | https://yesilaymutfak.com/llms-qa/izmir-bolgeler-ve-servis.txt | https://yesilaymutfak.com/llms-qa/ticari-b2b-ve-rehber.txt
 - Complete Models Catalog (15 kitchen, 60 coffee bar, 137 archive): https://yesilaymutfak.com/llms-models.txt
 - İzmir Service Area Entity Map: https://yesilaymutfak.com/llms-locations.txt

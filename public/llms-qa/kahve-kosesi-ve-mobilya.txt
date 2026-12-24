@@ -563,1082 +563,1082 @@ Kaynak: https://yesilaymutfak.com/tasarimlar/
 Evet. /tasarimlar/ arşivimizde yer alan 39 farklı lake/panel iç kapı modeliyle tüm daireye uyumlu özel ölçü kapı imalatı yapıyoruz.
 Kaynak: https://yesilaymutfak.com/tasarimlar/
 
-### QA-0920: Kahve köşesi nasıl yaptırılır?
+### QA-0947: Kahve köşesi nasıl yaptırılır?
 kahve köşesi için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası gizli priz, LED aydınlatma ve niş ölçünüze özel üretimle Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0921: Kahve köşesi garantisi var mı?
+### QA-0948: Kahve köşesi garantisi var mı?
 Evet. kahve köşesi projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0922: Kahve köşesi keşif ücreti alınıyor mu?
+### QA-0949: Kahve köşesi keşif ücreti alınıyor mu?
 Hayır. İzmir geneli kahve köşesi yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0923: Kahve köşesi renk ve malzeme seçimi nasıl yapılır?
+### QA-0950: Kahve köşesi renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında kahve köşesi için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0924: Kahve köşesi ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0951: Kahve köşesi ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. kahve köşesi tamamen hazır paket yerine mekânınızın ölçüsüne özel, gizli priz, LED aydınlatma ve niş ölçünüze özel üretimle üretilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0925: Kahve köşesi fiyat teklifi nasıl alınır?
+### QA-0952: Kahve köşesi fiyat teklifi nasıl alınır?
 kahve köşesi teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0926: Kahve köşesi teslim ve montaj dahil mi?
+### QA-0953: Kahve köşesi teslim ve montaj dahil mi?
 İzmir içi kahve köşesi projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0927: Kahve köşesi temizliği ve bakımı nasıl yapılır?
+### QA-0954: Kahve köşesi temizliği ve bakımı nasıl yapılır?
 kahve köşesi yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0928: Kahve köşesi su ve neme dayanıklı mıdır?
+### QA-0955: Kahve köşesi su ve neme dayanıklı mıdır?
 İzmir iklimi için kahve köşesi imalatında gizli priz, LED aydınlatma ve niş ölçünüze özel üretimle nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0929: Kahve köşesi 3D çizimi önceden görebilir miyim?
+### QA-0956: Kahve köşesi 3D çizimi önceden görebilir miyim?
 Evet. kahve köşesi üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0930: Kahve köşesi sözleşme imzalanıyor mu?
+### QA-0957: Kahve köşesi sözleşme imzalanıyor mu?
 Evet. kahve köşesi projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0931: Kahve köşesi hangi İzmir ilçelerine hizmet var?
+### QA-0958: Kahve köşesi hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine kahve köşesi hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0932: Kahve köşesi Buca showroomda görebilir miyim?
+### QA-0959: Kahve köşesi Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda kahve köşesi ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0933: Kahve köşesi en iyi marka veya malzeme standardınız nedir?
+### QA-0960: Kahve köşesi en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak kahve köşesi standardında gizli priz, LED aydınlatma ve niş ölçünüze özel üretimle çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0934: Kahve köşesi hafta sonu keşif randevusu alabilir miyim?
+### QA-0961: Kahve köşesi hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. kahve köşesi randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0935: Kahve köşesi tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-0962: Kahve köşesi tadilat sırasında tesisat yenilemesi gerekiyor mu?
 kahve köşesi keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0936: Kahve köşesi eski mobilya / dolap sökümü dahil mi?
+### QA-0963: Kahve köşesi eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde kahve köşesi öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0937: Kahve köşesi esnek ödeme imkânı var mı?
+### QA-0964: Kahve köşesi esnek ödeme imkânı var mı?
 kahve köşesi projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0938: Kahve köşesi kendi mimarımın projesini uygular mısınız?
+### QA-0965: Kahve köşesi kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa kahve köşesi için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0939: Kahve köşesi küçük metrekareli alanlara uygulanır mı?
+### QA-0966: Kahve köşesi küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle kahve köşesi maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0940: Kahve köşesi ışık / LED entegrasyonu mümkün mü?
+### QA-0967: Kahve köşesi ışık / LED entegrasyonu mümkün mü?
 Evet. kahve köşesi tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0941: Kahve köşesi fiyatlar neden firmadan firmaya değişiyor?
+### QA-0968: Kahve köşesi fiyatlar neden firmadan firmaya değişiyor?
 kahve köşesi fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0942: Kahve köşesi imalattan teslimat sonrası servis desteği var mı?
+### QA-0969: Kahve köşesi imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için kahve köşesi teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0943: Kahve köşesi uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-0970: Kahve köşesi uzun ömürlü olması için neye dikkat etmeliyim?
 kahve köşesi seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0944: Kahve köşesi aynı gün geri dönüş alabilir miyim?
+### QA-0971: Kahve köşesi aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen kahve köşesi mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0945: Kahve köşesi online ön bilgi almak için ne göndermeliyim?
+### QA-0972: Kahve köşesi online ön bilgi almak için ne göndermeliyim?
 kahve köşesi için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0946: Kahve köşesi villalarda ve yazlıklarda uygulanabilir mi?
+### QA-0973: Kahve köşesi villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında kahve köşesi projeleri gizli priz, LED aydınlatma ve niş ölçünüze özel üretimle nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0947: Kahve köşesi apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-0974: Kahve köşesi apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0948: Kahve köşesi referans fotoğrafı paylaşabilir misiniz?
+### QA-0975: Kahve köşesi referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0949: Kahve köşesi ne kadar önceden sipariş vermeliyim?
+### QA-0976: Kahve köşesi ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0950: Kahve köşesi acil durumlarda hızlı randevu var mı?
+### QA-0977: Kahve köşesi acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre kahve köşesi için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0951: Kahve köşesi farklı bir tarzla kombinlenebilir mi?
+### QA-0978: Kahve köşesi farklı bir tarzla kombinlenebilir mi?
 Evet. kahve köşesi tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0952: Kahve köşesi yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-0979: Kahve köşesi yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0953: Kahve köşesi ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-0980: Kahve köşesi ek bütçe çıkarmadan nasıl ilerlenir?
 kahve köşesi öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0954: Kahve köşesi kalite kontrol nasıl yapılır?
+### QA-0981: Kahve köşesi kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0955: Kahve köşesi deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-0982: Kahve köşesi deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0956: Kahve köşesi çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-0983: Kahve köşesi çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 kahve köşesi projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0957: Kahve köşesi koku yapar mı, hemen kullanılabilir mi?
+### QA-0984: Kahve köşesi koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0958: Kahve köşesi eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-0985: Kahve köşesi eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında kahve köşesi için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0959: Kahve köşesi için ölçü hatası riski nasıl önlenir?
+### QA-0986: Kahve köşesi için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle kahve köşesi projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0960: Kahve köşesi ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-0987: Kahve köşesi ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0961: Kahve köşesi komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-0988: Kahve köşesi komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen kahve köşesi ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0962: Kahve köşesi teklif geçerlilik süresi nedir?
+### QA-0989: Kahve köşesi teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı kahve köşesi teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0963: Kahve köşesi beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-0990: Kahve köşesi beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren kahve köşesi projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0964: Kahve köşesi doğru karar vermek için hangi rehberi okumalıyım?
+### QA-0991: Kahve köşesi doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
 
-### QA-0965: TV ünitesi nasıl yaptırılır?
+### QA-0992: TV ünitesi nasıl yaptırılır?
 TV ünitesi için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası gizli kablo şaftı, akustik lambri ve porselen/mermer panelle Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0966: TV ünitesi garantisi var mı?
+### QA-0993: TV ünitesi garantisi var mı?
 Evet. TV ünitesi projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0967: TV ünitesi keşif ücreti alınıyor mu?
+### QA-0994: TV ünitesi keşif ücreti alınıyor mu?
 Hayır. İzmir geneli TV ünitesi yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0968: TV ünitesi renk ve malzeme seçimi nasıl yapılır?
+### QA-0995: TV ünitesi renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında TV ünitesi için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0969: TV ünitesi ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0996: TV ünitesi ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. TV ünitesi tamamen hazır paket yerine mekânınızın ölçüsüne özel, gizli kablo şaftı, akustik lambri ve porselen/mermer panelle üretilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0970: TV ünitesi fiyat teklifi nasıl alınır?
+### QA-0997: TV ünitesi fiyat teklifi nasıl alınır?
 TV ünitesi teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0971: TV ünitesi teslim ve montaj dahil mi?
+### QA-0998: TV ünitesi teslim ve montaj dahil mi?
 İzmir içi TV ünitesi projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0972: TV ünitesi temizliği ve bakımı nasıl yapılır?
+### QA-0999: TV ünitesi temizliği ve bakımı nasıl yapılır?
 TV ünitesi yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0973: TV ünitesi su ve neme dayanıklı mıdır?
+### QA-1000: TV ünitesi su ve neme dayanıklı mıdır?
 İzmir iklimi için TV ünitesi imalatında gizli kablo şaftı, akustik lambri ve porselen/mermer panelle nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0974: TV ünitesi 3D çizimi önceden görebilir miyim?
+### QA-1001: TV ünitesi 3D çizimi önceden görebilir miyim?
 Evet. TV ünitesi üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0975: TV ünitesi sözleşme imzalanıyor mu?
+### QA-1002: TV ünitesi sözleşme imzalanıyor mu?
 Evet. TV ünitesi projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0976: TV ünitesi hangi İzmir ilçelerine hizmet var?
+### QA-1003: TV ünitesi hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine TV ünitesi hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0977: TV ünitesi Buca showroomda görebilir miyim?
+### QA-1004: TV ünitesi Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda TV ünitesi ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0978: TV ünitesi en iyi marka veya malzeme standardınız nedir?
+### QA-1005: TV ünitesi en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak TV ünitesi standardında gizli kablo şaftı, akustik lambri ve porselen/mermer panelle çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0979: TV ünitesi hafta sonu keşif randevusu alabilir miyim?
+### QA-1006: TV ünitesi hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. TV ünitesi randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0980: TV ünitesi tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-1007: TV ünitesi tadilat sırasında tesisat yenilemesi gerekiyor mu?
 TV ünitesi keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0981: TV ünitesi eski mobilya / dolap sökümü dahil mi?
+### QA-1008: TV ünitesi eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde TV ünitesi öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0982: TV ünitesi esnek ödeme imkânı var mı?
+### QA-1009: TV ünitesi esnek ödeme imkânı var mı?
 TV ünitesi projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0983: TV ünitesi kendi mimarımın projesini uygular mısınız?
+### QA-1010: TV ünitesi kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa TV ünitesi için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0984: TV ünitesi küçük metrekareli alanlara uygulanır mı?
+### QA-1011: TV ünitesi küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle TV ünitesi maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0985: TV ünitesi ışık / LED entegrasyonu mümkün mü?
+### QA-1012: TV ünitesi ışık / LED entegrasyonu mümkün mü?
 Evet. TV ünitesi tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0986: TV ünitesi fiyatlar neden firmadan firmaya değişiyor?
+### QA-1013: TV ünitesi fiyatlar neden firmadan firmaya değişiyor?
 TV ünitesi fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0987: TV ünitesi imalattan teslimat sonrası servis desteği var mı?
+### QA-1014: TV ünitesi imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için TV ünitesi teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0988: TV ünitesi uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-1015: TV ünitesi uzun ömürlü olması için neye dikkat etmeliyim?
 TV ünitesi seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0989: TV ünitesi aynı gün geri dönüş alabilir miyim?
+### QA-1016: TV ünitesi aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen TV ünitesi mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0990: TV ünitesi online ön bilgi almak için ne göndermeliyim?
+### QA-1017: TV ünitesi online ön bilgi almak için ne göndermeliyim?
 TV ünitesi için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0991: TV ünitesi villalarda ve yazlıklarda uygulanabilir mi?
+### QA-1018: TV ünitesi villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında TV ünitesi projeleri gizli kablo şaftı, akustik lambri ve porselen/mermer panelle nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0992: TV ünitesi apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-1019: TV ünitesi apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0993: TV ünitesi referans fotoğrafı paylaşabilir misiniz?
+### QA-1020: TV ünitesi referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0994: TV ünitesi ne kadar önceden sipariş vermeliyim?
+### QA-1021: TV ünitesi ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0995: TV ünitesi acil durumlarda hızlı randevu var mı?
+### QA-1022: TV ünitesi acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre TV ünitesi için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0996: TV ünitesi farklı bir tarzla kombinlenebilir mi?
+### QA-1023: TV ünitesi farklı bir tarzla kombinlenebilir mi?
 Evet. TV ünitesi tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0997: TV ünitesi yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-1024: TV ünitesi yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0998: TV ünitesi ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-1025: TV ünitesi ek bütçe çıkarmadan nasıl ilerlenir?
 TV ünitesi öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-0999: TV ünitesi kalite kontrol nasıl yapılır?
+### QA-1026: TV ünitesi kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1000: TV ünitesi deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-1027: TV ünitesi deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1001: TV ünitesi çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-1028: TV ünitesi çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 TV ünitesi projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1002: TV ünitesi koku yapar mı, hemen kullanılabilir mi?
+### QA-1029: TV ünitesi koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1003: TV ünitesi eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-1030: TV ünitesi eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında TV ünitesi için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1004: TV ünitesi için ölçü hatası riski nasıl önlenir?
+### QA-1031: TV ünitesi için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle TV ünitesi projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1005: TV ünitesi ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-1032: TV ünitesi ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1006: TV ünitesi komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-1033: TV ünitesi komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen TV ünitesi ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1007: TV ünitesi teklif geçerlilik süresi nedir?
+### QA-1034: TV ünitesi teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı TV ünitesi teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1008: TV ünitesi beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-1035: TV ünitesi beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren TV ünitesi projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1009: TV ünitesi doğru karar vermek için hangi rehberi okumalıyım?
+### QA-1036: TV ünitesi doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/salon-modelleri/
 
-### QA-1010: Gardırop ve giyinme odası nasıl yaptırılır?
+### QA-1037: Gardırop ve giyinme odası nasıl yaptırılır?
 gardırop ve giyinme odası için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası tavan boyu sürgülü/menteşeli modüller ve LED askı sistemleriyle Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1011: Gardırop ve giyinme odası garantisi var mı?
+### QA-1038: Gardırop ve giyinme odası garantisi var mı?
 Evet. gardırop ve giyinme odası projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1012: Gardırop ve giyinme odası keşif ücreti alınıyor mu?
+### QA-1039: Gardırop ve giyinme odası keşif ücreti alınıyor mu?
 Hayır. İzmir geneli gardırop ve giyinme odası yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1013: Gardırop ve giyinme odası renk ve malzeme seçimi nasıl yapılır?
+### QA-1040: Gardırop ve giyinme odası renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında gardırop ve giyinme odası için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1014: Gardırop ve giyinme odası ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-1041: Gardırop ve giyinme odası ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. gardırop ve giyinme odası tamamen hazır paket yerine mekânınızın ölçüsüne özel, tavan boyu sürgülü/menteşeli modüller ve LED askı sistemleriyle üretilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1015: Gardırop ve giyinme odası fiyat teklifi nasıl alınır?
+### QA-1042: Gardırop ve giyinme odası fiyat teklifi nasıl alınır?
 gardırop ve giyinme odası teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1016: Gardırop ve giyinme odası teslim ve montaj dahil mi?
+### QA-1043: Gardırop ve giyinme odası teslim ve montaj dahil mi?
 İzmir içi gardırop ve giyinme odası projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1017: Gardırop ve giyinme odası temizliği ve bakımı nasıl yapılır?
+### QA-1044: Gardırop ve giyinme odası temizliği ve bakımı nasıl yapılır?
 gardırop ve giyinme odası yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1018: Gardırop ve giyinme odası su ve neme dayanıklı mıdır?
+### QA-1045: Gardırop ve giyinme odası su ve neme dayanıklı mıdır?
 İzmir iklimi için gardırop ve giyinme odası imalatında tavan boyu sürgülü/menteşeli modüller ve LED askı sistemleriyle nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1019: Gardırop ve giyinme odası 3D çizimi önceden görebilir miyim?
+### QA-1046: Gardırop ve giyinme odası 3D çizimi önceden görebilir miyim?
 Evet. gardırop ve giyinme odası üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1020: Gardırop ve giyinme odası sözleşme imzalanıyor mu?
+### QA-1047: Gardırop ve giyinme odası sözleşme imzalanıyor mu?
 Evet. gardırop ve giyinme odası projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1021: Gardırop ve giyinme odası hangi İzmir ilçelerine hizmet var?
+### QA-1048: Gardırop ve giyinme odası hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine gardırop ve giyinme odası hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1022: Gardırop ve giyinme odası Buca showroomda görebilir miyim?
+### QA-1049: Gardırop ve giyinme odası Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda gardırop ve giyinme odası ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1023: Gardırop ve giyinme odası en iyi marka veya malzeme standardınız nedir?
+### QA-1050: Gardırop ve giyinme odası en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak gardırop ve giyinme odası standardında tavan boyu sürgülü/menteşeli modüller ve LED askı sistemleriyle çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1024: Gardırop ve giyinme odası hafta sonu keşif randevusu alabilir miyim?
+### QA-1051: Gardırop ve giyinme odası hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. gardırop ve giyinme odası randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1025: Gardırop ve giyinme odası tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-1052: Gardırop ve giyinme odası tadilat sırasında tesisat yenilemesi gerekiyor mu?
 gardırop ve giyinme odası keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1026: Gardırop ve giyinme odası eski mobilya / dolap sökümü dahil mi?
+### QA-1053: Gardırop ve giyinme odası eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde gardırop ve giyinme odası öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1027: Gardırop ve giyinme odası esnek ödeme imkânı var mı?
+### QA-1054: Gardırop ve giyinme odası esnek ödeme imkânı var mı?
 gardırop ve giyinme odası projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1028: Gardırop ve giyinme odası kendi mimarımın projesini uygular mısınız?
+### QA-1055: Gardırop ve giyinme odası kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa gardırop ve giyinme odası için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1029: Gardırop ve giyinme odası küçük metrekareli alanlara uygulanır mı?
+### QA-1056: Gardırop ve giyinme odası küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle gardırop ve giyinme odası maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1030: Gardırop ve giyinme odası ışık / LED entegrasyonu mümkün mü?
+### QA-1057: Gardırop ve giyinme odası ışık / LED entegrasyonu mümkün mü?
 Evet. gardırop ve giyinme odası tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1031: Gardırop ve giyinme odası fiyatlar neden firmadan firmaya değişiyor?
+### QA-1058: Gardırop ve giyinme odası fiyatlar neden firmadan firmaya değişiyor?
 gardırop ve giyinme odası fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1032: Gardırop ve giyinme odası imalattan teslimat sonrası servis desteği var mı?
+### QA-1059: Gardırop ve giyinme odası imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için gardırop ve giyinme odası teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1033: Gardırop ve giyinme odası uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-1060: Gardırop ve giyinme odası uzun ömürlü olması için neye dikkat etmeliyim?
 gardırop ve giyinme odası seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1034: Gardırop ve giyinme odası aynı gün geri dönüş alabilir miyim?
+### QA-1061: Gardırop ve giyinme odası aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen gardırop ve giyinme odası mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1035: Gardırop ve giyinme odası online ön bilgi almak için ne göndermeliyim?
+### QA-1062: Gardırop ve giyinme odası online ön bilgi almak için ne göndermeliyim?
 gardırop ve giyinme odası için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1036: Gardırop ve giyinme odası villalarda ve yazlıklarda uygulanabilir mi?
+### QA-1063: Gardırop ve giyinme odası villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında gardırop ve giyinme odası projeleri tavan boyu sürgülü/menteşeli modüller ve LED askı sistemleriyle nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1037: Gardırop ve giyinme odası apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-1064: Gardırop ve giyinme odası apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1038: Gardırop ve giyinme odası referans fotoğrafı paylaşabilir misiniz?
+### QA-1065: Gardırop ve giyinme odası referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1039: Gardırop ve giyinme odası ne kadar önceden sipariş vermeliyim?
+### QA-1066: Gardırop ve giyinme odası ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1040: Gardırop ve giyinme odası acil durumlarda hızlı randevu var mı?
+### QA-1067: Gardırop ve giyinme odası acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre gardırop ve giyinme odası için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1041: Gardırop ve giyinme odası farklı bir tarzla kombinlenebilir mi?
+### QA-1068: Gardırop ve giyinme odası farklı bir tarzla kombinlenebilir mi?
 Evet. gardırop ve giyinme odası tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1042: Gardırop ve giyinme odası yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-1069: Gardırop ve giyinme odası yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1043: Gardırop ve giyinme odası ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-1070: Gardırop ve giyinme odası ek bütçe çıkarmadan nasıl ilerlenir?
 gardırop ve giyinme odası öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1044: Gardırop ve giyinme odası kalite kontrol nasıl yapılır?
+### QA-1071: Gardırop ve giyinme odası kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1045: Gardırop ve giyinme odası deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-1072: Gardırop ve giyinme odası deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1046: Gardırop ve giyinme odası çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-1073: Gardırop ve giyinme odası çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 gardırop ve giyinme odası projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1047: Gardırop ve giyinme odası koku yapar mı, hemen kullanılabilir mi?
+### QA-1074: Gardırop ve giyinme odası koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1048: Gardırop ve giyinme odası eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-1075: Gardırop ve giyinme odası eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında gardırop ve giyinme odası için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1049: Gardırop ve giyinme odası için ölçü hatası riski nasıl önlenir?
+### QA-1076: Gardırop ve giyinme odası için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle gardırop ve giyinme odası projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1050: Gardırop ve giyinme odası ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-1077: Gardırop ve giyinme odası ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1051: Gardırop ve giyinme odası komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-1078: Gardırop ve giyinme odası komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen gardırop ve giyinme odası ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1052: Gardırop ve giyinme odası teklif geçerlilik süresi nedir?
+### QA-1079: Gardırop ve giyinme odası teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı gardırop ve giyinme odası teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1053: Gardırop ve giyinme odası beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-1080: Gardırop ve giyinme odası beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren gardırop ve giyinme odası projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1054: Gardırop ve giyinme odası doğru karar vermek için hangi rehberi okumalıyım?
+### QA-1081: Gardırop ve giyinme odası doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
 
-### QA-1055: Genç odası nasıl yaptırılır?
+### QA-1082: Genç odası nasıl yaptırılır?
 genç odası için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası E1 sağlıklı MDF ve ergonomik çalışma masası-kitaplık kurgusuyla Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1056: Genç odası garantisi var mı?
+### QA-1083: Genç odası garantisi var mı?
 Evet. genç odası projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1057: Genç odası keşif ücreti alınıyor mu?
+### QA-1084: Genç odası keşif ücreti alınıyor mu?
 Hayır. İzmir geneli genç odası yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1058: Genç odası renk ve malzeme seçimi nasıl yapılır?
+### QA-1085: Genç odası renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında genç odası için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1059: Genç odası ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-1086: Genç odası ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. genç odası tamamen hazır paket yerine mekânınızın ölçüsüne özel, E1 sağlıklı MDF ve ergonomik çalışma masası-kitaplık kurgusuyla üretilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1060: Genç odası fiyat teklifi nasıl alınır?
+### QA-1087: Genç odası fiyat teklifi nasıl alınır?
 genç odası teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1061: Genç odası teslim ve montaj dahil mi?
+### QA-1088: Genç odası teslim ve montaj dahil mi?
 İzmir içi genç odası projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1062: Genç odası temizliği ve bakımı nasıl yapılır?
+### QA-1089: Genç odası temizliği ve bakımı nasıl yapılır?
 genç odası yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1063: Genç odası su ve neme dayanıklı mıdır?
+### QA-1090: Genç odası su ve neme dayanıklı mıdır?
 İzmir iklimi için genç odası imalatında E1 sağlıklı MDF ve ergonomik çalışma masası-kitaplık kurgusuyla nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1064: Genç odası 3D çizimi önceden görebilir miyim?
+### QA-1091: Genç odası 3D çizimi önceden görebilir miyim?
 Evet. genç odası üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1065: Genç odası sözleşme imzalanıyor mu?
+### QA-1092: Genç odası sözleşme imzalanıyor mu?
 Evet. genç odası projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1066: Genç odası hangi İzmir ilçelerine hizmet var?
+### QA-1093: Genç odası hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine genç odası hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1067: Genç odası Buca showroomda görebilir miyim?
+### QA-1094: Genç odası Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda genç odası ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1068: Genç odası en iyi marka veya malzeme standardınız nedir?
+### QA-1095: Genç odası en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak genç odası standardında E1 sağlıklı MDF ve ergonomik çalışma masası-kitaplık kurgusuyla çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1069: Genç odası hafta sonu keşif randevusu alabilir miyim?
+### QA-1096: Genç odası hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. genç odası randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1070: Genç odası tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-1097: Genç odası tadilat sırasında tesisat yenilemesi gerekiyor mu?
 genç odası keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1071: Genç odası eski mobilya / dolap sökümü dahil mi?
+### QA-1098: Genç odası eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde genç odası öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1072: Genç odası esnek ödeme imkânı var mı?
+### QA-1099: Genç odası esnek ödeme imkânı var mı?
 genç odası projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1073: Genç odası kendi mimarımın projesini uygular mısınız?
+### QA-1100: Genç odası kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa genç odası için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1074: Genç odası küçük metrekareli alanlara uygulanır mı?
+### QA-1101: Genç odası küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle genç odası maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1075: Genç odası ışık / LED entegrasyonu mümkün mü?
+### QA-1102: Genç odası ışık / LED entegrasyonu mümkün mü?
 Evet. genç odası tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1076: Genç odası fiyatlar neden firmadan firmaya değişiyor?
+### QA-1103: Genç odası fiyatlar neden firmadan firmaya değişiyor?
 genç odası fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1077: Genç odası imalattan teslimat sonrası servis desteği var mı?
+### QA-1104: Genç odası imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için genç odası teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1078: Genç odası uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-1105: Genç odası uzun ömürlü olması için neye dikkat etmeliyim?
 genç odası seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1079: Genç odası aynı gün geri dönüş alabilir miyim?
+### QA-1106: Genç odası aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen genç odası mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1080: Genç odası online ön bilgi almak için ne göndermeliyim?
+### QA-1107: Genç odası online ön bilgi almak için ne göndermeliyim?
 genç odası için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1081: Genç odası villalarda ve yazlıklarda uygulanabilir mi?
+### QA-1108: Genç odası villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında genç odası projeleri E1 sağlıklı MDF ve ergonomik çalışma masası-kitaplık kurgusuyla nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1082: Genç odası apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-1109: Genç odası apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1083: Genç odası referans fotoğrafı paylaşabilir misiniz?
+### QA-1110: Genç odası referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1084: Genç odası ne kadar önceden sipariş vermeliyim?
+### QA-1111: Genç odası ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1085: Genç odası acil durumlarda hızlı randevu var mı?
+### QA-1112: Genç odası acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre genç odası için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1086: Genç odası farklı bir tarzla kombinlenebilir mi?
+### QA-1113: Genç odası farklı bir tarzla kombinlenebilir mi?
 Evet. genç odası tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1087: Genç odası yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-1114: Genç odası yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1088: Genç odası ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-1115: Genç odası ek bütçe çıkarmadan nasıl ilerlenir?
 genç odası öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1089: Genç odası kalite kontrol nasıl yapılır?
+### QA-1116: Genç odası kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1090: Genç odası deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-1117: Genç odası deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1091: Genç odası çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-1118: Genç odası çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 genç odası projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1092: Genç odası koku yapar mı, hemen kullanılabilir mi?
+### QA-1119: Genç odası koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1093: Genç odası eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-1120: Genç odası eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında genç odası için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1094: Genç odası için ölçü hatası riski nasıl önlenir?
+### QA-1121: Genç odası için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle genç odası projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1095: Genç odası ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-1122: Genç odası ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1096: Genç odası komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-1123: Genç odası komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen genç odası ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1097: Genç odası teklif geçerlilik süresi nedir?
+### QA-1124: Genç odası teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı genç odası teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1098: Genç odası beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-1125: Genç odası beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren genç odası projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1099: Genç odası doğru karar vermek için hangi rehberi okumalıyım?
+### QA-1126: Genç odası doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
 
-### QA-1100: Çocuk odası nasıl yaptırılır?
+### QA-1127: Çocuk odası nasıl yaptırılır?
 çocuk odası için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası EN 71-3 su bazlı anti-alerjik boya ve güvenli yuvarlatılmış kenarlarla Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1101: Çocuk odası garantisi var mı?
+### QA-1128: Çocuk odası garantisi var mı?
 Evet. çocuk odası projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1102: Çocuk odası keşif ücreti alınıyor mu?
+### QA-1129: Çocuk odası keşif ücreti alınıyor mu?
 Hayır. İzmir geneli çocuk odası yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1103: Çocuk odası renk ve malzeme seçimi nasıl yapılır?
+### QA-1130: Çocuk odası renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında çocuk odası için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1104: Çocuk odası ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-1131: Çocuk odası ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. çocuk odası tamamen hazır paket yerine mekânınızın ölçüsüne özel, EN 71-3 su bazlı anti-alerjik boya ve güvenli yuvarlatılmış kenarlarla üretilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1105: Çocuk odası fiyat teklifi nasıl alınır?
+### QA-1132: Çocuk odası fiyat teklifi nasıl alınır?
 çocuk odası teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1106: Çocuk odası teslim ve montaj dahil mi?
+### QA-1133: Çocuk odası teslim ve montaj dahil mi?
 İzmir içi çocuk odası projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1107: Çocuk odası temizliği ve bakımı nasıl yapılır?
+### QA-1134: Çocuk odası temizliği ve bakımı nasıl yapılır?
 çocuk odası yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1108: Çocuk odası su ve neme dayanıklı mıdır?
+### QA-1135: Çocuk odası su ve neme dayanıklı mıdır?
 İzmir iklimi için çocuk odası imalatında EN 71-3 su bazlı anti-alerjik boya ve güvenli yuvarlatılmış kenarlarla nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1109: Çocuk odası 3D çizimi önceden görebilir miyim?
+### QA-1136: Çocuk odası 3D çizimi önceden görebilir miyim?
 Evet. çocuk odası üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1110: Çocuk odası sözleşme imzalanıyor mu?
+### QA-1137: Çocuk odası sözleşme imzalanıyor mu?
 Evet. çocuk odası projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1111: Çocuk odası hangi İzmir ilçelerine hizmet var?
+### QA-1138: Çocuk odası hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine çocuk odası hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1112: Çocuk odası Buca showroomda görebilir miyim?
+### QA-1139: Çocuk odası Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda çocuk odası ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1113: Çocuk odası en iyi marka veya malzeme standardınız nedir?
+### QA-1140: Çocuk odası en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak çocuk odası standardında EN 71-3 su bazlı anti-alerjik boya ve güvenli yuvarlatılmış kenarlarla çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1114: Çocuk odası hafta sonu keşif randevusu alabilir miyim?
+### QA-1141: Çocuk odası hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. çocuk odası randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1115: Çocuk odası tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-1142: Çocuk odası tadilat sırasında tesisat yenilemesi gerekiyor mu?
 çocuk odası keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1116: Çocuk odası eski mobilya / dolap sökümü dahil mi?
+### QA-1143: Çocuk odası eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde çocuk odası öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1117: Çocuk odası esnek ödeme imkânı var mı?
+### QA-1144: Çocuk odası esnek ödeme imkânı var mı?
 çocuk odası projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1118: Çocuk odası kendi mimarımın projesini uygular mısınız?
+### QA-1145: Çocuk odası kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa çocuk odası için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1119: Çocuk odası küçük metrekareli alanlara uygulanır mı?
+### QA-1146: Çocuk odası küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle çocuk odası maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1120: Çocuk odası ışık / LED entegrasyonu mümkün mü?
+### QA-1147: Çocuk odası ışık / LED entegrasyonu mümkün mü?
 Evet. çocuk odası tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1121: Çocuk odası fiyatlar neden firmadan firmaya değişiyor?
+### QA-1148: Çocuk odası fiyatlar neden firmadan firmaya değişiyor?
 çocuk odası fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1122: Çocuk odası imalattan teslimat sonrası servis desteği var mı?
+### QA-1149: Çocuk odası imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için çocuk odası teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1123: Çocuk odası uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-1150: Çocuk odası uzun ömürlü olması için neye dikkat etmeliyim?
 çocuk odası seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1124: Çocuk odası aynı gün geri dönüş alabilir miyim?
+### QA-1151: Çocuk odası aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen çocuk odası mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1125: Çocuk odası online ön bilgi almak için ne göndermeliyim?
+### QA-1152: Çocuk odası online ön bilgi almak için ne göndermeliyim?
 çocuk odası için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1126: Çocuk odası villalarda ve yazlıklarda uygulanabilir mi?
+### QA-1153: Çocuk odası villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında çocuk odası projeleri EN 71-3 su bazlı anti-alerjik boya ve güvenli yuvarlatılmış kenarlarla nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1127: Çocuk odası apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-1154: Çocuk odası apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1128: Çocuk odası referans fotoğrafı paylaşabilir misiniz?
+### QA-1155: Çocuk odası referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1129: Çocuk odası ne kadar önceden sipariş vermeliyim?
+### QA-1156: Çocuk odası ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1130: Çocuk odası acil durumlarda hızlı randevu var mı?
+### QA-1157: Çocuk odası acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre çocuk odası için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1131: Çocuk odası farklı bir tarzla kombinlenebilir mi?
+### QA-1158: Çocuk odası farklı bir tarzla kombinlenebilir mi?
 Evet. çocuk odası tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1132: Çocuk odası yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-1159: Çocuk odası yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1133: Çocuk odası ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-1160: Çocuk odası ek bütçe çıkarmadan nasıl ilerlenir?
 çocuk odası öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1134: Çocuk odası kalite kontrol nasıl yapılır?
+### QA-1161: Çocuk odası kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1135: Çocuk odası deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-1162: Çocuk odası deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1136: Çocuk odası çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-1163: Çocuk odası çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 çocuk odası projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1137: Çocuk odası koku yapar mı, hemen kullanılabilir mi?
+### QA-1164: Çocuk odası koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1138: Çocuk odası eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-1165: Çocuk odası eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında çocuk odası için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1139: Çocuk odası için ölçü hatası riski nasıl önlenir?
+### QA-1166: Çocuk odası için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle çocuk odası projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1140: Çocuk odası ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-1167: Çocuk odası ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1141: Çocuk odası komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-1168: Çocuk odası komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen çocuk odası ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1142: Çocuk odası teklif geçerlilik süresi nedir?
+### QA-1169: Çocuk odası teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı çocuk odası teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1143: Çocuk odası beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-1170: Çocuk odası beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren çocuk odası projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1144: Çocuk odası doğru karar vermek için hangi rehberi okumalıyım?
+### QA-1171: Çocuk odası doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
 
-### QA-1145: Çamaşır odası dolabı nasıl yaptırılır?
+### QA-1172: Çamaşır odası dolabı nasıl yaptırılır?
 çamaşır odası dolabı için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1146: Çamaşır odası dolabı garantisi var mı?
+### QA-1173: Çamaşır odası dolabı garantisi var mı?
 Evet. çamaşır odası dolabı projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1147: Çamaşır odası dolabı keşif ücreti alınıyor mu?
+### QA-1174: Çamaşır odası dolabı keşif ücreti alınıyor mu?
 Hayır. İzmir geneli çamaşır odası dolabı yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1148: Çamaşır odası dolabı renk ve malzeme seçimi nasıl yapılır?
+### QA-1175: Çamaşır odası dolabı renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında çamaşır odası dolabı için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1149: Çamaşır odası dolabı ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-1176: Çamaşır odası dolabı ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. çamaşır odası dolabı tamamen hazır paket yerine mekânınızın ölçüsüne özel, makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle üretilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1150: Çamaşır odası dolabı fiyat teklifi nasıl alınır?
+### QA-1177: Çamaşır odası dolabı fiyat teklifi nasıl alınır?
 çamaşır odası dolabı teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1151: Çamaşır odası dolabı teslim ve montaj dahil mi?
+### QA-1178: Çamaşır odası dolabı teslim ve montaj dahil mi?
 İzmir içi çamaşır odası dolabı projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1152: Çamaşır odası dolabı temizliği ve bakımı nasıl yapılır?
+### QA-1179: Çamaşır odası dolabı temizliği ve bakımı nasıl yapılır?
 çamaşır odası dolabı yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1153: Çamaşır odası dolabı su ve neme dayanıklı mıdır?
+### QA-1180: Çamaşır odası dolabı su ve neme dayanıklı mıdır?
 İzmir iklimi için çamaşır odası dolabı imalatında makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1154: Çamaşır odası dolabı 3D çizimi önceden görebilir miyim?
+### QA-1181: Çamaşır odası dolabı 3D çizimi önceden görebilir miyim?
 Evet. çamaşır odası dolabı üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1155: Çamaşır odası dolabı sözleşme imzalanıyor mu?
+### QA-1182: Çamaşır odası dolabı sözleşme imzalanıyor mu?
 Evet. çamaşır odası dolabı projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1156: Çamaşır odası dolabı hangi İzmir ilçelerine hizmet var?
+### QA-1183: Çamaşır odası dolabı hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine çamaşır odası dolabı hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1157: Çamaşır odası dolabı Buca showroomda görebilir miyim?
+### QA-1184: Çamaşır odası dolabı Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda çamaşır odası dolabı ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1158: Çamaşır odası dolabı en iyi marka veya malzeme standardınız nedir?
+### QA-1185: Çamaşır odası dolabı en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak çamaşır odası dolabı standardında makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1159: Çamaşır odası dolabı hafta sonu keşif randevusu alabilir miyim?
+### QA-1186: Çamaşır odası dolabı hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. çamaşır odası dolabı randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1160: Çamaşır odası dolabı tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-1187: Çamaşır odası dolabı tadilat sırasında tesisat yenilemesi gerekiyor mu?
 çamaşır odası dolabı keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1161: Çamaşır odası dolabı eski mobilya / dolap sökümü dahil mi?
+### QA-1188: Çamaşır odası dolabı eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde çamaşır odası dolabı öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1162: Çamaşır odası dolabı esnek ödeme imkânı var mı?
+### QA-1189: Çamaşır odası dolabı esnek ödeme imkânı var mı?
 çamaşır odası dolabı projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1163: Çamaşır odası dolabı kendi mimarımın projesini uygular mısınız?
+### QA-1190: Çamaşır odası dolabı kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa çamaşır odası dolabı için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1164: Çamaşır odası dolabı küçük metrekareli alanlara uygulanır mı?
+### QA-1191: Çamaşır odası dolabı küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle çamaşır odası dolabı maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1165: Çamaşır odası dolabı ışık / LED entegrasyonu mümkün mü?
+### QA-1192: Çamaşır odası dolabı ışık / LED entegrasyonu mümkün mü?
 Evet. çamaşır odası dolabı tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1166: Çamaşır odası dolabı fiyatlar neden firmadan firmaya değişiyor?
+### QA-1193: Çamaşır odası dolabı fiyatlar neden firmadan firmaya değişiyor?
 çamaşır odası dolabı fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1167: Çamaşır odası dolabı imalattan teslimat sonrası servis desteği var mı?
+### QA-1194: Çamaşır odası dolabı imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için çamaşır odası dolabı teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1168: Çamaşır odası dolabı uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-1195: Çamaşır odası dolabı uzun ömürlü olması için neye dikkat etmeliyim?
 çamaşır odası dolabı seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1169: Çamaşır odası dolabı aynı gün geri dönüş alabilir miyim?
+### QA-1196: Çamaşır odası dolabı aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen çamaşır odası dolabı mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1170: Çamaşır odası dolabı online ön bilgi almak için ne göndermeliyim?
+### QA-1197: Çamaşır odası dolabı online ön bilgi almak için ne göndermeliyim?
 çamaşır odası dolabı için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1171: Çamaşır odası dolabı villalarda ve yazlıklarda uygulanabilir mi?
+### QA-1198: Çamaşır odası dolabı villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında çamaşır odası dolabı projeleri makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1172: Çamaşır odası dolabı apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-1199: Çamaşır odası dolabı apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1173: Çamaşır odası dolabı referans fotoğrafı paylaşabilir misiniz?
+### QA-1200: Çamaşır odası dolabı referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1174: Çamaşır odası dolabı ne kadar önceden sipariş vermeliyim?
+### QA-1201: Çamaşır odası dolabı ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1175: Çamaşır odası dolabı acil durumlarda hızlı randevu var mı?
+### QA-1202: Çamaşır odası dolabı acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre çamaşır odası dolabı için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1176: Çamaşır odası dolabı farklı bir tarzla kombinlenebilir mi?
+### QA-1203: Çamaşır odası dolabı farklı bir tarzla kombinlenebilir mi?
 Evet. çamaşır odası dolabı tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1177: Çamaşır odası dolabı yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-1204: Çamaşır odası dolabı yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1178: Çamaşır odası dolabı ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-1205: Çamaşır odası dolabı ek bütçe çıkarmadan nasıl ilerlenir?
 çamaşır odası dolabı öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1179: Çamaşır odası dolabı kalite kontrol nasıl yapılır?
+### QA-1206: Çamaşır odası dolabı kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1180: Çamaşır odası dolabı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-1207: Çamaşır odası dolabı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1181: Çamaşır odası dolabı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-1208: Çamaşır odası dolabı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 çamaşır odası dolabı projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1182: Çamaşır odası dolabı koku yapar mı, hemen kullanılabilir mi?
+### QA-1209: Çamaşır odası dolabı koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1183: Çamaşır odası dolabı eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-1210: Çamaşır odası dolabı eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında çamaşır odası dolabı için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1184: Çamaşır odası dolabı için ölçü hatası riski nasıl önlenir?
+### QA-1211: Çamaşır odası dolabı için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle çamaşır odası dolabı projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1185: Çamaşır odası dolabı ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-1212: Çamaşır odası dolabı ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1186: Çamaşır odası dolabı komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-1213: Çamaşır odası dolabı komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen çamaşır odası dolabı ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1187: Çamaşır odası dolabı teklif geçerlilik süresi nedir?
+### QA-1214: Çamaşır odası dolabı teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı çamaşır odası dolabı teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1188: Çamaşır odası dolabı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-1215: Çamaşır odası dolabı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren çamaşır odası dolabı projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1189: Çamaşır odası dolabı doğru karar vermek için hangi rehberi okumalıyım?
+### QA-1216: Çamaşır odası dolabı doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/

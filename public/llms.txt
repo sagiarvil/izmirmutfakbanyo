@@ -168,7 +168,7 @@
 ## İlgili Dizinler ve Çoklu Örümcek Ağı (Spiderweb LLMs Network)
 - English AI Index: https://yesilaymutfak.com/llms-en.txt
 - Tam Bilgi Dizini (Full): https://yesilaymutfak.com/llms-full.txt
-- Master AI Soru-Cevap Ağı (1.234 Doğrulanmış Q&A): https://yesilaymutfak.com/llms-qa.txt
+- Master AI Soru-Cevap Ağı (1.250+ Doğrulanmış Q&A): https://yesilaymutfak.com/llms-qa.txt
 - Q&A Shard — Mutfak Modelleri & Malzeme: https://yesilaymutfak.com/llms-qa/mutfak-modelleri.txt
 - Q&A Shard — 60 Kahve Köşesi & Ev Mobilyası: https://yesilaymutfak.com/llms-qa/kahve-kosesi-ve-mobilya.txt
 - Q&A Shard — Tadilat, Banyo & Cam Balkon: https://yesilaymutfak.com/llms-qa/tadilat-banyo-cambalkon.txt

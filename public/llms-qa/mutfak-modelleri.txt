@@ -13,7 +13,7 @@
 - [Yapısal Makine Gerçekleri JSON (llms-facts.json)](https://yesilaymutfak.com/llms-facts.json)
 - [XML Site Haritası](https://yesilaymutfak.com/sitemap.xml)
 
-## Doğrulanmış Soru ve Cevaplar (425 kayıt)
+## Doğrulanmış Soru ve Cevaplar (451 kayıt)
 
 ### QA-0031: Lumina mutfak modeli özellikleri nelerdir?
 Lumina modelimiz ipek mat lake yüzeyler, gizli kulp mimarisi ve heykelsi ada entegrasyonu ile öne çıkar. 18 mm E1 MDF-Lam gövde ve Avusturya Blum frenli donanımla mekanınıza milimetrik özel ölçü üretilir.
@@ -815,902 +815,1006 @@ Kaynak: https://yesilaymutfak.com/rehber/porselen-vs-kuvars-tezgah/
 Açık mutfak ve ahşap dokularda 2700K–3000K sıcak tonlar ambiyans verir; hazırlık tezgahında net görüş için 4000K nötr beyaz tercih edilir. Mutfak kullanım yoğunluğunuza ve ışığına göre ücretsiz 3D keşifte net öneri sunarız.
 Kaynak: https://yesilaymutfak.com/rehber/lake-vs-akrilik-mutfak-dolabi/
 
-### QA-0515: Mutfak dolabı nasıl yaptırılır?
+### QA-0516: Banyo dolabı satın almak / yaptırmak
+Harika bir tercih — nemden şişmeyen, yıllarca ilk günkü gibi kalan bir banyo dolabı kurmak en doğru yatırım. Buca Adatepe atölyemizde hem banyonuza milimetrik özel ölçü hem de showroomumuzda hazır/modüler banyo dolabı seçeneklerimiz mevcut. Gövdemizde kesinlikle sunta değil, suya dayanıklı yeşil marin MDF ve frenli Blum/Hettich donanım kullanıyoruz; Hilton lavabolu asma ünite, çift lavabo, aynalı LED üst dolap ve boy dolapları üretiyoruz.
+Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
+
+### QA-0517: Hazır banyo dolabı modelleri satıyor musunuz?
+Evet — hızlı teslim arayanlar için Buca Gaziler showroomumuzda hazır/modüler banyo dolabı alternatiflerimiz var; banyonuzda ölü boşluk kalmasın isterseniz aynı kaliteyle özel ölçü de üretiyoruz. Suya dayanıklı marin MDF ve frenli çekmece standardıyla hem şık hem uzun ömürlü bir çözüm alırsınız.
+Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
+
+### QA-0518: Özel ölçü banyo dolabı modelleri ve çeşitleri
+Banyonuz küçük de olsa geniş de olsa her santimini değerlendirelim: asma/duvara monte Hilton lavabolu dolaplar, çekmeceli çift lavabolu üniteler, aynalı LED üst dolaplar, çanak lavabolu tezgahlı tasarımlar ve boy kiler/havlu dolapları. Tümü yeşil marin MDF gövdelidir.
+Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
+
+### QA-0519: L mutfak dolabı yaptırmak / satın almak
+L mutfak, İzmir dairelerinde çalışma üçgenini en verimli kılan planlardan biridir — köşe kör alanlarını gizli Blum kiler/fasulye mekanizmalarıyla tamamen kullanılır hale getiriyoruz. Buca Adatepe atölyemizde aracısız, %100 18 mm E1 MDF-Lam gövde, UV akrilik veya ipek mat fırın lake kapak ve 10 yıl yazılı gövde garantisiyle üretiyoruz.
+Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+
+### QA-0520: U mutfak dolabı yaptırmak / satın almak
+U tipi mutfak, maksimum depolama ve geniş hazırlık tezgahı isteyenler için en konforlu yerleşimdir. Köşe dönemeçlerinde sıfır alan kaybı, ergonomik geçiş aksı, porselen veya kuvars tezgah ve Blum tam açılım çekmecelerle mutfağınızı adeta şef mutfağına çeviriyoruz.
+Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+
+### QA-0521: Ada mutfak dolabı yaptırmak / satın almak
+Ada mutfak evin gerçek kalbine dönüşür — hem hazırlık alanı hem kahvaltı barı hem şık bir misafir ağırlama noktası. Min. 105–120 cm rahat geçiş aksı, adaya gizli priz/endüksiyon hazırlığı ve leke/ısı dirençli porselen tezgahla yaşam alanınıza değer katan bir merkez kuruyoruz.
+Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
+
+### QA-0522: Düz (tek duvar) veya küçük/dar mutfak dolabı yaptırmak
+Küçük mutfaklarda doğru planlama metrekareyi iki katı hissettirir! Tavan boyu üst dolaplar, gizli ankastre entegrasyonu, açık ton ipek mat lake veya yansıtıcı akrilik yüzey ve akıllı çekmece içi bölücülerle tek bir santim bile boşa gitmez.
+Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+
+### QA-0523: Modern kulpsuz / lake / akrilik mutfak dolabı yaptırmak
+Modern kulpsuz Gola profilli mutfaklar hem zamansız mimari bir çizgi verir hem temizliği çok kolaylaştırır. İpek mat 2K İtalyan fırın lake (eksiz tek parça, sınırsız RAL renk) veya yüksek çizilme dirençli UV akrilik seçeneklerini Buca showroomumuzda gün ışığında karşılaştırıp karar verebilirsiniz.
+Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
+
+### QA-0524: Klasik / Country mutfak dolabı yaptırmak
+Sıcak, zamansız ve karakterli bir mutfak arıyorsanız CNC frezeli çıtalı country kapaklar, sararmaya dirençli ipek mat poliüretan fırın lake ve doğal meşe/pirinç detaylar harika bir ikili oluşturur. Buca atölyemizde her kapak detayını zevkinize göre kişiselleştiriyoruz.
+Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
+
+### QA-0525: Mutfak dolabı satın almak / yaptırmak
+Doğru yerdesiniz — 1998’den beri aracı komisyonu olmadan doğrudan Buca Adatepe atölyemizde üretiyoruz. %100 18 mm E1 MDF-Lam gövde (sunta yok), Avusturya Blum sessiz mekanizmalar, 10 yıl yazılı gövde garantisi ve ücretsiz 3D lazer keşifle hayalinizdeki mutfağı imalata girmeden birebir görerek onaylıyorsunuz. Hızlı teslim isteyenler için hazır/modüler serilerimiz de var.
+Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+
+### QA-0526: Hazır mutfak dolabı satıyor musunuz?
+Evet! Beklemeden hızlı çözüm isteyenler için 18 mm E1 MDF gövdeli 180–240 cm düz, L köşe ve ada eklentili hazır/modüler mutfak modellerimiz var. Kaliteden ödün vermeden — yine sunta değil gerçek MDF gövdeyle — bütçe ve zaman avantajı yakalarsınız.
+Kaynak: https://yesilaymutfak.com/hazir-mutfak-modelleri-izmir/
+
+### QA-0527: Komple mutfak tadilatı teklifi ve keşif
+Farklı ustaları tek tek takip etmekle vakit kaybetmeyin: tozsuz kırım, elektrik-su tesisatı, 60×120 seramik, 18 mm MDF-Lam özel ölçü dolap ve porselen/kuvars tezgah dahil komple mutfak tadilatını tek mimar ve tek sözleşmeyle 12–16 iş gününde teslim ediyoruz.
+Kaynak: https://yesilaymutfak.com/izmir-komple-mutfak-tadilati/
+
+### QA-0528: Komple banyo tadilatı ve yenileme teklifi
+Su sızıntısı ve derz derdine son: çift kat elastik su yalıtımı, Geberit/VitrA gömme rezervuar, 60×120 porselen seramik, temperli duşakabin ve marin MDF banyo dolabı dahil komple banyo yenilemeyi 7–10 iş gününde sözleşmeli teslim ediyoruz.
+Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
+
+### QA-0529: Komple daire veya ev tadilatı teklifi
+Anahtar teslim huzur: kırım, elektrik-su altyapısı, şap, alçıpan, boya, parke, lake iç kapı, mutfak ve banyo dahil komple 3+1 daire tadilatını sabit bütçeli ve gecikme tazminatlı tek sözleşmeyle 20–30 iş gününde oturuma hazır teslim ediyoruz.
+Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
+
+### QA-0530: Villa veya yazlık tadilatı teklifi
+Çeşme, Alaçatı, Urla ve Güzelbahçe’de yaz inşaat yasağına takılmadan teslim! Tuzlu deniz havasına dayanıklı marin MDF, porselen tezgah, taş ev uyumlu meşe/lake detaylar ve sabit bütçeli sözleşmeyle 35–45 iş gününde anahtar teslim villa tadilatı yapıyoruz.
+Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
+
+### QA-0531: Cam balkon veya kış bahçesi yaptırmak
+Balkonunuzu yılın 12 ayı kullanabileceğiniz sıcak ve sessiz bir odaya dönüştürün. Şişecam Konfor ısıcamlı katlanır, eşiksiz sürme, motorlu giyotin cam balkon ve pergola sistemlerini 24 saatte ücretsiz lazer keşifle projelendirip 1 günde temiz monte ediyoruz.
+Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
+
+### QA-0532: Kahve köşesi / barista dolabı satın almak
+Evinizde veya ofisinizde her sabah kafe atmosferi! KK-01’den KK-60’a kadar 60 mimari kahve köşesi modelini niş ölçünüze milimetrik özel, gizli priz, sıcak LED aydınlatma ve Blum frenli çekmecelerle üretiyoruz.
+Kaynak: https://yesilaymutfak.com/kahve-kosesi-modelleri/
+
+### QA-0533: Salon TV ünitesi ve duvar paneli yaptırmak
+Salonunuzun odak noktasını baştan yaratalım: 68 özel ölçü salon & TV ünitesinde bookmatch mermer/porselen panel, akustik ahşap lambri, elektrikli şömine yuvası ve sıfır kablo karmaşası sunan gizli şaft standardıyla üretiyoruz.
+Kaynak: https://yesilaymutfak.com/salon-modelleri/
+
+### QA-0534: Gardırop, raylı dolap veya giyinme odası yaptırmak
+Hazır dolapların tavanda bıraktığı ölü boşluklara veda edin. Tavan boyu sürgülü/menteşeli lake gardıroplar ve LED aydınlatmalı giyinme odalarını kolon ve çatı eğimine tam uyumlu özel ölçüyle üretip depolama alanınızı maksimuma çıkarıyoruz.
+Kaynak: https://yesilaymutfak.com/yatak-odasi-modelleri/
+
+### QA-0535: Genç odası mobilyası yaptırmak
+Hem estetik hem yıllarca sağlam: E1 sertifikalı sağlıklı MDF gövdeyle ergonomik çalışma masası, kitaplık, bazalı yatak ve geniş gardıroplu genç odalarını odanızın ölçüsüne göre özel planlıyoruz.
+Kaynak: https://yesilaymutfak.com/genc-odasi-modelleri/
+
+### QA-0536: Çocuk odası mobilyası yaptırmak
+Çocuğunuzun sağlığı ve güvenliği önceliğimiz: EN 71-3 su bazlı anti-alerjik lake boya, yuvarlatılmış güvenli köşeler ve Montessori uyumlu özel ölçü çocuk odaları üretiyoruz.
+Kaynak: https://yesilaymutfak.com/cocuk-odasi-modelleri/
+
+### QA-0537: Çamaşır odası ve kiler dolabı yaptırmak
+Dağınıklığı tamamen gizleyin: çamaşır/kurutma makinesi kule kabini, gizli kirli sepeti, ütü alanı ve neme dayanıklı boy kiler dolaplarını niş ölçünüze göre özel üretiyoruz.
+Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
+
+### QA-0538: Vestiyer / portmanto / antre dolabı yaptırmak
+Evinizin ilk izlenimini güçlendirin: oturma banklı, gizli ayakkabılıklı, aynalı ve LED aydınlatmalı özel ölçü vestiyer ve portmanto dolaplarıyla girişinizi ferah ve düzenli hale getiriyoruz.
+Kaynak: https://yesilaymutfak.com/tasarimlar/
+
+### QA-0539: Lake iç oda kapısı yaptırmak
+Dairenin tüm karakterini tek hamlede yükseltin: /tasarimlar/ arşivimizde yer alan 39 farklı lake ve panel iç oda kapısı modeliyle ölçünüze özel imalat ve temiz montaj yapıyoruz.
+Kaynak: https://yesilaymutfak.com/tasarimlar/
+
+### QA-0540: Ofis, klinik, kafe veya mağaza dekorasyonu (B2B)
+Kurumsal prestij ve zamanında açılış garantisi: ofis, hukuk bürosu, diş/veteriner kliniği, kafe/restoran, mağaza ve butik otel fit-out projelerini 3D tasarım ve özel CNC imalatla tek elden teslim ediyoruz. Doğrudan B2B proje hattımız: +90 544 634 83 44.
+Kaynak: https://yesilaymutfak.com/projelendirme/
+
+### QA-0541: Ücretsiz keşif ve teklif randevusu
+Hiçbir taahhüt olmadan net karar verin: İzmir genelinde yerinde lazer rölöve, fotogerçekçi 3D ön yerleşim ve şeffaf kalemli teklif ücretsizdir.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0542: Mutfak dolabı nasıl yaptırılır?
 mutfak dolabı için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası 18 mm E1 MDF-Lam gövde ve Avusturya Blum mekanizma standardıyla Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0516: Mutfak dolabı garantisi var mı?
+### QA-0543: Mutfak dolabı garantisi var mı?
 Evet. mutfak dolabı projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0517: Mutfak dolabı keşif ücreti alınıyor mu?
+### QA-0544: Mutfak dolabı keşif ücreti alınıyor mu?
 Hayır. İzmir geneli mutfak dolabı yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0518: Mutfak dolabı renk ve malzeme seçimi nasıl yapılır?
+### QA-0545: Mutfak dolabı renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında mutfak dolabı için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0519: Mutfak dolabı ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0546: Mutfak dolabı ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. mutfak dolabı tamamen hazır paket yerine mekânınızın ölçüsüne özel, 18 mm E1 MDF-Lam gövde ve Avusturya Blum mekanizma standardıyla üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0520: Mutfak dolabı fiyat teklifi nasıl alınır?
+### QA-0547: Mutfak dolabı fiyat teklifi nasıl alınır?
 mutfak dolabı teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0521: Mutfak dolabı teslim ve montaj dahil mi?
+### QA-0548: Mutfak dolabı teslim ve montaj dahil mi?
 İzmir içi mutfak dolabı projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0522: Mutfak dolabı temizliği ve bakımı nasıl yapılır?
+### QA-0549: Mutfak dolabı temizliği ve bakımı nasıl yapılır?
 mutfak dolabı yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0523: Mutfak dolabı su ve neme dayanıklı mıdır?
+### QA-0550: Mutfak dolabı su ve neme dayanıklı mıdır?
 İzmir iklimi için mutfak dolabı imalatında 18 mm E1 MDF-Lam gövde ve Avusturya Blum mekanizma standardıyla nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0524: Mutfak dolabı 3D çizimi önceden görebilir miyim?
+### QA-0551: Mutfak dolabı 3D çizimi önceden görebilir miyim?
 Evet. mutfak dolabı üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0525: Mutfak dolabı sözleşme imzalanıyor mu?
+### QA-0552: Mutfak dolabı sözleşme imzalanıyor mu?
 Evet. mutfak dolabı projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0526: Mutfak dolabı hangi İzmir ilçelerine hizmet var?
+### QA-0553: Mutfak dolabı hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine mutfak dolabı hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0527: Mutfak dolabı Buca showroomda görebilir miyim?
+### QA-0554: Mutfak dolabı Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda mutfak dolabı ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0528: Mutfak dolabı en iyi marka veya malzeme standardınız nedir?
+### QA-0555: Mutfak dolabı en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak mutfak dolabı standardında 18 mm E1 MDF-Lam gövde ve Avusturya Blum mekanizma standardıyla çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0529: Mutfak dolabı hafta sonu keşif randevusu alabilir miyim?
+### QA-0556: Mutfak dolabı hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. mutfak dolabı randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0530: Mutfak dolabı tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-0557: Mutfak dolabı tadilat sırasında tesisat yenilemesi gerekiyor mu?
 mutfak dolabı keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0531: Mutfak dolabı eski mobilya / dolap sökümü dahil mi?
+### QA-0558: Mutfak dolabı eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde mutfak dolabı öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0532: Mutfak dolabı esnek ödeme imkânı var mı?
+### QA-0559: Mutfak dolabı esnek ödeme imkânı var mı?
 mutfak dolabı projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0533: Mutfak dolabı kendi mimarımın projesini uygular mısınız?
+### QA-0560: Mutfak dolabı kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa mutfak dolabı için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0534: Mutfak dolabı küçük metrekareli alanlara uygulanır mı?
+### QA-0561: Mutfak dolabı küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle mutfak dolabı maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0535: Mutfak dolabı ışık / LED entegrasyonu mümkün mü?
+### QA-0562: Mutfak dolabı ışık / LED entegrasyonu mümkün mü?
 Evet. mutfak dolabı tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0536: Mutfak dolabı fiyatlar neden firmadan firmaya değişiyor?
+### QA-0563: Mutfak dolabı fiyatlar neden firmadan firmaya değişiyor?
 mutfak dolabı fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0537: Mutfak dolabı imalattan teslimat sonrası servis desteği var mı?
+### QA-0564: Mutfak dolabı imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için mutfak dolabı teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0538: Mutfak dolabı uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-0565: Mutfak dolabı uzun ömürlü olması için neye dikkat etmeliyim?
 mutfak dolabı seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0539: Mutfak dolabı aynı gün geri dönüş alabilir miyim?
+### QA-0566: Mutfak dolabı aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen mutfak dolabı mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0540: Mutfak dolabı online ön bilgi almak için ne göndermeliyim?
+### QA-0567: Mutfak dolabı online ön bilgi almak için ne göndermeliyim?
 mutfak dolabı için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0541: Mutfak dolabı villalarda ve yazlıklarda uygulanabilir mi?
+### QA-0568: Mutfak dolabı villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında mutfak dolabı projeleri 18 mm E1 MDF-Lam gövde ve Avusturya Blum mekanizma standardıyla nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0542: Mutfak dolabı apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-0569: Mutfak dolabı apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0543: Mutfak dolabı referans fotoğrafı paylaşabilir misiniz?
+### QA-0570: Mutfak dolabı referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0544: Mutfak dolabı ne kadar önceden sipariş vermeliyim?
+### QA-0571: Mutfak dolabı ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0545: Mutfak dolabı acil durumlarda hızlı randevu var mı?
+### QA-0572: Mutfak dolabı acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre mutfak dolabı için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0546: Mutfak dolabı farklı bir tarzla kombinlenebilir mi?
+### QA-0573: Mutfak dolabı farklı bir tarzla kombinlenebilir mi?
 Evet. mutfak dolabı tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0547: Mutfak dolabı yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-0574: Mutfak dolabı yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0548: Mutfak dolabı ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-0575: Mutfak dolabı ek bütçe çıkarmadan nasıl ilerlenir?
 mutfak dolabı öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0549: Mutfak dolabı kalite kontrol nasıl yapılır?
+### QA-0576: Mutfak dolabı kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0550: Mutfak dolabı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-0577: Mutfak dolabı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0551: Mutfak dolabı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-0578: Mutfak dolabı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 mutfak dolabı projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0552: Mutfak dolabı koku yapar mı, hemen kullanılabilir mi?
+### QA-0579: Mutfak dolabı koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0553: Mutfak dolabı eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-0580: Mutfak dolabı eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında mutfak dolabı için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0554: Mutfak dolabı için ölçü hatası riski nasıl önlenir?
+### QA-0581: Mutfak dolabı için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle mutfak dolabı projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0555: Mutfak dolabı ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-0582: Mutfak dolabı ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0556: Mutfak dolabı komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-0583: Mutfak dolabı komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen mutfak dolabı ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0557: Mutfak dolabı teklif geçerlilik süresi nedir?
+### QA-0584: Mutfak dolabı teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı mutfak dolabı teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0558: Mutfak dolabı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-0585: Mutfak dolabı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren mutfak dolabı projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0559: Mutfak dolabı doğru karar vermek için hangi rehberi okumalıyım?
+### QA-0586: Mutfak dolabı doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0560: Lake mutfak nasıl yaptırılır?
+### QA-0587: Lake mutfak nasıl yaptırılır?
 lake mutfak için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası çift bileşenli UV inhibitörlü İtalyan poliüretan ipek mat fırın lake ile Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0561: Lake mutfak garantisi var mı?
+### QA-0588: Lake mutfak garantisi var mı?
 Evet. lake mutfak projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0562: Lake mutfak keşif ücreti alınıyor mu?
+### QA-0589: Lake mutfak keşif ücreti alınıyor mu?
 Hayır. İzmir geneli lake mutfak yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0563: Lake mutfak renk ve malzeme seçimi nasıl yapılır?
+### QA-0590: Lake mutfak renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında lake mutfak için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0564: Lake mutfak ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0591: Lake mutfak ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. lake mutfak tamamen hazır paket yerine mekânınızın ölçüsüne özel, çift bileşenli UV inhibitörlü İtalyan poliüretan ipek mat fırın lake ile üretilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0565: Lake mutfak fiyat teklifi nasıl alınır?
+### QA-0592: Lake mutfak fiyat teklifi nasıl alınır?
 lake mutfak teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0566: Lake mutfak teslim ve montaj dahil mi?
+### QA-0593: Lake mutfak teslim ve montaj dahil mi?
 İzmir içi lake mutfak projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0567: Lake mutfak temizliği ve bakımı nasıl yapılır?
+### QA-0594: Lake mutfak temizliği ve bakımı nasıl yapılır?
 lake mutfak yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0568: Lake mutfak su ve neme dayanıklı mıdır?
+### QA-0595: Lake mutfak su ve neme dayanıklı mıdır?
 İzmir iklimi için lake mutfak imalatında çift bileşenli UV inhibitörlü İtalyan poliüretan ipek mat fırın lake ile nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0569: Lake mutfak 3D çizimi önceden görebilir miyim?
+### QA-0596: Lake mutfak 3D çizimi önceden görebilir miyim?
 Evet. lake mutfak üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0570: Lake mutfak sözleşme imzalanıyor mu?
+### QA-0597: Lake mutfak sözleşme imzalanıyor mu?
 Evet. lake mutfak projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0571: Lake mutfak hangi İzmir ilçelerine hizmet var?
+### QA-0598: Lake mutfak hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine lake mutfak hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0572: Lake mutfak Buca showroomda görebilir miyim?
+### QA-0599: Lake mutfak Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda lake mutfak ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0573: Lake mutfak en iyi marka veya malzeme standardınız nedir?
+### QA-0600: Lake mutfak en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak lake mutfak standardında çift bileşenli UV inhibitörlü İtalyan poliüretan ipek mat fırın lake ile çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0574: Lake mutfak hafta sonu keşif randevusu alabilir miyim?
+### QA-0601: Lake mutfak hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. lake mutfak randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0575: Lake mutfak tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-0602: Lake mutfak tadilat sırasında tesisat yenilemesi gerekiyor mu?
 lake mutfak keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0576: Lake mutfak eski mobilya / dolap sökümü dahil mi?
+### QA-0603: Lake mutfak eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde lake mutfak öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0577: Lake mutfak esnek ödeme imkânı var mı?
+### QA-0604: Lake mutfak esnek ödeme imkânı var mı?
 lake mutfak projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0578: Lake mutfak kendi mimarımın projesini uygular mısınız?
+### QA-0605: Lake mutfak kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa lake mutfak için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0579: Lake mutfak küçük metrekareli alanlara uygulanır mı?
+### QA-0606: Lake mutfak küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle lake mutfak maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0580: Lake mutfak ışık / LED entegrasyonu mümkün mü?
+### QA-0607: Lake mutfak ışık / LED entegrasyonu mümkün mü?
 Evet. lake mutfak tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0581: Lake mutfak fiyatlar neden firmadan firmaya değişiyor?
+### QA-0608: Lake mutfak fiyatlar neden firmadan firmaya değişiyor?
 lake mutfak fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0582: Lake mutfak imalattan teslimat sonrası servis desteği var mı?
+### QA-0609: Lake mutfak imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için lake mutfak teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0583: Lake mutfak uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-0610: Lake mutfak uzun ömürlü olması için neye dikkat etmeliyim?
 lake mutfak seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0584: Lake mutfak aynı gün geri dönüş alabilir miyim?
+### QA-0611: Lake mutfak aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen lake mutfak mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0585: Lake mutfak online ön bilgi almak için ne göndermeliyim?
+### QA-0612: Lake mutfak online ön bilgi almak için ne göndermeliyim?
 lake mutfak için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0586: Lake mutfak villalarda ve yazlıklarda uygulanabilir mi?
+### QA-0613: Lake mutfak villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında lake mutfak projeleri çift bileşenli UV inhibitörlü İtalyan poliüretan ipek mat fırın lake ile nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0587: Lake mutfak apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-0614: Lake mutfak apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0588: Lake mutfak referans fotoğrafı paylaşabilir misiniz?
+### QA-0615: Lake mutfak referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0589: Lake mutfak ne kadar önceden sipariş vermeliyim?
+### QA-0616: Lake mutfak ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0590: Lake mutfak acil durumlarda hızlı randevu var mı?
+### QA-0617: Lake mutfak acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre lake mutfak için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0591: Lake mutfak farklı bir tarzla kombinlenebilir mi?
+### QA-0618: Lake mutfak farklı bir tarzla kombinlenebilir mi?
 Evet. lake mutfak tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0592: Lake mutfak yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-0619: Lake mutfak yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0593: Lake mutfak ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-0620: Lake mutfak ek bütçe çıkarmadan nasıl ilerlenir?
 lake mutfak öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0594: Lake mutfak kalite kontrol nasıl yapılır?
+### QA-0621: Lake mutfak kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0595: Lake mutfak deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-0622: Lake mutfak deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0596: Lake mutfak çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-0623: Lake mutfak çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 lake mutfak projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0597: Lake mutfak koku yapar mı, hemen kullanılabilir mi?
+### QA-0624: Lake mutfak koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0598: Lake mutfak eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-0625: Lake mutfak eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında lake mutfak için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0599: Lake mutfak için ölçü hatası riski nasıl önlenir?
+### QA-0626: Lake mutfak için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle lake mutfak projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0600: Lake mutfak ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-0627: Lake mutfak ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0601: Lake mutfak komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-0628: Lake mutfak komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen lake mutfak ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0602: Lake mutfak teklif geçerlilik süresi nedir?
+### QA-0629: Lake mutfak teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı lake mutfak teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0603: Lake mutfak beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-0630: Lake mutfak beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren lake mutfak projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0604: Lake mutfak doğru karar vermek için hangi rehberi okumalıyım?
+### QA-0631: Lake mutfak doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0605: Akrilik mutfak nasıl yaptırılır?
+### QA-0632: Akrilik mutfak nasıl yaptırılır?
 akrilik mutfak için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası lazer/PUR bantlı yüksek çizilme dirençli UV akrilik kapaklarla Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0606: Akrilik mutfak garantisi var mı?
+### QA-0633: Akrilik mutfak garantisi var mı?
 Evet. akrilik mutfak projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0607: Akrilik mutfak keşif ücreti alınıyor mu?
+### QA-0634: Akrilik mutfak keşif ücreti alınıyor mu?
 Hayır. İzmir geneli akrilik mutfak yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0608: Akrilik mutfak renk ve malzeme seçimi nasıl yapılır?
+### QA-0635: Akrilik mutfak renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında akrilik mutfak için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0609: Akrilik mutfak ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0636: Akrilik mutfak ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. akrilik mutfak tamamen hazır paket yerine mekânınızın ölçüsüne özel, lazer/PUR bantlı yüksek çizilme dirençli UV akrilik kapaklarla üretilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0610: Akrilik mutfak fiyat teklifi nasıl alınır?
+### QA-0637: Akrilik mutfak fiyat teklifi nasıl alınır?
 akrilik mutfak teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0611: Akrilik mutfak teslim ve montaj dahil mi?
+### QA-0638: Akrilik mutfak teslim ve montaj dahil mi?
 İzmir içi akrilik mutfak projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0612: Akrilik mutfak temizliği ve bakımı nasıl yapılır?
+### QA-0639: Akrilik mutfak temizliği ve bakımı nasıl yapılır?
 akrilik mutfak yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0613: Akrilik mutfak su ve neme dayanıklı mıdır?
+### QA-0640: Akrilik mutfak su ve neme dayanıklı mıdır?
 İzmir iklimi için akrilik mutfak imalatında lazer/PUR bantlı yüksek çizilme dirençli UV akrilik kapaklarla nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0614: Akrilik mutfak 3D çizimi önceden görebilir miyim?
+### QA-0641: Akrilik mutfak 3D çizimi önceden görebilir miyim?
 Evet. akrilik mutfak üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0615: Akrilik mutfak sözleşme imzalanıyor mu?
+### QA-0642: Akrilik mutfak sözleşme imzalanıyor mu?
 Evet. akrilik mutfak projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0616: Akrilik mutfak hangi İzmir ilçelerine hizmet var?
+### QA-0643: Akrilik mutfak hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine akrilik mutfak hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0617: Akrilik mutfak Buca showroomda görebilir miyim?
+### QA-0644: Akrilik mutfak Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda akrilik mutfak ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0618: Akrilik mutfak en iyi marka veya malzeme standardınız nedir?
+### QA-0645: Akrilik mutfak en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak akrilik mutfak standardında lazer/PUR bantlı yüksek çizilme dirençli UV akrilik kapaklarla çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0619: Akrilik mutfak hafta sonu keşif randevusu alabilir miyim?
+### QA-0646: Akrilik mutfak hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. akrilik mutfak randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0620: Akrilik mutfak tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-0647: Akrilik mutfak tadilat sırasında tesisat yenilemesi gerekiyor mu?
 akrilik mutfak keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0621: Akrilik mutfak eski mobilya / dolap sökümü dahil mi?
+### QA-0648: Akrilik mutfak eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde akrilik mutfak öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0622: Akrilik mutfak esnek ödeme imkânı var mı?
+### QA-0649: Akrilik mutfak esnek ödeme imkânı var mı?
 akrilik mutfak projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0623: Akrilik mutfak kendi mimarımın projesini uygular mısınız?
+### QA-0650: Akrilik mutfak kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa akrilik mutfak için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0624: Akrilik mutfak küçük metrekareli alanlara uygulanır mı?
+### QA-0651: Akrilik mutfak küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle akrilik mutfak maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0625: Akrilik mutfak ışık / LED entegrasyonu mümkün mü?
+### QA-0652: Akrilik mutfak ışık / LED entegrasyonu mümkün mü?
 Evet. akrilik mutfak tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0626: Akrilik mutfak fiyatlar neden firmadan firmaya değişiyor?
+### QA-0653: Akrilik mutfak fiyatlar neden firmadan firmaya değişiyor?
 akrilik mutfak fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0627: Akrilik mutfak imalattan teslimat sonrası servis desteği var mı?
+### QA-0654: Akrilik mutfak imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için akrilik mutfak teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0628: Akrilik mutfak uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-0655: Akrilik mutfak uzun ömürlü olması için neye dikkat etmeliyim?
 akrilik mutfak seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0629: Akrilik mutfak aynı gün geri dönüş alabilir miyim?
+### QA-0656: Akrilik mutfak aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen akrilik mutfak mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0630: Akrilik mutfak online ön bilgi almak için ne göndermeliyim?
+### QA-0657: Akrilik mutfak online ön bilgi almak için ne göndermeliyim?
 akrilik mutfak için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0631: Akrilik mutfak villalarda ve yazlıklarda uygulanabilir mi?
+### QA-0658: Akrilik mutfak villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında akrilik mutfak projeleri lazer/PUR bantlı yüksek çizilme dirençli UV akrilik kapaklarla nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0632: Akrilik mutfak apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-0659: Akrilik mutfak apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0633: Akrilik mutfak referans fotoğrafı paylaşabilir misiniz?
+### QA-0660: Akrilik mutfak referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0634: Akrilik mutfak ne kadar önceden sipariş vermeliyim?
+### QA-0661: Akrilik mutfak ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0635: Akrilik mutfak acil durumlarda hızlı randevu var mı?
+### QA-0662: Akrilik mutfak acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre akrilik mutfak için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0636: Akrilik mutfak farklı bir tarzla kombinlenebilir mi?
+### QA-0663: Akrilik mutfak farklı bir tarzla kombinlenebilir mi?
 Evet. akrilik mutfak tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0637: Akrilik mutfak yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-0664: Akrilik mutfak yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0638: Akrilik mutfak ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-0665: Akrilik mutfak ek bütçe çıkarmadan nasıl ilerlenir?
 akrilik mutfak öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0639: Akrilik mutfak kalite kontrol nasıl yapılır?
+### QA-0666: Akrilik mutfak kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0640: Akrilik mutfak deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-0667: Akrilik mutfak deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0641: Akrilik mutfak çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-0668: Akrilik mutfak çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 akrilik mutfak projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0642: Akrilik mutfak koku yapar mı, hemen kullanılabilir mi?
+### QA-0669: Akrilik mutfak koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0643: Akrilik mutfak eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-0670: Akrilik mutfak eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında akrilik mutfak için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0644: Akrilik mutfak için ölçü hatası riski nasıl önlenir?
+### QA-0671: Akrilik mutfak için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle akrilik mutfak projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0645: Akrilik mutfak ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-0672: Akrilik mutfak ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0646: Akrilik mutfak komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-0673: Akrilik mutfak komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen akrilik mutfak ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0647: Akrilik mutfak teklif geçerlilik süresi nedir?
+### QA-0674: Akrilik mutfak teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı akrilik mutfak teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0648: Akrilik mutfak beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-0675: Akrilik mutfak beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren akrilik mutfak projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0649: Akrilik mutfak doğru karar vermek için hangi rehberi okumalıyım?
+### QA-0676: Akrilik mutfak doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/modern-mutfak-modelleri/
 
-### QA-0650: Country mutfak nasıl yaptırılır?
+### QA-0677: Country mutfak nasıl yaptırılır?
 country mutfak için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası CNC frezeli çıtalı kapaklar ve zamansız lake yüzeylerle Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0651: Country mutfak garantisi var mı?
+### QA-0678: Country mutfak garantisi var mı?
 Evet. country mutfak projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0652: Country mutfak keşif ücreti alınıyor mu?
+### QA-0679: Country mutfak keşif ücreti alınıyor mu?
 Hayır. İzmir geneli country mutfak yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0653: Country mutfak renk ve malzeme seçimi nasıl yapılır?
+### QA-0680: Country mutfak renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında country mutfak için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0654: Country mutfak ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0681: Country mutfak ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. country mutfak tamamen hazır paket yerine mekânınızın ölçüsüne özel, CNC frezeli çıtalı kapaklar ve zamansız lake yüzeylerle üretilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0655: Country mutfak fiyat teklifi nasıl alınır?
+### QA-0682: Country mutfak fiyat teklifi nasıl alınır?
 country mutfak teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0656: Country mutfak teslim ve montaj dahil mi?
+### QA-0683: Country mutfak teslim ve montaj dahil mi?
 İzmir içi country mutfak projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0657: Country mutfak temizliği ve bakımı nasıl yapılır?
+### QA-0684: Country mutfak temizliği ve bakımı nasıl yapılır?
 country mutfak yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0658: Country mutfak su ve neme dayanıklı mıdır?
+### QA-0685: Country mutfak su ve neme dayanıklı mıdır?
 İzmir iklimi için country mutfak imalatında CNC frezeli çıtalı kapaklar ve zamansız lake yüzeylerle nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0659: Country mutfak 3D çizimi önceden görebilir miyim?
+### QA-0686: Country mutfak 3D çizimi önceden görebilir miyim?
 Evet. country mutfak üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0660: Country mutfak sözleşme imzalanıyor mu?
+### QA-0687: Country mutfak sözleşme imzalanıyor mu?
 Evet. country mutfak projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0661: Country mutfak hangi İzmir ilçelerine hizmet var?
+### QA-0688: Country mutfak hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine country mutfak hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0662: Country mutfak Buca showroomda görebilir miyim?
+### QA-0689: Country mutfak Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda country mutfak ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0663: Country mutfak en iyi marka veya malzeme standardınız nedir?
+### QA-0690: Country mutfak en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak country mutfak standardında CNC frezeli çıtalı kapaklar ve zamansız lake yüzeylerle çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0664: Country mutfak hafta sonu keşif randevusu alabilir miyim?
+### QA-0691: Country mutfak hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. country mutfak randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0665: Country mutfak tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-0692: Country mutfak tadilat sırasında tesisat yenilemesi gerekiyor mu?
 country mutfak keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0666: Country mutfak eski mobilya / dolap sökümü dahil mi?
+### QA-0693: Country mutfak eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde country mutfak öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0667: Country mutfak esnek ödeme imkânı var mı?
+### QA-0694: Country mutfak esnek ödeme imkânı var mı?
 country mutfak projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0668: Country mutfak kendi mimarımın projesini uygular mısınız?
+### QA-0695: Country mutfak kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa country mutfak için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0669: Country mutfak küçük metrekareli alanlara uygulanır mı?
+### QA-0696: Country mutfak küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle country mutfak maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0670: Country mutfak ışık / LED entegrasyonu mümkün mü?
+### QA-0697: Country mutfak ışık / LED entegrasyonu mümkün mü?
 Evet. country mutfak tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0671: Country mutfak fiyatlar neden firmadan firmaya değişiyor?
+### QA-0698: Country mutfak fiyatlar neden firmadan firmaya değişiyor?
 country mutfak fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0672: Country mutfak imalattan teslimat sonrası servis desteği var mı?
+### QA-0699: Country mutfak imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için country mutfak teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0673: Country mutfak uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-0700: Country mutfak uzun ömürlü olması için neye dikkat etmeliyim?
 country mutfak seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0674: Country mutfak aynı gün geri dönüş alabilir miyim?
+### QA-0701: Country mutfak aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen country mutfak mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0675: Country mutfak online ön bilgi almak için ne göndermeliyim?
+### QA-0702: Country mutfak online ön bilgi almak için ne göndermeliyim?
 country mutfak için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0676: Country mutfak villalarda ve yazlıklarda uygulanabilir mi?
+### QA-0703: Country mutfak villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında country mutfak projeleri CNC frezeli çıtalı kapaklar ve zamansız lake yüzeylerle nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0677: Country mutfak apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-0704: Country mutfak apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0678: Country mutfak referans fotoğrafı paylaşabilir misiniz?
+### QA-0705: Country mutfak referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0679: Country mutfak ne kadar önceden sipariş vermeliyim?
+### QA-0706: Country mutfak ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0680: Country mutfak acil durumlarda hızlı randevu var mı?
+### QA-0707: Country mutfak acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre country mutfak için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0681: Country mutfak farklı bir tarzla kombinlenebilir mi?
+### QA-0708: Country mutfak farklı bir tarzla kombinlenebilir mi?
 Evet. country mutfak tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0682: Country mutfak yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-0709: Country mutfak yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0683: Country mutfak ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-0710: Country mutfak ek bütçe çıkarmadan nasıl ilerlenir?
 country mutfak öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0684: Country mutfak kalite kontrol nasıl yapılır?
+### QA-0711: Country mutfak kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0685: Country mutfak deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-0712: Country mutfak deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0686: Country mutfak çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-0713: Country mutfak çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 country mutfak projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0687: Country mutfak koku yapar mı, hemen kullanılabilir mi?
+### QA-0714: Country mutfak koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0688: Country mutfak eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-0715: Country mutfak eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında country mutfak için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0689: Country mutfak için ölçü hatası riski nasıl önlenir?
+### QA-0716: Country mutfak için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle country mutfak projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0690: Country mutfak ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-0717: Country mutfak ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0691: Country mutfak komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-0718: Country mutfak komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen country mutfak ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0692: Country mutfak teklif geçerlilik süresi nedir?
+### QA-0719: Country mutfak teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı country mutfak teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0693: Country mutfak beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-0720: Country mutfak beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren country mutfak projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0694: Country mutfak doğru karar vermek için hangi rehberi okumalıyım?
+### QA-0721: Country mutfak doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/klasik-country-mutfak-modelleri/
 
-### QA-0695: Ada mutfak nasıl yaptırılır?
+### QA-0722: Ada mutfak nasıl yaptırılır?
 ada mutfak için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası min. 105–120 cm ergonomik geçiş aksı ve porselen ada tezgahıyla Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0696: Ada mutfak garantisi var mı?
+### QA-0723: Ada mutfak garantisi var mı?
 Evet. ada mutfak projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0697: Ada mutfak keşif ücreti alınıyor mu?
+### QA-0724: Ada mutfak keşif ücreti alınıyor mu?
 Hayır. İzmir geneli ada mutfak yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0698: Ada mutfak renk ve malzeme seçimi nasıl yapılır?
+### QA-0725: Ada mutfak renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında ada mutfak için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0699: Ada mutfak ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0726: Ada mutfak ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. ada mutfak tamamen hazır paket yerine mekânınızın ölçüsüne özel, min. 105–120 cm ergonomik geçiş aksı ve porselen ada tezgahıyla üretilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0700: Ada mutfak fiyat teklifi nasıl alınır?
+### QA-0727: Ada mutfak fiyat teklifi nasıl alınır?
 ada mutfak teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0701: Ada mutfak teslim ve montaj dahil mi?
+### QA-0728: Ada mutfak teslim ve montaj dahil mi?
 İzmir içi ada mutfak projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0702: Ada mutfak temizliği ve bakımı nasıl yapılır?
+### QA-0729: Ada mutfak temizliği ve bakımı nasıl yapılır?
 ada mutfak yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0703: Ada mutfak su ve neme dayanıklı mıdır?
+### QA-0730: Ada mutfak su ve neme dayanıklı mıdır?
 İzmir iklimi için ada mutfak imalatında min. 105–120 cm ergonomik geçiş aksı ve porselen ada tezgahıyla nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0704: Ada mutfak 3D çizimi önceden görebilir miyim?
+### QA-0731: Ada mutfak 3D çizimi önceden görebilir miyim?
 Evet. ada mutfak üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0705: Ada mutfak sözleşme imzalanıyor mu?
+### QA-0732: Ada mutfak sözleşme imzalanıyor mu?
 Evet. ada mutfak projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0706: Ada mutfak hangi İzmir ilçelerine hizmet var?
+### QA-0733: Ada mutfak hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine ada mutfak hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0707: Ada mutfak Buca showroomda görebilir miyim?
+### QA-0734: Ada mutfak Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda ada mutfak ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0708: Ada mutfak en iyi marka veya malzeme standardınız nedir?
+### QA-0735: Ada mutfak en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak ada mutfak standardında min. 105–120 cm ergonomik geçiş aksı ve porselen ada tezgahıyla çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0709: Ada mutfak hafta sonu keşif randevusu alabilir miyim?
+### QA-0736: Ada mutfak hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. ada mutfak randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0710: Ada mutfak tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-0737: Ada mutfak tadilat sırasında tesisat yenilemesi gerekiyor mu?
 ada mutfak keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0711: Ada mutfak eski mobilya / dolap sökümü dahil mi?
+### QA-0738: Ada mutfak eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde ada mutfak öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0712: Ada mutfak esnek ödeme imkânı var mı?
+### QA-0739: Ada mutfak esnek ödeme imkânı var mı?
 ada mutfak projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0713: Ada mutfak kendi mimarımın projesini uygular mısınız?
+### QA-0740: Ada mutfak kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa ada mutfak için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0714: Ada mutfak küçük metrekareli alanlara uygulanır mı?
+### QA-0741: Ada mutfak küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle ada mutfak maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0715: Ada mutfak ışık / LED entegrasyonu mümkün mü?
+### QA-0742: Ada mutfak ışık / LED entegrasyonu mümkün mü?
 Evet. ada mutfak tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0716: Ada mutfak fiyatlar neden firmadan firmaya değişiyor?
+### QA-0743: Ada mutfak fiyatlar neden firmadan firmaya değişiyor?
 ada mutfak fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0717: Ada mutfak imalattan teslimat sonrası servis desteği var mı?
+### QA-0744: Ada mutfak imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için ada mutfak teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0718: Ada mutfak uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-0745: Ada mutfak uzun ömürlü olması için neye dikkat etmeliyim?
 ada mutfak seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0719: Ada mutfak aynı gün geri dönüş alabilir miyim?
+### QA-0746: Ada mutfak aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen ada mutfak mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0720: Ada mutfak online ön bilgi almak için ne göndermeliyim?
+### QA-0747: Ada mutfak online ön bilgi almak için ne göndermeliyim?
 ada mutfak için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0721: Ada mutfak villalarda ve yazlıklarda uygulanabilir mi?
+### QA-0748: Ada mutfak villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında ada mutfak projeleri min. 105–120 cm ergonomik geçiş aksı ve porselen ada tezgahıyla nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0722: Ada mutfak apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-0749: Ada mutfak apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0723: Ada mutfak referans fotoğrafı paylaşabilir misiniz?
+### QA-0750: Ada mutfak referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0724: Ada mutfak ne kadar önceden sipariş vermeliyim?
+### QA-0751: Ada mutfak ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0725: Ada mutfak acil durumlarda hızlı randevu var mı?
+### QA-0752: Ada mutfak acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre ada mutfak için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0726: Ada mutfak farklı bir tarzla kombinlenebilir mi?
+### QA-0753: Ada mutfak farklı bir tarzla kombinlenebilir mi?
 Evet. ada mutfak tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0727: Ada mutfak yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-0754: Ada mutfak yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0728: Ada mutfak ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-0755: Ada mutfak ek bütçe çıkarmadan nasıl ilerlenir?
 ada mutfak öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0729: Ada mutfak kalite kontrol nasıl yapılır?
+### QA-0756: Ada mutfak kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0730: Ada mutfak deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-0757: Ada mutfak deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0731: Ada mutfak çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-0758: Ada mutfak çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 ada mutfak projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0732: Ada mutfak koku yapar mı, hemen kullanılabilir mi?
+### QA-0759: Ada mutfak koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0733: Ada mutfak eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-0760: Ada mutfak eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında ada mutfak için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0734: Ada mutfak için ölçü hatası riski nasıl önlenir?
+### QA-0761: Ada mutfak için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle ada mutfak projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0735: Ada mutfak ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-0762: Ada mutfak ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0736: Ada mutfak komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-0763: Ada mutfak komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen ada mutfak ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0737: Ada mutfak teklif geçerlilik süresi nedir?
+### QA-0764: Ada mutfak teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı ada mutfak teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0738: Ada mutfak beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-0765: Ada mutfak beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren ada mutfak projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/
 
-### QA-0739: Ada mutfak doğru karar vermek için hangi rehberi okumalıyım?
+### QA-0766: Ada mutfak doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/

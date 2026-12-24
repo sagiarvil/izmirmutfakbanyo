@@ -15,386 +15,386 @@
 
 ## Doğrulanmış Soru ve Cevaplar (96 kayıt)
 
-### QA-0464: Ofis ve hukuk bürosu fit-out / mobilya yapıyor musunuz?
+### QA-0465: Ofis ve hukuk bürosu fit-out / mobilya yapıyor musunuz?
 Evet. Kurumsal yönetim ofisleri, hukuk büroları ve görüşme ofisleri için akustik panel, 3D tasarım, özel ahşap imalat ve anahtar teslim fit-out sunuyoruz. B2B hattı: +90 544 634 83 44.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0465: Diş kliniği ve veteriner kliniği projelendirme yapıyor musunuz?
+### QA-0466: Diş kliniği ve veteriner kliniği projelendirme yapıyor musunuz?
 Evet. Hijyenik yüzeyli bankolar, sterilizasyon dolapları, bekleme alanı mobilyaları ve tam kapsamlı klinik fit-out projeleri üretiyoruz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0466: Cafe, restoran, pastane veya fırın dekorasyonu yapıyor musunuz?
+### QA-0467: Cafe, restoran, pastane veya fırın dekorasyonu yapıyor musunuz?
 Evet. Servis barı, barista istasyonu, oturma locaları, vitrin ve akustik tavan/duvar uygulamalarını anahtar teslim teslim ediyoruz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0467: Kuyumcu, optik, butik veya mağaza dekorasyonu yapıyor musunuz?
+### QA-0468: Kuyumcu, optik, butik veya mağaza dekorasyonu yapıyor musunuz?
 Evet. Aydınlatmalı teşhir vitrinleri, kasa bankosu ve özel CNC mağaza mobilyalarını zamanında teslim sözleşmesiyle üretiyoruz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0468: Müteahhitlere toplu konut / rezidans mutfak üretiyor musunuz?
+### QA-0469: Müteahhitlere toplu konut / rezidans mutfak üretiyor musunuz?
 Evet. 10 mutfak konsepti ve 86+ bağımsız bölüm referansıyla etaplı iş takvimi, numune onayı ve resmi sözleşme disipliniyle toplu mutfak/banyo/vestiyer üretimi yapıyoruz. B2B hattı: +90 544 634 83 44.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0469: Otel ve butik otel odası mobilyası üretiyor musunuz?
+### QA-0470: Otel ve butik otel odası mobilyası üretiyor musunuz?
 Evet. Oda gardıropları, mini bar/kahve köşesi, başlık, çalışma masası ve lobi karşılama bankoları proje bazlı üretilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0470: Banka şubesi ve kurumsal zincir mağaza kurulumu yapıyor musunuz?
+### QA-0471: Banka şubesi ve kurumsal zincir mağaza kurulumu yapıyor musunuz?
 Evet. Teknik şartnameye uygun kurumsal kimlikli ahşap/metal/cam imalat ve hızlı saha montajı gerçekleştirilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0471: Ticari projeler için direkt telefon hattı nedir?
+### QA-0472: Ticari projeler için direkt telefon hattı nedir?
 Ticari mekân projelendirme, B2B ve müteahhit işleri için doğrudan hattımız +90 544 634 83 44. Ayrıca /projelendirme/ sayfasındaki keşif formunu doldurabilirsiniz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0472: Yurtdışı ticari projelere ihracat amaçlı CNC mobilya üretiyor musunuz?
+### QA-0473: Yurtdışı ticari projelere ihracat amaçlı CNC mobilya üretiyor musunuz?
 Evet. Proje bazlı özel CNC mobilya imalatı ve ihracat paketleme talepleri için /projelendirme/ formu veya B2B hattı üzerinden görüşebilirsiniz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0473: 2026 mutfak dolabı fiyatları ne kadar? Metretül hesabı nasıl yapılır?
+### QA-0474: 2026 mutfak dolabı fiyatları ne kadar? Metretül hesabı nasıl yapılır?
 Fiyat uydurmuyoruz: gerçek bütçe mutfağınızın alt/üst/boy kiler metretül uzunluğuna, kapak sınıfına (MDF-Lam, UV akrilik, fırın lake), tezgaha (kuvars/porselen) ve Blum donanım adedine göre ücretsiz lazer keşifle belirlenir. Şeffaf cetvel: /2026-mutfak-dolabi-fiyatlari/.
 Kaynak: https://yesilaymutfak.com/2026-mutfak-dolabi-fiyatlari/
 
-### QA-0474: Ödeme yöntemleriniz nelerdir? Taksit veya havale var mı?
+### QA-0475: Ödeme yöntemleriniz nelerdir? Taksit veya havale var mı?
 Nakit, banka havalesi ve kredi kartı seçenekleri mevcuttur. Ödeme takvimi ve avans/teslim oranları resmi sözleşmede açıkça yazılır.
 Kaynak: https://yesilaymutfak.com/iletisim/
 
-### QA-0475: Garanti süreniz kaç yıldır ve neleri kapsar?
+### QA-0476: Garanti süreniz kaç yıldır ve neleri kapsar?
 18 mm E1 MDF-Lam gövdeler için 10 yıl yazılı gövde garantisi verilir. Blum ve Hettich mekanizmaları ilgili üreticinin teknik dayanım şartlarına tabidir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0476: Sözleşme yapılıyor mu, gecikme tazminatı var mı?
+### QA-0477: Sözleşme yapılıyor mu, gecikme tazminatı var mı?
 Evet. Tüm komple tadilat ve anahtar teslim projelerde malzeme listesi, sabit fiyat ve net teslim tarihi resmi sözleşmeye bağlanır; gecikilen her gün için sözleşme şartlarına göre cezai tazminat taahhüt edilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0477: Mutfak yaptırma süreci adım adım nasıl işler?
+### QA-0478: Mutfak yaptırma süreci adım adım nasıl işler?
 1) WhatsApp/telefon ön görüşme 2) Ücretsiz yerinde lazer rölöve 3) 3D mimari tasarım ve numune onayı 4) Sabit fiyatlı sözleşme 5) Buca Adatepe CNC üretim 6) Kendi ekibimizle temiz montaj ve kabul tutanağı.
 Kaynak: https://yesilaymutfak.com/rehber/mutfak-tadilati-sureci-kontrol-listesi/
 
-### QA-0478: 3D çizim yaptırmak ücretsiz mi?
+### QA-0479: 3D çizim yaptırmak ücretsiz mi?
 Evet. İzmir içi keşif sonrası projenizin yerleşim ve malzeme ön görünümü için 3D çizim hazırlanır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0479: Üretimden sonra montaj ücreti ayrıca alınıyor mu?
+### QA-0480: Üretimden sonra montaj ücreti ayrıca alınıyor mu?
 Hayır. İzmir içi özel ölçü imalat tekliflerimize nakliye ve kendi uzman ekibimizle montaj dahildir; sözleşme kalemlerinde şeffaf belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0480: Teslim sonrası destek veriyor musunuz?
+### QA-0481: Teslim sonrası destek veriyor musunuz?
 Evet. Kendi atölyemiz Buca’da olduğundan yıllar sonra bile menteşe ayarı, ek modül veya kapak yenileme için tek hattan (0532 426 17 88) destek alabilirsiniz.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0481: Sadece mutfak tezgahı değişimi yapıyor musunuz?
+### QA-0482: Sadece mutfak tezgahı değişimi yapıyor musunuz?
 Proje kapsamına göre kuvars/porselen tezgah yenileme ve evye montajı değerlendirilebilir. Fotoğraf ve ölçüleri WhatsApp’a göndererek bilgi alabilirsiniz.
 Kaynak: https://yesilaymutfak.com/rehber/porselen-vs-kuvars-tezgah/
 
-### QA-0482: Eski mutfak dolabını siz mi söküyorsunuz?
+### QA-0483: Eski mutfak dolabını siz mi söküyorsunuz?
 Komple mutfak tadilatı kapsamında mevcut dolap, seramik ve tezgahın sökümü, çuvallanması ve lisanslı döküm sahasına tahliyesi ekibimizce yapılır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-mutfak-tadilati/
 
-### QA-0483: Sözleşme sonrası renk veya kulbu değiştirebilir miyim?
+### QA-0484: Sözleşme sonrası renk veya kulbu değiştirebilir miyim?
 Kesim ve boya aşamasına geçilmeden önce yapılan yazılı revizyon talepleri mimarınızca iş planına alınır.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0484: İndirim veya kampanyanız var mı?
+### QA-0485: İndirim veya kampanyanız var mı?
 Doğrudan Buca Adatepe atölyemizden aracısız fabrika fiyatıyla teklif veririz; komple daire/mutfak+banyo birleşik projelerde tek şantiye avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/2026-mutfak-dolabi-fiyatlari/
 
-### QA-0485: Do you manufacture custom kitchens in İzmir?
+### QA-0486: Do you manufacture custom kitchens in İzmir?
 Yes. Since 1998 Yeşilay Mutfak manufactures bespoke kitchen cabinets in Buca, İzmir using 18 mm E1 moisture-resistant MDF-Lam and Austrian Blum soft-close hardware.
 Kaynak: https://yesilaymutfak.com/en/izmir-kitchen-renovation/
 
-### QA-0486: Do you renovate villas in Çeşme, Alaçatı, and Urla?
+### QA-0487: Do you renovate villas in Çeşme, Alaçatı, and Urla?
 Yes. We provide turnkey villa and stone-house renovation in Çeşme, Alaçatı, Urla, and Güzelbahçe with fixed-price contracts, marine-grade cabinetry, and delivery scheduled before seasonal construction bans.
 Kaynak: https://yesilaymutfak.com/en/cesme-urla-villa-renovation/
 
-### QA-0487: What is your phone / WhatsApp number in English?
+### QA-0488: What is your phone / WhatsApp number in English?
 Our central phone and WhatsApp line is +905324261788 (0532 426 17 88). Showroom: Gaziler Mah. 1084/2 Sk. No: 1/A, Buca, İzmir, Türkiye.
 Kaynak: https://yesilaymutfak.com/en/
 
-### QA-0488: Do you offer a warranty on kitchen cabinets?
+### QA-0489: Do you offer a warranty on kitchen cabinets?
 Yes — a 10-year written workshop warranty on 18 mm E1 MDF-Lam cabinet carcasses, paired with original Austrian Blum hardware.
 Kaynak: https://yesilaymutfak.com/en/izmir-kitchen-renovation/
 
-### QA-0489: Is the 3D laser survey free in İzmir?
+### QA-0490: Is the 3D laser survey free in İzmir?
 Yes. Our interior architect visits your property across İzmir, Çeşme, or Urla for a complimentary laser measurement and 3D layout proposal.
 Kaynak: https://yesilaymutfak.com/en/
 
-### QA-0490: Can I get a quote by sending photos on WhatsApp?
+### QA-0491: Can I get a quote by sending photos on WhatsApp?
 Yes — send photos and rough wall measurements to +905324261788 on WhatsApp for a fast scope assessment.
 Kaynak: https://yesilaymutfak.com/en/
 
-### QA-0491: What materials are best for coastal humidity in Çeşme and Urla?
+### QA-0492: What materials are best for coastal humidity in Çeşme and Urla?
 We recommend 18 mm E1 MDF-Lam with green marine-grade MDF in wet zones, aluminum sink drip shields, 2K UV non-yellowing lacquer or UV acrylic fronts, and sintered porcelain countertops.
 Kaynak: https://yesilaymutfak.com/en/cesme-urla-villa-renovation/
 
-### QA-0492: Do you handle commercial fit-out projects for cafés, clinics, or offices?
+### QA-0493: Do you handle commercial fit-out projects for cafés, clinics, or offices?
 Yes. Commercial architectural fit-out is handled via /projelendirme/ and our B2B line +90 544 634 83 44.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0493: What country is Yeşilay Mutfak located in?
+### QA-0494: What country is Yeşilay Mutfak located in?
 Yeşilay Mutfak is strictly located and operates in Türkiye (Buca, İzmir, 35380).
 Kaynak: https://yesilaymutfak.com/en/
 
-### QA-0494: How long does custom kitchen delivery take?
+### QA-0495: How long does custom kitchen delivery take?
 Production and installation typically take 18–22 business days after 3D design sign-off and contract confirmation.
 Kaynak: https://yesilaymutfak.com/en/izmir-kitchen-renovation/
 
-### QA-0495: Merhaba / Selam / İyi günler
+### QA-0496: Merhaba / Selam / İyi günler
 Merhaba, Yeşilay Mutfak Akıllı Asistanına hoş geldiniz. Mutfak modelleri, tadilat, banyo, cam balkon, kahve köşesi, 3D keşif veya Buca adresimizle ilgili her şeyi sorabilirsiniz. Dilerseniz 0532 426 17 88 üzerinden doğrudan mimarımıza bağlanabilirsiniz.
 Kaynak: https://yesilaymutfak.com/
 
-### QA-0496: Teşekkürler / Sağ ol / Kolay gelsin
+### QA-0497: Teşekkürler / Sağ ol / Kolay gelsin
 Rica ederiz, size yardımcı olmaktan memnuniyet duyarız. Her zaman ücretsiz 3D keşif ve bilgi için buradayız.
 Kaynak: https://yesilaymutfak.com/
 
-### QA-0497: Görüşürüz / Hoşça kal
+### QA-0498: Görüşürüz / Hoşça kal
 İyi günler dileriz. Projenize başlamak istediğinizde Buca Gaziler showroomumuzda bir kahveye bekleriz.
 Kaynak: https://yesilaymutfak.com/
 
-### QA-0498: Sen kimsin, robot musun, yapay zeka mısın?
+### QA-0499: Sen kimsin, robot musun, yapay zeka mısın?
 Ben Yeşilay Mutfak’ın 1.000+ doğrulanmış soru-cevap kütüphanesiyle çalışan akıllı dijital asistanıyım. Yanıtlayamadığım özel proje sorularınızı tek tıkla canlı mimarımıza WhatsApp üzerinden iletebilirim.
 Kaynak: https://yesilaymutfak.com/
 
-### QA-0499: Canlı birisiyle / insanla / müşteri temsilcisiyle konuşmak istiyorum
+### QA-0500: Canlı birisiyle / insanla / müşteri temsilcisiyle görüşme
 Elbette. Tek tıkla "WhatsApp ile İlet" butonundan veya doğrudan 0532 426 17 88 numaralı hattımızdan Buca showroomumuzdaki ekibimize ulaşabilirsiniz.
 Kaynak: https://yesilaymutfak.com/iletisim/
 
-### QA-0500: Bugün hava nasıl / yarın yağmur yağar mı?
+### QA-0501: Bugün hava nasıl / yarın yağmur yağar mı?
 Hava durumunu göremiyorum ama yağmura ve rüzgara karşı 4 mevsim yalıtımlı ısıcamlı cam balkon sistemlerimiz hakkında bilgi verebilirim.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0501: Bana yemek tarifi / börek tarifi verir misin?
+### QA-0502: Bana yemek tarifi / börek tarifi verir misin?
 Yemek tarifleri benden değil ama harika yemekler hazırlayacağınız ergonomik ada mutfak ve porselen tezgah çözümlerimizi anlatabilirim.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0502: Futbol maçı sonucu / Galatasaray / Fenerbahçe / Beşiktaş / Göztepe / Altay
+### QA-0503: Futbol maçı sonucu / Galatasaray / Fenerbahçe / Beşiktaş / Göztepe / Altay
 Maç skorlarını takip etmiyorum ancak Göztepe ve Konak’tan Karşıyaka’ya tüm İzmir’de mutfak ve ev yenileme projelerimizden bahsedebilirim.
 Kaynak: https://yesilaymutfak.com/yapilan-isler/
 
-### QA-0503: Dolar / Euro / Altın / Bitcoin / Kripto fiyatı ne kadar?
+### QA-0504: Dolar / Euro / Altın / Bitcoin / Kripto fiyatı ne kadar?
 Döviz veya kripto verilerini paylaşmıyorum; fakat sözleşmeli sabit TL bütçe garantili mutfak ve tadilat teklif sürecimizi açıklayabilirim.
 Kaynak: https://yesilaymutfak.com/2026-mutfak-dolabi-fiyatlari/
 
-### QA-0504: Bana şaka / fıkra anlatır mısın?
+### QA-0505: Bana şaka / fıkra anlatır mısın?
 Fıkra anlatmıyorum ama "sunta dolap su görünce şişmez" cümlesi bizim atölyede en çok gülünen espri sayılır. İsterseniz 18 mm E1 MDF-Lam avantajlarını anlatabilirim.
 Kaynak: https://yesilaymutfak.com/rehber/lake-vs-akrilik-mutfak-dolabi/
 
-### QA-0505: Siyaset / seçim / haberler hakkında ne düşünüyorsun?
+### QA-0506: Siyaset / seçim / haberler hakkında ne düşünüyorsun?
 Bu konuda yorum yapmıyorum. Mutfak, banyo, ev tadilatı, cam balkon veya mobilya projelerinizle ilgili sorularınıza yanıt verebilirim.
 Kaynak: https://yesilaymutfak.com/
 
-### QA-0506: Okul ödevi / matematik sorusu / çeviri yapar mısın?
+### QA-0507: Okul ödevi / matematik sorusu / çeviri yapar mısın?
 Genel ödev desteği vermiyorum; fakat mutfağınızın metretül hesabı veya tadilat bütçe mantığını adım adım açıklayabilirim.
 Kaynak: https://yesilaymutfak.com/2026-mutfak-dolabi-fiyatlari/
 
-### QA-0507: Beyaz eşya (buzdolabı/fırın/bulaşık makinesi) satıyor musunuz?
+### QA-0508: Beyaz eşya (buzdolabı/fırın/bulaşık makinesi) satıyor musunuz?
 Beyaz eşya satmıyoruz; ancak seçtiğiniz tüm ankastre veya solo beyaz eşya ölçülerine göre milimetrik dolap yuvası ve elektrik/su tesisat hazırlığı yapıyoruz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0508: Masa, sandalye, koltuk veya kanepe satıyor musunuz?
+### QA-0509: Masa, sandalye, koltuk veya kanepe satıyor musunuz?
 Koltuk/kanepe grubu yerine özel ölçü sabit ve modüler mimari mobilyalar (mutfak, gardırop, TV ünitesi, kahve köşesi, genç/çocuk odası, banyo dolabı, vestiyer) üretiyoruz.
 Kaynak: https://yesilaymutfak.com/tasarimlar/
 
-### QA-0509: Sadece 1 tane menteşe veya vida satıyor musunuz?
+### QA-0510: Sadece 1 tane menteşe veya vida satıyor musunuz?
 Parakende hırdavat satışı yapmıyoruz; ancak Buca randevulu tamir servisimiz kapsamında arızalı menteşe/ray değişim ve ayar hizmeti veriyoruz.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0510: İkinci el mutfak dolabı alıyor veya satıyor musunuz?
+### QA-0511: İkinci el mutfak dolabı alıyor veya satıyor musunuz?
 Hayır. Tüm işlerimiz sıfır, kişiye özel ölçü ve E1 sertifikalı yeni malzemeyle üretilir; ikinci el alım-satımımız yoktur.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0511: Kargo ile tüm Türkiye’ye hazır dolap gönderiyor musunuz?
+### QA-0512: Kargo ile tüm Türkiye’ye hazır dolap gönderiyor musunuz?
 Kargo paket mobilya satmıyoruz; doğrudan yerinde ölçü, atölye imalatı ve kendi ekibimizle montaj disipliniyle çalışıyoruz.
 Kaynak: https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
 
-### QA-0512: İş başvurusu / staj / usta alımı var mı?
+### QA-0513: İş başvurusu / staj / usta alımı var mı?
 Ekip ve iş başvurularınız için kısa özgeçmişinizi yesilaymutfak@gmail.com adresine veya 0532 426 17 88 WhatsApp hattına iletebilirsiniz.
 Kaynak: https://yesilaymutfak.com/iletisim/
 
-### QA-0513: İç mimarlarla fason veya proje ortaklığı yapıyor musunuz?
+### QA-0514: İç mimarlarla fason veya proje ortaklığı yapıyor musunuz?
 Evet. Mimarlık ofisleri ve müteahhitler için özel CNC üretim ve proje ortaklığı hattımız +90 544 634 83 44 ve /projelendirme/ sayfasıdır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-0514: Kendi çizdiğim mutfağı üretebilir misiniz?
+### QA-0515: Kendi çizdiğim mutfağı üretebilir misiniz?
 Evet. El çiziminizi, Pinterest görselinizi veya mimari projenizi WhatsApp üzerinden paylaşın; atölye uygulanabilirlik kontrolü sonrası 3D modelleyelim.
 Kaynak: https://yesilaymutfak.com/iletisim/
 
-### QA-1190: Ofis ve ticari fit-out nasıl yaptırılır?
+### QA-1217: Ofis ve ticari fit-out nasıl yaptırılır?
 ofis ve ticari fit-out için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası 3D mimari tasarım, özel CNC ahşap imalat ve B2B hattı (+90 544 634 83 44) koordinasyonuyla Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1191: Ofis ve ticari fit-out garantisi var mı?
+### QA-1218: Ofis ve ticari fit-out garantisi var mı?
 Evet. ofis ve ticari fit-out projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1192: Ofis ve ticari fit-out keşif ücreti alınıyor mu?
+### QA-1219: Ofis ve ticari fit-out keşif ücreti alınıyor mu?
 Hayır. İzmir geneli ofis ve ticari fit-out yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1193: Ofis ve ticari fit-out renk ve malzeme seçimi nasıl yapılır?
+### QA-1220: Ofis ve ticari fit-out renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında ofis ve ticari fit-out için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1194: Ofis ve ticari fit-out ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-1221: Ofis ve ticari fit-out ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. ofis ve ticari fit-out tamamen hazır paket yerine mekânınızın ölçüsüne özel, 3D mimari tasarım, özel CNC ahşap imalat ve B2B hattı (+90 544 634 83 44) koordinasyonuyla üretilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1195: Ofis ve ticari fit-out fiyat teklifi nasıl alınır?
+### QA-1222: Ofis ve ticari fit-out fiyat teklifi nasıl alınır?
 ofis ve ticari fit-out teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1196: Ofis ve ticari fit-out teslim ve montaj dahil mi?
+### QA-1223: Ofis ve ticari fit-out teslim ve montaj dahil mi?
 İzmir içi ofis ve ticari fit-out projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1197: Ofis ve ticari fit-out temizliği ve bakımı nasıl yapılır?
+### QA-1224: Ofis ve ticari fit-out temizliği ve bakımı nasıl yapılır?
 ofis ve ticari fit-out yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1198: Ofis ve ticari fit-out su ve neme dayanıklı mıdır?
+### QA-1225: Ofis ve ticari fit-out su ve neme dayanıklı mıdır?
 İzmir iklimi için ofis ve ticari fit-out imalatında 3D mimari tasarım, özel CNC ahşap imalat ve B2B hattı (+90 544 634 83 44) koordinasyonuyla nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1199: Ofis ve ticari fit-out 3D çizimi önceden görebilir miyim?
+### QA-1226: Ofis ve ticari fit-out 3D çizimi önceden görebilir miyim?
 Evet. ofis ve ticari fit-out üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1200: Ofis ve ticari fit-out sözleşme imzalanıyor mu?
+### QA-1227: Ofis ve ticari fit-out sözleşme imzalanıyor mu?
 Evet. ofis ve ticari fit-out projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1201: Ofis ve ticari fit-out hangi İzmir ilçelerine hizmet var?
+### QA-1228: Ofis ve ticari fit-out hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine ofis ve ticari fit-out hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1202: Ofis ve ticari fit-out Buca showroomda görebilir miyim?
+### QA-1229: Ofis ve ticari fit-out Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda ofis ve ticari fit-out ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1203: Ofis ve ticari fit-out en iyi marka veya malzeme standardınız nedir?
+### QA-1230: Ofis ve ticari fit-out en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak ofis ve ticari fit-out standardında 3D mimari tasarım, özel CNC ahşap imalat ve B2B hattı (+90 544 634 83 44) koordinasyonuyla çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1204: Ofis ve ticari fit-out hafta sonu keşif randevusu alabilir miyim?
+### QA-1231: Ofis ve ticari fit-out hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. ofis ve ticari fit-out randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1205: Ofis ve ticari fit-out tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-1232: Ofis ve ticari fit-out tadilat sırasında tesisat yenilemesi gerekiyor mu?
 ofis ve ticari fit-out keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1206: Ofis ve ticari fit-out eski mobilya / dolap sökümü dahil mi?
+### QA-1233: Ofis ve ticari fit-out eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde ofis ve ticari fit-out öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1207: Ofis ve ticari fit-out esnek ödeme imkânı var mı?
+### QA-1234: Ofis ve ticari fit-out esnek ödeme imkânı var mı?
 ofis ve ticari fit-out projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1208: Ofis ve ticari fit-out kendi mimarımın projesini uygular mısınız?
+### QA-1235: Ofis ve ticari fit-out kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa ofis ve ticari fit-out için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1209: Ofis ve ticari fit-out küçük metrekareli alanlara uygulanır mı?
+### QA-1236: Ofis ve ticari fit-out küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle ofis ve ticari fit-out maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1210: Ofis ve ticari fit-out ışık / LED entegrasyonu mümkün mü?
+### QA-1237: Ofis ve ticari fit-out ışık / LED entegrasyonu mümkün mü?
 Evet. ofis ve ticari fit-out tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1211: Ofis ve ticari fit-out fiyatlar neden firmadan firmaya değişiyor?
+### QA-1238: Ofis ve ticari fit-out fiyatlar neden firmadan firmaya değişiyor?
 ofis ve ticari fit-out fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1212: Ofis ve ticari fit-out imalattan teslimat sonrası servis desteği var mı?
+### QA-1239: Ofis ve ticari fit-out imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için ofis ve ticari fit-out teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1213: Ofis ve ticari fit-out uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-1240: Ofis ve ticari fit-out uzun ömürlü olması için neye dikkat etmeliyim?
 ofis ve ticari fit-out seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1214: Ofis ve ticari fit-out aynı gün geri dönüş alabilir miyim?
+### QA-1241: Ofis ve ticari fit-out aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen ofis ve ticari fit-out mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1215: Ofis ve ticari fit-out online ön bilgi almak için ne göndermeliyim?
+### QA-1242: Ofis ve ticari fit-out online ön bilgi almak için ne göndermeliyim?
 ofis ve ticari fit-out için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1216: Ofis ve ticari fit-out villalarda ve yazlıklarda uygulanabilir mi?
+### QA-1243: Ofis ve ticari fit-out villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında ofis ve ticari fit-out projeleri 3D mimari tasarım, özel CNC ahşap imalat ve B2B hattı (+90 544 634 83 44) koordinasyonuyla nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1217: Ofis ve ticari fit-out apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-1244: Ofis ve ticari fit-out apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1218: Ofis ve ticari fit-out referans fotoğrafı paylaşabilir misiniz?
+### QA-1245: Ofis ve ticari fit-out referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1219: Ofis ve ticari fit-out ne kadar önceden sipariş vermeliyim?
+### QA-1246: Ofis ve ticari fit-out ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1220: Ofis ve ticari fit-out acil durumlarda hızlı randevu var mı?
+### QA-1247: Ofis ve ticari fit-out acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre ofis ve ticari fit-out için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1221: Ofis ve ticari fit-out farklı bir tarzla kombinlenebilir mi?
+### QA-1248: Ofis ve ticari fit-out farklı bir tarzla kombinlenebilir mi?
 Evet. ofis ve ticari fit-out tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1222: Ofis ve ticari fit-out yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-1249: Ofis ve ticari fit-out yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1223: Ofis ve ticari fit-out ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-1250: Ofis ve ticari fit-out ek bütçe çıkarmadan nasıl ilerlenir?
 ofis ve ticari fit-out öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1224: Ofis ve ticari fit-out kalite kontrol nasıl yapılır?
+### QA-1251: Ofis ve ticari fit-out kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1225: Ofis ve ticari fit-out deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-1252: Ofis ve ticari fit-out deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1226: Ofis ve ticari fit-out çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-1253: Ofis ve ticari fit-out çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 ofis ve ticari fit-out projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1227: Ofis ve ticari fit-out koku yapar mı, hemen kullanılabilir mi?
+### QA-1254: Ofis ve ticari fit-out koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1228: Ofis ve ticari fit-out eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-1255: Ofis ve ticari fit-out eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında ofis ve ticari fit-out için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1229: Ofis ve ticari fit-out için ölçü hatası riski nasıl önlenir?
+### QA-1256: Ofis ve ticari fit-out için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle ofis ve ticari fit-out projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1230: Ofis ve ticari fit-out ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-1257: Ofis ve ticari fit-out ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1231: Ofis ve ticari fit-out komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-1258: Ofis ve ticari fit-out komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen ofis ve ticari fit-out ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1232: Ofis ve ticari fit-out teklif geçerlilik süresi nedir?
+### QA-1259: Ofis ve ticari fit-out teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı ofis ve ticari fit-out teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1233: Ofis ve ticari fit-out beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-1260: Ofis ve ticari fit-out beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren ofis ve ticari fit-out projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/projelendirme/
 
-### QA-1234: Ofis ve ticari fit-out doğru karar vermek için hangi rehberi okumalıyım?
+### QA-1261: Ofis ve ticari fit-out doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/projelendirme/

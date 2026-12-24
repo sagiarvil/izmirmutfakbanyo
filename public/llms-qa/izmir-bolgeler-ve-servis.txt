@@ -13,7 +13,7 @@
 - [Yapısal Makine Gerçekleri JSON (llms-facts.json)](https://yesilaymutfak.com/llms-facts.json)
 - [XML Site Haritası](https://yesilaymutfak.com/sitemap.xml)
 
-## Doğrulanmış Soru ve Cevaplar (114 kayıt)
+## Doğrulanmış Soru ve Cevaplar (115 kayıt)
 
 ### QA-0001: Yeşilay Mutfak kimdir, kaç yıldır hizmet veriyor?
 Yeşilay Mutfak, 1998 yılından bu yana İzmir Buca Gaziler showroomu ve Adatepe imalat atölyesiyle özel ölçü mutfak dolabı, banyo yenileme, komple daire/villa tadilatı, ısıcamlı cam balkon ve ticari mekân fit-out üreten doğrudan imalatçı kuruluştur.
@@ -435,38 +435,42 @@ Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 Evet. Şişen parça analiz edilir; gerekiyorsa suya dayanıklı marin MDF gövde/kapak yenileme yapılır. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0455: Sadece mutfak dolabı kapaklarını değiştirmek istiyorum, tamir ediyor musunuz?
+### QA-0455: Banyo dolabı kapağı / menteşesi kırıldı veya sarktı, tamir ediyor musunuz?
+Evet. Kırılan ya da sarkan banyo dolabı kapağınız tamir ve Blum menteşe ayarıyla onarılır; gövde nemden yıprandıysa doğrudan suya dayanıklı yeşil marin MDF özel ölçü veya hazır banyo dolabı seçeneklerimizle kalıcı yenileme de sunuyoruz. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0456: Sadece mutfak dolabı kapak değişimi, tamir ediyor musunuz?
 Evet. Mevcut gövdeniz sağlamsa gövde kırılmadan Buca atölyemizde ölçüye özel lake veya akrilik kapak yenileme yapılabilir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0456: Evye altı su kaçağı / dolap tabanı hasarı, tamir ediyor musunuz?
+### QA-0457: Evye altı su kaçağı / dolap tabanı hasarı, tamir ediyor musunuz?
 Evet. Hasarlı taban yenilenip alüminyum su koruma sacı ile yalıtılır. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0457: Kalkar üst dolap pistonu (Aventos / amortisör) tutmuyor, tamir ediyor musunuz?
+### QA-0458: Kalkar üst dolap pistonu (Aventos / amortisör) tutmuyor, tamir ediyor musunuz?
 Evet. Piston gücü kapak ağırlığına göre belirlenerek orijinal amortisör veya Aventos mekanizmayla değiştirilir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0458: Kulp kırıldı veya modern kulplara geçmek istiyorum, tamir ediyor musunuz?
+### QA-0459: Kırılan kulp veya modern kulp yenileme, tamir ediyor musunuz?
 Evet. Delik aksı ölçülerek tüm kapak ve çekmece kulpları tek seferde yenilenir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0459: Hazır alınan dolap/mobilya montajı yapıyor musunuz?, tamir ediyor musunuz?
+### QA-0460: Hazır alınan dolap/mobilya montajı yapıyor musunuz?, tamir ediyor musunuz?
 Evet. Randevu planlamasına göre Buca ve çevre mahallelerde montaj desteği sağlanır; fotoğraf göndererek uygunluk sorabilirsiniz. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0460: Tezgah silikonu karardı / su kaçırıyor, tamir ediyor musunuz?
+### QA-0461: Tezgah silikonu karardı / su kaçırıyor, tamir ediyor musunuz?
 Evet. Eski silikon kazınıp antibakteriyel nötr mutfak/banyo silikonu uygulanır. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0461: Sürgülü gardırop tekerleği raydan çıktı, tamir ediyor musunuz?
+### QA-0462: Sürgülü gardırop tekerleği raydan çıktı, tamir ediyor musunuz?
 Evet. Tekerlek takımı ve üst/alt ray kılavuzları kontrol edilerek sessiz kayar hale getirilir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0462: Tamir servisinde fiyatı usta gelmeden öğrenebilir miyim?
+### QA-0463: Tamir servisinde fiyatı usta gelmeden öğrenebilir miyim?
 Evet. 0532 426 17 88 WhatsApp hattına arızalı bölgenin fotoğrafını attığınızda yapılacak iş ve bedel ekip yola çıkmadan net paylaşılır.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
 
-### QA-0463: Küçük tamirlerde ödeme nasıl yapılır?
+### QA-0464: Küçük tamirlerde ödeme nasıl yapılır?
 Küçük tamirlerde iş tamamlanıp kontrol edildikten sonra kapıda ödeme alınır. Özel ölçü kapak veya yeni dolap üretiminde onay sonrası avansla üretim açılır.
 Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
