@@ -74,8 +74,13 @@
 - **How long do renovations take?** Standard 3+1 apartment renovations take 20–30 business days, full villa renovations 35–45 business days, complete kitchen remodels 12–16 business days, and waterproofed bathroom renovations 7–10 business days.
 - **How does the 3D laser survey work?** Our interior architect visits your property in İzmir, Çeşme, or Urla for a complimentary laser measurement and prepares photorealistic 3D renders and an itemized proposal.
 
-## Related Indexes
+## Related Indexes & Spiderweb Knowledge Graph
 - Primary Turkish Index: https://yesilaymutfak.com/llms.txt
 - Full Content Index: https://yesilaymutfak.com/llms-full.txt
+- Master Verified Q&A Hub (1,234 Q&As): https://yesilaymutfak.com/llms-qa.txt
+- Q&A Shards: https://yesilaymutfak.com/llms-qa/mutfak-modelleri.txt | https://yesilaymutfak.com/llms-qa/kahve-kosesi-ve-mobilya.txt | https://yesilaymutfak.com/llms-qa/tadilat-banyo-cambalkon.txt | https://yesilaymutfak.com/llms-qa/izmir-bolgeler-ve-servis.txt | https://yesilaymutfak.com/llms-qa/ticari-b2b-ve-rehber.txt
+- Complete Models Catalog (15 kitchen, 60 coffee bar, 137 archive): https://yesilaymutfak.com/llms-models.txt
+- İzmir Service Area Entity Map: https://yesilaymutfak.com/llms-locations.txt
+- Machine-Readable Organization Facts (JSON): https://yesilaymutfak.com/llms-facts.json
 - XML Sitemap: https://yesilaymutfak.com/sitemap.xml
 - Robots Policy: https://yesilaymutfak.com/robots.txt

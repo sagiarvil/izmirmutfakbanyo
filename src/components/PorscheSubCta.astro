@@ -1,0 +1,49 @@
+---
+export interface Props {
+  title: string;
+  subtitle?: string;
+  primaryLabel?: string;
+  primaryHref?: string;
+  primaryExternal?: boolean;
+  secondaryLabel?: string;
+  secondaryHref?: string;
+  secondaryExternal?: boolean;
+}
+
+const {
+  title,
+  subtitle = "İzmir geneli ücretsiz lazer rölöve, 3D çizim ve sabit fiyatlı teslim sözleşmesi.",
+  primaryLabel = "WhatsApp 3D Keşif",
+  primaryHref = "https://wa.me/905324261788",
+  primaryExternal = true,
+  secondaryLabel = "0532 426 17 88",
+  secondaryHref = "tel:+905324261788",
+  secondaryExternal = false
+} = Astro.props;
+---
+
+<section class="p-sub-cta">
+  <div class="p-sub-cta-inner">
+    <h2 class="p-sub-cta-title">{title}</h2>
+    {subtitle && <p class="p-sub-cta-sub">{subtitle}</p>}
+    <div class="p-sub-cta-actions">
+      <a
+        href={primaryHref}
+        target={primaryExternal ? "_blank" : undefined}
+        rel={primaryExternal ? "noopener noreferrer" : undefined}
+        class="p-btn-primary"
+      >
+        <span>{primaryLabel}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a
+        href={secondaryHref}
+        target={secondaryExternal ? "_blank" : undefined}
+        rel={secondaryExternal ? "noopener noreferrer" : undefined}
+        class="p-btn-glass"
+      >
+        <span>{secondaryLabel}</span>
+      </a>
+    </div>
+  </div>
+</section>

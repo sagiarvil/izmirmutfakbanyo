@@ -366,10 +366,21 @@ const drawerModels = [
 <!-- Minimal Frosted Mobile Bottom Bar -->
 <div class="p-mobile-bar" role="region" aria-label="Hızlı İletişim">
   <a href="tel:+905324261788" class="p-mobile-bar-call" data-type="mobile_bar_phone">
-    <span>0532 426 17 88</span>
+    <span>Ara</span>
   </a>
+  <button
+    type="button"
+    id="ymMobileAssistantBtn"
+    class="p-mobile-bar-ast"
+    aria-label={isEn ? "Open smart assistant" : "Akıllı asistanı aç"}
+    aria-controls="ymAssistantPanel"
+    aria-haspopup="dialog"
+    data-type="mobile_bar_assistant"
+  >
+    <span>{isEn ? "Assistant" : "Asistan"}</span>
+  </button>
   <a href={waCtaUrl} target="_blank" rel="noopener noreferrer" class="p-mobile-bar-wa" data-type="mobile_bar_whatsapp">
-    <span>{isEn ? "WhatsApp" : "WhatsApp Keşif"}</span>
+    <span>WhatsApp</span>
   </a>
 </div>
 

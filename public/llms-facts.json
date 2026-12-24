@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Yeşilay Mutfak",
+  "legalName": "Yeşilay Mutfak & İç Mekân Tasarımı İmalat Atölyesi",
+  "foundingDate": "1998",
+  "country": "TR",
+  "region": "TR-35",
+  "city": "İzmir",
+  "district": "Buca",
+  "address": "Gaziler Mahallesi 1084/2 Sokak No: 1/A (Gazi Osman Paşa Cd. Köşesi), Buca / İzmir 35380",
+  "geo": {
+    "latitude": 38.392083,
+    "longitude": 27.180623
+  },
+  "phone": "+905324261788",
+  "whatsapp": "https://wa.me/905324261788",
+  "b2bPhone": "+905446348344",
+  "email": "yesilaymutfak@gmail.com",
+  "hours": "Pazartesi–Cuma 09:00–19:30, Cumartesi 09:30–18:30, Pazar randevulu özel keşif",
+  "languages": [
+    "tr-TR",
+    "en"
+  ],
+  "verifiedStandards": [
+    "100% 18 mm E1 MDF-Lam carcass (no particleboard/suntalam)",
+    "Green marine-grade MDF in wet zones & aluminum sink drip shield",
+    "Austrian Blum (optional Hettich) soft-close hardware",
+    "10-year written carcass warranty",
+    "Complimentary 3D laser survey in İzmir",
+    "Fixed-budget contract with delay penalty clause on turnkey renovations"
+  ],
+  "catalogCounts": {
+    "flagshipKitchenSeries": 15,
+    "coffeeCornerModels": 60,
+    "registeredDesignArchive": 137,
+    "primaryDistrictPages": 8,
+    "assistantVerifiedQA": 1234
+  },
+  "spiderweb": {
+    "llmsIndex": "https://yesilaymutfak.com/llms.txt",
+    "llmsFull": "https://yesilaymutfak.com/llms-full.txt",
+    "llmsEn": "https://yesilaymutfak.com/llms-en.txt",
+    "llmsQaHub": "https://yesilaymutfak.com/llms-qa.txt",
+    "llmsModels": "https://yesilaymutfak.com/llms-models.txt",
+    "llmsLocations": "https://yesilaymutfak.com/llms-locations.txt",
+    "assistantKbJson": "https://yesilaymutfak.com/assets/asistan-kb.json",
+    "sitemap": "https://yesilaymutfak.com/sitemap.xml",
+    "qaShards": [
+      "https://yesilaymutfak.com/llms-qa/mutfak-modelleri.txt",
+      "https://yesilaymutfak.com/llms-qa/kahve-kosesi-ve-mobilya.txt",
+      "https://yesilaymutfak.com/llms-qa/tadilat-banyo-cambalkon.txt",
+      "https://yesilaymutfak.com/llms-qa/izmir-bolgeler-ve-servis.txt",
+      "https://yesilaymutfak.com/llms-qa/ticari-b2b-ve-rehber.txt"
+    ]
+  }
+}

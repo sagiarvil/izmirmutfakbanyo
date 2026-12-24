@@ -1,5 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import PorscheSubHero from "../../components/PorscheSubHero.astro";
+import PorscheSubCta from "../../components/PorscheSubCta.astro";
 import WhatsappTopicQr from "../../components/WhatsappTopicQr.astro";
 import { siteConfig } from "../../data/siteConfig";
 
@@ -32,46 +34,13 @@ const seo = {
 <Layout seo={seo} activeService="Komple Daire Tadilatı">
   
   <!-- HERO BÖLÜMÜ -->
-  <section class="relative bg-[#0E2017] text-white py-20 sm:py-28 overflow-hidden">
-    <img src="/media/hero/hero-slide-2.webp" alt="İzmir Komple Daire & Ev Tadilatı Hizmeti" width="1920" height="977" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-85" />
-    <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(10, 26, 18, 0.90), rgba(10, 26, 18, 0.48), rgba(10, 26, 18, 0.62));"></div>
-    
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
-      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
-        <span>/</span>
-        <span class="text-emerald-400">Komple Daire Tadilatı</span>
-      </nav>
-
-      <span class="inline-block px-3.5 py-1.5 bg-emerald-950/80 border border-emerald-400/40 text-emerald-300 text-[11px] font-medium tracking-[0.04em]">
-        İzmir · Buca Adatepe · 1998
-      </span>
-
-      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-[1.15]" style="font-family: inherit;">
-        İzmir Komple Daire ve Ev Tadilatı: <br /><span class="font-normal">Elektrik-Su Tesisatı, Parke, Boya ve Alçı Çözümleri</span>
-      </h1>
-
-      <p class="text-sm sm:text-base text-stone-300 font-light leading-relaxed max-w-2xl">
-        1998'den bu yana İzmir Buca merkez showroomumuz ve imalat atölyemizle daireleri A'dan Z'ye yeniliyoruz. Kadrolu mimar ve iç mimarlarımızla 3D sanal canlandırma simülasyonu sunuyor, resmi sözleşmeli mimar onaylı sözleşme garantisiyle teslim ediyoruz.
-      </p>
-
-      <div class="flex flex-wrap items-center gap-4 pt-2">
-        <a href="https://wa.me/905324261788?text=Merhaba,%20komple%20daire%20tadilatı%20için%20ücretsiz%20keşif%20istiyorum." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shadow-lg inline-flex items-center gap-2">
-          <span>WhatsApp ile Keşif İste</span>
-        </a>
-        <a href="tel:+905324261788" class="px-8 py-3.5 bg-transparent border border-stone-400 text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-stone-950 transition">
-          0532 426 17 88
-        </a>
-      </div>
-      <WhatsappTopicQr topicKey="komple-daire" theme="dark" />
-    </div>
-  </section>
+  <PorscheSubHero image="/media/hero/hero-slide-2.webp" alt="İzmir Komple Daire & Ev Tadilatı Hizmeti" kicker="İzmir · Buca Adatepe · 1998" title="İzmir Komple Daire ve Ev Tadilatı: Elektrik-Su Tesisatı, Parke, Boya ve Alçı Çözümleri" subtitle="1998'den bu yana İzmir Buca merkez showroomumuz ve imalat atölyemizle daireleri A'dan Z'ye yeniliyoruz. Kadrolu mimar ve iç mimarlarımızla 3D sanal canlandırma simülasyonu sunuyor, resmi sözleşmeli mimar onaylı sözleşme garantisiyle teslim ediyoruz." breadcrumbs={[{ name: "Ana Sayfa", href: "/" }, { name: "Komple Daire Tadilatı" }]} primaryCtaLabel="Ücretsiz 3D Keşif" primaryCtaHref="https://wa.me/905324261788?text=Merhaba,%20komple%20daire%20tadilatı%20için%20ücretsiz%20keşif%20istiyorum." secondaryCtaLabel="0532 426 17 88" />
 
   <!-- TEKNİK İŞ ADIMLARI VE STANDARTLAR TABLOSU -->
-  <section class="bg-white border-b border-stone-200 py-16" id="teknik-standartlar">
+  <section class="p-sub-band" id="teknik-standartlar">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-8">
-      <div class="border-l-4 border-emerald-600 pl-4 space-y-1">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-800">ŞANTİYE VE MİMARİ YÖNETİM</span>
+      <div class=" space-y-1">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#010205]">ŞANTİYE VE MİMARİ YÖNETİM</span>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900">
           İzmir Komple Daire Tadilatı Aşamaları ve Teknik Malzeme Cetveli
         </h2>
@@ -81,16 +50,16 @@ const seo = {
       </div>
 
       <div class="overflow-x-auto">
-        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+        <table class="p-sub-table">
           <thead>
-            <tr class="bg-[#15231C] text-white">
+            <tr class="bg-[#010205] text-white">
               <th class="p-3.5 font-semibold">Tadilat Aşaması</th>
               <th class="p-3.5 font-semibold">Uygulama Kapsamı</th>
               <th class="p-3.5 font-semibold">Kullanılan Malzeme Standartları</th>
               <th class="p-3.5 font-semibold">Tahmini Süre</th>
             </tr>
           </thead>
-          <tbody class="divide-y divide-stone-200 text-stone-700">
+          <tbody class="divide-y divide-black/10 text-stone-700">
             <tr>
               <td class="p-3.5 font-bold text-[#15231C]">1. Kırım & Moloz Hafriyatı</td>
               <td class="p-3.5">Eski fayans, seramik, mutfak dolapları ve kapıların sökümü</td>
@@ -126,16 +95,16 @@ const seo = {
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4 text-xs">
-        <div class="bg-[#FAF9F6] p-4 border border-stone-200 shadow-2xs space-y-1">
-          <strong class="text-stone-900 block text-xs uppercase tracking-wider text-emerald-700">Tek Muhatap Şantiye</strong>
+        <div class="bg-[#f1f1f4] p-4 border border-black/10 shadow-2xs space-y-1">
+          <strong class="text-stone-900 block text-xs uppercase tracking-wider text-[#010205]">Tek Muhatap Şantiye</strong>
           <p class="text-stone-600">Ustaların koordinasyonunu kadrolu mimarımız sağlar; gecikme veya işçilik uyuşmazlığı yaşanmaz.</p>
         </div>
-        <div class="bg-[#FAF9F6] p-4 border border-stone-200 shadow-2xs space-y-1">
-          <strong class="text-stone-900 block text-xs uppercase tracking-wider text-emerald-700">Gecikme Cezalı Sözleşme</strong>
+        <div class="bg-[#f1f1f4] p-4 border border-black/10 shadow-2xs space-y-1">
+          <strong class="text-stone-900 block text-xs uppercase tracking-wider text-[#010205]">Gecikme Cezalı Sözleşme</strong>
           <p class="text-stone-600">İş teslim tarihi resmi sözleşmeyle belirlenir; olası gecikmelerde günlük tazminat garanti edilir.</p>
         </div>
-        <div class="bg-[#FAF9F6] p-4 border border-stone-200 shadow-2xs space-y-1">
-          <strong class="text-stone-900 block text-xs uppercase tracking-wider text-emerald-700">Detaylı Bütçe Koruma</strong>
+        <div class="bg-[#f1f1f4] p-4 border border-black/10 shadow-2xs space-y-1">
+          <strong class="text-stone-900 block text-xs uppercase tracking-wider text-[#010205]">Detaylı Bütçe Koruma</strong>
           <p class="text-stone-600">Keşifte listelenen malzeme kalemleri sabittir; süreç ortasında ekstra masraf çıkarılmaz.</p>
         </div>
       </div>
@@ -143,32 +112,32 @@ const seo = {
   </section>
 
   <!-- 4 SÜTUN GÜVEN ŞERİDİ -->
-  <section class="bg-[#121212] text-white border-b border-stone-800 py-8">
+  <section class="p-sub-band p-sub-band--dark">
     <div class="max-w-7xl mx-auto px-4 sm:px-8">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="flex items-start gap-4">
-          <span class="text-3xl text-emerald-400 font-editorial shrink-0">1998</span>
+          <span class="text-3xl text-white  shrink-0">1998</span>
           <div class="space-y-1">
             <h4 class="text-sm font-bold uppercase tracking-wider text-white">28 Yıllık Tecrübe</h4>
             <p class="text-xs text-stone-400 font-light leading-relaxed">2.850+ tamamlanmış daire ve villa projesi.</p>
           </div>
         </div>
         <div class="flex items-start gap-3.5">
-          <span class="text-2xl text-emerald-400 shrink-0"></span>
+          <span class="text-2xl text-white shrink-0"></span>
           <div class="space-y-1">
             <h4 class="text-sm font-bold uppercase tracking-wider text-white">Tek Muhatap Mimari Yönetim</h4>
             <p class="text-xs text-stone-400 font-light leading-relaxed">Usta aramak yok; tüm şantiyeyi kadrolu mimarımız yönetir.</p>
           </div>
         </div>
         <div class="flex items-start gap-3.5">
-          <span class="text-2xl text-emerald-400 shrink-0"></span>
+          <span class="text-2xl text-white shrink-0"></span>
           <div class="space-y-1">
             <h4 class="text-sm font-bold uppercase tracking-wider text-white">3D Sanal Canlandırma</h4>
             <p class="text-xs text-stone-400 font-light leading-relaxed">Evinizi üretime girmeden önce 3 boyutlu simülasyonla yaşayın.</p>
           </div>
         </div>
         <div class="flex items-start gap-3.5">
-          <span class="text-2xl text-emerald-400 shrink-0"></span>
+          <span class="text-2xl text-white shrink-0"></span>
           <div class="space-y-1">
             <h4 class="text-sm font-bold uppercase tracking-wider text-white">Buca Mağaza &amp; 30 İlçe</h4>
             <p class="text-xs text-stone-400 font-light leading-relaxed">Atölyemizden tüm İzmir geneline yerinde ücretsiz keşif.</p>
@@ -179,48 +148,48 @@ const seo = {
   </section>
 
   <!-- GERÇEK ATÖLYE & YAŞAM ALANI VİTRİNİ -->
-  <section class="py-20 bg-white border-b border-stone-200">
+  <section class="p-sub-band">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
       <div class="max-w-3xl space-y-2">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-700 block">GERÇEK İMALAT VE TEŞHİR KANITI</span>
-        <h2 class="text-2xl sm:text-4xl font-light text-stone-950 font-editorial">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#010205] block">GERÇEK İMALAT VE TEŞHİR KANITI</span>
+        <h2 class="text-2xl sm:text-4xl font-light text-stone-950 ">
           Komple Daire Renovasyonunda Canlı İmalat Güvencesi
         </h2>
         <p class="text-sm text-stone-600 font-light leading-relaxed">
-          Mutfak, banyo, şömineli TV duvarı, iç kapılar ve zemin parke dahil dairenizin tüm mimari dönüşümü tek sözleşmeyle. Mutfak detayları için <a href="/izmir-mutfak-dolabi-imalati/" class="text-[#006039] font-semibold underline underline-offset-4">mutfak dolabı modellerimizi</a>, banyo detayları için <a href="/izmir-banyo-yenileme-seramik/" class="text-[#006039] font-semibold underline underline-offset-4">banyo yenileme sayfamızı</a> inceleyin.
+          Mutfak, banyo, şömineli TV duvarı, iç kapılar ve zemin parke dahil dairenizin tüm mimari dönüşümü tek sözleşmeyle. Mutfak detayları için <a href="/izmir-mutfak-dolabi-imalati/" class="text-[#010205] font-semibold underline underline-offset-4">mutfak dolabı modellerimizi</a>, banyo detayları için <a href="/izmir-banyo-yenileme-seramik/" class="text-[#010205] font-semibold underline underline-offset-4">banyo yenileme sayfamızı</a> inceleyin.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="group bg-[#FAF9F6] border border-stone-200 overflow-hidden rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="group bg-[#f1f1f4] rounded-[26px] overflow-hidden border border-black/10 transition">
           <div class="aspect-[4/3] overflow-hidden bg-stone-900 relative">
             <img src="/media/real/yesilay-tv-unitesi-somine-luxury-wide.webp" alt="Şömineli Mermer TV Duvarı Ünitesi Özel İmalat" width="1200" height="675" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
-            <span class="absolute top-3 left-3 px-3 py-1 bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider rounded">YAŞAM ALANI</span>
+            <span class="absolute top-3 left-3 px-3 py-1 bg-[#010205] text-white text-[10px] font-bold uppercase tracking-wider rounded">YAŞAM ALANI</span>
           </div>
           <div class="p-6 space-y-2">
-            <h3 class="text-base font-bold text-stone-900 group-hover:text-emerald-700 transition">Mermer Duvar & Şömineli TV Ünitesi</h3>
+            <h3 class="text-base font-bold text-stone-900 group-hover:text-[#010205] transition">Mermer Duvar & Şömineli TV Ünitesi</h3>
             <p class="text-xs text-stone-600 leading-relaxed">Salon ve açık mutfağa prestij katan entegre akıllı medya ünitesi.</p>
           </div>
         </div>
 
-        <div class="group bg-[#FAF9F6] border border-stone-200 overflow-hidden rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="group bg-[#f1f1f4] rounded-[26px] overflow-hidden border border-black/10 transition">
           <div class="aspect-[4/3] overflow-hidden bg-stone-900 relative">
             <img src="/media/real/yesilay-hilton-banyo-dolabi-luxury.webp" alt="Özel İmalat Hilton Banyo Dolabı ve LED Ayna" width="1920" height="1080" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
-            <span class="absolute top-3 left-3 px-3 py-1 bg-stone-900 text-emerald-400 border border-emerald-500/30 text-[10px] font-bold uppercase tracking-wider rounded">ISLAK HACİM</span>
+            <span class="absolute top-3 left-3 px-3 py-1 bg-stone-900 text-white border border-white/25 text-[10px] font-bold uppercase tracking-wider rounded">ISLAK HACİM</span>
           </div>
           <div class="p-6 space-y-2">
-            <h3 class="text-base font-bold text-stone-900 group-hover:text-emerald-700 transition">Hilton Asma Banyo & LED Ayna</h3>
+            <h3 class="text-base font-bold text-stone-900 group-hover:text-[#010205] transition">Hilton Asma Banyo & LED Ayna</h3>
             <p class="text-xs text-stone-600 leading-relaxed">Suya tam mukavim yeşil marin gövde ve lüks çanak lavabo montajı.</p>
           </div>
         </div>
 
-        <div class="group bg-[#FAF9F6] border border-stone-200 overflow-hidden rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="group bg-[#f1f1f4] rounded-[26px] overflow-hidden border border-black/10 transition">
           <div class="aspect-[4/3] overflow-hidden bg-stone-900 relative">
             <img src="/media/real/yesilay-mimari-danismanlik-toplanti-wide.webp" alt="Mimari Danışmanlık ve Bütçe Planlama Toplantısı" width="1200" height="675" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
-            <span class="absolute top-3 left-3 px-3 py-1 bg-emerald-700 text-white text-[10px] font-bold uppercase tracking-wider rounded">BİREBİR REHBERLİK</span>
+            <span class="absolute top-3 left-3 px-3 py-1 bg-[#010205] text-white text-[10px] font-bold uppercase tracking-wider rounded">BİREBİR REHBERLİK</span>
           </div>
           <div class="p-6 space-y-2">
-            <h3 class="text-base font-bold text-stone-900 group-hover:text-emerald-700 transition">Tek Muhatap & Gecikme Cezalı Sözleşme</h3>
+            <h3 class="text-base font-bold text-stone-900 group-hover:text-[#010205] transition">Tek Muhatap & Gecikme Cezalı Sözleşme</h3>
             <p class="text-xs text-stone-600 leading-relaxed">Usta aramakla uğraşmadan, tüm aşamalar kadrolu mimarlarımızın kontrolünde.</p>
           </div>
         </div>
@@ -229,16 +198,16 @@ const seo = {
   </section>
 
   <!-- SSS BÖLÜMÜ -->
-  <section class="py-20 sm:py-24 bg-stone-50 border-b border-stone-200">
+  <section class="p-sub-band p-sub-band--surface">
     <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-8">
       <div class="text-center space-y-2">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-700 block">MERAK EDİLENLER</span>
-        <h2 class="text-2xl sm:text-3xl font-light text-stone-950 font-editorial">Komple Daire Tadilatı Hakkında Sorularınız</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#010205] block">MERAK EDİLENLER</span>
+        <h2 class="text-2xl sm:text-3xl font-light text-stone-950 ">Komple Daire Tadilatı Hakkında Sorularınız</h2>
       </div>
 
       <div class="space-y-4">
         {seo.faqList.map((faq) => (
-          <div class="bg-white border border-stone-200 p-6 space-y-2 shadow-2xs">
+          <div class="p-sub-card-light">
             <h3 class="font-bold text-sm text-stone-900">{faq.question}</h3>
             <p class="text-xs text-stone-600 font-light leading-relaxed">{faq.answer}</p>
           </div>
@@ -248,18 +217,6 @@ const seo = {
   </section>
 
   <!-- ÇAĞRI BÖLÜMÜ -->
-  <section class="py-16 bg-stone-900 text-white text-center">
-    <div class="max-w-3xl mx-auto px-4 space-y-6">
-      <h2 class="text-2xl sm:text-3xl font-light font-editorial">Evinizi Yenilemek İçin Ücretsiz Keşif Randevusu Alın</h2>
-      <p class="text-xs sm:text-sm text-stone-300 font-light">
-        İletişime geçin veya WhatsApp üzerinden randevu alın; mimarımız adresinizde lazer rölöve ve 3D tasarım keşfini hazırlasın. Referans işlerimiz için <a href="/yapilan-isler/" class="text-emerald-400 underline underline-offset-4">tamamlanan projeler sayfamızı</a> inceleyebilirsiniz.
-      </p>
-      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
-        <a href="https://wa.me/905324261788?text=Merhaba,%20komple%20daire%20tadilatı%20için%20ücretsiz%20keşif%20istiyorum." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shadow-lg">
-          WhatsApp ile Keşif İste (0532 426 17 88)
-        </a>
-      </div>
-    </div>
-  </section>
+  <PorscheSubCta title="Ücretsiz 3D keşif randevusu alın" subtitle="Buca atölyemizden tüm İzmir geneline sabit fiyatlı sözleşmeli imalat ve montaj." />
 
 </Layout>

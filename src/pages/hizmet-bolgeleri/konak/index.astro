@@ -1,5 +1,7 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import PorscheSubHero from "../../../components/PorscheSubHero.astro";
+import PorscheSubCta from "../../../components/PorscheSubCta.astro";
 import DistrictTechnicalMatrix from "../../../components/DistrictTechnicalMatrix.astro";
 import WhatsappTopicQr from "../../../components/WhatsappTopicQr.astro";
 
@@ -34,56 +36,33 @@ const seo = {
 
 <Layout seo={seo} activeService="Konak Mutfak Tadilatı">
   <!-- HERO BÖLÜMÜ -->
-  <section class="relative bg-[#0E2017] text-white py-20 sm:py-28 overflow-hidden">
-    <img src="/media/projeler/proje-04.webp" alt="Konak & Göztepe Mutfak Tadilatı" width="882" height="750" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-85" />
-    <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(10, 26, 18, 0.92), rgba(10, 26, 18, 0.50), rgba(10, 26, 18, 0.65));"></div>
-
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
-      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
-        <span>/</span>
-        <span class="text-emerald-400">Konak &amp; Göztepe Mutfak</span>
-      </nav>
-
-      <span class="inline-block px-3.5 py-1.5 bg-emerald-950/80 border border-emerald-400/40 text-emerald-300 text-[11px] font-medium tracking-[0.04em]">
-        GÖZTEPE, ALSANCAK, KÜÇÜKYALI, GÜZELYALI &amp; MİTHATPAŞA
-      </span>
-
-      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-[1.15]" style="font-family: inherit;">
-        Konak &amp; Göztepe Mutfak Tadilatı <br /><span class="font-normal">Yüksek Tavan ve Koridor Planlara Özel İmalat</span>
-      </h1>
-
-      <p class="text-sm sm:text-base text-stone-200 font-light leading-relaxed max-w-3xl">
-        Yeşilay Mutfak olarak Konak, Göztepe, Alsancak ve Güzelyalı dairelerinin yüksek tavanlı, kolon çıkıntılı ve dar koridorlu mimarisine özel 18 mm E1 neme dayanıklı MDF-Lam dolapları Buca atölyemizde CNC gönyeli üretiyor, tesisat dahil 10 yıl garantili teslim ediyoruz.
-      </p>
-
-      <div class="flex flex-wrap items-center gap-4 pt-2">
-        <a data-cro-cta="true" href="https://wa.me/905324261788?text=Merhaba,%20Konak%20Göztepe%20bölgesindeki%20dairem%20için%20ücretsiz%203D%20mutfak%20keşfi%20istiyorum." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shadow-lg inline-flex items-center gap-2">
-          <span>WhatsApp ile Konak Keşif İste</span>
-        </a>
-        <a href="tel:+905324261788" class="px-8 py-3.5 bg-transparent border border-stone-400 text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-stone-950 transition">
-          0532 426 17 88
-        </a>
-      </div>
-      <WhatsappTopicQr topicKey="bolge-konak" theme="dark" />
-    </div>
-  </section>
+  <PorscheSubHero
+    image="/media/projeler/proje-04.webp"
+    alt="Konak & Göztepe Mutfak Tadilatı"
+    kicker="GÖZTEPE, ALSANCAK, KÜÇÜKYALI, GÜZELYALI &amp; MİTHATPAŞA"
+    title="Konak &amp; Göztepe Mutfak Tadilatı Yüksek Tavan ve Koridor Planlara Özel İmalat"
+    subtitle="Yeşilay Mutfak olarak Konak, Göztepe, Alsancak ve Güzelyalı dairelerinin yüksek tavanlı, kolon çıkıntılı ve dar koridorlu mimarisine özel 18 mm E1 neme dayanıklı MDF-Lam dolapları Buca atölyemizde CNC gönyeli üretiyor, tesisat dahil 10 yıl garantili teslim ediyoruz."
+    breadcrumbs={[{ name: "Ana Sayfa", href: "/" }, { name: "Konak" }]}
+    primaryCtaLabel="Ücretsiz 3D Keşif"
+    primaryCtaHref="https://wa.me/905324261788?text=Merhaba,%20Konak%20Göztepe%20bölgesindeki%20dairem%20için%20ücretsiz%203D%20mutfak%20keşfi%20istiyorum."
+    secondaryCtaLabel="0532 426 17 88"
+  />
 
   <!-- KONAK & GÖZTEPE REFERANS PROJELERİ -->
-  <section class="py-16 sm:py-20 bg-stone-50 border-b border-[#E5DFD5]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+  <section class="p-sub-band p-sub-band--surface">
+    <div class="p-sub-container">
       <div class="max-w-3xl space-y-3">
-        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#006039]">Doğrulanmış Konak, Göztepe &amp; Alsancak Referanslarımız</div>
+        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#010205]">Doğrulanmış Konak, Göztepe &amp; Alsancak Referanslarımız</div>
         <h2 id="konak-goztepe-referans-projeleri" class="text-2xl sm:text-4xl font-light text-[#1D1D1F] tracking-tight" style="font-family: inherit;">
           Göztepe ve Alsancak’ta Yenilediğimiz <span class="font-bold">Daireler</span>
         </h2>
         <p class="text-sm text-[#6E675F] leading-relaxed">
-          Mithatpaşa Caddesi ve Göztepe sahil apartmanlarında gerçekleştirdiğimiz mutfak ve banyo dönüşümlerini <a href="/yapilan-isler/" class="text-emerald-700 font-semibold underline underline-offset-4">tamamlanan projelerimizde</a>, kulpsuz modern serilerimizi ise <a href="/modern-mutfak-modelleri/" class="text-emerald-700 font-semibold underline underline-offset-4">modern mutfak modelleri sayfamızda</a> inceleyebilirsiniz.
+          Mithatpaşa Caddesi ve Göztepe sahil apartmanlarında gerçekleştirdiğimiz mutfak ve banyo dönüşümlerini <a href="/yapilan-isler/" class="text-[#010205] font-semibold underline underline-offset-4">tamamlanan projelerimizde</a>, kulpsuz modern serilerimizi ise <a href="/modern-mutfak-modelleri/" class="text-[#010205] font-semibold underline underline-offset-4">modern mutfak modelleri sayfamızda</a> inceleyebilirsiniz.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div class="group bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="group bg-white rounded-[26px] overflow-hidden border border-black/10 transition">
           <div class="aspect-[16/10] overflow-hidden bg-stone-900 relative">
             <img
               src="/media/projeler/proje-04.webp"
@@ -94,7 +73,7 @@ const seo = {
               loading="lazy"
               decoding="async"
             />
-            <span class="absolute top-3 left-3 px-3 py-1 bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider rounded">KONAK / GÖZTEPE</span>
+            <span class="absolute top-3 left-3 px-3 py-1 bg-[#010205] text-white text-[10px] font-bold uppercase tracking-wider rounded">KONAK / GÖZTEPE</span>
           </div>
           <div class="p-6 space-y-2">
             <h3 class="text-base font-bold text-stone-900">Göztepe Sahil Çizgili Antrasit Gola Mutfak</h3>
@@ -102,7 +81,7 @@ const seo = {
           </div>
         </div>
 
-        <div class="group bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="group bg-white rounded-[26px] overflow-hidden border border-black/10 transition">
           <div class="aspect-[16/10] overflow-hidden bg-stone-900 relative">
             <img
               src="/media/real/yesilay-mimari-danismanlik-toplanti-wide.webp"
@@ -113,7 +92,7 @@ const seo = {
               loading="lazy"
               decoding="async"
             />
-            <span class="absolute top-3 left-3 px-3 py-1 bg-stone-900 text-emerald-400 border border-emerald-500/30 text-[10px] font-bold uppercase tracking-wider rounded">ALSANCAK &amp; MİTHATPAŞA</span>
+            <span class="absolute top-3 left-3 px-3 py-1 bg-stone-900 text-white border border-white/25 text-[10px] font-bold uppercase tracking-wider rounded">ALSANCAK &amp; MİTHATPAŞA</span>
           </div>
           <div class="p-6 space-y-2">
             <h3 class="text-base font-bold text-stone-900">Mithatpaşa Koridor Tipi Mutfak &amp; Tesisat Yenilemesi</h3>
@@ -125,10 +104,10 @@ const seo = {
   </section>
 
   <!-- BÖLGESEL TEKNİK MATRİS -->
-  <section class="py-16 sm:py-24 bg-white border-b border-[#E5DFD5]">
+  <section class="p-sub-band">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-10">
       <div class="max-w-3xl space-y-3">
-        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#006039]">Merkez Daire &amp; Tarihi Bina Mühendisliği</div>
+        <div class="text-[11px] font-black uppercase tracking-[0.2em] text-[#010205]">Merkez Daire &amp; Tarihi Bina Mühendisliği</div>
         <h2 id="konak-mahalle-bazli-imalat-cozumleri" class="text-2xl sm:text-4xl font-light text-[#1D1D1F] tracking-tight" style="font-family: inherit;">
           Konak ve Güzelyalı Yapı Stoğuna Özel <span class="font-bold">Üretim Çözümleri</span>
         </h2>
@@ -137,10 +116,10 @@ const seo = {
         </p>
       </div>
 
-      <div class="overflow-x-auto bg-[#FAF9F6] border border-[#E5DFD5]">
-        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+      <div class="p-sub-table-wrap">
+        <table class="p-sub-table">
           <thead>
-            <tr class="bg-[#15231C] text-white">
+            <tr>
               <th scope="col" class="p-3.5 font-semibold">Konak Alt Bölgesi</th>
               <th scope="col" class="p-3.5 font-semibold">Mekânsal Özellik</th>
               <th scope="col" class="p-3.5 font-semibold">Atölye Mühendisliği Çözümü</th>
@@ -171,14 +150,14 @@ const seo = {
       </div>
 
       <p class="text-xs sm:text-sm text-[#6E675F] leading-relaxed">
-        Dar koridorlar veya salon köşeleri için <a href="/kahve-kosesi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-4">özel ölçü kahve köşesi dolaplarımızı</a>, banyo ve seramik yenileme çözümlerimiz için <a href="/izmir-banyo-yenileme-seramik/" class="text-[#006039] font-semibold underline underline-offset-4">İzmir banyo yenileme sayfamızı</a> veya çevre ilçelerimizden <a href="/hizmet-bolgeleri/narlidere/" class="text-[#006039] font-semibold underline underline-offset-4">Narlıdere</a> ve <a href="/hizmet-bolgeleri/buca/" class="text-[#006039] font-semibold underline underline-offset-4">Buca</a> bölgelerimizi inceleyebilirsiniz.
+        Dar koridorlar veya salon köşeleri için <a href="/kahve-kosesi-modelleri/" class="text-[#010205] font-semibold underline underline-offset-4">özel ölçü kahve köşesi dolaplarımızı</a>, banyo ve seramik yenileme çözümlerimiz için <a href="/izmir-banyo-yenileme-seramik/" class="text-[#010205] font-semibold underline underline-offset-4">İzmir banyo yenileme sayfamızı</a> veya çevre ilçelerimizden <a href="/hizmet-bolgeleri/narlidere/" class="text-[#010205] font-semibold underline underline-offset-4">Narlıdere</a> ve <a href="/hizmet-bolgeleri/buca/" class="text-[#010205] font-semibold underline underline-offset-4">Buca</a> bölgelerimizi inceleyebilirsiniz.
       </p>
     </div>
   </section>
 
   <!-- SSS -->
-  <section class="py-16 bg-[#FAF9F6]">
-    <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-8">
+  <section class="p-sub-band p-sub-band--surface">
+    <div class="p-sub-container p-sub-container--narrow">
       <div class="text-center space-y-2">
         <h2 id="konak-mutfak-tadilati-sss" class="text-2xl sm:text-3xl font-light text-[#1D1D1F]" style="font-family: inherit;">
           Konak &amp; Göztepe Mutfak Tadilatı <span class="font-bold">Sıkça Sorulan Sorular</span>
@@ -188,16 +167,17 @@ const seo = {
 
       <div class="space-y-4">
         {seo.faqList.map((faq) => (
-          <details class="p-5 bg-white border border-[#E5DFD5] space-y-2 group">
+          <details class="p-5 bg-white border border-black/10 space-y-2 group">
             <summary class="text-sm font-bold text-[#1D1D1F] cursor-pointer list-none flex items-center justify-between gap-4">
               <span>{faq.question}</span>
-              <span class="text-[#006039] font-light text-lg group-open:rotate-45 transition-transform">+</span>
+              <span class="text-[#010205] font-light text-lg group-open:rotate-45 transition-transform">+</span>
             </summary>
-            <p class="text-xs text-[#6E675F] leading-relaxed pt-2 border-t border-[#E5DFD5]/60">{faq.answer}</p>
+            <p class="text-xs text-[#6E675F] leading-relaxed pt-2 border-t border-black/10/60">{faq.answer}</p>
           </details>
         ))}
       </div>
     </div>
   </section>
   <DistrictTechnicalMatrix districtKey="konak" />
+  <PorscheSubCta title="Konak bölgesinde ücretsiz 3D keşif" primaryHref="https://wa.me/905324261788?text=Merhaba,%20Konak%20Göztepe%20bölgesindeki%20dairem%20için%20ücretsiz%203D%20mutfak%20keşfi%20istiyorum." />
 </Layout>

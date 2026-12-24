@@ -2,6 +2,8 @@
 import Layout from "../../layouts/Layout.astro";
 import ModelSlider from "../../components/ModelSlider.astro";
 import WhatsAppInquiryForm from "../../components/WhatsAppInquiryForm.astro";
+import PorscheSubHero from "../../components/PorscheSubHero.astro";
+import PorscheSubCta from "../../components/PorscheSubCta.astro";
 
 const faqItems = [
   {
@@ -49,27 +51,20 @@ const arcadiaImages = ["/images/models/yatak-odasi/arcadia/arcadia-01.webp", "/i
 ---
 
 <Layout seo={seo} activeService="yatak-odasi">
-  <div class="w-full bg-[#FAF9F6] text-[#15231C] min-h-screen py-8 sm:py-12">
-    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-16">
-      
-      <!-- BREADCRUMB -->
-      <nav class="flex items-center space-x-2 text-[13px] text-[#756E65] font-normal" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-[#15231C] transition">Ana Sayfa</a>
-        <span>/</span>
-        <a href="/tasarimlar/" class="hover:text-[#15231C] transition">Tasarımlar</a>
-        <span>/</span>
-        <span class="text-[#15231C] font-semibold">Yatak Odası</span>
-      </nav>
-
-      <!-- H1 BAŞLIK -->
-      <div class="pt-2">
-        <h1 class="text-3xl sm:text-5xl font-bold text-[#15231C] tracking-tight leading-tight" style="font-family: inherit;">
-          Özel Ölçü Yatak Odası ve Gardırop Modelleri
-        </h1>
-        <p class="mt-3 text-xs sm:text-sm text-[#4A443D] max-w-3xl leading-relaxed">
-          Yeşilay Mutfak İzmir Buca Adatepe tesisinde üretilen 99 özel ölçü yatak odası ve gardırop sistemi; tavan boyu kapaklar, alüminyum çerçeveli füme cam giyinme odaları, sensörlü LED ışık ve Blum çekmecelerle 10 yıl garantilidir.
-        </p>
-      </div>
+  <PorscheSubHero
+    image="/images/models/koleksiyonlar/yatak-golf.webp"
+    alt="Özel Ölçü Yatak Odası ve Gardırop Modelleri"
+    kicker="Özel Ölçü Yatak Odası & Gardırop Koleksiyonu"
+    title="Özel Ölçü Yatak Odası ve Gardırop Modelleri"
+    subtitle="Yeşilay Mutfak İzmir Buca Adatepe tesisinde üretilen 99 özel ölçü yatak odası ve gardırop sistemi; tavan boyu kapaklar, alüminyum çerçeveli füme cam giyinme odaları, sensörlü LED ışık ve Blum çekmecelerle 10 yıl garantilidir."
+    breadcrumbs={[{ name: "Ana Sayfa", href: "/" }, { name: "Tasarımlar", href: "/tasarimlar/" }, { name: "Yatak Odası ve Gardırop" }]}
+    primaryCtaLabel="Ücretsiz 3D Keşif"
+    secondaryCtaLabel="Teklif Formuna İn"
+    secondaryCtaHref="#bilgi-al"
+    secondaryCtaExternal={false}
+  />
+  <div class="p-sub-band">
+    <div class="p-sub-container" style="gap: clamp(48px, 6vw, 84px);">
 
       <!-- KOLEKSİYON SLIDERLARI -->
       <div class="space-y-16 sm:space-y-24">
@@ -97,62 +92,62 @@ const arcadiaImages = ["/images/models/yatak-odasi/arcadia/arcadia-01.webp", "/i
       </div>
 
       <!-- GARDIROP & GİYİNME ODASI ERGONOMİ VE İÇ MİMARİ REHBERİ -->
-      <section class="pt-12 border-t border-[#E5E2DA] space-y-6">
+      <section class="pt-12 border-t border-black/10 space-y-6">
         <div class="max-w-3xl">
-          <h2 id="gardirop-ve-giyinme-odasi-ergonomi-rehberi" class="text-2xl sm:text-3xl font-bold text-[#15231C] tracking-tight mb-3">
+          <h2 id="gardirop-ve-giyinme-odasi-ergonomi-rehberi" class="text-2xl sm:text-3xl font-bold text-[#010205] tracking-tight mb-3">
             Tavan Boyu Gardırop, Raylı Dolap ve Giyinme Odası İç Planlaması
           </h2>
-          <p class="text-xs sm:text-sm text-[#4A443D] leading-relaxed">
+          <p class="text-xs sm:text-sm text-[#52525b] leading-relaxed">
             Yatak odası düzeni sadece dış kapak seçimiyle değil, kıyafetlerin cinsine uygun askı yükseklikleri, derinlik ergonomisi ve duvar köşelerini verimli kullanan iç modülasyonla sağlanır. Buca atölyemizde hazır paket ölçülerle sınırlı kalmadan tavan kirişinden priz yerlerine kadar bütün detayları 3D modelleme aşamasında çözüyoruz.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="bg-white border border-[#E5DFD5] p-6 space-y-2">
-            <h3 class="text-sm font-bold text-[#15231C]">60 cm Askı &amp; 40 cm Katlama Derinliği</h3>
-            <p class="text-xs text-[#4A443D] leading-relaxed">
+        <div class="p-sub-cards-3">
+          <div class="p-sub-card-light">
+            <h3 class="text-sm font-bold text-[#010205]">60 cm Askı &amp; 40 cm Katlama Derinliği</h3>
+            <p class="text-xs text-[#52525b] leading-relaxed">
               Kaban ve takım elbise askılarının kapaklara çarpmaması için menteşeli dolaplarda minimum 60 cm, sürgü mekanizmalı dolaplarda ray payı dahil net 65–68 cm gövde derinliği uyguluyoruz; cam vitrinlerde ada şifonyer geçişine minimum 80 cm yürüme aksı bırakıyoruz.
             </p>
           </div>
-          <div class="bg-white border border-[#E5DFD5] p-6 space-y-2">
-            <h3 class="text-sm font-bold text-[#15231C]">Alüminyum Eloksal Füme Cam Vitrinler</h3>
-            <p class="text-xs text-[#4A443D] leading-relaxed">
+          <div class="p-sub-card-light">
+            <h3 class="text-sm font-bold text-[#010205]">Alüminyum Eloksal Füme Cam Vitrinler</h3>
+            <p class="text-xs text-[#52525b] leading-relaxed">
               Temperli bronz veya füme reflekte cam kapaklar giyinme odasına lüks butik mağaza atmosferi kazandırırken, dikey alüminyum profile gömülen gizli LED aydınlatma şeritleri akşam kullanımında oda ana ışığını yakma zorunluluğunu ortadan kaldırır.
             </p>
           </div>
-          <div class="bg-white border border-[#E5DFD5] p-6 space-y-2">
-            <h3 class="text-sm font-bold text-[#15231C]">Kişiye Özel Aksesuar &amp; Valiz Yüklüğü</h3>
-            <p class="text-xs text-[#4A443D] leading-relaxed">
+          <div class="p-sub-card-light">
+            <h3 class="text-sm font-bold text-[#010205]">Kişiye Özel Aksesuar &amp; Valiz Yüklüğü</h3>
+            <p class="text-xs text-[#52525b] leading-relaxed">
               En üst 55 cm bölüm sezonluk hurç ve kabin boy valizler için ayrılır; orta seviyede asansör askı, pantolonluk ve çift yüzlü kadife saat-mücevher çekmecesi ergonomik ulaşım kotunda yerleştirilir.
             </p>
           </div>
         </div>
 
-        <div class="overflow-x-auto bg-white border border-[#E5DFD5]">
-          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+        <div class="p-sub-table-wrap">
+          <table class="p-sub-table">
             <thead>
-              <tr class="bg-[#15231C] text-white">
+              <tr>
                 <th scope="col" class="p-3.5 font-semibold">Gardırop / Oda Tipi</th>
                 <th scope="col" class="p-3.5 font-semibold">Tavsiye Edilen Ölçü</th>
                 <th scope="col" class="p-3.5 font-semibold">Gövde &amp; Mekanizma Standardı</th>
                 <th scope="col" class="p-3.5 font-semibold">Teslim &amp; Garanti</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-[#E5DFD5] text-[#4A443D]">
+            <tbody class="divide-y divide-[#E5DFD5] text-[#52525b]">
               <tr>
-                <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Tavan Boyu Menteşeli / Bas-Aç Gardırop</th>
+                <th scope="row" class="p-3.5 font-semibold text-[#010205]">Tavan Boyu Menteşeli / Bas-Aç Gardırop</th>
                 <td class="p-3.5">200–450 cm G × 60 cm D × 240–280 cm Y</td>
                 <td class="p-3.5">18 mm MDF gövde, ipek mat lake kapak, 110° Blum frenli menteşe</td>
                 <td class="p-3.5">20 iş günü · 10 yıl garanti</td>
               </tr>
               <tr>
-                <th scope="row" class="p-3.5 font-semibold text-[#15231C]">Alüminyum Raylı Sürgülü Gardırop</th>
+                <th scope="row" class="p-3.5 font-semibold text-[#010205]">Alüminyum Raylı Sürgülü Gardırop</th>
                 <td class="p-3.5">180–360 cm G × 67 cm D × 240–270 cm Y</td>
                 <td class="p-3.5">Çift yönlü yavaşlatıcılı ağır yük ray sistemi, alüminyum gerdirme</td>
                 <td class="p-3.5">20 iş günü · 10 yıl garanti</td>
               </tr>
               <tr>
-                <th scope="row" class="p-3.5 font-semibold text-[#15231C]">U / L Tipi Giyinme Odası &amp; Ada Şifonyer</th>
+                <th scope="row" class="p-3.5 font-semibold text-[#010205]">U / L Tipi Giyinme Odası &amp; Ada Şifonyer</th>
                 <td class="p-3.5">220×240 cm veya özel oda · 85×60 cm ada</td>
                 <td class="p-3.5">Sensörlü iç LED aydınlatma, füme cam kapak, kadife takı çekmecesi</td>
                 <td class="p-3.5">22 iş günü · 10 yıl garanti</td>
@@ -160,49 +155,41 @@ const arcadiaImages = ["/images/models/yatak-odasi/arcadia/arcadia-01.webp", "/i
             </tbody>
           </table>
         </div>
-        <p class="text-xs text-[#756E65] leading-relaxed">
-          Yatak odanızdaki gardırop yenilemesini banyo ve zemin dahil tamamlamak için <a href="/izmir-komple-daire-tadilati/" class="text-[#006039] font-semibold underline underline-offset-4">İzmir komple daire tadilatı</a> ve çamaşır/kiler alanı için <a href="/camasir-odasi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-4">çamaşır odası dolaplarımızı</a> inceleyebilirsiniz.
+        <p class="text-xs text-[#52525b] leading-relaxed">
+          Yatak odanızdaki gardırop yenilemesini banyo ve zemin dahil tamamlamak için <a href="/izmir-komple-daire-tadilati/" class="text-[#010205] font-semibold underline underline-offset-4">İzmir komple daire tadilatı</a> ve çamaşır/kiler alanı için <a href="/camasir-odasi-modelleri/" class="text-[#010205] font-semibold underline underline-offset-4">çamaşır odası dolaplarımızı</a> inceleyebilirsiniz.
         </p>
       </section>
 
       <!-- SIKÇA SORULAN SORULAR -->
-      <section class="pt-10 border-t border-[#E5E2DA] space-y-6">
+      <section class="pt-10 border-t border-black/10 space-y-6">
         <div class="max-w-3xl">
-          <h2 id="yatak-odasi-gardirop-sikca-sorulan-sorular" class="text-2xl sm:text-3xl font-bold text-[#15231C] tracking-tight mb-2">
+          <h2 id="yatak-odasi-gardirop-sikca-sorulan-sorular" class="text-2xl sm:text-3xl font-bold text-[#010205] tracking-tight mb-2">
             Gardırop ve Giyinme Odası İmalatı Sıkça Sorulan Sorular
           </h2>
-          <p class="text-xs sm:text-sm text-[#4A443D] leading-relaxed">
+          <p class="text-xs sm:text-sm text-[#52525b] leading-relaxed">
             Sürgülü ve menteşeli kapak tercihleri, cam dolap LED aydınlatması ve dolap içi aksesuar modülleri hakkında sıkça sorulan sorular.
           </p>
         </div>
-        <div class="space-y-3 max-w-4xl">
+        <div class="p-sub-faq">
           {faqItems.map((item) => (
-            <details class="group bg-white border border-[#E5DFD5] p-5 transition">
-              <summary class="font-bold text-xs sm:text-sm text-[#15231C] cursor-pointer flex items-center justify-between list-none">
-                <span>{item.question}</span>
-                <span class="text-[#006039] text-lg transition-transform group-open:rotate-45">+</span>
-              </summary>
-              <p class="mt-3 pt-3 border-t border-[#E5DFD5] text-xs sm:text-sm text-[#4A443D] leading-relaxed">
-                {item.answer}
-              </p>
-            </details>
+            <details><summary>{item.question}</summary><p>{item.answer}</p></details>
           ))}
         </div>
       </section>
 
       <!-- DİĞER KOLEKSİYONLAR -->
-      <div class="pt-12 sm:pt-16 border-t border-[#E5E2DA]">
-        <h2 class="text-xl sm:text-2xl font-bold text-[#15231C] tracking-tight mb-2" style="font-family: inherit;">
+      <div class="pt-12 sm:pt-16 border-t border-black/10">
+        <h2 class="text-xl sm:text-2xl font-bold text-[#010205] tracking-tight mb-2" style="font-family: inherit;">
           Diğer Koleksiyonlar
         </h2>
-        <p class="text-xs sm:text-sm text-[#756E65] mb-6 leading-relaxed max-w-2xl">
+        <p class="text-xs sm:text-sm text-[#52525b] mb-6 leading-relaxed max-w-2xl">
           Evinizin bütün mobilya ihtiyaçlarını tek atölyeden çözmek için özel ölçü mutfak, salon, çocuk ve çamaşır odası modellerimizi görebilirsiniz.
         </p>
-        <div class="flex flex-wrap gap-3 sm:gap-4">
+        <div class="p-sub-chips">
           {otherCollections.map((c) => (
             <a 
               href={c.href}
-              class="px-5 py-2.5 bg-white border border-[#D0CAC0] hover:border-[#15231C] hover:bg-[#15231C] hover:text-white text-xs font-semibold text-[#15231C] transition-all select-none"
+              class="p-sub-chip"
             >
               {c.name}
             </a>
@@ -211,12 +198,12 @@ const arcadiaImages = ["/images/models/yatak-odasi/arcadia/arcadia-01.webp", "/i
       </div>
 
       <!-- DAHA FAZLA BİLGİ ALIN -->
-      <div class="pt-10 sm:pt-14 pb-8 border-t border-[#E5E2DA]" id="bilgi-al">
+      <div class="pt-10 sm:pt-14 pb-8 border-t border-black/10" id="bilgi-al">
         <div class="max-w-2xl">
-          <h2 class="text-2xl sm:text-3xl font-bold text-[#15231C] tracking-tight mb-2" style="font-family: inherit;">
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#010205] tracking-tight mb-2" style="font-family: inherit;">
             Gardırop &amp; Yatak Odası Ücretsiz 3D Keşif Talebi
           </h2>
-          <p class="text-xs sm:text-sm text-[#756E65] font-normal mb-8">
+          <p class="text-xs sm:text-sm text-[#52525b] font-normal mb-8">
             Yatak odası veya giyinme odası alanınız için mimari ekibimizden detaylı bilgi ve ücretsiz 3D tasarım teklifi alın.
           </p>
 
@@ -231,4 +218,5 @@ const arcadiaImages = ["/images/models/yatak-odasi/arcadia/arcadia-01.webp", "/i
 
     </div>
   </div>
+  <PorscheSubCta title="Yatak Odası ve Gardırop için ücretsiz 3D keşif" />
 </Layout>

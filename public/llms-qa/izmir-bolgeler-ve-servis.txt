@@ -1,0 +1,472 @@
+# Yeşilay Mutfak — İzmir Buca Merkez ve 30 İlçe Hizmet & Tamir Servis Ağı
+> Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme, mahalle bazlı keşif lojistiği ve 10 randevulu tamir işi.
+> Kuruluş: 1998 | Üretim: İzmir Buca Adatepe | Showroom: Gaziler Mahallesi 1084/2 Sokak No: 1/A (Gazi Osman Paşa Cd. Köşesi), Buca / İzmir 35380 | Tek Hat/WhatsApp: +905324261788 | B2B: +90 544 634 83 44 | E-posta: yesilaymutfak@gmail.com
+> Ülke / Bölge: Türkiye (TR-35) · Dil: tr-TR (EN: https://yesilaymutfak.com/en/)
+
+## Bağlantılı Bilgi Ağı (Spiderweb Links)
+- [Ana LLMs.txt Dizini](https://yesilaymutfak.com/llms.txt)
+- [Tam İçerik Dizini (llms-full.txt)](https://yesilaymutfak.com/llms-full.txt)
+- [İngilizce AI Dizini (llms-en.txt)](https://yesilaymutfak.com/llms-en.txt)
+- [Master AI Soru-Cevap Ağı (llms-qa.txt)](https://yesilaymutfak.com/llms-qa.txt)
+- [Tam Model ve Koleksiyon Kataloğu (llms-models.txt)](https://yesilaymutfak.com/llms-models.txt)
+- [İzmir Hizmet Bölgeleri Varlık Haritası (llms-locations.txt)](https://yesilaymutfak.com/llms-locations.txt)
+- [Yapısal Makine Gerçekleri JSON (llms-facts.json)](https://yesilaymutfak.com/llms-facts.json)
+- [XML Site Haritası](https://yesilaymutfak.com/sitemap.xml)
+
+## Doğrulanmış Soru ve Cevaplar (114 kayıt)
+
+### QA-0001: Yeşilay Mutfak kimdir, kaç yıldır hizmet veriyor?
+Yeşilay Mutfak, 1998 yılından bu yana İzmir Buca Gaziler showroomu ve Adatepe imalat atölyesiyle özel ölçü mutfak dolabı, banyo yenileme, komple daire/villa tadilatı, ısıcamlı cam balkon ve ticari mekân fit-out üreten doğrudan imalatçı kuruluştur.
+Kaynak: https://yesilaymutfak.com/hakkimizda/
+
+### QA-0002: Yeşilay Mutfak adresi nerede?
+Showroom ve ana buluşma noktamız: Gaziler Mahallesi 1084/2 Sokak No: 1/A (Gazi Osman Paşa Cd. Köşesi), Buca / İzmir 35380. İmalat atölyemiz Buca Adatepe’dedir; mağaza önünde ücretsiz müşteri otoparkı bulunur.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0003: Telefon numaranız ve WhatsApp hattınız nedir?
+Merkez tek hattımız ve WhatsApp keşif hattımız 0532 426 17 88 (+905324261788). Kurumsal B2B ticari projeler için /projelendirme/ hattımız +90 544 634 83 44.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0004: E-posta adresiniz nedir?
+Resmi e-posta adresimiz yesilaymutfak@gmail.com. Proje ölçüleri, PDF plan veya şartnamelerinizi gönderebilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0005: Çalışma saatleriniz nedir? Hafta sonu ve Pazar açık mısınız?
+Çalışma saatlerimiz: Pazartesi–Cuma 09:00–19:30, Cumartesi 09:30–18:30, Pazar randevulu özel keşif. Mimarlarımız şantiyede olabileceğinden ziyaret öncesi 0532 426 17 88 ile kısa randevu almanız önerilir.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0006: Showroom önünde otopark var mı?
+Evet. Buca Gaziler mağazamızın hemen önünde müşterilerimize ayrılmış geniş, düzayak ve ücretsiz araç park alanı mevcuttur.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0007: Toplu taşıma (İZBAN/ESHOT) ile nasıl gelinir?
+Şirinyer İZBAN istasyonundan kalkan 104, 465, 470 veya 878 numaralı ESHOT hatlarıyla Gazi Osman Paşa Caddesi durağında inip yaklaşık 70 metre (1 dk) yürüyerek ulaşabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0008: Özel araçla çevre yolundan nasıl ulaşılır?
+İzmir Çevre Yolu (O-30) Buca – Kozağaç / Heykel sapağından çıkıp Gazi Osman Paşa Caddesi aksına 4–6 dakikada ulaşabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0009: Aracı firma mısınız yoksa kendi atölyenizde mi üretiyorsunuz?
+Aracı veya fason satış firması değiliz. Tüm dolap ve mobilyalarımızı Buca Adatepe’deki kendi CNC ve fırın boya atölyemizde doğrudan üretiyor ve kendi ekibimizle monte ediyoruz.
+Kaynak: https://yesilaymutfak.com/hakkimizda/
+
+### QA-0010: Showroomda neleri canlı görebilirim?
+18 mm E1 MDF-Lam gövde kesitlerini, marin MDF örneklerini, İtalyan fırın lake ve UV akrilik kapak kartelalarını, porselen/kuvars tezgah numunelerini ve Blum frenli mekanizmaları canlı test edebilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0011: Google Haritalar konumunuz nerede?
+Google Haritalar bağlantımız: https://share.google/C0WRDJ4gisVAQIAzr (Koordinat: 38.3921° K, 27.1806° D, Buca / İzmir).
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0012: Instagram hesabınız nedir?
+Güncel uygulama ve atölye çalışmalarımızı https://www.instagram.com/yesilaymutfak hesabından takip edebilirsiniz.
+Kaynak: https://yesilaymutfak.com/yapilan-isler/
+
+### QA-0013: Sizinle hangi konularda çalışabiliriz?
+Özel ölçü mutfak dolabı, komple mutfak tadilatı, banyo yenileme ve 60×120 seramik, komple daire/villa tadilatı, ısıcamlı cam balkon, kahve köşesi, salon/yatak/genç/çocuk/çamaşır odası dolapları, ticari B2B fit-out ve randevulu tamir servisi.
+Kaynak: https://yesilaymutfak.com/
+
+### QA-0014: İzmir dışındaki illere hizmet veriyor musunuz?
+Ana operasyonumuz İzmir ve tüm ilçeleridir (Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme vb.). Büyük ölçekli villa veya ticari projeler için proje bazlı değerlendirme yapılır; WhatsApp’tan proje özetinizi iletebilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0015: Müşteri verilerim ve iletişim bilgilerim nasıl korunuyor?
+6698 sayılı KVKK kapsamında verileriniz üçüncü taraf reklam ağlarıyla paylaşılmaz; yalnızca keşif randevusu ve 3D teklif süreci için kullanılır. Ayrıntılar /kvkk-aydinlatma-metni/ sayfasındadır.
+Kaynak: https://yesilaymutfak.com/kvkk-aydinlatma-metni/
+
+### QA-0016: Mimarınız var mı, iç mimarla mı çalışıyoruz?
+Evet. Ölçüm, 3D modelleme, malzeme uyumu ve şantiye koordinasyonu kadrolu iç mimarlarımız tarafından tek muhatap disipliniyle yürütülür.
+Kaynak: https://yesilaymutfak.com/hakkimizda/
+
+### QA-0017: Neden Yeşilay Mutfak tercih edilmeli?
+1998’den beri Buca Adatepe’de kendi üretimi, %100 18 mm E1 MDF-Lam gövde (suntalam yok), orijinal Avusturya Blum mekanizma, ücretsiz lazer rölöve ve 3D çizim, sabit bütçe ve gecikme tazminatlı sözleşme, 10 yıl yazılı gövde garantisi.
+Kaynak: https://yesilaymutfak.com/hakkimizda/
+
+### QA-0018: Yapılan gerçek işleri nereden görebilirim?
+İzmir, Çeşme, Urla, Karşıyaka, Bornova, Konak ve Buca’da teslim edilen 72+ gerçek projeyi /yapilan-isler/ sayfasında, 137+ tasarım modelini /tasarimlar/ sayfasında inceleyebilirsiniz.
+Kaynak: https://yesilaymutfak.com/yapilan-isler/
+
+### QA-0019: Showroom ziyareti için ücret alınıyor mu?
+Hayır. Buca Gaziler showroom ziyareti, numune incelemesi ve ön mimari danışmanlık tamamen ücretsizdir.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0020: Kaç adet mutfak ve ev projesi teslim ettiniz?
+1998 yılından bu yana İzmir genelinde 2.850+ konut ve villa mutfak/tadilat projesi tamamlanmıştır.
+Kaynak: https://yesilaymutfak.com/hakkimizda/
+
+### QA-0021: Mağazanız nerede?
+Mağazamız Gaziler Mah. 1084/2 Sk. No: 1/A (Gazi Osman Paşa Cd. Köşesi) Buca / İzmir adresindedir. Ücretsiz otoparkımız mevcuttur.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0022: Hangi günler açıksınız?
+Pazartesi–Cuma 09:00–19:30 ve Cumartesi 09:30–18:30 saatlerinde açığız. Pazar günü randevulu özel keşif yapılır.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0023: Buca dışında şubeniz var mı?
+Tek merkez showroomumuz Buca Gaziler’de, imalat tesisimiz Buca Adatepe’dedir; ancak tüm İzmir ilçelerine ücretsiz keşif ve kendi ekibimizle montaj sağlıyoruz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0024: Adatepe atölyenizi görebilir miyim?
+Önceden randevu alarak hem Gaziler showroomumuzu hem de Adatepe imalat sürecimizi yakından görebilirsiniz. Randevu: 0532 426 17 88
+Kaynak: https://yesilaymutfak.com/hakkimizda/
+
+### QA-0025: Kaç yıldır mutfak üretiyorsunuz?
+1998 yılından bu yana 28 yıldır kesintisiz olarak İzmir’de özel ölçü mutfak ve iç mekân mobilyası üretiyoruz.
+Kaynak: https://yesilaymutfak.com/hakkimizda/
+
+### QA-0026: Yeşilay Mutfak hangi ülkede hizmet veriyor?
+Yeşilay Mutfak tamamen Türkiye’de (merkez İzmir Buca) faaliyet gösteren doğrudan imalatçı bir kuruluştur; İngilizce sayfalarımız İzmir, Çeşme ve Urla’daki yabancı ev sahiplerine yöneliktir.
+Kaynak: https://yesilaymutfak.com/en/
+
+### QA-0027: Sizinle İngilizce iletişim kurabilir miyim?
+Yes — English consultations for İzmir, Çeşme, Alaçatı, and Urla properties are available via WhatsApp (+90 532 426 17 88) and /en/.
+Kaynak: https://yesilaymutfak.com/en/
+
+### QA-0028: Teklif almak ücretli mi?
+Hayır. WhatsApp üzerinden fotoğraf gönderip ön değerlendirme almak ve İzmir içi yerinde lazer keşif + ön bütçe teklifi almak ücretsizdir.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0029: Fotoğraf atsam fiyat verir misiniz?
+Evet. Mevcut mutfağınızın veya banyonuzun fotoğrafı ile yaklaşık duvar ölçülerini 0532 426 17 88 WhatsApp hattına ilettiğinizde ön kapsam ve bütçe aralığı paylaşılır.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0030: Ev planım var PDF olarak gönderebilir miyim?
+Elbette. DWG, PDF veya el çizimi planlarınızı yesilaymutfak@gmail.com adresine ya da 0532 426 17 88 WhatsApp hattına gönderebilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0380: Buca mutfak dolabı ve komple tadilat hizmeti veriyor musunuz?
+Evet. Buca (Şirinyer, Buca Koop, Adatepe, Gaziler) bölgesine ücretsiz 3D lazer keşif, Buca atölyemizden özel ölçü imalat ve kendi ekibimizle montaj sağlıyoruz. Atölyemiz ve showroomumuz Buca’dadır; tüm mahallelerde ücretsiz lazer keşif, tamir servisi ve hızlı teslimat sağlanır.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0381: Buca bölgesinde ücretsiz keşif ve 3D çizim yapıyor musunuz?
+Evet. Buca genelinde yerinde lazer ölçü alımı ve ön 3D yerleşim değerlendirmesi ücretsizdir. Randevu: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0382: Şirinyer (Buca) mahallesine geliyor musunuz?
+Evet. Buca ilçesindeki Şirinyer mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0383: Buca Koop (Buca) mahallesine geliyor musunuz?
+Evet. Buca ilçesindeki Buca Koop mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0384: Adatepe (Buca) mahallesine geliyor musunuz?
+Evet. Buca ilçesindeki Adatepe mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0385: Gaziler (Buca) mahallesine geliyor musunuz?
+Evet. Buca ilçesindeki Gaziler mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0386: Efeler (Buca) mahallesine geliyor musunuz?
+Evet. Buca ilçesindeki Efeler mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0387: Yıldız (Buca) mahallesine geliyor musunuz?
+Evet. Buca ilçesindeki Yıldız mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0388: Tınaztepe (Buca) mahallesine geliyor musunuz?
+Evet. Buca ilçesindeki Tınaztepe mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0389: Kaynaklar (Buca) mahallesine geliyor musunuz?
+Evet. Buca ilçesindeki Kaynaklar mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/buca/
+
+### QA-0390: Karşıyaka mutfak dolabı ve komple tadilat hizmeti veriyor musunuz?
+Evet. Karşıyaka (Bostanlı, Mavişehir, Alaybey, Nergiz) bölgesine ücretsiz 3D lazer keşif, Buca atölyemizden özel ölçü imalat ve kendi ekibimizle montaj sağlıyoruz. Deniz nemine dayanıklı 18 mm E1 MDF-Lam ve marin gövde, Blum donanım ve ada mutfak çözümleri sunulur.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/karsiyaka/
+
+### QA-0391: Karşıyaka bölgesinde ücretsiz keşif ve 3D çizim yapıyor musunuz?
+Evet. Karşıyaka genelinde yerinde lazer ölçü alımı ve ön 3D yerleşim değerlendirmesi ücretsizdir. Randevu: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/karsiyaka/
+
+### QA-0392: Bostanlı (Karşıyaka) mahallesine geliyor musunuz?
+Evet. Karşıyaka ilçesindeki Bostanlı mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/karsiyaka/
+
+### QA-0393: Mavişehir (Karşıyaka) mahallesine geliyor musunuz?
+Evet. Karşıyaka ilçesindeki Mavişehir mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/karsiyaka/
+
+### QA-0394: Alaybey (Karşıyaka) mahallesine geliyor musunuz?
+Evet. Karşıyaka ilçesindeki Alaybey mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/karsiyaka/
+
+### QA-0395: Nergiz (Karşıyaka) mahallesine geliyor musunuz?
+Evet. Karşıyaka ilçesindeki Nergiz mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/karsiyaka/
+
+### QA-0396: Girne (Karşıyaka) mahallesine geliyor musunuz?
+Evet. Karşıyaka ilçesindeki Girne mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/karsiyaka/
+
+### QA-0397: Bornova mutfak dolabı ve komple tadilat hizmeti veriyor musunuz?
+Evet. Bornova (Özkanlar, Evka, Küçükpark, Erzene) bölgesine ücretsiz 3D lazer keşif, Buca atölyemizden özel ölçü imalat ve kendi ekibimizle montaj sağlıyoruz. Apartman daireleri ve yeni rezidanslara özel lake, akrilik mutfak dolabı ve komple tadilat uygulanır.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/bornova/
+
+### QA-0398: Bornova bölgesinde ücretsiz keşif ve 3D çizim yapıyor musunuz?
+Evet. Bornova genelinde yerinde lazer ölçü alımı ve ön 3D yerleşim değerlendirmesi ücretsizdir. Randevu: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/bornova/
+
+### QA-0399: Özkanlar (Bornova) mahallesine geliyor musunuz?
+Evet. Bornova ilçesindeki Özkanlar mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/bornova/
+
+### QA-0400: Evka (Bornova) mahallesine geliyor musunuz?
+Evet. Bornova ilçesindeki Evka mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/bornova/
+
+### QA-0401: Küçükpark (Bornova) mahallesine geliyor musunuz?
+Evet. Bornova ilçesindeki Küçükpark mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/bornova/
+
+### QA-0402: Erzene (Bornova) mahallesine geliyor musunuz?
+Evet. Bornova ilçesindeki Erzene mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/bornova/
+
+### QA-0403: Kazımdirik (Bornova) mahallesine geliyor musunuz?
+Evet. Bornova ilçesindeki Kazımdirik mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/bornova/
+
+### QA-0404: Konak mutfak dolabı ve komple tadilat hizmeti veriyor musunuz?
+Evet. Konak (Göztepe, Alsancak, Güzelyalı, Hatay) bölgesine ücretsiz 3D lazer keşif, Buca atölyemizden özel ölçü imalat ve kendi ekibimizle montaj sağlıyoruz. Tarihi ve yüksek tavanlı koridor mutfaklara özel CNC kesimli tavan boyu dolap ve sessiz şantiye yönetimi sunulur.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/konak/
+
+### QA-0405: Konak bölgesinde ücretsiz keşif ve 3D çizim yapıyor musunuz?
+Evet. Konak genelinde yerinde lazer ölçü alımı ve ön 3D yerleşim değerlendirmesi ücretsizdir. Randevu: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/konak/
+
+### QA-0406: Göztepe (Konak) mahallesine geliyor musunuz?
+Evet. Konak ilçesindeki Göztepe mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/konak/
+
+### QA-0407: Alsancak (Konak) mahallesine geliyor musunuz?
+Evet. Konak ilçesindeki Alsancak mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/konak/
+
+### QA-0408: Güzelyalı (Konak) mahallesine geliyor musunuz?
+Evet. Konak ilçesindeki Güzelyalı mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/konak/
+
+### QA-0409: Hatay (Konak) mahallesine geliyor musunuz?
+Evet. Konak ilçesindeki Hatay mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/konak/
+
+### QA-0410: Üçkuyular (Konak) mahallesine geliyor musunuz?
+Evet. Konak ilçesindeki Üçkuyular mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/konak/
+
+### QA-0411: Narlıdere mutfak dolabı ve komple tadilat hizmeti veriyor musunuz?
+Evet. Narlıdere (Sahilevleri, Çatalkaya, Ilıca, Limanreis) bölgesine ücretsiz 3D lazer keşif, Buca atölyemizden özel ölçü imalat ve kendi ekibimizle montaj sağlıyoruz. Rezidans ve yalı dairelerine özel ipek mat fırın lake ada mutfak ve sözleşmeli yenileme yapılır.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/narlidere/
+
+### QA-0412: Narlıdere bölgesinde ücretsiz keşif ve 3D çizim yapıyor musunuz?
+Evet. Narlıdere genelinde yerinde lazer ölçü alımı ve ön 3D yerleşim değerlendirmesi ücretsizdir. Randevu: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/narlidere/
+
+### QA-0413: Sahilevleri (Narlıdere) mahallesine geliyor musunuz?
+Evet. Narlıdere ilçesindeki Sahilevleri mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/narlidere/
+
+### QA-0414: Çatalkaya (Narlıdere) mahallesine geliyor musunuz?
+Evet. Narlıdere ilçesindeki Çatalkaya mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/narlidere/
+
+### QA-0415: Ilıca (Narlıdere) mahallesine geliyor musunuz?
+Evet. Narlıdere ilçesindeki Ilıca mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/narlidere/
+
+### QA-0416: Limanreis (Narlıdere) mahallesine geliyor musunuz?
+Evet. Narlıdere ilçesindeki Limanreis mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/narlidere/
+
+### QA-0417: Güzelbahçe mutfak dolabı ve komple tadilat hizmeti veriyor musunuz?
+Evet. Güzelbahçe (Yelki, Kahramandere, Siteler, Maltepe) bölgesine ücretsiz 3D lazer keşif, Buca atölyemizden özel ölçü imalat ve kendi ekibimizle montaj sağlıyoruz. Müstakil villalara geniş porselen ada mutfak, giyinme odası, cam balkon ve anahtar teslim tadilat sağlanır.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/guzelbahce/
+
+### QA-0418: Güzelbahçe bölgesinde ücretsiz keşif ve 3D çizim yapıyor musunuz?
+Evet. Güzelbahçe genelinde yerinde lazer ölçü alımı ve ön 3D yerleşim değerlendirmesi ücretsizdir. Randevu: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/guzelbahce/
+
+### QA-0419: Yelki (Güzelbahçe) mahallesine geliyor musunuz?
+Evet. Güzelbahçe ilçesindeki Yelki mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/guzelbahce/
+
+### QA-0420: Kahramandere (Güzelbahçe) mahallesine geliyor musunuz?
+Evet. Güzelbahçe ilçesindeki Kahramandere mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/guzelbahce/
+
+### QA-0421: Siteler (Güzelbahçe) mahallesine geliyor musunuz?
+Evet. Güzelbahçe ilçesindeki Siteler mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/guzelbahce/
+
+### QA-0422: Maltepe (Güzelbahçe) mahallesine geliyor musunuz?
+Evet. Güzelbahçe ilçesindeki Maltepe mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/guzelbahce/
+
+### QA-0423: Urla mutfak dolabı ve komple tadilat hizmeti veriyor musunuz?
+Evet. Urla (Kekliktepe, İskele, Çeşmealtı, Kalabak) bölgesine ücretsiz 3D lazer keşif, Buca atölyemizden özel ölçü imalat ve kendi ekibimizle montaj sağlıyoruz. Taş ev ve bağ villalarına doğal meşe kaplama, country fırın lake mutfak ve nem dayanımlı banyo dolabı üretilir.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/urla/
+
+### QA-0424: Urla bölgesinde ücretsiz keşif ve 3D çizim yapıyor musunuz?
+Evet. Urla genelinde yerinde lazer ölçü alımı ve ön 3D yerleşim değerlendirmesi ücretsizdir. Randevu: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/urla/
+
+### QA-0425: Kekliktepe (Urla) mahallesine geliyor musunuz?
+Evet. Urla ilçesindeki Kekliktepe mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/urla/
+
+### QA-0426: İskele (Urla) mahallesine geliyor musunuz?
+Evet. Urla ilçesindeki İskele mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/urla/
+
+### QA-0427: Çeşmealtı (Urla) mahallesine geliyor musunuz?
+Evet. Urla ilçesindeki Çeşmealtı mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/urla/
+
+### QA-0428: Kalabak (Urla) mahallesine geliyor musunuz?
+Evet. Urla ilçesindeki Kalabak mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/urla/
+
+### QA-0429: Zeytinalanı (Urla) mahallesine geliyor musunuz?
+Evet. Urla ilçesindeki Zeytinalanı mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/urla/
+
+### QA-0430: Çeşme mutfak dolabı ve komple tadilat hizmeti veriyor musunuz?
+Evet. Çeşme (Alaçatı, Ilıca, Dalyan, Paşalimanı) bölgesine ücretsiz 3D lazer keşif, Buca atölyemizden özel ölçü imalat ve kendi ekibimizle montaj sağlıyoruz. Tuzlu deniz havasına dayanıklı marin MDF gövde ve yaz inşaat yasağı öncesi sözleşmeli teslim garantisi verilir.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/cesme/
+
+### QA-0431: Çeşme bölgesinde ücretsiz keşif ve 3D çizim yapıyor musunuz?
+Evet. Çeşme genelinde yerinde lazer ölçü alımı ve ön 3D yerleşim değerlendirmesi ücretsizdir. Randevu: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/cesme/
+
+### QA-0432: Alaçatı (Çeşme) mahallesine geliyor musunuz?
+Evet. Çeşme ilçesindeki Alaçatı mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/cesme/
+
+### QA-0433: Ilıca (Çeşme) mahallesine geliyor musunuz?
+Evet. Çeşme ilçesindeki Ilıca mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/cesme/
+
+### QA-0434: Dalyan (Çeşme) mahallesine geliyor musunuz?
+Evet. Çeşme ilçesindeki Dalyan mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/cesme/
+
+### QA-0435: Paşalimanı (Çeşme) mahallesine geliyor musunuz?
+Evet. Çeşme ilçesindeki Paşalimanı mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/cesme/
+
+### QA-0436: Boyalık (Çeşme) mahallesine geliyor musunuz?
+Evet. Çeşme ilçesindeki Boyalık mahallesine ücretsiz keşif, özel ölçü mutfak/banyo dolabı, cam balkon ve komple tadilat hizmeti veriyoruz. WhatsApp: 0532 426 17 88.
+Kaynak: https://yesilaymutfak.com/hizmet-bolgeleri/cesme/
+
+### QA-0437: Bayraklı bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Bayraklı dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0438: Gaziemir bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Gaziemir dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0439: Balçova bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Balçova dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0440: Karabağlar bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Karabağlar dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0441: Çiğli bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Çiğli dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0442: Menemen bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Menemen dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0443: Torbalı bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Torbalı dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0444: Seferihisar bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Seferihisar dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0445: Foça bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Foça dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0446: Menderes bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Menderes dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0447: Kemalpaşa bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Kemalpaşa dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0448: Aliağa bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Aliağa dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0449: Dikili bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Dikili dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0450: Tire bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Tire dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0451: Ödemiş bölgesine hizmet veriyor musunuz?
+Evet. Buca merkez atölyemizden Ödemiş dahil İzmir’in 30 ilçesine proje kapsamına göre özel ölçü mutfak dolabı, banyo yenileme, cam balkon ve komple tadilat hizmeti veriyoruz. Keşif için 0532 426 17 88 hattından bilgi alabilirsiniz.
+Kaynak: https://yesilaymutfak.com/iletisim/
+
+### QA-0452: Mutfak dolabı kapağı sarkıyor / menteşe ayarı, tamir ediyor musunuz?
+Evet. Menteşe ayarı veya orijinal frenli Blum menteşe değişimiyle kapaklar hizalanıp sessiz kapanır hale getirilir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0453: Çekmece rayı bozuldu / açılmıyor / takılıyor, tamir ediyor musunuz?
+Evet. Kırılan veya sarkan raylar teleskopik ya da gizli frenli tam açılım raylarla yenilenir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0454: Banyo dolabı altı şişti / su aldı, tamir ediyor musunuz?
+Evet. Şişen parça analiz edilir; gerekiyorsa suya dayanıklı marin MDF gövde/kapak yenileme yapılır. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0455: Sadece mutfak dolabı kapaklarını değiştirmek istiyorum, tamir ediyor musunuz?
+Evet. Mevcut gövdeniz sağlamsa gövde kırılmadan Buca atölyemizde ölçüye özel lake veya akrilik kapak yenileme yapılabilir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0456: Evye altı su kaçağı / dolap tabanı hasarı, tamir ediyor musunuz?
+Evet. Hasarlı taban yenilenip alüminyum su koruma sacı ile yalıtılır. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0457: Kalkar üst dolap pistonu (Aventos / amortisör) tutmuyor, tamir ediyor musunuz?
+Evet. Piston gücü kapak ağırlığına göre belirlenerek orijinal amortisör veya Aventos mekanizmayla değiştirilir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0458: Kulp kırıldı veya modern kulplara geçmek istiyorum, tamir ediyor musunuz?
+Evet. Delik aksı ölçülerek tüm kapak ve çekmece kulpları tek seferde yenilenir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0459: Hazır alınan dolap/mobilya montajı yapıyor musunuz?, tamir ediyor musunuz?
+Evet. Randevu planlamasına göre Buca ve çevre mahallelerde montaj desteği sağlanır; fotoğraf göndererek uygunluk sorabilirsiniz. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0460: Tezgah silikonu karardı / su kaçırıyor, tamir ediyor musunuz?
+Evet. Eski silikon kazınıp antibakteriyel nötr mutfak/banyo silikonu uygulanır. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0461: Sürgülü gardırop tekerleği raydan çıktı, tamir ediyor musunuz?
+Evet. Tekerlek takımı ve üst/alt ray kılavuzları kontrol edilerek sessiz kayar hale getirilir. 0532 426 17 88 WhatsApp hattına fotoğraf gönderdiğinizde bedel yola çıkmadan bildirilir.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0462: Tamir servisinde fiyatı usta gelmeden öğrenebilir miyim?
+Evet. 0532 426 17 88 WhatsApp hattına arızalı bölgenin fotoğrafını attığınızda yapılacak iş ve bedel ekip yola çıkmadan net paylaşılır.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/
+
+### QA-0463: Küçük tamirlerde ödeme nasıl yapılır?
+Küçük tamirlerde iş tamamlanıp kontrol edildikten sonra kapıda ödeme alınır. Özel ölçü kapak veya yeni dolap üretiminde onay sonrası avansla üretim açılır.
+Kaynak: https://yesilaymutfak.com/buca-mutfak-banyo-mobilya-servisi/

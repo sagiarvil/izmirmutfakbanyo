@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "build": "node scripts/build-assistant-kb.mjs && ASTRO_TELEMETRY_DISABLED=1 astro build",
     "preview": "astro preview",
     "verify:seo": "python3 verify_seo.py",
     "audit:apex": "python3 seo_enforcer.py --audit ./dist https://yesilaymutfak.com",

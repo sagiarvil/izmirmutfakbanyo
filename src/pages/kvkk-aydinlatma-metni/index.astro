@@ -13,19 +13,19 @@ const seo = {
 ---
 
 <Layout seo={seo}>
-  <section class="py-16 sm:py-24 bg-[#FAF9F6] text-[#1D1D1F]">
-    <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-8">
-      <nav class="flex items-center space-x-2 text-xs text-[#6E675F]" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-[#006039] transition">Ana Sayfa</a>
+  <section class="p-sub-band">
+    <div class="p-sub-container p-sub-container--narrow">
+      <nav class="p-showcase-crumb" style="margin: 0;" aria-label="Breadcrumb">
+        <a href="/">Ana Sayfa</a>
         <span>/</span>
-        <span class="text-[#1D1D1F] font-semibold">KVKK Aydınlatma Metni</span>
+        <span>KVKK Aydınlatma Metni</span>
       </nav>
 
-      <h1 class="text-2xl sm:text-4xl font-serif font-bold text-[#15231C]">
-        6698 Sayılı KVKK Kapsamında Kişisel Verilerin Korunması Aydınlatma Metni
+      <h1 class="p-showcase-h1" style="max-width: 24ch;">
+        6698 Sayılı KVKK Kapsamında Aydınlatma Metni
       </h1>
 
-      <div class="bg-white border border-[#E5DFD5] p-6 sm:p-8 space-y-5 text-xs sm:text-sm text-[#4A443D] leading-relaxed">
+      <div class="p-sub-card-light" style="gap: 18px; line-height: 1.65; color: rgba(17,17,19,0.78); font-size: 14.5px;">
         <p>
           <strong>Veri Sorumlusu:</strong> {siteConfig.legalName} ({siteConfig.address.streetAddress}, {siteConfig.address.addressLocality}/{siteConfig.address.addressRegion}) olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) uyarınca kişisel verilerinizin güvenliğine azami hassasiyet göstermekteyiz.
         </p>

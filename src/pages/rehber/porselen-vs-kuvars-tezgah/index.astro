@@ -1,5 +1,7 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import PorscheSubHero from "../../../components/PorscheSubHero.astro";
+import PorscheSubCta from "../../../components/PorscheSubCta.astro";
 import { siteConfig } from "../../../data/siteConfig";
 
 const faqItems = [
@@ -32,42 +34,35 @@ const seo = {
 ---
 
 <Layout seo={seo} activeService="Mutfak Tezgahı Rehberi">
-  <section class="relative bg-[#0E2017] text-white py-16 sm:py-24 overflow-hidden">
-    <img src="/images/models/mutfak/mutfak-iconica.webp" alt="Porselen ve kuvars mutfak tezgahı karşılaştırması" width="1000" height="560" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-35" />
-    <div class="relative max-w-5xl mx-auto px-4 sm:px-8 space-y-5">
-      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
-        <span>/</span>
-        <span class="text-emerald-400">Tezgah Mühendislik Rehberi</span>
-      </nav>
-      <div class="text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-300">
-        Güncelleme: <time datetime="2026-12-10">10 Aralık 2026</time> • Yazar: Cem Yeşilay
-      </div>
-      <h1 class="text-3xl sm:text-5xl font-light text-white tracking-tight leading-[1.15]" style="font-family: inherit;">
-        Porselen Tezgah mı, Kuvars Tezgah mı? <span class="font-normal">2026 Teknik Karşılaştırma</span>
-      </h1>
-      <p class="text-sm sm:text-base text-stone-200 max-w-3xl leading-relaxed">
-        Özel ölçü mutfak dolabı projesinde bütçenin ve kullanım ömrünün belirleyici kalemlerinden biri tezgah seçimidir. Laminam/Neolith sınıfı sinterlenmiş porselen ile Çimstone/Belenco sınıfı kuvars tezgahları ısı, leke, darbe ve montaj detaylarıyla analiz ettik.
-      </p>
-    </div>
-  </section>
+  <PorscheSubHero
+    image="/images/models/mutfak/mutfak-iconica.webp"
+    alt="Porselen ve kuvars mutfak tezgahı karşılaştırması"
+    kicker="İZMİR · BUCA ATÖLYESİ · 1998"
+    title="Porselen Tezgah mı, Kuvars Tezgah mı? 2026 Teknik Karşılaştırma"
+    subtitle="Özel ölçü mutfak dolabı projesinde bütçenin ve kullanım ömrünün belirleyici kalemlerinden biri tezgah seçimidir. Laminam/Neolith sınıfı sinterlenmiş porselen ile Çimstone/Belenco sınıfı kuvars tezgahları ısı, leke, darbe ve montaj detaylarıyla analiz ettik."
+    meta="Güncelleme: 10 Aralık 2026"
+    breadcrumbs={[{ name: "Ana Sayfa", href: "/" }, { name: "Porselen vs Kuvars" }]}
+    primaryCtaLabel="Ücretsiz 3D Keşif"
+    primaryCtaHref="https://wa.me/905324261788"
+    secondaryCtaLabel="+90 532 426 17 88"
+    compact={true}
+  />
 
-  <article class="py-14 sm:py-20 bg-[#FAF9F6] text-[#1D1D1F]">
-    <div class="max-w-5xl mx-auto px-4 sm:px-8 space-y-12">
+  <article class="p-sub-band"><div class="p-sub-container p-sub-container--narrow">
       <section class="space-y-4">
-        <h2 id="tezgah-karsilastirma" class="text-2xl sm:text-3xl font-serif font-bold text-[#1E1810]">
+        <h2 id="tezgah-karsilastirma" class="text-2xl sm:text-3xl font-bold text-[#010205]">
           Sinterlenmiş Porselen ve Kuvars Tezgah Karşılaştırması
         </h2>
-        <div class="overflow-x-auto bg-white border border-stone-200 shadow-xs">
-          <table class="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead class="bg-[#0E2017] text-white uppercase tracking-wider text-[11px]">
+        <div class="p-sub-table-wrap">
+          <table class="p-sub-table">
+            <thead>
               <tr>
                 <th class="p-4">Teknik Kriter</th>
                 <th class="p-4">Sinterlenmiş Porselen (Laminam / Neolith)</th>
                 <th class="p-4">Kuvars Kompozit (Çimstone / Belenco)</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-stone-200 text-[#282421]">
+            <tbody class="divide-y divide-black/10 text-[#27272a]">
               <tr>
                 <td class="p-4 font-bold">Doğrudan Isı Dayanımı</td>
                 <td class="p-4">Çok Yüksek: Fırından çıkan sıcak tencere doğrudan konulabilir (sıfır reçine).</td>
@@ -98,45 +93,32 @@ const seo = {
         </div>
       </section>
 
-      <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div class="bg-white p-6 border border-stone-200 space-y-3">
-          <h2 id="ada-mutfaklarda-secim" class="text-xl font-serif font-bold text-[#006039]">Ada Mutfak ve Tezgah Altı Evyede Dikkat Edilmesi Gerekenler</h2>
-          <p class="text-sm text-[#4A443D] leading-relaxed">
-            Geniş ada tezgahlı <a href="/yasam-alanlari-mutfak-modelleri/" class="text-[#006039] font-semibold underline">açık plan yaşam alanı mutfaklarında</a> 30 cm ve üzeri bar çıkıntılarında tezgahın altından çelik destek konsolu geçilmesi şarttır. Tezgah altı evye seçiminde ise porselen tezgahlarda 45° pahlı veya paslanmaz destekli montaj uygulayarak tencere çarpmalarına karşı kenar güvenliği sağlıyoruz.
+      <section class="p-sub-cards-2">
+        <div class="p-sub-card-light">
+          <h2 id="ada-mutfaklarda-secim" class="text-xl font-bold text-[#010205]">Ada Mutfak ve Tezgah Altı Evyede Dikkat Edilmesi Gerekenler</h2>
+          <p class="text-sm text-[#52525b] leading-relaxed">
+            Geniş ada tezgahlı <a href="/yasam-alanlari-mutfak-modelleri/" class="text-[#010205] font-semibold underline">açık plan yaşam alanı mutfaklarında</a> 30 cm ve üzeri bar çıkıntılarında tezgahın altından çelik destek konsolu geçilmesi şarttır. Tezgah altı evye seçiminde ise porselen tezgahlarda 45° pahlı veya paslanmaz destekli montaj uygulayarak tencere çarpmalarına karşı kenar güvenliği sağlıyoruz.
           </p>
         </div>
-        <div class="bg-white p-6 border border-stone-200 space-y-3">
-          <h2 id="butce-ve-teslim" class="text-xl font-serif font-bold text-[#006039]">Bütçe Optimizasyonu ve Tek Elden Teslimat</h2>
-          <p class="text-sm text-[#4A443D] leading-relaxed">
-            Mutfak dolabı ve tezgahın farklı firmalara yaptırılması şantiye takvimini uzatır ve evye/ankastre ölçülerinde uyumsuzluğa yol açar. <a href="/izmir-komple-mutfak-tadilati/" class="text-[#006039] font-semibold underline">Komple mutfak tadilatı</a> hizmetimizde dolap montajının hemen ardından lazer şablon ölçüsü alıp 5–7 iş günü içinde tezgahı tek elden teslim ediyoruz. Güncel metretül rehberi için <a href="/2026-mutfak-dolabi-fiyatlari/" class="text-[#006039] font-semibold underline">fiyat rehberimizi</a> inceleyin.
+        <div class="p-sub-card-light">
+          <h2 id="butce-ve-teslim" class="text-xl font-bold text-[#010205]">Bütçe Optimizasyonu ve Tek Elden Teslimat</h2>
+          <p class="text-sm text-[#52525b] leading-relaxed">
+            Mutfak dolabı ve tezgahın farklı firmalara yaptırılması şantiye takvimini uzatır ve evye/ankastre ölçülerinde uyumsuzluğa yol açar. <a href="/izmir-komple-mutfak-tadilati/" class="text-[#010205] font-semibold underline">Komple mutfak tadilatı</a> hizmetimizde dolap montajının hemen ardından lazer şablon ölçüsü alıp 5–7 iş günü içinde tezgahı tek elden teslim ediyoruz. Güncel metretül rehberi için <a href="/2026-mutfak-dolabi-fiyatlari/" class="text-[#010205] font-semibold underline">fiyat rehberimizi</a> inceleyin.
           </p>
         </div>
       </section>
 
       <section class="space-y-4">
-        <h2 id="sss" class="text-2xl font-serif font-bold text-[#1E1810]">Sık Sorulan Sorular</h2>
-        <div class="space-y-3">
+        <h2 id="sss" class="text-2xl font-bold text-[#010205]">Sık Sorulan Sorular</h2>
+        <div class="p-sub-faq">
           {faqItems.map((item) => (
-            <details class="bg-white border border-stone-200 p-5">
-              <summary class="font-bold text-sm sm:text-base text-[#1E1810] cursor-pointer list-none flex justify-between items-center">
-                <span>{item.question}</span>
-                <span class="text-[#006039] font-bold">+</span>
-              </summary>
-              <p class="mt-3 text-sm text-[#4A443D] leading-relaxed">{item.answer}</p>
-            </details>
+            <details><summary>{item.question}</summary><p>{item.answer}</p></details>
           ))}
         </div>
       </section>
 
-      <section class="bg-[#0E2017] text-white p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-        <div class="space-y-2">
-          <h2 id="teklif-al" class="text-xl sm:text-2xl font-serif font-bold">Mutfak Planınıza Göre Tezgah &amp; Dolap Teklifi Alın</h2>
-          <p class="text-xs sm:text-sm text-stone-300">Ücretsiz lazer rölöve ve 3D çizim için tek hattan bize ulaşın.</p>
-        </div>
-        <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shrink-0">
-          WhatsApp ile Sor
-        </a>
-      </section>
+      
     </div>
   </article>
+  <PorscheSubCta title="Numuneleri yerinde görün, ücretsiz 3D çizim alın" subtitle="Buca Gaziler showroomumuzda lake, akrilik, porselen tezgah ve Blum donanımlarını canlı inceleyin." primaryLabel="WhatsApp 3D Keşif" />
 </Layout>

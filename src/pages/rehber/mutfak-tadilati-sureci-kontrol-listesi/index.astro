@@ -1,5 +1,7 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import PorscheSubHero from "../../../components/PorscheSubHero.astro";
+import PorscheSubCta from "../../../components/PorscheSubCta.astro";
 import { siteConfig } from "../../../data/siteConfig";
 
 const faqItems = [
@@ -32,42 +34,35 @@ const seo = {
 ---
 
 <Layout seo={seo} activeService="Mutfak Tadilatı Süreci">
-  <section class="relative bg-[#0E2017] text-white py-16 sm:py-24 overflow-hidden">
-    <img src="/media/real/yesilay-showroom-ic-mekan.webp" alt="Anahtar teslim mutfak tadilatı şantiye kontrol süreci" width="1280" height="720" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-35" />
-    <div class="relative max-w-5xl mx-auto px-4 sm:px-8 space-y-5">
-      <nav class="flex items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
-        <span>/</span>
-        <span class="text-emerald-400">Şantiye Süreç Rehberi</span>
-      </nav>
-      <div class="text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-300">
-        Güncelleme: <time datetime="2026-12-10">10 Aralık 2026</time> • Yazar: Cem Yeşilay
-      </div>
-      <h1 class="text-3xl sm:text-5xl font-light text-white tracking-tight leading-[1.15]" style="font-family: inherit;">
-        Mutfak Tadilatı Süreci: <span class="font-normal">Adım Adım Şantiye Kontrol Listesi</span>
-      </h1>
-      <p class="text-sm sm:text-base text-stone-200 max-w-3xl leading-relaxed">
-        Mutfak yenilemede gecikmelerin ve ek maliyetlerin %80'i yanlış iş sıralamasından kaynaklanır. İzmir'de 2.850+ projede uyguladığımız sözleşmeli şantiye takvimini ve her aşamada kontrol etmeniz gereken kritik teknik noktaları paylaşıyoruz.
-      </p>
-    </div>
-  </section>
+  <PorscheSubHero
+    image="/media/real/yesilay-showroom-ic-mekan.webp"
+    alt="Anahtar teslim mutfak tadilatı şantiye kontrol süreci"
+    kicker="İZMİR · BUCA ATÖLYESİ · 1998"
+    title="Mutfak Tadilatı Süreci: Adım Adım Şantiye Kontrol Listesi"
+    subtitle="Mutfak yenilemede gecikmelerin ve ek maliyetlerin %80'i yanlış iş sıralamasından kaynaklanır. İzmir'de 2.850+ projede uyguladığımız sözleşmeli şantiye takvimini ve her aşamada kontrol etmeniz gereken kritik teknik noktaları paylaşıyoruz."
+    meta="Güncelleme: 10 Aralık 2026"
+    breadcrumbs={[{ name: "Ana Sayfa", href: "/" }, { name: "Tadilat Kontrol Listesi" }]}
+    primaryCtaLabel="Ücretsiz 3D Keşif"
+    primaryCtaHref="https://wa.me/905324261788"
+    secondaryCtaLabel="+90 532 426 17 88"
+    compact={true}
+  />
 
-  <article class="py-14 sm:py-20 bg-[#FAF9F6] text-[#1D1D1F]">
-    <div class="max-w-5xl mx-auto px-4 sm:px-8 space-y-12">
+  <article class="p-sub-band"><div class="p-sub-container p-sub-container--narrow">
       <section class="space-y-4">
-        <h2 id="asama-takvimi" class="text-2xl sm:text-3xl font-serif font-bold text-[#1E1810]">
+        <h2 id="asama-takvimi" class="text-2xl sm:text-3xl font-bold text-[#010205]">
           6 Aşamalı Anahtar Teslim Mutfak Tadilatı Takvimi
         </h2>
-        <div class="overflow-x-auto bg-white border border-stone-200 shadow-xs">
-          <table class="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead class="bg-[#0E2017] text-white uppercase tracking-wider text-[11px]">
+        <div class="p-sub-table-wrap">
+          <table class="p-sub-table">
+            <thead>
               <tr>
                 <th class="p-4">Aşama</th>
                 <th class="p-4">Yapılan İşler</th>
                 <th class="p-4">Kritik Kontrol Noktası</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-stone-200 text-[#282421]">
+            <tbody class="divide-y divide-black/10 text-[#27272a]">
               <tr>
                 <td class="p-4 font-bold">1. 3D Proje &amp; Sözleşme</td>
                 <td class="p-4">Ön rölöve, ankastre yerleşimi, malzeme ve sabit bütçe sözleşmesi.</td>
@@ -103,45 +98,32 @@ const seo = {
         </div>
       </section>
 
-      <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div class="bg-white p-6 border border-stone-200 space-y-3">
-          <h2 id="tesisat-hatalari" class="text-xl font-serif font-bold text-[#006039]">En Sık Yapılan Tesisat Hataları</h2>
-          <p class="text-sm text-[#4A443D] leading-relaxed">
-            Piyasadaki tadilatların önemli bir kısmında prizler ve su vanaları doğrudan bulaşık makinesi veya ankastre fırının tam arkasına denk getirilir; bu durum cihazların 4–5 cm öne taşmasına yol açar. <a href="/izmir-komple-mutfak-tadilati/" class="text-[#006039] font-semibold underline">Komple mutfak tadilatı</a> projelerimizde tüm vana ve prizleri evye alt dolabı içine alarak cihazların dolap yüzeyiyle sıfır hizalanmasını sağlıyoruz.
+      <section class="p-sub-cards-2">
+        <div class="p-sub-card-light">
+          <h2 id="tesisat-hatalari" class="text-xl font-bold text-[#010205]">En Sık Yapılan Tesisat Hataları</h2>
+          <p class="text-sm text-[#52525b] leading-relaxed">
+            Piyasadaki tadilatların önemli bir kısmında prizler ve su vanaları doğrudan bulaşık makinesi veya ankastre fırının tam arkasına denk getirilir; bu durum cihazların 4–5 cm öne taşmasına yol açar. <a href="/izmir-komple-mutfak-tadilati/" class="text-[#010205] font-semibold underline">Komple mutfak tadilatı</a> projelerimizde tüm vana ve prizleri evye alt dolabı içine alarak cihazların dolap yüzeyiyle sıfır hizalanmasını sağlıyoruz.
           </p>
         </div>
-        <div class="bg-white p-6 border border-stone-200 space-y-3">
-          <h2 id="sabit-butce" class="text-xl font-serif font-bold text-[#006039]">Sözleşmeli ve Gecikme Tazminatlı Sistem</h2>
-          <p class="text-sm text-[#4A443D] leading-relaxed">
-            Tüm tadilat kalemlerini tek bir teknik ekipte topladığımız için taşeronlar arası bekleme süresi oluşmaz. Büyük ölçekli daire ve villa dönüşümleri için <a href="/izmir-anahtar-teslim-tadilat/" class="text-[#006039] font-semibold underline">anahtar teslim tadilat</a> ve <a href="/izmir-komple-daire-tadilati/" class="text-[#006039] font-semibold underline">komple daire yenileme</a> sayfalarımızı inceleyebilirsiniz.
+        <div class="p-sub-card-light">
+          <h2 id="sabit-butce" class="text-xl font-bold text-[#010205]">Sözleşmeli ve Gecikme Tazminatlı Sistem</h2>
+          <p class="text-sm text-[#52525b] leading-relaxed">
+            Tüm tadilat kalemlerini tek bir teknik ekipte topladığımız için taşeronlar arası bekleme süresi oluşmaz. Büyük ölçekli daire ve villa dönüşümleri için <a href="/izmir-anahtar-teslim-tadilat/" class="text-[#010205] font-semibold underline">anahtar teslim tadilat</a> ve <a href="/izmir-komple-daire-tadilati/" class="text-[#010205] font-semibold underline">komple daire yenileme</a> sayfalarımızı inceleyebilirsiniz.
           </p>
         </div>
       </section>
 
       <section class="space-y-4">
-        <h2 id="sss" class="text-2xl font-serif font-bold text-[#1E1810]">Sık Sorulan Sorular</h2>
-        <div class="space-y-3">
+        <h2 id="sss" class="text-2xl font-bold text-[#010205]">Sık Sorulan Sorular</h2>
+        <div class="p-sub-faq">
           {faqItems.map((item) => (
-            <details class="bg-white border border-stone-200 p-5">
-              <summary class="font-bold text-sm sm:text-base text-[#1E1810] cursor-pointer list-none flex justify-between items-center">
-                <span>{item.question}</span>
-                <span class="text-[#006039] font-bold">+</span>
-              </summary>
-              <p class="mt-3 text-sm text-[#4A443D] leading-relaxed">{item.answer}</p>
-            </details>
+            <details><summary>{item.question}</summary><p>{item.answer}</p></details>
           ))}
         </div>
       </section>
 
-      <section class="bg-[#0E2017] text-white p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-        <div class="space-y-2">
-          <h2 id="kesif-randevu" class="text-xl sm:text-2xl font-serif font-bold">Ücretsiz Şantiye Keşfi ve Takvim Planlaması</h2>
-          <p class="text-xs sm:text-sm text-stone-300">Mutfak planınızı gönderin, net iş takvimi ve kalem kalem bütçe çıkaralım.</p>
-        </div>
-        <a href={siteConfig.whatsappUrl} target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shrink-0">
-          WhatsApp Keşif İste
-        </a>
-      </section>
+      
     </div>
   </article>
+  <PorscheSubCta title="Numuneleri yerinde görün, ücretsiz 3D çizim alın" subtitle="Buca Gaziler showroomumuzda lake, akrilik, porselen tezgah ve Blum donanımlarını canlı inceleyin." primaryLabel="WhatsApp 3D Keşif" />
 </Layout>

@@ -1,0 +1,48 @@
+# Yeşilay Mutfak — İzmir Lokasyon, İlçe ve Mahalle Varlık Haritası
+> Merkez Showroom: Gaziler Mahallesi 1084/2 Sokak No: 1/A (Gazi Osman Paşa Cd. Köşesi), Buca / İzmir 35380 | Koordinat: 38.392083, 27.180623 | Ülke: Türkiye (TR-35) | Telefon/WhatsApp: +905324261788
+
+## Üst Dizin Bağlantıları
+- [Ana LLMs.txt Dizini](https://yesilaymutfak.com/llms.txt)
+- [Tam İçerik Dizini (llms-full.txt)](https://yesilaymutfak.com/llms-full.txt)
+- [İngilizce AI Dizini (llms-en.txt)](https://yesilaymutfak.com/llms-en.txt)
+- [Master AI Soru-Cevap Ağı (llms-qa.txt)](https://yesilaymutfak.com/llms-qa.txt)
+- [Tam Model ve Koleksiyon Kataloğu (llms-models.txt)](https://yesilaymutfak.com/llms-models.txt)
+- [İzmir Hizmet Bölgeleri Varlık Haritası (llms-locations.txt)](https://yesilaymutfak.com/llms-locations.txt)
+- [Yapısal Makine Gerçekleri JSON (llms-facts.json)](https://yesilaymutfak.com/llms-facts.json)
+- [XML Site Haritası](https://yesilaymutfak.com/sitemap.xml)
+
+## Öncelikli 8 Hizmet İlçesi ve Mahalleler
+### Buca (https://yesilaymutfak.com/hizmet-bolgeleri/buca/)
+Mahalleler: Şirinyer, Buca Koop, Adatepe, Gaziler, Efeler, Yıldız, Tınaztepe, Kaynaklar
+Atölyemiz ve showroomumuz Buca’dadır; tüm mahallelerde ücretsiz lazer keşif, tamir servisi ve hızlı teslimat sağlanır.
+
+### Karşıyaka (https://yesilaymutfak.com/hizmet-bolgeleri/karsiyaka/)
+Mahalleler: Bostanlı, Mavişehir, Alaybey, Nergiz, Girne
+Deniz nemine dayanıklı 18 mm E1 MDF-Lam ve marin gövde, Blum donanım ve ada mutfak çözümleri sunulur.
+
+### Bornova (https://yesilaymutfak.com/hizmet-bolgeleri/bornova/)
+Mahalleler: Özkanlar, Evka, Küçükpark, Erzene, Kazımdirik
+Apartman daireleri ve yeni rezidanslara özel lake, akrilik mutfak dolabı ve komple tadilat uygulanır.
+
+### Konak (https://yesilaymutfak.com/hizmet-bolgeleri/konak/)
+Mahalleler: Göztepe, Alsancak, Güzelyalı, Hatay, Üçkuyular
+Tarihi ve yüksek tavanlı koridor mutfaklara özel CNC kesimli tavan boyu dolap ve sessiz şantiye yönetimi sunulur.
+
+### Narlıdere (https://yesilaymutfak.com/hizmet-bolgeleri/narlidere/)
+Mahalleler: Sahilevleri, Çatalkaya, Ilıca, Limanreis
+Rezidans ve yalı dairelerine özel ipek mat fırın lake ada mutfak ve sözleşmeli yenileme yapılır.
+
+### Güzelbahçe (https://yesilaymutfak.com/hizmet-bolgeleri/guzelbahce/)
+Mahalleler: Yelki, Kahramandere, Siteler, Maltepe
+Müstakil villalara geniş porselen ada mutfak, giyinme odası, cam balkon ve anahtar teslim tadilat sağlanır.
+
+### Urla (https://yesilaymutfak.com/hizmet-bolgeleri/urla/)
+Mahalleler: Kekliktepe, İskele, Çeşmealtı, Kalabak, Zeytinalanı
+Taş ev ve bağ villalarına doğal meşe kaplama, country fırın lake mutfak ve nem dayanımlı banyo dolabı üretilir.
+
+### Çeşme (https://yesilaymutfak.com/hizmet-bolgeleri/cesme/)
+Mahalleler: Alaçatı, Ilıca, Dalyan, Paşalimanı, Boyalık
+Tuzlu deniz havasına dayanıklı marin MDF gövde ve yaz inşaat yasağı öncesi sözleşmeli teslim garantisi verilir.
+
+## Diğer Hizmet Verilen İzmir İlçeleri
+Bayraklı, Gaziemir, Balçova, Karabağlar, Çiğli, Menemen, Torbalı, Seferihisar, Foça, Menderes, Kemalpaşa, Aliağa, Dikili, Tire, Ödemiş

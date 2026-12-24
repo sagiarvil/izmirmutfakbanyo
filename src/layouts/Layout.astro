@@ -29,11 +29,6 @@ const isUtilityPage =
   normalizedRoute === "/tasarimlar/" ||
   normalizedRoute === "/buca-mutfak-banyo-mobilya-servisi/" ||
   normalizedRoute === "/izmir-mutfak-dolabi-imalati/" ||
-  normalizedRoute === "/salon-modelleri/" ||
-  normalizedRoute === "/yatak-odasi-modelleri/" ||
-  normalizedRoute === "/genc-odasi-modelleri/" ||
-  normalizedRoute === "/cocuk-odasi-modelleri/" ||
-  normalizedRoute === "/camasir-odasi-modelleri/" ||
   normalizedRoute === "/iletisim/";
 const useHeroHeader = heroMode && !isUtilityPage;
 ---
@@ -72,6 +67,11 @@ const useHeroHeader = heroMode && !isUtilityPage;
     <script defer src="/assets/alpine.min.js"></script>
     <link rel="llms-txt" href="https://yesilaymutfak.com/llms.txt" />
     <link rel="llms-txt" hreflang="en" href="https://yesilaymutfak.com/llms-en.txt" />
+    <link rel="alternate" type="text/plain" title="LLMs Full Corpus" href="https://yesilaymutfak.com/llms-full.txt" />
+    <link rel="alternate" type="text/plain" title="LLMs Verified Q&A Hub" href="https://yesilaymutfak.com/llms-qa.txt" />
+    <link rel="alternate" type="text/plain" title="LLMs Models Catalog" href="https://yesilaymutfak.com/llms-models.txt" />
+    <link rel="alternate" type="text/plain" title="LLMs Locations Map" href="https://yesilaymutfak.com/llms-locations.txt" />
+    <link rel="alternate" type="application/json" title="Machine-Readable Facts" href="https://yesilaymutfak.com/llms-facts.json" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="https://yesilaymutfak.com/sitemap.xml" />
   </head>
   <body class={`min-h-screen flex flex-col bg-white text-[#010205] overflow-x-hidden antialiased selection:bg-[#010205] selection:text-white ${useHeroHeader ? "p-has-hero-header" : ""}`}>

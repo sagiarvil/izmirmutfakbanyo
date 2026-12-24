@@ -39,39 +39,39 @@ const searchIndex = [
 ---
 
 <Layout seo={seo} activeService="Arama">
-  <section class="bg-[#F8F7F3] border-b border-stone-200 py-14 px-4 sm:px-8">
-    <div class="max-w-4xl mx-auto text-center space-y-4">
-      <nav class="flex items-center justify-center gap-2 text-xs font-semibold text-stone-500 uppercase tracking-widest" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-[#006039] transition">Ana Sayfa</a>
+  <section class="p-sub-band" style="padding-bottom: clamp(28px, 3.5vw, 48px);">
+    <div class="p-sub-container p-sub-container--narrow" style="align-items: center; text-align: center; gap: 18px;">
+      <nav class="p-showcase-crumb" style="margin: 0;" aria-label="Breadcrumb">
+        <a href="/">Ana Sayfa</a>
         <span>/</span>
-        <span class="text-[#006039]">Site İçi Arama</span>
+        <span>Site İçi Arama</span>
       </nav>
-      <h1 class="text-3xl sm:text-5xl font-serif font-bold text-[#1E1810] tracking-tight">
-        Mutfak, Banyo &amp; Tadilat Arama Motoru
+      <h1 class="p-showcase-h1" style="max-width: 24ch; text-align: center;">
+        Mutfak, Banyo &amp; Tadilat Arama
       </h1>
-      <p class="text-sm text-stone-600 max-w-2xl mx-auto">
+      <p class="p-sub-lead" style="text-align: center;">
         137+ özel imalat tasarım modeli, 60 kahve köşesi ünitesi, 8 İzmir hizmet bölgesi ve teknik rehberlerimiz arasında anında arama yapın.
       </p>
 
-      <form id="siteSearchForm" action="/ara/" method="get" class="max-w-xl mx-auto pt-3 flex gap-2">
+      <form id="siteSearchForm" action="/ara/" method="get" style="width: 100%; max-width: 560px; display: flex; gap: 10px; padding-top: 8px;">
         <input
           type="search"
           id="siteSearchInput"
           name="q"
           placeholder="Örn: Ada mutfak, Bornova, Lake, MODEL-1-3, Porselen..."
-          class="flex-1 px-4 py-3 bg-white border border-stone-300 text-sm text-stone-900 focus:outline-none focus:border-[#006039]"
+          style="flex: 1; min-height: 50px; padding: 0 22px; border-radius: 999px; background: #f1f1f4; border: 1.5px solid rgba(17,17,19,0.14); font-size: 14.5px; color: #010205; outline: none;"
         />
-        <button type="submit" class="px-6 py-3 bg-[#006039] text-white text-xs font-bold uppercase tracking-widest hover:bg-[#00482B] transition">
+        <button type="submit" style="min-height: 50px; padding: 0 28px; border-radius: 999px; background: #010205; color: #ffffff; border: 0; font-size: 13.5px; font-weight: 600; cursor: pointer;">
           Ara
         </button>
       </form>
     </div>
   </section>
 
-  <section class="py-12 px-4 sm:px-8 bg-white min-h-[45vh]">
-    <div class="max-w-5xl mx-auto space-y-6">
-      <div id="searchSummary" class="text-xs font-semibold uppercase tracking-widest text-stone-500"></div>
-      <div id="searchResults" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+  <section class="p-sub-band p-sub-band--surface min-h-[45vh]">
+    <div class="p-sub-container">
+      <div id="searchSummary" style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(17,17,19,0.58);"></div>
+      <div id="searchResults" class="p-sub-cards-2"></div>
     </div>
   </section>
 

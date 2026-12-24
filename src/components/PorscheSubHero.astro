@@ -1,0 +1,93 @@
+---
+export interface Props {
+  image: string;
+  alt: string;
+  title: string;
+  subtitle?: string;
+  kicker?: string;
+  breadcrumbs?: Array<{ name: string; href?: string }>;
+  primaryCtaLabel?: string;
+  primaryCtaHref?: string;
+  primaryCtaExternal?: boolean;
+  secondaryCtaLabel?: string;
+  secondaryCtaHref?: string;
+  secondaryCtaExternal?: boolean;
+  meta?: string;
+  width?: number;
+  height?: number;
+  compact?: boolean;
+}
+
+const {
+  image,
+  alt,
+  title,
+  subtitle,
+  kicker,
+  breadcrumbs = [],
+  primaryCtaLabel = "3D Keşif İste",
+  primaryCtaHref = "https://wa.me/905324261788",
+  primaryCtaExternal = true,
+  secondaryCtaLabel = "0532 426 17 88",
+  secondaryCtaHref = "tel:+905324261788",
+  secondaryCtaExternal = false,
+  meta,
+  width = 1920,
+  height = 1080,
+  compact = false
+} = Astro.props;
+---
+
+<section class={`p-sub-hero ${compact ? "p-sub-hero--compact" : ""}`}>
+  <img
+    src={image}
+    alt={alt}
+    width={width}
+    height={height}
+    fetchpriority="high"
+    decoding="async"
+    class="p-sub-hero-img"
+  />
+  <div class="p-sub-hero-scrim" aria-hidden="true"></div>
+  <div class="p-sub-hero-inner">
+    <div class="p-sub-hero-content">
+      {breadcrumbs.length > 0 && (
+        <nav class="p-sub-hero-crumb" aria-label="Breadcrumb">
+          {breadcrumbs.map((b, i) => (
+            <>
+              {i > 0 && <span aria-hidden="true">/</span>}
+              {b.href ? <a href={b.href}>{b.name}</a> : <span>{b.name}</span>}
+            </>
+          ))}
+        </nav>
+      )}
+      {kicker && <p class="p-sub-hero-kicker">{kicker}</p>}
+      <h1 class="p-sub-hero-title">{title}</h1>
+      {subtitle && <p class="p-sub-hero-sub">{subtitle}</p>}
+      <div class="p-sub-hero-actions">
+        {primaryCtaHref && (
+          <a
+            href={primaryCtaHref}
+            target={primaryCtaExternal ? "_blank" : undefined}
+            rel={primaryCtaExternal ? "noopener noreferrer" : undefined}
+            class="p-btn-primary"
+          >
+            <span>{primaryCtaLabel}</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        )}
+        {secondaryCtaHref && (
+          <a
+            href={secondaryCtaHref}
+            target={secondaryCtaExternal ? "_blank" : undefined}
+            rel={secondaryCtaExternal ? "noopener noreferrer" : undefined}
+            class="p-btn-glass"
+          >
+            <span>{secondaryCtaLabel}</span>
+          </a>
+        )}
+      </div>
+      {meta && <p class="p-sub-hero-meta">{meta}</p>}
+    </div>
+  </div>
+</section>

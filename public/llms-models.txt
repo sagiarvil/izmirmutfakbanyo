@@ -1,0 +1,230 @@
+# Yeşilay Mutfak — Tam Model ve Ürün Koleksiyonları Kataloğu
+> Güncelleme: 2026-12-24 | Üretici: Yeşilay Mutfak (Buca Adatepe Atölyesi, İzmir, Türkiye) | Tek Hat: +905324261788
+
+## Üst Dizin Bağlantıları
+- [Ana LLMs.txt Dizini](https://yesilaymutfak.com/llms.txt)
+- [Tam İçerik Dizini (llms-full.txt)](https://yesilaymutfak.com/llms-full.txt)
+- [İngilizce AI Dizini (llms-en.txt)](https://yesilaymutfak.com/llms-en.txt)
+- [Master AI Soru-Cevap Ağı (llms-qa.txt)](https://yesilaymutfak.com/llms-qa.txt)
+- [Tam Model ve Koleksiyon Kataloğu (llms-models.txt)](https://yesilaymutfak.com/llms-models.txt)
+- [İzmir Hizmet Bölgeleri Varlık Haritası (llms-locations.txt)](https://yesilaymutfak.com/llms-locations.txt)
+- [Yapısal Makine Gerçekleri JSON (llms-facts.json)](https://yesilaymutfak.com/llms-facts.json)
+- [XML Site Haritası](https://yesilaymutfak.com/sitemap.xml)
+
+## 15 Özel Ölçü Mutfak Dolabı Serisi
+- **Lumina**: ipek mat lake yüzeyler, gizli kulp mimarisi ve heykelsi ada entegrasyonu — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Statuario**: monolitik porselen ada tezgahı ve geniş hacimli mimari çekmece sistemleri — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Solyma**: çizilmeye dayanıklı akrilik kapaklar ve doğal meşe detayların sıcak dengesi — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Linea**: genç ve dinamik yaşam alanları için ergonomik, yalın ve akıcı dolap kurgusu — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Portofino**: poliüretan mat lake işçiliği ve fırçalanmış pirinç profil geçişleri — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Belvedere**: monolitik ada kurgusu ve sıcak ahşap açık raf sistemleriyle bütünleşik mekanlar — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Serena**: geleneksel çerçeve profilinin çağdaş ve zarif çizgilerle zamansız sentezi — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Vetro**: füme reflekte cam kapaklar ve antrasit eloksallı alüminyum gövde mimarisi — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Plana**: yatayda akıcı J-kulp profili ve parmak izi bırakmayan pürüzsüz dokunma hissi — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Natura**: doğal ahşap dokusunun sıcaklığı ile modern akrilik yüzeylerin dengesi — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Nostalgia**: sıcak ahşap dokuları, nostaljik çıtalı kapaklar ve modern konfor — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Onyx**: antrasit ipek mat dokunuş, gizli kiler üniteleri ve mimari aydınlatma — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Toscana**: zarif çıtalı kapaklar ve doğal taş tezgah uyumuyla asil bir atmosfer — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Spazio**: tavan boyu dolaplar, köşe fasulye mekanizmaları ve akıllı kiler alanları — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+- **Canaletto**: dikey yivli fluted ahşap paneller ve entegre ambiyans aydınlatma mimarisi — https://yesilaymutfak.com/izmir-mutfak-dolabi-imalati/
+
+## 60 Kahve Köşesi & Barista İstasyonu (KK-01 – KK-60)
+- **KK-01** (Konsol Tipi Kahve Ünitesi): Modern Minimalist Ahşap Kulplu Kahve Köşesi ve Fincan Ünitesi · Önerilen: G 100–160 × Y 85–95 × D 40–50 cm · Teknik aralık: G 60–220 / Y 70–120 / D 30–65 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-01
+- **KK-02** (Tam Boy Kahve Dolabı): İskandinav Meşe Gövdeli Çok Raflı Barista Kahve İstasyonu · Önerilen: G 90–140 × Y 180–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-02
+- **KK-03** (Tam Boy Kahve Dolabı): Rustik Masif Ahşap Tablalı Fonksiyonel Kahve Dolabı · Önerilen: G 90–140 × Y 180–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-03
+- **KK-04** (Mini / Kompakt Kahve Dolabı): İki Kapaklı Geniş Kiler Bölmeli Çok Amaçlı Kahve Dolabı · Önerilen: G 45–70 × Y 175–195 × D 35–45 cm · Teknik aralık: G 35–120 / Y 140–230 / D 28–55 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-04
+- **KK-05** (Tam Boy Kahve Dolabı): Led Aydınlatmalı Füme Temperli Cam Kapaklı 4 Kapaklı Kahve Ünitesi · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-05
+- **KK-06** (Geniş Vitrinli Premium Model): Entegre Spot Aydınlatmalı Vitrinli 5 Kapaklı Lüks Kahve İstasyonu · Önerilen: G 120–180 × Y 190–220 × D 45–55 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-06
+- **KK-07** (Geniş Vitrinli Premium Model): Kompakt Askılıklı Fincan Raflı Ahşap Mutfak Kahve Köşesi · Önerilen: G 120–180 × Y 190–220 × D 45–55 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-07
+- **KK-08** (Konsol Tipi Kahve Ünitesi): Özel Ölçü Raf Bölmeli Geniş Tezgahlı Konsol Kahve Ünitesi (120x62 cm) · Referans: G 120 × Y 62 cm · Önerilen: G 90–140 × Y 55–80 × D 32–40 cm · Teknik aralık: G 60–200 / Y 40–110 / D 25–50 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-08
+- **KK-09** (Konsol Tipi Kahve Ünitesi): Dört Kapaklı ve Çift Çekmeceli Çatal-Bıçak & Kapsül Düzenleyicili Kahve Dolabı · Önerilen: G 90–140 × Y 85–95 × D 40–50 cm · Teknik aralık: G 60–220 / Y 70–120 / D 30–65 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-09
+- **KK-10** (Geniş Vitrinli Premium Model): Yedi Kapaklı İki Çekmeceli Geniş Hacimli Çok Fonksiyonlu Kiler & Kahve Dolabı · Önerilen: G 120–180 × Y 185–210 × D 45–55 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-10
+- **KK-11** (Tam Boy Kahve Dolabı): Dört Kapaklı Açık Teşhir Raflı Mutfak Kahve İstasyonu · Önerilen: G 80–120 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-11
+- **KK-12** (Tam Boy Kahve Dolabı): Dört Kapaklı Simetrik Orta Bölmeli Barista Servis Dolabı · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-12
+- **KK-13** (Geniş Vitrinli Premium Model): Üç Çekmeceli Dört Kapaklı Geniş Depolamalı Kahve Dolabı · Önerilen: G 140–200 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-13
+- **KK-14** (Geniş Vitrinli Premium Model): 180 cm Dokuz Kapaklı Tam Boy Mimari Mutfak & Kahve Depolama Ünitesi · Referans: G 180 cm · Önerilen: G 160–220 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-14
+- **KK-15** (Mini / Kompakt Kahve Dolabı): Katlanabilir Açılır Masalı Kompakt Kahve Köşesi (70 cm) · Referans: G 70 cm · Önerilen: G 60–80 × Y 170–190 × D 35–45 cm · Teknik aralık: G 35–120 / Y 140–230 / D 28–55 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-15
+- **KK-16** (Tam Boy Kahve Dolabı): Yüksek Boy Kiler & Barista Kahve Dolabı (190x80 cm) · Referans: G 80 × Y 190 cm · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-16
+- **KK-17** (Konsol Tipi Kahve Ünitesi): Mat Beyaz Lake Kapaklı Çok Raflı Geniş Hacimli Kahve Dolabı · Önerilen: G 80–140 × Y 85–95 × D 40–50 cm · Teknik aralık: G 60–220 / Y 70–120 / D 30–65 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-17
+- **KK-18** (Tam Boy Kahve Dolabı): İki Modüllü Çift Gövdeli Kiler & Kahve Köşesi Dolabı (190x120 cm) · Referans: G 120 × Y 190 cm · Önerilen: G 100–160 × Y 180–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-18
+- **KK-19** (Tam Boy Kahve Dolabı): Zeytin Yeşili Lake Kapaklı Yüksek Hacimli Kiler & Kahve Köşesi (190x120 cm) · Referans: G 120 × Y 190 cm · Önerilen: G 100–160 × Y 180–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-19
+- **KK-20** (Geniş Vitrinli Premium Model): Ferah Açık Raflı Çift Kapaklı Pratik Tezgah Mutfak Kahve Dolabı · Önerilen: G 140–200 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-20
+- **KK-21** (Tam Boy Kahve Dolabı): Geniş Tezgahlı Akıllı Raf Düzenekli Kahve İstasyonu (85 cm) · Referans: G 85 cm · Önerilen: G 75–110 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-21
+- **KK-22** (Tam Boy Kahve Dolabı): Ahşap Çerçeve Kapaklı Fincan Askılıklı Kompakt Kahve Köşesi · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-22
+- **KK-23** (Geniş Vitrinli Premium Model): Mat Beyaz Kiler Boyutlu Açık Tezgahlı Kahve Dolabı (160 cm) · Referans: G 160 cm · Önerilen: G 140–200 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-23
+- **KK-24** (Tam Boy Kahve Dolabı): Doğal Ahşap Dokulu Geniş Hacimli Kapaklı Kahve İstasyonu · Önerilen: G 70–100 × Y 170–190 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-24
+- **KK-25** (Tam Boy Kahve Dolabı): Doğal Meşe Kaplamalı Tek Modüllü Barista Kahve Dolabı · Önerilen: G 80–120 × Y 180–210 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-25
+- **KK-26** (Mini / Kompakt Kahve Dolabı): Dar Mekanlara Özel Çekmeceli Kompakt Kahve İstasyonu (80 cm) · Referans: G 80 cm · Önerilen: G 60–90 × Y 175–195 × D 35–45 cm · Teknik aralık: G 35–120 / Y 140–230 / D 28–55 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-26
+- **KK-27** (Geniş Vitrinli Premium Model): Dört Modüllü Dev Kiler & Barista Komple Depolama Sistemi (190x240 cm) · Referans: G 240 × Y 190 cm · Önerilen: G 180–240 × Y 190–240 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-27
+- **KK-28** (Mini / Kompakt Kahve Dolabı): Zarif Çizgili İki Kapaklı Teşhir Raflı Kahve Köşesi · Önerilen: G 60–90 × Y 85–95 × D 35–45 cm · Teknik aralık: G 35–120 / Y 70–120 / D 28–55 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-28
+- **KK-29** (Geniş Vitrinli Premium Model): Ada Yeşili Çift Modüllü Geniş Kiler & Kahve İstasyonu (190x160 cm) · Referans: G 160 × Y 190 cm · Önerilen: G 140–200 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-29
+- **KK-30** (Tam Boy Kahve Dolabı): Entegre Gizli Ledli İki Kapaklı Modern Kahve İstasyonu · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-30
+- **KK-31** (Geniş Vitrinli Premium Model): İkiz Modüllü Simetrik Kiler Dolabı ve Kahve Barı (190x160 cm) · Referans: G 160 × Y 190 cm · Önerilen: G 140–200 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-31
+- **KK-32** (Tam Boy Kahve Dolabı): Dikey Raflı Tek Kapaklı Ergonomik Kahve Köşesi Dolabı · Önerilen: G 100–140 × Y 180–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-32
+- **KK-33** (Geniş Vitrinli Premium Model): 180 cm Mat Beyaz Çok Bölmeli Kiler Tipi Kahve Dolabı · Referans: G 180 cm · Önerilen: G 160–220 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-33
+- **KK-34** (Geniş Vitrinli Premium Model): Dört Kapaklı Beş Raflı Lake Yüzeyli Kahve Köşesi · Önerilen: G 140–200 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-34
+- **KK-35** (Tam Boy Kahve Dolabı): Altı Kapaklı Bronz Cam Vitrinli Ledli Kahve Köşesi (125 cm) · Referans: G 125 cm · Önerilen: G 110–160 × Y 185–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-35
+- **KK-36** (Geniş Vitrinli Premium Model): Ceviz Kaplama Cam Vitrinli Işıklı Lüks Kahve Konsolu · Önerilen: G 140–200 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-36
+- **KK-37** (Tam Boy Kahve Dolabı): Alt Bölmeli Gizli Led Aydınlatmalı Barista Kahve Barı · Önerilen: G 80–120 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-37
+- **KK-38** (Tam Boy Kahve Dolabı): İki Kapaklı Minimalist Ahşap Kulplu Çok Amaçlı Kahve Dolabı · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-38
+- **KK-39** (Tam Boy Kahve Dolabı): Derin Teleskopik Çekmeceli Açık Teşhir Raflı Kahve Dolabı · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-39
+- **KK-40** (Geniş Vitrinli Premium Model): Çok Gözlü Kiler & Fincan Raf Düzenekli Kahve Ünitesi (154 cm) · Referans: G 154 cm · Önerilen: G 140–190 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-40
+- **KK-41** (Mini / Kompakt Kahve Dolabı): Petek Üstü İnce Hatlı Dresuar Tipi Kahve Köşesi (90 cm) · Referans: G 90 cm · Önerilen: G 70–120 × Y 80–95 × D 28–40 cm · Teknik aralık: G 55–180 / Y 70–120 / D 25–50 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-41
+- **KK-42** (Tam Boy Kahve Dolabı): 120 cm Füme Cam Kapaklı Led Ambiyans Aydınlatmalı Kahve Barı · Referans: G 120 cm · Önerilen: G 100–140 × Y 180–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-42
+- **KK-43** (Geniş Vitrinli Premium Model): Mat Zümrüt Yeşili 4 Modüllü Büyük Kiler & Kahve İstasyonu (190x240 cm) · Referans: G 240 × Y 190 cm · Önerilen: G 180–240 × Y 190–240 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-43
+- **KK-44** (Tam Boy Kahve Dolabı): İki Çekmeceli ve Kadeh/Fincan Askılıklı Kahve Köşesi · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-44
+- **KK-45** (Tam Boy Kahve Dolabı): Toros Meşesi Dokulu Ahşap Ayaklı Modüler Kahve İstasyonu · Önerilen: G 100–160 × Y 190–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-45
+- **KK-46** (Mini / Kompakt Kahve Dolabı): 40 cm İnce Hatlı Dikey Kiler & Kahve Dolabı (190x40 cm) · Referans: G 40 × Y 190 cm · Önerilen: G 40–60 × Y 180–200 × D 35–45 cm · Teknik aralık: G 35–120 / Y 140–230 / D 28–55 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-46
+- **KK-47** (Mini / Kompakt Kahve Dolabı): İki Kapaklı Raflı Kompakt Mutfak Servis Dolabı · Önerilen: G 60–80 × Y 175–195 × D 35–45 cm · Teknik aralık: G 35–120 / Y 140–230 / D 28–55 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-47
+- **KK-48** (Tam Boy Kahve Dolabı): 135 cm Mat Beyaz İki Kademeli Kahve ve Mutfak Ünitesi · Referans: G 135 cm · Önerilen: G 120–160 × Y 185–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-48
+- **KK-49** (Tam Boy Kahve Dolabı): 120 cm Beyaz Lake Gövdeli Geniş Çok Amaçlı Kahve Dolabı · Referans: G 120 cm · Önerilen: G 100–140 × Y 180–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-49
+- **KK-50** (Tam Boy Kahve Dolabı): Açık Teşhir Raflı Tek Kapaklı Dikey Kahve Köşesi · Önerilen: G 100–160 × Y 190–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-50
+- **KK-51** (Tam Boy Kahve Dolabı): Retro Çizgili Ahşap Ayaklı Çok Fonksiyonlu Kahve İstasyonu · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-51
+- **KK-52** (Konsol Tipi Kahve Ünitesi): Mat Beyaz Çizgisel Detaylı Ergonomik Kahve İstasyonu · Önerilen: G 80–140 × Y 85–95 × D 40–50 cm · Teknik aralık: G 60–220 / Y 70–120 / D 30–65 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-52
+- **KK-53** (Tam Boy Kahve Dolabı): Hasır Sepetli Doğal Ahşap Dokulu Country Kahve Köşesi · Önerilen: G 80–120 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-53
+- **KK-54** (Tam Boy Kahve Dolabı): Beyaz & Ahşap Kombinasyonlu İki Renkli Kahve Dolabı · Önerilen: G 100–140 × Y 180–200 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-54
+- **KK-55** (Geniş Vitrinli Premium Model): Çift Modüllü Geniş Kiler Boyutlu Kahve Depolama Sistemi (190x160 cm) · Referans: G 160 × Y 190 cm · Önerilen: G 140–200 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-55
+- **KK-56** (Tam Boy Kahve Dolabı): Geniş Tablalı Mat Beyaz Kahve ve Mutfak Servis Dolabı · Önerilen: G 90–140 × Y 180–200 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-56
+- **KK-57** (Tam Boy Kahve Dolabı): Bronz Reflektif Cam Kapaklı Led Işıklı Beyaz Kahve Köşesi · Önerilen: G 100–160 × Y 190–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-57
+- **KK-58** (Geniş Vitrinli Premium Model): Doğal Meşe Kaplamalı Üst Raflı Mutfak Kahve Barı · Önerilen: G 140–200 × Y 190–220 × D 45–60 cm · Teknik aralık: G 110–360 / Y 160–280 / D 38–75 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-58
+- **KK-59** (Tam Boy Kahve Dolabı): Rustik Meşe Yüzeyli Modüler Kahve İstasyonu ve Servis Sehpası · Önerilen: G 70–100 × Y 180–200 × D 40–50 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-59
+- **KK-60** (Tam Boy Kahve Dolabı): Cam Kapaklı Vitrin Bölmeli Dikey Raflı Beyaz Kahve Dolabı · Önerilen: G 100–160 × Y 190–210 × D 45–55 cm · Teknik aralık: G 55–220 / Y 150–260 / D 35–70 cm — https://yesilaymutfak.com/kahve-kosesi-modelleri/#kk-60
+
+## 137 Tescilli Tasarım Arşivi (Seçkin Özet)
+- **MODEL-1-3** [Mutfak Tasarımları]: MODEL-1-3 - Yeşilay Mutfak Ada Mutfak & Porselen Tezgahlı Mat Antrasit Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-1-3
+- **MODEL-1** [Banyo Dolapları]: MODEL-1 - Yeşilay Mutfak Asma Hilton Banyo Dolabı & Dokunmatik LED Ayna — https://yesilaymutfak.com/tasarimlar/?q=MODEL-1
+- **MODEL-1-2** [Kapılar]: MODEL-1-2 - Yeşilay Mutfak Manyetik Kilitli & Gizli Menteşeli Beyaz Lake Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-1-2
+- **MODEL-1-4** [Gömme Dolap]: MODEL-1-4 - Yeşilay Mutfak Tavana Sıfır Entegre LED Aydınlatmalı Sürgülü Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-1-4
+- **MODEL-2-4** [Mutfak Tasarımları]: MODEL-2-4 - Yeşilay Mutfak Bostanlı Kaşmir Gri Lake Mutfak Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-2-4
+- **MODEL-2** [Banyo Dolapları]: MODEL-2 - Yeşilay Mutfak Çift Lavabolu Kuvars Tezgahlı Ebeveyn Banyo Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-2
+- **MODEL-2-2** [Kapılar]: MODEL-2-2 - Yeşilay Mutfak Modern Antrasit İpek Mat İç Oda Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-2-2
+- **MODEL-2-3** [Gömme Dolap]: MODEL-2-3 - Yeşilay Mutfak Ortası Cam Takı Adalı Lüks Giyinme Odası Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-2-3
+- **MODEL-3-4** [Mutfak Tasarımları]: MODEL-3-4 - Yeşilay Mutfak Doğal Meşe & Mat Beyaz L Tipi Mutfak Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-3-4
+- **MODEL-3** [Banyo Dolapları]: MODEL-3 - Yeşilay Mutfak Masif Ahşap Tezgah & Mat Siyah Çanak Lavabo Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-3
+- **MODEL-3-2** [Kapılar]: MODEL-3-2 - Yeşilay Mutfak Neo-Klasik Çıtalı Beyaz Lake Salon Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-3-2
+- **MODEL-5-3** [Gömme Dolap]: MODEL-5-3 - Yeşilay Mutfak Füme Reflekte Cam Kapaklı Alüminyum Çerçeveli Gardırop — https://yesilaymutfak.com/tasarimlar/?q=MODEL-5-3
+- **MODEL-4-4** [Mutfak Tasarımları]: MODEL-4-4 - Yeşilay Mutfak Urla Taş Ev Çıtalı Country Mutfak Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-4-4
+- **MODEL-4** [Banyo Dolapları]: MODEL-4 - Yeşilay Mutfak Çamaşır & Kurutma Makinesi Gizleme Banyo Kulesi — https://yesilaymutfak.com/tasarimlar/?q=MODEL-4
+- **MODEL-4-2** [Kapılar]: MODEL-4-2 - Yeşilay Mutfak Pervazsız Duvarla Hemyüz Gizli Pivot Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-4-2
+- **MODEL-6-3** [Gömme Dolap]: MODEL-6-3 - Yeşilay Mutfak Boy Aynalı & Gizli Ayakkabılıklı Antre Vestiyeri — https://yesilaymutfak.com/tasarimlar/?q=MODEL-6-3
+- **MODEL-5-4** [Mutfak Tasarımları]: MODEL-5-4 - Yeşilay Mutfak Çizilmez Akrilik Parlak Beyaz Mutfak Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-5-4
+- **MODEL-5** [Banyo Dolapları]: MODEL-5 - Yeşilay Mutfak Dar Banyolar İçin Aynalı Üst Modüllü Kompakt Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-5
+- **MODEL-5-2** [Kapılar]: MODEL-5-2 - Yeşilay Mutfak Doğal Ceviz Kaplama Dikey Derzli Oda Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-5-2
+- **MODEL-7-3** [Gömme Dolap]: MODEL-7-3 - Yeşilay Mutfak Mat Kaşmir Dikey Çıtalı Yatak Odası Gömme Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-7-3
+- **MODEL-6-4** [Mutfak Tasarımları]: MODEL-6-4 - Yeşilay Mutfak Mavişehir Monoblok Ada Mutfak Ünitesi — https://yesilaymutfak.com/tasarimlar/?q=MODEL-6-4
+- **MODEL-6** [Banyo Dolapları]: MODEL-6 - Yeşilay Mutfak Porselen Mermer Tezgahlı & Altın Bataryalı Banyo Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-6
+- **MODEL-6-2** [Kapılar]: MODEL-6-2 - Yeşilay Mutfak Çeşme Alaçatı Rustik Çıtalı Beyaz Ahşap Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-6-2
+- **MODEL-8-3** [Gömme Dolap]: MODEL-8-3 - Yeşilay Mutfak Çatı Katı Eğimli Tavanlara Özel Rölöve Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-8-3
+- **MODEL-7-4** [Mutfak Tasarımları]: MODEL-7-4 - Yeşilay Mutfak İskandinav Açık Meşe Kulpsuz Mutfak Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-7-4
+- **MODEL-8** [Banyo Dolapları]: MODEL-8 - Yeşilay Mutfak İskandinav Marin Meşe Dokulu Suya Dayanıklı Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-8
+- **MODEL-7-2** [Kapılar]: MODEL-7-2 - Yeşilay Mutfak Füme Cam Çıtalı Modern Aydınlık Salon Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-7-2
+- **MODEL-9-3** [Gömme Dolap]: MODEL-9-3 - Yeşilay Mutfak Doğal Meşe & Antrasit Kombinasyonlu Gardırop — https://yesilaymutfak.com/tasarimlar/?q=MODEL-9-3
+- **MODEL-8-4** [Mutfak Tasarımları]: MODEL-8-4 - Yeşilay Mutfak Klasik Taçlı Zümrüt Yeşili Lake Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-8-4
+- **MODEL-9** [Banyo Dolapları]: MODEL-9 - Yeşilay Mutfak Gece Sensörlü Alt LED Aydınlatmalı Antrasit Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-9
+- **MODEL-8-2** [Kapılar]: MODEL-8-2 - Yeşilay Mutfak Yatay CNC İşlemeli Antrasit Gri Lake Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-8-2
+- **MODEL-10-3** [Gömme Dolap]: MODEL-10-3 - Yeşilay Mutfak İki Duvar Arası Niş Sürgülü Ray Dolap Sistemi — https://yesilaymutfak.com/tasarimlar/?q=MODEL-10-3
+- **MODEL-9-4** [Mutfak Tasarımları]: MODEL-9-4 - Yeşilay Mutfak Küçük Daireler İçin Düz Hatlı Kompakt Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-9-4
+- **MODEL-10** [Banyo Dolapları]: MODEL-10 - Yeşilay Mutfak Mermer Tezgahlı Çıtalı Nostaljik Beyaz Lake Banyo — https://yesilaymutfak.com/tasarimlar/?q=MODEL-10
+- **MODEL-9-2** [Kapılar]: MODEL-9-2 - Yeşilay Mutfak Görkemli Çift Kanatlı Klasik Salon Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-9-2
+- **MODEL-11-3** [Gömme Dolap]: MODEL-11-3 - Yeşilay Mutfak Açık Raf Sistemli Minimalist Walk-in Closet — https://yesilaymutfak.com/tasarimlar/?q=MODEL-11-3
+- **MODEL-10-4** [Mutfak Tasarımları]: MODEL-10-4 - Yeşilay Mutfak Endüstriyel Loft Füme Cam Kapaklı Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-10-4
+- **MODEL-11** [Banyo Dolapları]: MODEL-11 - Yeşilay Mutfak Robot Süpürge Geçişine Uygun Ayaklı Modern Banyo — https://yesilaymutfak.com/tasarimlar/?q=MODEL-11
+- **MODEL-10-2** [Kapılar]: MODEL-10-2 - Yeşilay Mutfak İskandinav Açık Meşe Kaplama Sade Oda Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-10-2
+- **MODEL-12-3** [Gömme Dolap]: MODEL-12-3 - Yeşilay Mutfak Gizli Çamaşır & Kurutma Makinesi Koridor Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-12-3
+- **MODEL-11-4** [Mutfak Tasarımları]: MODEL-11-4 - Yeşilay Mutfak Karşıyaka Soft Bej Kesintisiz Kulpsuz Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-11-4
+- **MODEL-12** [Banyo Dolapları]: MODEL-12 - Yeşilay Mutfak Klozet Üzeri Gömme Rezervuar Depolama Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-12
+- **MODEL-11-2** [Kapılar]: MODEL-11-2 - Yeşilay Mutfak Duvar İçi Kasetli Sürgülü Oda Kapısı Sistemi — https://yesilaymutfak.com/tasarimlar/?q=MODEL-11-2
+- **MODEL-14-3** [Gömme Dolap]: MODEL-14-3 - Yeşilay Mutfak Country Panjur Havalandırma Kapaklı Giysi Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-14-3
+- **MODEL-12-4** [Mutfak Tasarımları]: MODEL-12-4 - Yeşilay Mutfak Geniş Balkon & Salon İçin Çift Sıra Paralel Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-12-4
+- **MODEL-13** [Banyo Dolapları]: MODEL-13 - Yeşilay Mutfak Buğu Rezistanslı Aynalı Kapaklı Lüks Banyo Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-13
+- **MODEL-12-2** [Kapılar]: MODEL-12-2 - Yeşilay Mutfak Soft Kaşmir Lake Üç Panelli İç Oda Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-12-2
+- **MODEL-15-3** [Gömme Dolap]: MODEL-15-3 - Yeşilay Mutfak Çalışma Masasıyla Birleşen Genç Odası Gömme Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-15-3
+- **MODEL-13-4** [Mutfak Tasarımları]: MODEL-13-4 - Yeşilay Mutfak Neme Dayanıklı Çift Renk Membran Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-13-4
+- **MODEL-14** [Banyo Dolapları]: MODEL-14 - Yeşilay Mutfak Mat Zeytin Yeşili Lake & Açık Raflı Spa Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-14
+- **MODEL-13-2** [Kapılar]: MODEL-13-2 - Yeşilay Mutfak Monokrom Siyah Mat Lake Modern İç Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-13-2
+- **MODEL-16-3** [Gömme Dolap]: MODEL-16-3 - Yeşilay Mutfak Ölü Alan Bırakmayan Döner Askılıklı L Gardırop — https://yesilaymutfak.com/tasarimlar/?q=MODEL-16-3
+- **MODEL-14-4** [Mutfak Tasarımları]: MODEL-14-4 - Yeşilay Mutfak Şaraplık Bölmeli & Kuvars Tezgahlı Lüks Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-14-4
+- **MODEL-15** [Banyo Dolapları]: MODEL-15 - Yeşilay Mutfak Sıfır Derzli Monoblok Döküm Lavabolu Banyo Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-15
+- **MODEL-14-2** [Kapılar]: MODEL-14-2 - Yeşilay Mutfak Akustik Ses Yalıtımlı Dolgulu Çalışma Odası Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-14-2
+- **MODEL-17-3** [Gömme Dolap]: MODEL-17-3 - Yeşilay Mutfak Koyu Ceviz Gövde & Deri Kulplu Yatak Odası Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-17-3
+- **MODEL-15-4** [Mutfak Tasarımları]: MODEL-15-4 - Yeşilay Mutfak Retro Çıtalı Antrasit & Masif Ahşap Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-15-4
+- **MODEL-16** [Banyo Dolapları]: MODEL-16 - Yeşilay Mutfak Havlu & Bornoz Boy Kilerli Kapsamlı Banyo Mobilyası — https://yesilaymutfak.com/tasarimlar/?q=MODEL-16
+- **MODEL-15-2** [Kapılar]: MODEL-15-2 - Yeşilay Mutfak Geniş Kordon Pervazlı Kırık Beyaz Lake Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-15-2
+- **MODEL-18-3** [Gömme Dolap]: MODEL-18-3 - Yeşilay Mutfak Klasik Taç Pervazlı 6 Kapaklı Beyaz Lake Gardırop — https://yesilaymutfak.com/tasarimlar/?q=MODEL-18-3
+- **MODEL-16-4** [Mutfak Tasarımları]: MODEL-16-4 - Yeşilay Mutfak Bornova Villa Tipi U Mutfak Dolabı & Kiler — https://yesilaymutfak.com/tasarimlar/?q=MODEL-16-4
+- **MODEL-17** [Banyo Dolapları]: MODEL-17 - Yeşilay Mutfak Gizli Entegre Basamaklı Çocuk Dostu Banyo Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-17
+- **MODEL-16-2** [Kapılar]: MODEL-16-2 - Yeşilay Mutfak Dikey Cam Bölmeli Işık Geçiren Hol Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-16-2
+- **MODEL-19-3** [Gömme Dolap]: MODEL-19-3 - Yeşilay Mutfak Kimyasal Salınımsız Antibakteriyel Bebek Gardırobu — https://yesilaymutfak.com/tasarimlar/?q=MODEL-19-3
+- **MODEL-17-4** [Mutfak Tasarımları]: MODEL-17-4 - Yeşilay Mutfak Fırın Boyalı Beyaz Lake Tavana Sıfır Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-17-4
+- **MODEL-18** [Banyo Dolapları]: MODEL-18 - Yeşilay Mutfak Dar Köşeler İçin Üçgen Açılı Lavabo Dolap Modülü — https://yesilaymutfak.com/tasarimlar/?q=MODEL-18
+- **MODEL-17-2** [Kapılar]: MODEL-17-2 - Yeşilay Mutfak Doğal Dişbudak Eskitme Gri Cilalı Tasarım Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-17-2
+- **MODEL-20-3** [Gömme Dolap]: MODEL-20-3 - Yeşilay Mutfak Yatak Başlığı Köprülü Yer Kazandıran Yatak Odası Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-20-3
+- **MODEL-18-4** [Mutfak Tasarımları]: MODEL-18-4 - Yeşilay Mutfak Mermer Dokulu Seramik Panelli Vizon Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-18-4
+- **MODEL-19** [Banyo Dolapları]: MODEL-19 - Yeşilay Mutfak Antik Pirinç Kulplu Füme Mat Lake Country Banyo — https://yesilaymutfak.com/tasarimlar/?q=MODEL-19
+- **MODEL-18-2** [Kapılar]: MODEL-18-2 - Yeşilay Mutfak Asimetrik CNC Kanallı Dinamik Genç Odası Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-18-2
+- **MODEL-21-3** [Gömme Dolap]: MODEL-21-3 - Yeşilay Mutfak Frenli Menteşeli İpek Mat Beyaz Minimalist Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-21-3
+- **MODEL-19-4** [Mutfak Tasarımları]: MODEL-19-4 - Yeşilay Mutfak Japandi Ahşap Çıtalı Minimalist Mutfak Adası — https://yesilaymutfak.com/tasarimlar/?q=MODEL-19-4
+- **MODEL-21** [Banyo Dolapları]: MODEL-21 - Yeşilay Mutfak Kapağa Entegre Kirli Sepetli Pratik Banyo Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-21
+- **MODEL-19-2** [Kapılar]: MODEL-19-2 - Yeşilay Mutfak Füme Boy Aynalı Yatak Odası Geçiş Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-19-2
+- **MODEL-22-3** [Gömme Dolap]: MODEL-22-3 - Yeşilay Mutfak Bronz Cam Kapaklı Şık Aydınlatmalı Ebeveyn Gardırobu — https://yesilaymutfak.com/tasarimlar/?q=MODEL-22-3
+- **MODEL-20-4** [Mutfak Tasarımları]: MODEL-20-4 - Yeşilay Mutfak Alaçatı Panjur Kapaklı Rustik Mutfak Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-20-4
+- **MODEL-22** [Banyo Dolapları]: MODEL-22 - Yeşilay Mutfak Doğal Tik Ağacı Marin Tutkallı Islak Hacim Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-22
+- **MODEL-20-2** [Kapılar]: MODEL-20-2 - Yeşilay Mutfak Çift Yönlü İki Renkli Kontrast Koridor Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-20-2
+- **MODEL-23-3** [Gömme Dolap]: MODEL-23-3 - Yeşilay Mutfak Robot Süpürge Yuvalı & LED Kanallı Giriş Vestiyeri — https://yesilaymutfak.com/tasarimlar/?q=MODEL-23-3
+- **MODEL-21-4** [Mutfak Tasarımları]: MODEL-21-4 - Yeşilay Mutfak Ölü Alan Bırakmayan Döner Kilerli L Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-21-4
+- **MODEL-23** [Banyo Dolapları]: MODEL-23 - Yeşilay Mutfak Saat & Sıcaklık Göstergeli Akıllı LED Aynalı Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-23
+- **MODEL-21-2** [Kapılar]: MODEL-21-2 - Yeşilay Mutfak Yüksek Darbe Dayanımlı Amerikan Panel Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-21-2
+- **MODEL-24-3** [Gömme Dolap]: MODEL-24-3 - Yeşilay Mutfak Panoramik Açılan Akordeon Kapaklı Gömme Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-24-3
+- **MODEL-22-4** [Mutfak Tasarımları]: MODEL-22-4 - Yeşilay Mutfak Koyu Füme Mat Lake & Pirinç Kulplu Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-22-4
+- **MODEL-24** [Banyo Dolapları]: MODEL-24 - Yeşilay Mutfak Prizli & Tıraş Makinesi Şarjlı Gizli Çekmeceli Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-24
+- **MODEL-22-2** [Kapılar]: MODEL-22-2 - Yeşilay Mutfak Mutfak İçin Çift Yönlü Yaylı Çarpma Ahşap Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-22-2
+- **MODEL-25-2** [Gömme Dolap]: MODEL-25-2 - Yeşilay Mutfak Kravatlık & Pantolonluk Modüllü Antrasit Gardırop — https://yesilaymutfak.com/tasarimlar/?q=MODEL-25-2
+- **MODEL-23-4** [Mutfak Tasarımları]: MODEL-23-4 - Yeşilay Mutfak Stüdyo 1+1 Daire Gizli Cihazlı Kompakt Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-23-4
+- **MODEL-39** [Banyo Dolapları]: MODEL-39 - Yeşilay Mutfak Leke Tutmaz İpek Mat Vizon Gömme Lavabolu Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-39
+- **MODEL-23-2** [Kapılar]: MODEL-23-2 - Yeşilay Mutfak Tavan Boyu Süpürgelik Hemyüz Minimalist Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-23-2
+- **MODEL-26-2** [Gömme Dolap]: MODEL-26-2 - Yeşilay Mutfak Pencere Önü Sedir Depolamalı Giyinme Odası Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-26-2
+- **MODEL-24-4** [Mutfak Tasarımları]: MODEL-24-4 - Yeşilay Mutfak Çift Adalı Ultra Lüks Villa Mutfak Mimarisi — https://yesilaymutfak.com/tasarimlar/?q=MODEL-24-4
+- **MODEL-41** [Banyo Dolapları]: MODEL-41 - Yeşilay Mutfak İki Duvar Arası Özel Ölçü Duvardan Duvara Banyo Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-41
+- **MODEL-24-2** [Kapılar]: MODEL-24-2 - Yeşilay Mutfak El Oyması Altın Varak Detaylı Avangard Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-24-2
+- **MODEL-27-2** [Gömme Dolap]: MODEL-27-2 - Yeşilay Mutfak Şifreli Gizli Mücevher Çekmeceli Güvenli Gardırop — https://yesilaymutfak.com/tasarimlar/?q=MODEL-27-2
+- **MODEL-25-3** [Mutfak Tasarımları]: MODEL-25-3 - Yeşilay Mutfak Açık Gri İpek Mat Lake & Ahşap Bar Masalı Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-25-3
+- **MODEL-45** [Banyo Dolapları]: MODEL-45 - Yeşilay Mutfak Masif Kütük Tezgahlı El Yapımı Seramik Çanak Banyo — https://yesilaymutfak.com/tasarimlar/?q=MODEL-45
+- **MODEL-25** [Kapılar]: MODEL-25 - Yeşilay Mutfak Dikey Pirinç Profilli Koyu Meşe Lüks Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-25
+- **MODEL-28-2** [Gömme Dolap]: MODEL-28-2 - Yeşilay Mutfak Doğal Dişbudak Çıtalı Bohem Yatak Odası Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-28-2
+- **MODEL-26-3** [Mutfak Tasarımları]: MODEL-26-3 - Yeşilay Mutfak Altın Gola Profilli Antrasit Mutfak Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-26-3
+- **MODEL-26** [Kapılar]: MODEL-26 - Yeşilay Mutfak Fransız Tipi Çoklu Cam Çıtalı Beyaz Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-26
+- **MODEL-29-2** [Gömme Dolap]: MODEL-29-2 - Yeşilay Mutfak 3 Metre Yüksek Tavanlar İçin Asansör Askılıklı Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-29-2
+- **MODEL-27-3** [Mutfak Tasarımları]: MODEL-27-3 - Yeşilay Mutfak Yüksek Tavanlı Evler İçin Cam Vitrinli Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-27-3
+- **MODEL-27** [Kapılar]: MODEL-27 - Yeşilay Mutfak Islak Hacim Neme Dayanıklı Çift Göbekli Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-27
+- **MODEL-30-2** [Gömme Dolap]: MODEL-30-2 - Yeşilay Mutfak Gizli Kulp Kanallı Açık Bej Düz Hatlı Gardırop — https://yesilaymutfak.com/tasarimlar/?q=MODEL-30-2
+- **MODEL-28-3** [Mutfak Tasarımları]: MODEL-28-3 - Yeşilay Mutfak Leke Tutmaz Beyaz Akrilik & Çimstone Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-28-3
+- **MODEL-28** [Kapılar]: MODEL-28 - Yeşilay Mutfak Metal Karkaslı Masif Ahşap Rustik Barn Door — https://yesilaymutfak.com/tasarimlar/?q=MODEL-28
+- **MODEL-31-2** [Gömme Dolap]: MODEL-31-2 - Yeşilay Mutfak Kitaplık & Portmanto Birleşimli Koridor Duvar Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-31-2
+- **MODEL-29-3** [Mutfak Tasarımları]: MODEL-29-3 - Yeşilay Mutfak Yumuşak Kavisli Köşe Adalı Ergonomik Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-29-3
+- **MODEL-29** [Kapılar]: MODEL-29 - Yeşilay Mutfak Fitilli Sessiz Kapanan Vizon Renk Lake Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-29
+- **MODEL-32-2** [Gömme Dolap]: MODEL-32-2 - Yeşilay Mutfak Nem Korumalı Çift Kirli Sepetli Banyo Önü Dolabı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-32-2
+- **MODEL-30-3** [Mutfak Tasarımları]: MODEL-30-3 - Yeşilay Mutfak Doğal Meşe Gövde & Mat Siyah Lake Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-30-3
+- **MODEL-30** [Kapılar]: MODEL-30 - Yeşilay Mutfak Ağır Tok Masif Dolgulu Koyu Ceviz Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-30
+- **MODEL-33-2** [Gömme Dolap]: MODEL-33-2 - Yeşilay Mutfak Odayı Genişleten Aynalı 4 Kapılı Modern Gardırop — https://yesilaymutfak.com/tasarimlar/?q=MODEL-33-2
+- **MODEL-31-3** [Mutfak Tasarımları]: MODEL-31-3 - Yeşilay Mutfak Kahve Köşeli & Cam Kiler Dolaplı Gurme Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-31-3
+- **MODEL-31** [Kapılar]: MODEL-31 - Yeşilay Mutfak Kare Cam Menfezli Şık Mutfak Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-31
+- **MODEL-35-2** [Gömme Dolap]: MODEL-35-2 - Yeşilay Mutfak Masif Meşe Çerçeveli El İşçiliği Country Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-35-2
+- **MODEL-32-3** [Mutfak Tasarımları]: MODEL-32-3 - Yeşilay Mutfak Kompakt Laminat Çizilmez Tezgahlı Modern Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-32-3
+- **MODEL-32** [Kapılar]: MODEL-32 - Yeşilay Mutfak Geometrik CNC Oyma Desenli Modern Tasarım Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-32
+- **MODEL-36-2** [Gömme Dolap]: MODEL-36-2 - Yeşilay Mutfak Yüksekliği Değiştirilebilir Modüler Raflı Dolap — https://yesilaymutfak.com/tasarimlar/?q=MODEL-36-2
+- **MODEL-33-3** [Mutfak Tasarımları]: MODEL-33-3 - Yeşilay Mutfak Toprak Tonlarında Mat Lake Urla Köy Evi Mutfağı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-33-3
+- **MODEL-33** [Kapılar]: MODEL-33 - Yeşilay Mutfak Doğal Tik Ağacı Marin Tutkallı Banyo Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-33
+- **MODEL-37-2** [Gömme Dolap]: MODEL-37-2 - Yeşilay Mutfak Yatak Odası - Banyo Geçişli Çift Taraflı Dolap Holü — https://yesilaymutfak.com/tasarimlar/?q=MODEL-37-2
+- **MODEL-34-3** [Mutfak Tasarımları]: MODEL-34-3 - Yeşilay Mutfak Fasulye Köşe Mekanizmalı Akıllı L Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-34-3
+- **MODEL-34** [Kapılar]: MODEL-34 - Yeşilay Mutfak 36 dB Yüksek Ses Yalıtımlı Sinema Odası Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-34
+- **MODEL-35-3** [Mutfak Tasarımları]: MODEL-35-3 - Yeşilay Mutfak Mat Antrasit & Doğal Dişbudak Kontrast Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-35-3
+- **MODEL-35** [Kapılar]: MODEL-35 - Yeşilay Mutfak Oval Kavis Çıtalı Çocuk Odası Beyaz Kapısı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-35
+- **MODEL-36-3** [Mutfak Tasarımları]: MODEL-36-3 - Yeşilay Mutfak Beyaz Lake Üzeri Dikey Derzli Country Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-36-3
+- **MODEL-36** [Kapılar]: MODEL-36 - Yeşilay Mutfak Çizilmez Kompakt Laminat Yüzeyli Dayanıklı Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-36
+- **MODEL-40** [Mutfak Tasarımları]: MODEL-40 - Yeşilay Mutfak Geniş Pencereli Aydınlık Ada Mutfak Planı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-40
+- **MODEL-37** [Kapılar]: MODEL-37 - Yeşilay Mutfak Pervazsız Gizli Kasalı Monoblok Masif Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-37
+- **MODEL-42** [Mutfak Tasarımları]: MODEL-42 - Yeşilay Mutfak Kulpsuz Bas-Aç Monolitik Duvar Mutfak Ünitesi — https://yesilaymutfak.com/tasarimlar/?q=MODEL-42
+- **MODEL-37-3** [Kapılar]: MODEL-37-3 - Yeşilay Mutfak Akrilik Parlak Yansıtıcı Yüzeyli Beyaz Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-37-3
+- **MODEL-43** [Mutfak Tasarımları]: MODEL-43 - Yeşilay Mutfak İzmir İklimine Dayanıklı Ahşap Melamin Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-43
+- **MODEL-46** [Kapılar]: MODEL-46 - Yeşilay Mutfak Tarihi Taş Kemer Uyumlu Klasik Kemerli Kapı — https://yesilaymutfak.com/tasarimlar/?q=MODEL-46
+- **MODEL-44** [Mutfak Tasarımları]: MODEL-44 - Yeşilay Mutfak 8 Kişilik Entegre Yemek Masalı Ada Mutfak — https://yesilaymutfak.com/tasarimlar/?q=MODEL-44

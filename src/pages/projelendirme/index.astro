@@ -172,8 +172,8 @@ const seo = {
               <div class="max-w-7xl mx-auto px-6 lg:px-12 pb-12 sm:pb-16 lg:pb-20 w-full">
                 <div class="max-w-3xl space-y-4">
                   <div class="inline-flex items-center gap-3 flex-wrap">
-                    <span class="w-8 h-[2px] bg-amber-500"></span>
-                    <span class="text-xs md:text-sm font-semibold tracking-[0.25em] uppercase text-amber-400">
+                    <span class="w-8 h-[2px] bg-[#010205]"></span>
+                    <span class="text-xs md:text-sm font-semibold tracking-[0.25em] uppercase text-white/80">
                       {slide.kategori}
                     </span>
                     <span class="text-[11px] font-mono text-slate-400 bg-black/40 px-2 py-0.5 rounded border border-white/10">
@@ -205,7 +205,7 @@ const seo = {
                       href={slide.ctaLink}
                       target="_blank"
                       rel="noopener noreferrer"
-                      class="inline-flex items-center gap-2.5 px-6 py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs sm:text-sm font-bold tracking-wider uppercase rounded-xs transition-all duration-200 shadow-xl group/btn"
+                      class="inline-flex items-center gap-2.5 px-6 py-3 bg-[#010205] hover:bg-[#27272a] text-slate-950 text-xs sm:text-sm font-bold tracking-wider uppercase rounded-[4px] transition-all duration-200 shadow-xl group/btn"
                     >
                       <span>{slide.ctaText}</span>
                       <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
@@ -213,7 +213,7 @@ const seo = {
 
                     <a
                       href="#ticari-projeler"
-                      class="inline-flex items-center gap-2 px-5 py-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white text-xs sm:text-sm font-semibold tracking-wider uppercase rounded-xs transition-all duration-200 backdrop-blur-sm"
+                      class="inline-flex items-center gap-2 px-5 py-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white text-xs sm:text-sm font-semibold tracking-wider uppercase rounded-[4px] transition-all duration-200 backdrop-blur-sm"
                     >
                       <span>18 Örnek Projeyi Gör</span>
                     </a>
@@ -253,7 +253,7 @@ const seo = {
         {heroSlides.map((_, i) => (
           <div class="flex-1 h-full bg-white/20 relative overflow-hidden">
             <div
-              class="h-full bg-amber-500 transition-all duration-300"
+              class="h-full bg-[#010205] transition-all duration-300"
               :class={`activeSlide === ${i} ? 'w-full' : 'w-0'`}
             ></div>
           </div>
@@ -267,15 +267,15 @@ const seo = {
         <nav class="flex items-center justify-center gap-2 text-xs font-semibold text-slate-500 uppercase tracking-widest" aria-label="Breadcrumb">
           <a href="/" class="hover:text-slate-900 transition">Ana Sayfa</a>
           <span>/</span>
-          <span class="text-amber-700">Ticari Projelendirme &amp; Fit-Out</span>
+          <span class="text-[#010205]">Ticari Projelendirme &amp; Fit-Out</span>
         </nav>
-        <span class="inline-block text-xs font-semibold tracking-[0.3em] uppercase text-amber-700 bg-amber-50 border border-amber-200/60 px-4 py-1.5 rounded-full">
+        <span class="inline-block text-xs font-semibold tracking-[0.3em] uppercase text-[#010205] bg-[#f1f1f4] border border-black/12 px-4 py-1.5 rounded-full">
           MİMARİ TASARIM & FIT-OUT YÖNETİMİ
         </span>
         <h1 class="text-3xl md:text-5xl font-light text-slate-900 tracking-tight leading-snug">
           İzmir Ticari Mekân <strong class="font-semibold text-slate-950">Projelendirme ve Fit-Out</strong> Çözümleri
         </h1>
-        <div class="w-16 h-1 bg-amber-500 mx-auto"></div>
+        <div class="w-16 h-1 bg-[#010205] mx-auto"></div>
         <p class="text-base md:text-lg text-slate-600 font-normal leading-relaxed text-justify md:text-center">
           Yeşilay Mimarlık; modern ve çağdaş mimarlık anlayışını estetik, işlevsel ve yaratıcı çözümlerle birleştirerek her ölçekte yenilikçi mekânlar tasarlar. Firmamız mimari – iç mimari tasarım ve projelendirme ile anahtar teslim (fit-out) uygulama hizmetleri sunar. Tasarımdan uygulamaya uzanan tüm süreçlerde detay odaklı yaklaşımı ve teknik uzmanlığıyla; ofis, mağaza, konut ve cafe-restoran gibi tüm ticari ve yaşam alanlarını konforlu, prestijli ve yüksek verimli hâle getiriyoruz.
         </p>
@@ -284,7 +284,7 @@ const seo = {
         <div class="pt-8 text-left">
           <div class="p-6 bg-slate-50 border border-slate-200/90 rounded-lg space-y-4">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-[#010205]"></span>
               <h3 class="text-xs font-bold uppercase tracking-[0.15em] text-slate-900">
                 Anahtar Teslim Projelendirme Yaptığımız Ticari ve Kurumsal Sektörler:
               </h3>
@@ -292,43 +292,43 @@ const seo = {
             
             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5 text-xs text-slate-700">
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Cafe & Restoranlar
+                <span class="text-[#010205] font-bold">✓</span> Cafe & Restoranlar
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Diş Klinikleri
+                <span class="text-[#010205] font-bold">✓</span> Diş Klinikleri
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Veteriner Klinikleri
+                <span class="text-[#010205] font-bold">✓</span> Veteriner Klinikleri
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Hukuk Ofisleri
+                <span class="text-[#010205] font-bold">✓</span> Hukuk Ofisleri
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Görüşme & Danışmanlık
+                <span class="text-[#010205] font-bold">✓</span> Görüşme & Danışmanlık
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Kurumsal Yönetim Ofisleri
+                <span class="text-[#010205] font-bold">✓</span> Kurumsal Yönetim Ofisleri
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Butik Oteller & Tesisler
+                <span class="text-[#010205] font-bold">✓</span> Butik Oteller & Tesisler
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Otel Renovasyonları
+                <span class="text-[#010205] font-bold">✓</span> Otel Renovasyonları
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Banka Şube Kurulumları
+                <span class="text-[#010205] font-bold">✓</span> Banka Şube Kurulumları
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Kuyumcu Mağazaları
+                <span class="text-[#010205] font-bold">✓</span> Kuyumcu Mağazaları
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Optik Mağazaları
+                <span class="text-[#010205] font-bold">✓</span> Optik Mağazaları
               </div>
               <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium">
-                <span class="text-amber-600 font-bold">✓</span> Tekstil & Moda Butikleri
+                <span class="text-[#010205] font-bold">✓</span> Tekstil & Moda Butikleri
               </div>
-              <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium col-span-2 sm:col-span-3 md:col-span-4 bg-amber-50/60 border-amber-200/60 text-slate-900 font-semibold">
-                <span class="text-amber-600 font-bold">✈</span> Yurtdışı Ticari Projeler & İhracat Odaklı Özel CNC Mobilya İmalatı
+              <div class="flex items-center gap-1.5 p-2 bg-white rounded border border-slate-100 shadow-2xs font-medium col-span-2 sm:col-span-3 md:col-span-4 bg-[#f1f1f4] border-black/12 text-slate-900 font-semibold">
+                <span class="text-[#010205] font-bold">✈</span> Yurtdışı Ticari Projeler & İhracat Odaklı Özel CNC Mobilya İmalatı
               </div>
             </div>
           </div>
@@ -337,18 +337,18 @@ const seo = {
     </section>
 
     <!-- BÖLÜM 2.5: MÜTEAHHİTLERE ÖZEL TOPLU KONUT, REZİDANS & VİLLA PROJE ORTAKLIĞI -->
-    <section id="muteahhit-proje-ortakligi" class="py-16 md:py-24 bg-[#FAF9F6] border-b border-slate-200/80">
+    <section id="muteahhit-proje-ortakligi" class="py-16 md:py-24 bg-[#f1f1f4] border-b border-slate-200/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
 
           <!-- SOL KOLON: KURUMSAL PROJE YAPISI, 6 RİSK KONTROLÜ & 5 ADIM İŞ AKIŞI -->
           <div class="lg:col-span-7 space-y-6">
             <div class="space-y-3">
-              <span class="inline-block text-[11px] font-bold tracking-[0.18em] uppercase text-[#006039] bg-[#EEF6F2] border border-[#CBE3D6] px-3.5 py-1.5 rounded-full">
+              <span class="inline-block text-[11px] font-bold tracking-[0.18em] uppercase text-[#010205] bg-[#f1f1f4] border border-black/12 px-3.5 py-1.5 rounded-full">
                 KURUMSAL PROJE &amp; TAAHHÜT • İZMİR / BUCA FABRİKA
               </span>
-              <h2 class="text-2xl sm:text-3xl md:text-4xl font-light text-[#15231C] tracking-tight leading-snug">
-                Müteahhitlere Özel <strong class="font-bold text-[#006039]">Güvenilir Proje Ortağınız</strong>
+              <h2 class="text-2xl sm:text-3xl md:text-4xl font-light text-[#010205] tracking-tight leading-snug">
+                Müteahhitlere Özel <strong class="font-bold text-[#010205]">Güvenilir Proje Ortağınız</strong>
               </h2>
               <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
                 Toplu konut, rezidans ve villa projelerinizde mutfak, banyo, vestiyer ve iç kapıyı İzmir Buca Zafer Mahallesi fabrikamızda üretiyor; tek sorumluluk zinciriyle taahhüt ettiğimiz tarihte teslim ediyoruz.
@@ -357,82 +357,82 @@ const seo = {
 
             <!-- 4 TEMEL METRİK -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-              <div class="bg-white border border-[#E5DFD5] rounded-xl p-4">
-                <strong class="block text-xl font-extrabold text-[#006039]">86+</strong>
-                <span class="block text-xs font-bold text-[#15231C]">Bağımsız Bölüm</span>
+              <div class="bg-white border border-black/10 rounded-xl p-4">
+                <strong class="block text-xl font-extrabold text-[#010205]">86+</strong>
+                <span class="block text-xs font-bold text-[#010205]">Bağımsız Bölüm</span>
                 <span class="block text-[11px] text-slate-500 mt-0.5">Anahtar teslim referans</span>
               </div>
-              <div class="bg-white border border-[#E5DFD5] rounded-xl p-4">
-                <strong class="block text-xl font-extrabold text-[#006039]">18</strong>
-                <span class="block text-xs font-bold text-[#15231C]">Proje Portföyü</span>
+              <div class="bg-white border border-black/10 rounded-xl p-4">
+                <strong class="block text-xl font-extrabold text-[#010205]">18</strong>
+                <span class="block text-xs font-bold text-[#010205]">Proje Portföyü</span>
                 <span class="block text-[11px] text-slate-500 mt-0.5">11 konut, 4 ofis, 3 villa</span>
               </div>
-              <div class="bg-white border border-[#E5DFD5] rounded-xl p-4">
-                <strong class="block text-xl font-extrabold text-[#006039]">10</strong>
-                <span class="block text-xs font-bold text-[#15231C]">Mutfak Konsepti</span>
+              <div class="bg-white border border-black/10 rounded-xl p-4">
+                <strong class="block text-xl font-extrabold text-[#010205]">10</strong>
+                <span class="block text-xs font-bold text-[#010205]">Mutfak Konsepti</span>
                 <span class="block text-[11px] text-slate-500 mt-0.5">Proje &amp; Premium seri</span>
               </div>
-              <div class="bg-white border border-[#E5DFD5] rounded-xl p-4">
-                <strong class="block text-xl font-extrabold text-[#006039]">Buca</strong>
-                <span class="block text-xs font-bold text-[#15231C]">Kendi Fabrikamız</span>
+              <div class="bg-white border border-black/10 rounded-xl p-4">
+                <strong class="block text-xl font-extrabold text-[#010205]">Buca</strong>
+                <span class="block text-xs font-bold text-[#010205]">Kendi Fabrikamız</span>
                 <span class="block text-[11px] text-slate-500 mt-0.5">Zafer Mah. 2372. Sk. 15/C</span>
               </div>
             </div>
 
             <!-- 3 YETKİNLİK -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              <div class="bg-white border border-[#E5DFD5] rounded-xl p-4 space-y-1.5">
-                <span class="text-[11px] font-bold text-[#006039] uppercase tracking-wider">01 Kendi Üretim Hattımız</span>
+              <div class="bg-white border border-black/10 rounded-xl p-4 space-y-1.5">
+                <span class="text-[11px] font-bold text-[#010205] uppercase tracking-wider">01 Kendi Üretim Hattımız</span>
                 <p class="text-xs text-slate-600 leading-relaxed">Ölçü, malzeme onayı ve imalat sırası proje dosyası üzerinden tek merkezden yönetilir.</p>
               </div>
-              <div class="bg-white border border-[#E5DFD5] rounded-xl p-4 space-y-1.5">
-                <span class="text-[11px] font-bold text-[#006039] uppercase tracking-wider">02 Sahada Uygulama Bilgisi</span>
+              <div class="bg-white border border-black/10 rounded-xl p-4 space-y-1.5">
+                <span class="text-[11px] font-bold text-[#010205] uppercase tracking-wider">02 Sahada Uygulama Bilgisi</span>
                 <p class="text-xs text-slate-600 leading-relaxed">Tesisat, sıva/şap sonrası net rölöve, bitmiş yüzey uyumu ve kat erişimi planlamaya dahildir.</p>
               </div>
-              <div class="bg-white border border-[#E5DFD5] rounded-xl p-4 space-y-1.5">
-                <span class="text-[11px] font-bold text-[#006039] uppercase tracking-wider">03 Yazılı Proje Disiplini</span>
+              <div class="bg-white border border-black/10 rounded-xl p-4 space-y-1.5">
+                <span class="text-[11px] font-bold text-[#010205] uppercase tracking-wider">03 Yazılı Proje Disiplini</span>
                 <p class="text-xs text-slate-600 leading-relaxed">Metraj, teknik şartname, numune onayı ve etaplı teslim takvimi sözleşme öncesi netleştirilir.</p>
               </div>
             </div>
 
             <!-- ŞANTİYE GÜVENCESİ: 6 KRİTİK RİSK KONTROL TABLOSU -->
-            <div class="bg-white border border-[#E5DFD5] rounded-xl overflow-hidden">
-              <div class="px-4 py-3 bg-[#15231C] text-white flex items-center justify-between gap-2">
+            <div class="bg-white border border-black/10 rounded-xl overflow-hidden">
+              <div class="px-4 py-3 bg-[#010205] text-white flex items-center justify-between gap-2">
                 <span class="text-xs font-bold uppercase tracking-wider">Şantiye Güvencesi: 6 Kritik Riske Karşı Kontrol Sistemi</span>
-                <span class="text-[11px] text-[#C5A880] font-semibold">Tek Sorumluluk Zinciri</span>
+                <span class="text-[11px] text-white/75 font-semibold">Tek Sorumluluk Zinciri</span>
               </div>
               <div class="overflow-x-auto">
                 <table class="w-full text-left border-collapse text-xs">
                   <thead>
-                    <tr class="bg-slate-50 text-[#15231C] border-b border-[#E5DFD5]">
+                    <tr class="bg-slate-50 text-[#010205] border-b border-black/10">
                       <th scope="col" class="px-4 py-2.5 font-bold">Kritik Risk</th>
                       <th scope="col" class="px-4 py-2.5 font-bold">Uygulanan Kontrol &amp; Belge</th>
                     </tr>
                   </thead>
                   <tbody class="divide-y divide-[#E5DFD5] text-slate-700">
                     <tr>
-                      <th scope="row" class="px-4 py-2 font-semibold text-[#15231C]">01 Termin Kayması</th>
-                      <td class="px-4 py-2 text-[#006039] font-medium">Onaylı iş &amp; etap takvimi</td>
+                      <th scope="row" class="px-4 py-2 font-semibold text-[#010205]">01 Termin Kayması</th>
+                      <td class="px-4 py-2 text-[#010205] font-medium">Onaylı iş &amp; etap takvimi</td>
                     </tr>
                     <tr>
-                      <th scope="row" class="px-4 py-2 font-semibold text-[#15231C]">02 Ölçü Hatası</th>
-                      <td class="px-4 py-2 text-[#006039] font-medium">Ölçü föyü + imalat onayı</td>
+                      <th scope="row" class="px-4 py-2 font-semibold text-[#010205]">02 Ölçü Hatası</th>
+                      <td class="px-4 py-2 text-[#010205] font-medium">Ölçü föyü + imalat onayı</td>
                     </tr>
                     <tr>
-                      <th scope="row" class="px-4 py-2 font-semibold text-[#15231C]">03 Numuneden Sapma</th>
-                      <td class="px-4 py-2 text-[#006039] font-medium">Numune &amp; malzeme formu</td>
+                      <th scope="row" class="px-4 py-2 font-semibold text-[#010205]">03 Numuneden Sapma</th>
+                      <td class="px-4 py-2 text-[#010205] font-medium">Numune &amp; malzeme formu</td>
                     </tr>
                     <tr>
-                      <th scope="row" class="px-4 py-2 font-semibold text-[#15231C]">04 Sürpriz Ek Bedel</th>
-                      <td class="px-4 py-2 text-[#006039] font-medium">Yazılı revizyon / kapsam kaydı</td>
+                      <th scope="row" class="px-4 py-2 font-semibold text-[#010205]">04 Sürpriz Ek Bedel</th>
+                      <td class="px-4 py-2 text-[#010205] font-medium">Yazılı revizyon / kapsam kaydı</td>
                     </tr>
                     <tr>
-                      <th scope="row" class="px-4 py-2 font-semibold text-[#15231C]">05 Sahada Koordinasyon</th>
-                      <td class="px-4 py-2 text-[#006039] font-medium">Montaja hazır alan listesi</td>
+                      <th scope="row" class="px-4 py-2 font-semibold text-[#010205]">05 Sahada Koordinasyon</th>
+                      <td class="px-4 py-2 text-[#010205] font-medium">Montaja hazır alan listesi</td>
                     </tr>
                     <tr>
-                      <th scope="row" class="px-4 py-2 font-semibold text-[#15231C]">06 Eksik Teslim</th>
-                      <td class="px-4 py-2 text-[#006039] font-medium">Eksik listesi + kabul tutanağı</td>
+                      <th scope="row" class="px-4 py-2 font-semibold text-[#010205]">06 Eksik Teslim</th>
+                      <td class="px-4 py-2 text-[#010205] font-medium">Eksik listesi + kabul tutanağı</td>
                     </tr>
                   </tbody>
                 </table>
@@ -441,40 +441,40 @@ const seo = {
 
             <!-- SERİ SEÇENEKLERİ & 5 ADIMDA İŞ AKIŞI -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div class="bg-white border border-[#E5DFD5] rounded-xl p-4 space-y-1.5">
+              <div class="bg-white border border-black/10 rounded-xl p-4 space-y-1.5">
                 <span class="text-[11px] font-bold uppercase tracking-wider text-slate-700">Proje / Temel Seri</span>
                 <p class="text-xs text-slate-600 leading-relaxed">Şartnameye uygun laminat gövde, melamin/membran kapak ve frenli mekanizma (Mutfak, Banyo, Vestiyer, İç Kapı).</p>
               </div>
-              <div class="bg-[#15231C] text-white border border-[#15231C] rounded-xl p-4 space-y-1.5">
-                <span class="text-[11px] font-bold uppercase tracking-wider text-[#C5A880]">★ Premium / Özel Seri</span>
+              <div class="bg-[#010205] text-white border border-[#010205] rounded-xl p-4 space-y-1.5">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-white/75">★ Premium / Özel Seri</span>
                 <p class="text-xs text-slate-200 leading-relaxed">MDF-Lam gövde, mat lake/akrilik/ahşap kapak, gizli tam açılım ray ve kuvars/porselen tezgâh seçenekleri.</p>
               </div>
             </div>
 
-            <div class="bg-white border border-[#E5DFD5] rounded-xl p-4 space-y-2.5">
+            <div class="bg-white border border-black/10 rounded-xl p-4 space-y-2.5">
               <div class="flex flex-wrap items-center justify-between gap-2">
-                <strong class="text-xs uppercase tracking-wider text-[#15231C]">5 Adımda Planlı Proje İş Akışı</strong>
-                <span class="text-[11px] text-[#8F7249] font-semibold">10 Konsept: Koru · Sedir · Duman · Kemer · Akış · Rota · Yeşil İz · Gölge · Denge · Botanik</span>
+                <strong class="text-xs uppercase tracking-wider text-[#010205]">5 Adımda Planlı Proje İş Akışı</strong>
+                <span class="text-[11px] text-[#52525b] font-semibold">10 Konsept: Koru · Sedir · Duman · Kemer · Akış · Rota · Yeşil İz · Gölge · Denge · Botanik</span>
               </div>
               <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-[11.5px]">
-                <div class="p-2.5 bg-[#FAF9F6] rounded-lg border border-[#E5DFD5]">
-                  <strong class="block text-[#006039]">01 Plan &amp; Metraj</strong>
+                <div class="p-2.5 bg-[#f1f1f4] rounded-lg border border-black/10">
+                  <strong class="block text-[#010205]">01 Plan &amp; Metraj</strong>
                   <span class="text-slate-600">DWG/PDF ön metraj</span>
                 </div>
-                <div class="p-2.5 bg-[#FAF9F6] rounded-lg border border-[#E5DFD5]">
-                  <strong class="block text-[#006039]">02 Teknik Onay</strong>
+                <div class="p-2.5 bg-[#f1f1f4] rounded-lg border border-black/10">
+                  <strong class="block text-[#010205]">02 Teknik Onay</strong>
                   <span class="text-slate-600">Malzeme &amp; numune</span>
                 </div>
-                <div class="p-2.5 bg-[#FAF9F6] rounded-lg border border-[#E5DFD5]">
-                  <strong class="block text-[#006039]">03 Net Rölöve</strong>
+                <div class="p-2.5 bg-[#f1f1f4] rounded-lg border border-black/10">
+                  <strong class="block text-[#010205]">03 Net Rölöve</strong>
                   <span class="text-slate-600">Sıva sonrası ölçü</span>
                 </div>
-                <div class="p-2.5 bg-[#FAF9F6] rounded-lg border border-[#E5DFD5]">
-                  <strong class="block text-[#006039]">04 Planlı Üretim</strong>
+                <div class="p-2.5 bg-[#f1f1f4] rounded-lg border border-black/10">
+                  <strong class="block text-[#010205]">04 Planlı Üretim</strong>
                   <span class="text-slate-600">Etaplı imalat</span>
                 </div>
-                <div class="p-2.5 bg-[#FAF9F6] rounded-lg border border-[#E5DFD5] col-span-2 sm:col-span-1">
-                  <strong class="block text-[#006039]">05 Şantiye Teslim</strong>
+                <div class="p-2.5 bg-[#f1f1f4] rounded-lg border border-black/10 col-span-2 sm:col-span-1">
+                  <strong class="block text-[#010205]">05 Şantiye Teslim</strong>
                   <span class="text-slate-600">Montaj &amp; tutanak</span>
                 </div>
               </div>
@@ -486,12 +486,12 @@ const seo = {
 
           <!-- SAĞ KOLON: EN UYGUN A4 ORANLI KURUMSAL KATALOG KARTI -->
           <div class="lg:col-span-5 lg:sticky lg:top-24">
-            <div class="max-w-[440px] mx-auto w-full bg-white rounded-2xl border border-[#E5DFD5] shadow-lg overflow-hidden">
+            <div class="max-w-[440px] mx-auto w-full bg-white rounded-2xl border border-black/10 shadow-lg overflow-hidden">
               <a
                 href="/images/projelendirme/muteahhit-toplu-konut-proje-katalogu.webp"
                 target="_blank"
                 rel="noopener"
-                class="block bg-[#15231C] group"
+                class="block bg-[#010205] group"
                 title="Kurumsal Proje Kataloğunu Tam Boyut İncele"
               >
                 <img
@@ -504,9 +504,9 @@ const seo = {
                   class="w-full h-auto block group-hover:opacity-95 transition-opacity"
                 />
               </a>
-              <div class="p-4 sm:p-5 space-y-3 border-t border-[#E5DFD5]">
+              <div class="p-4 sm:p-5 space-y-3 border-t border-black/10">
                 <div class="text-xs text-slate-700 space-y-1">
-                  <strong class="block text-[#15231C]">DWG / PDF Proje Planı Paylaşın, Etaplı Teklif Alın</strong>
+                  <strong class="block text-[#010205]">DWG / PDF Proje Planı Paylaşın, Etaplı Teklif Alın</strong>
                   <span class="block text-[11.5px] text-slate-500">Fabrika: Zafer Mah. 2372. Sk. No: 15/C · Mağaza: Gaziler Mah. 1084/2. Sk. No: 1/A</span>
                 </div>
                 <div class="flex flex-col sm:flex-row gap-2">
@@ -515,7 +515,7 @@ const seo = {
                     target="_blank"
                     rel="noopener noreferrer"
                     data-conversion-event="b2b_contractor_whatsapp"
-                    class="flex-1 text-center px-4 py-2.5 bg-[#006039] hover:bg-[#00482B] text-white text-xs font-bold rounded-lg transition"
+                    class="flex-1 text-center px-4 py-2.5 bg-[#010205] hover:bg-[#00482B] text-white text-xs font-bold rounded-lg transition"
                   >
                     WhatsApp (0532 426 17 88 · Cansel Hanım)
                   </a>
@@ -523,7 +523,7 @@ const seo = {
                     href="/images/projelendirme/muteahhit-toplu-konut-proje-katalogu.webp"
                     target="_blank"
                     rel="noopener"
-                    class="px-4 py-2.5 bg-[#FAF9F6] hover:bg-slate-100 text-[#15231C] border border-[#D0CAC0] text-xs font-bold rounded-lg text-center transition"
+                    class="px-4 py-2.5 bg-[#f1f1f4] hover:bg-slate-100 text-[#010205] border border-[#D0CAC0] text-xs font-bold rounded-lg text-center transition"
                   >
                     Tam Boyut Aç ↗
                   </a>
@@ -549,7 +549,7 @@ const seo = {
               </h3>
             </div>
             
-            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-white border border-[#E5DFD5] bg-[#FAF9F6] shadow-sm group-hover:shadow-xl group-hover:border-[#C5A880] transition-all duration-300 flex items-center justify-center mb-6 shrink-0">
+            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-white border border-black/10 bg-[#f1f1f4] shadow-sm group-hover:shadow-xl group-hover:border-[#C5A880] transition-all duration-300 flex items-center justify-center mb-6 shrink-0">
               <img 
                 src="/images/projelendirme/icon-ofis.webp" 
                 alt="Ofis Tasarımları" 
@@ -580,7 +580,7 @@ const seo = {
               </h3>
             </div>
             
-            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-white border border-[#E5DFD5] bg-[#FAF9F6] shadow-sm group-hover:shadow-xl group-hover:border-[#C5A880] transition-all duration-300 flex items-center justify-center mb-6 shrink-0">
+            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-white border border-black/10 bg-[#f1f1f4] shadow-sm group-hover:shadow-xl group-hover:border-[#C5A880] transition-all duration-300 flex items-center justify-center mb-6 shrink-0">
               <img 
                 src="/images/projelendirme/icon-magaza.webp" 
                 alt="Mağaza Tasarımları" 
@@ -611,7 +611,7 @@ const seo = {
               </h3>
             </div>
             
-            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-white border border-[#E5DFD5] bg-[#FAF9F6] shadow-sm group-hover:shadow-xl group-hover:border-[#C5A880] transition-all duration-300 flex items-center justify-center mb-6 shrink-0">
+            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-white border border-black/10 bg-[#f1f1f4] shadow-sm group-hover:shadow-xl group-hover:border-[#C5A880] transition-all duration-300 flex items-center justify-center mb-6 shrink-0">
               <img 
                 src="/images/projelendirme/icon-konut.webp" 
                 alt="Konut Tasarımları" 
@@ -642,7 +642,7 @@ const seo = {
               </h3>
             </div>
             
-            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-white border border-[#E5DFD5] bg-[#FAF9F6] shadow-sm group-hover:shadow-xl group-hover:border-[#C5A880] transition-all duration-300 flex items-center justify-center mb-6 shrink-0">
+            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-white border border-black/10 bg-[#f1f1f4] shadow-sm group-hover:shadow-xl group-hover:border-[#C5A880] transition-all duration-300 flex items-center justify-center mb-6 shrink-0">
               <img 
                 src="/images/projelendirme/icon-cafe.webp" 
                 alt="Cafe-Restoran Tasarımları" 
@@ -676,7 +676,7 @@ const seo = {
         <!-- Bölüm Başlığı -->
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div class="space-y-3">
-            <span class="text-xs font-semibold tracking-[0.25em] uppercase text-amber-700">
+            <span class="text-xs font-semibold tracking-[0.25em] uppercase text-[#010205]">
               GÜNCEL PORTFÖY & UYGULAMALAR
             </span>
             <h2 class="text-3xl md:text-4xl font-light text-slate-900 tracking-tight">
@@ -718,23 +718,23 @@ const seo = {
                 <!-- Konum Rozeti -->
                 <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white text-xs opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/60 backdrop-blur-sm px-3 py-1.5 rounded">
                   <span>{proj.konum}</span>
-                  <span class="font-mono text-amber-400">#{String(proj.no).padStart(2, 0)}</span>
+                  <span class="font-mono text-white/80">#{String(proj.no).padStart(2, 0)}</span>
                 </div>
               </div>
 
               <!-- Metin Alanı -->
               <div class="p-6 flex-1 flex flex-col justify-between">
                 <div class="space-y-2">
-                  <span class="text-[11px] font-semibold tracking-wider text-amber-700 uppercase">
+                  <span class="text-[11px] font-semibold tracking-wider text-[#010205] uppercase">
                     {proj.kategori}
                   </span>
-                  <h3 class="text-base font-semibold text-slate-900 group-hover:text-amber-700 transition-colors duration-200 leading-snug">
+                  <h3 class="text-base font-semibold text-slate-900 group-hover:text-[#010205] transition-colors duration-200 leading-snug">
                     {proj.baslik}
                   </h3>
                 </div>
                 <div class="pt-3 mt-3 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-400">
                   <span class="font-medium text-slate-500">Anahtar Teslim Fit-Out</span>
-                  <span class="font-mono text-amber-600">İzmir</span>
+                  <span class="font-mono text-[#010205]">İzmir</span>
                 </div>
               </div>
             </article>
@@ -748,13 +748,13 @@ const seo = {
     <section class="py-24 architect-grid-bg border-b border-slate-200/80">
       <div class="max-w-7xl mx-auto px-6 lg:px-12">
         <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <span class="text-xs font-semibold tracking-[0.25em] uppercase text-amber-700">
+          <span class="text-xs font-semibold tracking-[0.25em] uppercase text-[#010205]">
             MİMARİ DOĞRULAMA & PROJE DİSİPLİNİ
           </span>
           <h2 class="text-3xl md:text-4xl font-light text-slate-900 tracking-tight">
             3D Görselleştirme ile <strong class="font-semibold text-slate-950">Birebir Uygulama</strong> Uyumu
           </h2>
-          <div class="w-12 h-1 bg-amber-500 mx-auto"></div>
+          <div class="w-12 h-1 bg-[#010205] mx-auto"></div>
           <p class="text-sm md:text-base text-slate-600 font-normal">
             İşverenlerimize sunduğumuz 3D mimari projeler ile anahtar teslim tamamlanan şantiyelerimiz arasında yüksek boyutsal ve görsel sadakat sağlıyoruz.
           </p>
@@ -765,7 +765,7 @@ const seo = {
           <div class="bg-white rounded-lg p-6 border border-slate-200 shadow-sm space-y-4">
             <div class="flex items-center justify-between pb-3 border-b border-slate-100">
               <span class="text-xs font-bold uppercase tracking-wider text-slate-900">Kuzey Plaza Yönetim Katı</span>
-              <span class="text-xs text-amber-700 font-semibold">Bayraklı / İzmir</span>
+              <span class="text-xs text-[#010205] font-semibold">Bayraklı / İzmir</span>
             </div>
             <div class="grid grid-cols-2 gap-3">
               <div class="space-y-1.5">
@@ -789,7 +789,7 @@ const seo = {
           <div class="bg-white rounded-lg p-6 border border-slate-200 shadow-sm space-y-4">
             <div class="flex items-center justify-between pb-3 border-b border-slate-100">
               <span class="text-xs font-bold uppercase tracking-wider text-slate-900">Ege Global Lojistik Merkezi</span>
-              <span class="text-xs text-amber-700 font-semibold">Bornova / İzmir</span>
+              <span class="text-xs text-[#010205] font-semibold">Bornova / İzmir</span>
             </div>
             <div class="grid grid-cols-2 gap-3">
               <div class="space-y-1.5">
@@ -817,13 +817,13 @@ const seo = {
     <section class="py-24 border-b border-slate-200/80">
       <div class="max-w-7xl mx-auto px-6 lg:px-12">
         <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <span class="text-xs font-semibold tracking-[0.25em] uppercase text-amber-700">
+          <span class="text-xs font-semibold tracking-[0.25em] uppercase text-[#010205]">
             PROJE PROTOKOLÜ
           </span>
           <h2 class="text-3xl md:text-4xl font-light text-slate-900 tracking-tight">
             Tasarımdan Teslime <strong class="font-semibold text-slate-950">4 Adımlı Süreç</strong>
           </h2>
-          <div class="w-12 h-1 bg-amber-500 mx-auto"></div>
+          <div class="w-12 h-1 bg-[#010205] mx-auto"></div>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -863,13 +863,13 @@ const seo = {
     <section class="py-20 md:py-24 bg-white border-b border-slate-200/80">
       <div class="max-w-4xl mx-auto px-6">
         <div class="text-center space-y-4 mb-16">
-          <span class="inline-block text-xs font-semibold tracking-[0.25em] uppercase text-amber-700 bg-amber-50 border border-amber-200/60 px-4 py-1.5 rounded-full">
+          <span class="inline-block text-xs font-semibold tracking-[0.25em] uppercase text-[#010205] bg-[#f1f1f4] border border-black/12 px-4 py-1.5 rounded-full">
             MERAK EDİLENLER
           </span>
           <h2 class="text-3xl md:text-4xl font-light text-slate-900 tracking-tight">
             Ticari Projelendirme & <strong class="font-semibold text-slate-950">Sık Sorulan Sorular</strong>
           </h2>
-          <div class="w-12 h-1 bg-amber-500 mx-auto"></div>
+          <div class="w-12 h-1 bg-[#010205] mx-auto"></div>
           <p class="text-sm md:text-base text-slate-600 font-normal">
             İzmir genelinde mağaza, ofis ve cafe-restoran mimari projelendirme süreçleri hakkında en sık sorulan soruların şeffaf yanıtları.
           </p>
@@ -884,7 +884,7 @@ const seo = {
               @click="activeAccordion = activeAccordion === 1 ? null : 1"
             >
               <span>Ticari mekân projelendirme ve fit-out bütçesi nasıl belirlenir?</span>
-              <span class="text-amber-600 font-mono text-xl" x-text="activeAccordion === 1 ? '−' : '+'">+</span>
+              <span class="text-[#010205] font-mono text-xl" x-text="activeAccordion === 1 ? '−' : '+'">+</span>
             </button>
             <div x-show="activeAccordion === 1" x-collapse class="p-5 text-xs md:text-sm text-slate-600 leading-relaxed bg-white border-t border-slate-100">
               Mekânın net metrekaresi, mevcut kaba/ince inşaat durumu, kurumsal marka standartları, kullanılacak malzemenin sınıfı (lake mobilya, paslanmaz metaller, cam bölmeler, aydınlatma otomasyonu) ve teslim takvimi bütçeyi belirleyen ana unsurlardır. Ön görüşme ve rölöve sonrası tüm kalemler şeffaf bir metraj tablosuyla sözleşmeye bağlanır.
@@ -899,7 +899,7 @@ const seo = {
               @click="activeAccordion = activeAccordion === 2 ? null : 2"
             >
               <span>Keşif ve rölöve süreci nasıl işliyor?</span>
-              <span class="text-amber-600 font-mono text-xl" x-text="activeAccordion === 2 ? '−' : '+'">+</span>
+              <span class="text-[#010205] font-mono text-xl" x-text="activeAccordion === 2 ? '−' : '+'">+</span>
             </button>
             <div x-show="activeAccordion === 2" x-collapse class="p-5 text-xs md:text-sm text-slate-600 leading-relaxed bg-white border-t border-slate-100">
               İzmir sınırları içerisindeki ticari projelerde mimari ekibimiz sahaya gelerek 3D lazer metreler ile mekanın detaylı rölövesini çıkarır. Mevcut elektrik, sıhhi tesisat, yangın hatları ve havalandırma şaftları incelenir; kurumsal ihtiyaç programı işletme sahibiyle yüz yüze netleştirilir.
@@ -914,7 +914,7 @@ const seo = {
               @click="activeAccordion = activeAccordion === 3 ? null : 3"
             >
               <span>3D fotogerçekçi görselleştirme ve onay süreci nasıl yönetilir?</span>
-              <span class="text-amber-600 font-mono text-xl" x-text="activeAccordion === 3 ? '−' : '+'">+</span>
+              <span class="text-[#010205] font-mono text-xl" x-text="activeAccordion === 3 ? '−' : '+'">+</span>
             </button>
             <div x-show="activeAccordion === 3" x-collapse class="p-5 text-xs md:text-sm text-slate-600 leading-relaxed bg-white border-t border-slate-100">
               Rölövesi alınan mekân bilgisayar ortamında milimetrik olarak modellenir. Malzeme dokuları, aydınlatma şiddetleri ve mobilya detayları fotogerçekçi 3D render görselleriyle sunulur. İşverenin talep ettiği revizyonlar tamamlanıp kesin onay alınmadan imalat ve şantiye aşamasına geçilmez.
@@ -929,7 +929,7 @@ const seo = {
               @click="activeAccordion = activeAccordion === 4 ? null : 4"
             >
               <span>Sabit fiyat garantisi ve teslim takvimi sözleşmede yer alır mı?</span>
-              <span class="text-amber-600 font-mono text-xl" x-text="activeAccordion === 4 ? '−' : '+'">+</span>
+              <span class="text-[#010205] font-mono text-xl" x-text="activeAccordion === 4 ? '−' : '+'">+</span>
             </button>
             <div x-show="activeAccordion === 4" x-collapse class="p-5 text-xs md:text-sm text-slate-600 leading-relaxed bg-white border-t border-slate-100">
               Evet. Karşılıklı imzalanan kurumsal fit-out sözleşmesinde malzeme spesifikasyonları, sabit toplam maliyet, iş başlama tarihi ve kesin teslim günü bağlayıcı olarak yer alır. Kapsam dışı ekstra talepler oluşmadığı müddetçe fiyat artışı uygulanmaz.
@@ -944,7 +944,7 @@ const seo = {
               @click="activeAccordion = activeAccordion === 5 ? null : 5"
             >
               <span>Hangi sektörlerde ticari iç mimari projelendirme yapıyorsunuz?</span>
-              <span class="text-amber-600 font-mono text-xl" x-text="activeAccordion === 5 ? '−' : '+'">+</span>
+              <span class="text-[#010205] font-mono text-xl" x-text="activeAccordion === 5 ? '−' : '+'">+</span>
             </button>
             <div x-show="activeAccordion === 5" x-collapse class="p-5 text-xs md:text-sm text-slate-600 leading-relaxed bg-white border-t border-slate-100">
               Perakende mağazaları, showroomlar, kurumsal yönetim ofisleri, hukuk büroları, cafe ve restoranlar, klinikler, optik ve kuyumcu mağazaları ile butik oteller ana faaliyet alanlarımız arasındadır. Kendi mobilya üretim tesisimiz sayesinde özel imalat gerektiren tüm ticari konseptlere doğrudan yanıt veriyoruz.
@@ -961,11 +961,11 @@ const seo = {
 
       <div class="max-w-4xl mx-auto px-6 relative z-10">
         <div class="text-center space-y-4 mb-12">
-          <span class="inline-block text-xs font-semibold tracking-[0.25em] uppercase text-amber-400 bg-white/10 px-4 py-1.5 rounded-full">
+          <span class="inline-block text-xs font-semibold tracking-[0.25em] uppercase text-white/80 bg-white/10 px-4 py-1.5 rounded-full">
             B2B KURUMSAL İLETİŞİM
           </span>
           <h2 class="text-3xl md:text-5xl font-light tracking-tight text-white">
-            Ticari Mekânınız İçin <strong class="font-semibold text-amber-400">Proje Görüşmesi</strong> Talep Edin
+            Ticari Mekânınız İçin <strong class="font-semibold text-white/80">Proje Görüşmesi</strong> Talep Edin
           </h2>
           <p class="text-sm md:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
             İşletme türünü, ilçe ve yaklaşık alanı paylaşın; projenizin keşif ve bütçelendirme adımlarını birlikte planlayalım.
@@ -1152,7 +1152,7 @@ const seo = {
                   class="mt-0.5 w-4 h-4 rounded border-slate-600 bg-slate-900 text-amber-500 focus:ring-amber-400"
                 />
                 <span>
-                  <a href="/kvkk-aydinlatma-metni/" target="_blank" rel="noopener" class="text-amber-400 hover:underline font-medium">Kişisel Verilerin Korunması Aydınlatma Metnini</a> okudum, iletişim bilgilerimin proje değerlendirmesi kapsamında işlenmesini onaylıyorum. *
+                  <a href="/kvkk-aydinlatma-metni/" target="_blank" rel="noopener" class="text-white/80 hover:underline font-medium">Kişisel Verilerin Korunması Aydınlatma Metnini</a> okudum, iletişim bilgilerimin proje değerlendirmesi kapsamında işlenmesini onaylıyorum. *
                 </span>
               </label>
 
@@ -1170,7 +1170,7 @@ const seo = {
             <div class="pt-2">
               <button
                 type="submit"
-                class="w-full py-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm tracking-wider uppercase rounded-lg shadow-lg hover:shadow-xl transition-all duration-200 cursor-pointer flex items-center justify-center gap-2"
+                class="w-full py-4 bg-[#010205] hover:bg-[#27272a] text-slate-950 font-bold text-sm tracking-wider uppercase rounded-lg shadow-lg hover:shadow-xl transition-all duration-200 cursor-pointer flex items-center justify-center gap-2"
               >
                 <span>Proje Görüşmesi Talep Et</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>

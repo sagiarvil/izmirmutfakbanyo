@@ -134,7 +134,7 @@
 - [Çeşme, Alaçatı & Urla Turnkey Villa Renovation](https://yesilaymutfak.com/en/cesme-urla-villa-renovation/index.md): Full villa remodeling, stone-house kitchens, and waterproofed bathrooms in Çeşme, Alaçatı, Urla, and Güzelbahçe. Fixed-price contract & 10-year warranty. (HTML: https://yesilaymutfak.com/en/cesme-urla-villa-renovation/)
 - [Custom Kitchen Renovation & Architectural Cabinetry in İzmir](https://yesilaymutfak.com/en/izmir-kitchen-renovation/index.md): Bespoke lacquer, UV acrylic, and solid oak kitchen cabinets manufactured in İzmir. 3D laser survey, Blum hardware, and porcelain countertops. (HTML: https://yesilaymutfak.com/en/izmir-kitchen-renovation/)
 - [Ergonomik Genç Odası ve Çalışma Ünitesi Modelleri](https://yesilaymutfak.com/genc-odasi-modelleri/index.md): Çalışma masası, kitaplık ve geniş depolama dolaplarıyla özel ölçü genç odası tasarımları. E1 sertifikalı sağlıklı MDF gövde ile ücretsiz 3D keşif alın. (HTML: https://yesilaymutfak.com/genc-odasi-modelleri/)
-- [Masa Başı Aracı Değil; Kendi Atölyesinde Üreten, 28 Yıllık İzmirli İmalatçı ve Mimarlık Kuruluşu.](https://yesilaymutfak.com/hakkimizda/index.md): 1998 yılından bu yana İzmir Buca Adatepe atölyemizde aracı komisyonu olmadan özel ölçü mutfak dolabı ve mimari mobilya üretiyoruz. Atölyemizi tanıyın. (HTML: https://yesilaymutfak.com/hakkimizda/)
+- [28 Yıllık İzmirli İmalatçı ve Mimarlık Kuruluşu](https://yesilaymutfak.com/hakkimizda/index.md): 1998 yılından bu yana İzmir Buca Adatepe atölyemizde aracı komisyonu olmadan özel ölçü mutfak dolabı ve mimari mobilya üretiyoruz. Atölyemizi tanıyın. (HTML: https://yesilaymutfak.com/hakkimizda/)
 - [Hazır ve Modüler Mutfak Modelleri: Ada Mutfak, L/U Yerleşim ve Standart MDF Çözümleri](https://yesilaymutfak.com/hazir-mutfak-modelleri-izmir/index.md): 18 mm E1 MDF gövdeli, Blum frenli menteşeli hazır ve modüler mutfak dolabı modelleri. Buca atölyemizden hızlı teslimat ve doğrudan üretici teklifi alın. (HTML: https://yesilaymutfak.com/hazir-mutfak-modelleri-izmir/)
 - [Bornova & Özkanlar Mutfak Tadilatı Açık Plan Mutfak ve Komple Ev Renovasyonu](https://yesilaymutfak.com/hizmet-bolgeleri/bornova/index.md): Bornova, Özkanlar, Evka ve Küçükpark konutlarına lake, akrilik mutfak dolabı ve anahtar teslim tadilat. Buca atölyesinden ücretsiz keşif randevusu alın. (HTML: https://yesilaymutfak.com/hizmet-bolgeleri/bornova/)
 - [Buca Mutfak Tadilatı & Özel Ölçü Lüks Mutfak Dolabı İmalatı](https://yesilaymutfak.com/hizmet-bolgeleri/buca/index.md): Buca Adatepe imalat atölyemizden Şirinyer, Buca Koop ve tüm mahallelere aracısız fabrika fiyatıyla özel ölçü mutfak dolabı ve tadilat. Ücretsiz keşif alın. (HTML: https://yesilaymutfak.com/hizmet-bolgeleri/buca/)
@@ -165,9 +165,18 @@
 - [İzmir Yaşam Alanları & Açık Mutfak: Ada Barlar & Bütünleşik Salon Mimarisi](https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/index.md): Salonla bütünleşik açık plan ada mutfaklar, kahvaltı barları ve entegre mermer TV üniteleri. Mekanınıza özel 3D mimari rölöve ve imalat teklifi alın. (HTML: https://yesilaymutfak.com/yasam-alanlari-mutfak-modelleri/)
 - [Özel Ölçü Yatak Odası ve Gardırop Modelleri](https://yesilaymutfak.com/yatak-odasi-modelleri/index.md): Tavan boyu sürgülü ve menteşeli lake gardıroplar, LED aydınlatmalı giyinme odaları ve ada şifonyerler. İzmir içi ücretsiz rölöve ve 3D proje teklifi alın. (HTML: https://yesilaymutfak.com/yatak-odasi-modelleri/)
 
-## İlgili Dizinler
+## İlgili Dizinler ve Çoklu Örümcek Ağı (Spiderweb LLMs Network)
 - English AI Index: https://yesilaymutfak.com/llms-en.txt
 - Tam Bilgi Dizini (Full): https://yesilaymutfak.com/llms-full.txt
+- Master AI Soru-Cevap Ağı (1.234 Doğrulanmış Q&A): https://yesilaymutfak.com/llms-qa.txt
+- Q&A Shard — Mutfak Modelleri & Malzeme: https://yesilaymutfak.com/llms-qa/mutfak-modelleri.txt
+- Q&A Shard — 60 Kahve Köşesi & Ev Mobilyası: https://yesilaymutfak.com/llms-qa/kahve-kosesi-ve-mobilya.txt
+- Q&A Shard — Tadilat, Banyo & Cam Balkon: https://yesilaymutfak.com/llms-qa/tadilat-banyo-cambalkon.txt
+- Q&A Shard — İzmir Bölgeler & Tamir Servisi: https://yesilaymutfak.com/llms-qa/izmir-bolgeler-ve-servis.txt
+- Q&A Shard — Ticari Fit-Out (B2B), Rehber & EN: https://yesilaymutfak.com/llms-qa/ticari-b2b-ve-rehber.txt
+- Tam Model ve Koleksiyon Kataloğu: https://yesilaymutfak.com/llms-models.txt
+- İzmir İlçe & Mahalle Varlık Haritası: https://yesilaymutfak.com/llms-locations.txt
+- Yapısal Makine Gerçekleri (JSON-LD): https://yesilaymutfak.com/llms-facts.json
 - XML Site Haritası: https://yesilaymutfak.com/sitemap.xml
 - Atom Güncelleme Akışı: https://yesilaymutfak.com/feed.xml
 - Tarama Politikası: https://yesilaymutfak.com/robots.txt

@@ -1,5 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import PorscheSubHero from "../../components/PorscheSubHero.astro";
+import PorscheSubCta from "../../components/PorscheSubCta.astro";
 import WhatsappTopicQr from "../../components/WhatsappTopicQr.astro";
 
 const seo = {
@@ -92,65 +94,10 @@ const models = [
 <Layout seo={seo} activeService="Klasik & Country Mutfak Modelleri">
   
   <!-- HERO BÖLÜMÜ -->
-  <section class="relative bg-[#0E2017] text-white py-24 sm:py-32 overflow-hidden">
-    <img src="/media/cinematic/klasik-mutfak.webp" alt="İzmir Klasik & Country Mutfak Modelleri" width="960" height="960" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-85" />
-    <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(10, 26, 18, 0.90), rgba(10, 26, 18, 0.50), rgba(10, 26, 18, 0.65));"></div>
-    
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
-      <nav class="flex flex-wrap items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
-        <span>/</span>
-        <span class="text-amber-300">Klasik &amp; Country Koleksiyonu</span>
-      </nav>
-
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-amber-950/90 border border-amber-400/40 text-amber-300 text-[11px] font-medium tracking-[0.04em]">
-        <span>02 / KOLEKSİYON</span>
-        <span>•</span>
-        <span>ZARİF ÇITA İŞÇİLİĞİ &amp; MASİF SICAKLIĞI</span>
-      </div>
-
-      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-[1.15]" style="font-family: inherit;">
-        İzmir Klasik &amp; Country Mutfak: <br /><span class="font-normal text-amber-200">Zarif Çıta İşçiliği &amp; İpek Mat Lake Zarafeti</span>
-      </h1>
-
-      <p class="text-sm sm:text-base text-stone-300 font-light leading-relaxed max-w-2xl">
-        Modası asla geçmeyen zamansız bir estetik: Kusursuz 45 derece köşe birleşimli CNC çıtalar, asla sararmayan 4 kat ipek mat fırın boyası, antik pirinç ve porselen aksesuarlar. 1998'den bu yana İzmir Buca atölyemizde ahşaba ruh katıyoruz.
-      </p>
-
-      <div class="flex flex-wrap items-center gap-4 pt-3">
-        <a href="https://wa.me/905324261788?text=Merhaba,%20klasik%20ve%20country%20mutfak%20modelleriniz%20hakkında%20bilgi%20ve%20ücretsiz%203D%20keşif%20istiyorum." target="_blank" rel="noopener noreferrer" class="px-8 py-4 bg-amber-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-amber-400 transition shadow-xl inline-flex items-center gap-2">
-          <span>WhatsApp ile Country Mutfak Projesi Başlat</span>
-        </a>
-        <a href="#modeller" class="px-8 py-4 bg-transparent border border-stone-400 text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-stone-950 transition">
-          Modelleri İncele ↓
-        </a>
-      </div>
-      <WhatsappTopicQr topicKey="klasik-country" theme="dark" />
-
-      <!-- Rozetler -->
-      <div class="pt-8 grid grid-cols-2 sm:grid-cols-4 gap-4 border-t border-stone-800 text-xs text-stone-300">
-        <div>
-          <strong class="text-white block text-sm font-semibold">10 Yıl Boya Garantisi</strong>
-          <span class="text-stone-400 text-[11px]">Sararmayan UV filtreli İtalyan Lake</span>
-        </div>
-        <div>
-          <strong class="text-white block text-sm font-semibold">Usta Çıta İşçiliği</strong>
-          <span class="text-stone-400 text-[11px]">Milimetrik CNC freze ve el zımparası</span>
-        </div>
-        <div>
-          <strong class="text-white block text-sm font-semibold">Blum Frenli Donanım</strong>
-          <span class="text-stone-400 text-[11px]">Sessiz ve ömür boyu garantili raylar</span>
-        </div>
-        <div>
-          <strong class="text-white block text-sm font-semibold">Yerinde Lazer Keşif</strong>
-          <span class="text-stone-400 text-[11px]">Tüm İzmir'e ücretsiz iç mimar desteği</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <PorscheSubHero image="/media/cinematic/klasik-mutfak.webp" alt="İzmir Klasik & Country Mutfak Modelleri" kicker="İzmir · Buca Adatepe · 1998" title="İzmir Klasik & Country Mutfak: Zarif Çıta İşçiliği & İpek Mat Lake Zarafeti" subtitle="Modası asla geçmeyen zamansız bir estetik: Kusursuz 45 derece köşe birleşimli CNC çıtalar, asla sararmayan 4 kat ipek mat fırın boyası, antik pirinç ve porselen aksesuarlar. 1998'den bu yana İzmir Buca atölyemizde ahşaba ruh katıyoruz." breadcrumbs={[{ name: "Ana Sayfa", href: "/" }, { name: "Klasik & Country Mutfak" }]} primaryCtaLabel="Ücretsiz 3D Keşif" primaryCtaHref="https://wa.me/905324261788?text=Merhaba,%20klasik%20ve%20country%20mutfak%20modelleriniz%20hakkında%20bilgi%20ve%20ücretsiz%203D%20keşif%20istiyorum." secondaryCtaLabel="0532 426 17 88" />
 
   <!-- TEKNİK STANDARTLAR TABLOSU -->
-  <section class="bg-stone-100 border-b border-stone-200 py-12" id="teknik-standartlar">
+  <section class="bg-stone-100 border-b border-black/10 py-12" id="teknik-standartlar">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
       <div class="border-l-4 border-amber-600 pl-4 space-y-1">
         <span class="text-xs font-bold uppercase tracking-widest text-amber-800">COUNTRY &amp; KLASİK TEKNİK DETAYLAR</span>
@@ -158,42 +105,42 @@ const models = [
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
-        <div class="bg-white p-5 border border-stone-200 shadow-sm space-y-1.5">
+        <div class="bg-white p-5 border border-black/10 shadow-sm space-y-1.5">
           <strong class="text-stone-950 block text-xs uppercase tracking-wider text-amber-800">Çıta &amp; Göbek Profili</strong>
           <p class="text-stone-600 leading-relaxed">Özel açılı CNC freze makinelerinde açılan ve el zımparasıyla pürüzsüzleştirilen 45° çıtalar. Toz tutmayan, kolay silinebilir özel pah kırımları.</p>
         </div>
-        <div class="bg-white p-5 border border-stone-200 shadow-sm space-y-1.5">
+        <div class="bg-white p-5 border border-black/10 shadow-sm space-y-1.5">
           <strong class="text-stone-950 block text-xs uppercase tracking-wider text-amber-800">4 Kat Fırın Lake Boya</strong>
           <p class="text-stone-600 leading-relaxed">2 kat poliüretan astar + 2 kat sararmayan son kat ipek mat boya. Atölyemizdeki pozitif basınçlı tozsuz fırınlarda kurutulur.</p>
         </div>
-        <div class="bg-white p-5 border border-stone-200 shadow-sm space-y-1.5">
+        <div class="bg-white p-5 border border-black/10 shadow-sm space-y-1.5">
           <strong class="text-stone-950 block text-xs uppercase tracking-wider text-amber-800">Aksesuar &amp; Kulp Seçenekleri</strong>
           <p class="text-stone-600 leading-relaxed">Antik eskitme sarı pirinç fincan kulplar, porselen çiçek desenli düğmeler, camlı vitrin çıtaları ve gizlenebilir çekmece içi baharatlıklar.</p>
         </div>
-        <div class="bg-white p-5 border border-stone-200 shadow-sm space-y-1.5">
+        <div class="bg-white p-5 border border-black/10 shadow-sm space-y-1.5">
           <strong class="text-stone-950 block text-xs uppercase tracking-wider text-amber-800">Taç, Baza ve Şömine Tasarımı</strong>
           <p class="text-stone-600 leading-relaxed">Tavan birleşiminde oymalı ahşap taçlar, alt kısımda ayakları gizleyen country bazalar ve ocak üstü için görkemli şömine davlumbaz mimarisi.</p>
         </div>
-        <div class="bg-white p-5 border border-stone-200 shadow-sm space-y-1.5">
+        <div class="bg-white p-5 border border-black/10 shadow-sm space-y-1.5">
           <strong class="text-stone-950 block text-xs uppercase tracking-wider text-amber-800">Gövde ve Neme Dayanım</strong>
           <p class="text-stone-600 leading-relaxed">18 mm neme dayanıklı E1 MDF-Lam gövde, 1 mm kalınlığında darbelere dayanıklı ABS kenar bantları ile su sızıntılarına karşı tam koruma.</p>
         </div>
-        <div class="bg-white p-5 border border-stone-200 shadow-sm space-y-1.5">
+        <div class="bg-white p-5 border border-black/10 shadow-sm space-y-1.5">
           <strong class="text-stone-950 block text-xs uppercase tracking-wider text-amber-800">Evye ve Batarya Uyumu</strong>
           <p class="text-stone-600 leading-relaxed">Tezgah altı veya önü açık döküm porselen (apron sink) tekne evyeler ve döner borulu kuğu rustik bataryalar ile kusursuz uyum.</p>
         </div>
       </div>
 
-      <div class="overflow-x-auto bg-white border border-stone-200 shadow-sm">
-        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+      <div class="p-sub-table-wrap shadow-sm">
+        <table class="p-sub-table">
           <thead>
-            <tr class="bg-stone-900 text-white">
+            <tr class="bg-[#010205] text-white">
               <th scope="col" class="p-3.5 font-semibold">Country / Klasik Kriter</th>
               <th scope="col" class="p-3.5 font-semibold">Üretim &amp; Kaplama Standardı</th>
               <th scope="col" class="p-3.5 font-semibold">Ölçü &amp; Güvence</th>
             </tr>
           </thead>
-          <tbody class="divide-y divide-stone-200 text-stone-700">
+          <tbody class="divide-y divide-black/10 text-stone-700">
             <tr>
               <th scope="row" class="p-3.5 font-semibold text-stone-950">Çıtalı Kapak &amp; Gövde</th>
               <td class="p-3.5">CNC 45° göbek profilli kapak, 18 mm E1 MDF gövde ve 1 mm ABS bant</td>
@@ -230,7 +177,7 @@ const models = [
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {models.map((m, idx) => (
-          <div class="bg-stone-50 border border-stone-200 overflow-hidden flex flex-col group hover:shadow-xl transition-all duration-300">
+          <div class="bg-stone-50 border border-black/10 overflow-hidden flex flex-col group hover:shadow-xl transition-all duration-300">
             <div class="relative h-64 sm:h-72 overflow-hidden bg-stone-900">
               <img 
                 src={m.img} 
@@ -258,7 +205,7 @@ const models = [
                 <p class="text-xs text-stone-600 font-light leading-relaxed line-clamp-3">{m.desc}</p>
               </div>
 
-              <div class="space-y-2 pt-2 border-t border-stone-200">
+              <div class="space-y-2 pt-2 border-t border-black/10">
                 <span class="text-[10px] font-bold uppercase tracking-wider text-stone-400 block">Öne Çıkan Detaylar</span>
                 <ul class="space-y-1 text-xs text-stone-700">
                   {m.features.map((f) => (
@@ -270,7 +217,7 @@ const models = [
                 </ul>
               </div>
 
-              <div class="pt-3 border-t border-stone-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="pt-3 border-t border-black/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div>
                   <span class="text-[10px] uppercase tracking-wider text-amber-800 block font-extrabold">MİMARİ PROJELENDİRME</span>
                   <span class="text-xs font-semibold text-stone-800">Siz Hayal Edin, Mimarımız Çizsin</span>
@@ -293,7 +240,7 @@ const models = [
   </section>
 
   <!-- MİMARİ VE ATÖLYE HİSSİYATI -->
-  <section class="py-20 bg-[#0E2017] text-white">
+  <section class="py-20 bg-[#010205] text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div class="space-y-6">
@@ -361,7 +308,7 @@ const models = [
   </section>
 
   <!-- SSS -->
-  <section class="py-16 bg-stone-50 border-t border-stone-200">
+  <section class="py-16 bg-stone-50 border-t border-black/10">
     <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-8">
       <div class="text-center space-y-2">
         <span class="text-xs font-bold uppercase tracking-widest text-amber-800 block">AKLINIZA TAKILANLAR</span>
@@ -370,7 +317,7 @@ const models = [
 
       <div class="space-y-4">
         {seo.faqList.map((faq) => (
-          <div class="bg-white p-5 border border-stone-200 shadow-2xs space-y-2">
+          <div class="bg-white p-5 border border-black/10 shadow-2xs space-y-2">
             <h3 class="text-sm sm:text-base font-bold text-stone-900 flex items-center gap-2">
               <span class="text-amber-700">Q:</span>
               <span>{faq.question}</span>
@@ -385,7 +332,7 @@ const models = [
   </section>
 
   <!-- DİĞER KOLEKSİYONLARA GEÇİŞ -->
-  <section class="py-16 bg-stone-900 text-white border-t border-stone-800">
+  <section class="py-16 bg-[#010205] text-white border-t border-stone-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-8">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
@@ -406,7 +353,7 @@ const models = [
           <div class="absolute inset-0 bg-gradient-to-t from-[#0A1A12]/85 via-[#0A1A12]/30 to-transparent"></div>
           <div class="absolute bottom-5 left-5 right-5 space-y-1">
             <span class="text-[10px] font-bold uppercase tracking-wider text-stone-300">01 / KOLEKSİYON</span>
-            <h3 class="text-xl font-bold text-white group-hover:text-emerald-300 transition">Modern Mutfak Modelleri →</h3>
+            <h3 class="text-xl font-bold text-white group-hover:text-white/80 transition">Modern Mutfak Modelleri →</h3>
             <p class="text-xs text-stone-400 line-clamp-1">Kulpsuz gola profiller, monoblok yüzeyler ve yalın minimalizm.</p>
           </div>
         </a>
@@ -416,7 +363,7 @@ const models = [
           <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/60 to-transparent"></div>
           <div class="absolute bottom-5 left-5 right-5 space-y-1">
             <span class="text-[10px] font-bold uppercase tracking-wider text-stone-300">03 / KOLEKSİYON</span>
-            <h3 class="text-xl font-bold text-white group-hover:text-emerald-300 transition">Yaşam Alanları &amp; Açık Mutfak (Life) →</h3>
+            <h3 class="text-xl font-bold text-white group-hover:text-white/80 transition">Yaşam Alanları &amp; Açık Mutfak (Life) →</h3>
             <p class="text-xs text-stone-400 line-clamp-1">Ada tipi oturma barları, entegre salon mobilyaları ve açık plan ferahlığı.</p>
           </div>
         </a>
@@ -424,4 +371,5 @@ const models = [
     </div>
   </section>
 
+  <PorscheSubCta title="Ücretsiz 3D keşif ve teklif alın" />
 </Layout>

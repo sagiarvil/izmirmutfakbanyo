@@ -25,14 +25,14 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
 
 <Layout seo={seo}>
   <!-- Sayfa Üst Başlığı (Yeşilay Mutfak Standartı - Sade, Lüks, Sıcak Kırık Beyaz) -->
-  <section class="bg-[#F8F7F3] border-b border-stone-200/80 pt-6 sm:pt-8 pb-5 sm:pb-6 px-4 sm:px-6 lg:px-8">
+  <section class="bg-white border-b border-black/10 pt-10 sm:pt-14 pb-8 px-4 sm:px-6 lg:px-8">
     <div class="max-w-6xl mx-auto text-center space-y-3">
       <nav class="flex items-center justify-center gap-2 text-xs font-semibold text-stone-500 uppercase tracking-widest" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-[#006039] transition">Ana Sayfa</a>
+        <a href="/" class="hover:text-[#010205] transition">Ana Sayfa</a>
         <span>/</span>
-        <span class="text-[#006039]">Tasarımlar</span>
+        <span class="text-[#010205]">Tasarımlar</span>
       </nav>
-      <h1 class="text-3xl sm:text-5xl font-serif font-bold text-[#1E1810] tracking-tight">
+      <h1 class="text-3xl sm:text-5xl font-bold text-[#010205] tracking-tight">
         Özel İmalat Mutfak, Banyo ve Dolap Tasarımları
       </h1>
       <p class="text-xs sm:text-sm text-stone-600 max-w-2xl mx-auto font-normal leading-relaxed">
@@ -72,14 +72,14 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
       <div class="flex items-center justify-center gap-1 sm:gap-4 flex-wrap text-xs sm:text-sm font-medium">
         <button 
           type="button" 
-          class="filter-btn px-3 py-1.5 transition border-b-2 border-[#006039] text-[#1E1810] font-bold" 
+          class="filter-btn px-3 py-1.5 transition border-b-2 border-[#006039] text-[#010205] font-bold" 
           data-filter="all"
         >
           Tümü ({totalCount})
         </button>
         <button 
           type="button" 
-          class="filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#1E1810]" 
+          class="filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#010205]" 
           data-filter="mutfak-tasarimlari"
         >
           Mutfak Tasarımları ({kitchenCount})
@@ -91,25 +91,25 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
           id="btn-kahve-kosesi"
         >
           <span>Kahve Köşesi ({kahveCount})</span>
-          <span class="px-1.5 py-0.2 text-[9px] font-bold bg-amber-100 text-amber-900 rounded-full uppercase tracking-tighter">Yeni</span>
+          <span class="px-1.5 py-0.2 text-[9px] font-bold bg-black/10 text-[#010205] rounded-full uppercase tracking-tighter">Yeni</span>
         </button>
         <button 
           type="button" 
-          class="filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#1E1810]" 
+          class="filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#010205]" 
           data-filter="kapilar"
         >
           Kapılar ({doorCount})
         </button>
         <button 
           type="button" 
-          class="filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#1E1810]" 
+          class="filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#010205]" 
           data-filter="gomme-dolap"
         >
           Gömme Dolap ({wardrobeCount})
         </button>
         <button 
           type="button" 
-          class="filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#1E1810]" 
+          class="filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#010205]" 
           data-filter="banyo-dolaplari"
         >
           Banyo Dolapları ({bathCount})
@@ -119,33 +119,33 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
   </section>
 
   <!-- YENİ MODEL KOLEKSİYONLARI ÖZEL KART ŞERİDİ -->
-  <section class="bg-[#F3EFEA] border-b border-[#E5E2DA] py-4 px-4 sm:px-6 lg:px-8">
+  <section class="bg-[#f1f1f4] border-b border-black/10 py-4 px-4 sm:px-6 lg:px-8">
     <div class="max-w-6xl mx-auto">
       <div class="flex flex-wrap items-center justify-between gap-3">
-        <div class="flex items-center gap-2 text-xs font-bold text-[#15231C]">
-          <span class="p-1 bg-[#C5A880] text-white rounded text-[10px]">YENİ</span>
+        <div class="flex items-center gap-2 text-xs font-bold text-[#010205]">
+          <span class="p-1 bg-[#010205] text-white rounded-full px-2.5 text-[10px]">YENİ</span>
           <span>Özel Mimari Koleksiyonlar:</span>
         </div>
         <div class="flex flex-wrap items-center gap-2 text-xs">
-          <a href="/yatak-odasi-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#15231C] font-semibold rounded-lg border border-[#E5E2DA] hover:border-[#006039] transition flex items-center gap-1.5">
+          <a href="/yatak-odasi-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#010205] font-semibold rounded-lg border border-black/10 hover:border-[#010205] transition flex items-center gap-1.5">
             <span>Yatak Odası</span>
-            <span class="text-[#006039] font-bold">(99)</span>
+            <span class="text-[#010205] font-bold">(99)</span>
           </a>
-          <a href="/salon-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#15231C] font-semibold rounded-lg border border-[#E5E2DA] hover:border-[#006039] transition flex items-center gap-1.5">
+          <a href="/salon-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#010205] font-semibold rounded-lg border border-black/10 hover:border-[#010205] transition flex items-center gap-1.5">
             <span>Salon & TV Ünitesi</span>
-            <span class="text-[#006039] font-bold">(68)</span>
+            <span class="text-[#010205] font-bold">(68)</span>
           </a>
-          <a href="/genc-odasi-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#15231C] font-semibold rounded-lg border border-[#E5E2DA] hover:border-[#006039] transition flex items-center gap-1.5">
+          <a href="/genc-odasi-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#010205] font-semibold rounded-lg border border-black/10 hover:border-[#010205] transition flex items-center gap-1.5">
             <span>Genç Odası</span>
-            <span class="text-[#006039] font-bold">(92)</span>
+            <span class="text-[#010205] font-bold">(92)</span>
           </a>
-          <a href="/cocuk-odasi-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#15231C] font-semibold rounded-lg border border-[#E5E2DA] hover:border-[#006039] transition flex items-center gap-1.5">
+          <a href="/cocuk-odasi-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#010205] font-semibold rounded-lg border border-black/10 hover:border-[#010205] transition flex items-center gap-1.5">
             <span>Çocuk Odası</span>
-            <span class="text-[#006039] font-bold">(45)</span>
+            <span class="text-[#010205] font-bold">(45)</span>
           </a>
-          <a href="/camasir-odasi-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#15231C] font-semibold rounded-lg border border-[#E5E2DA] hover:border-[#006039] transition flex items-center gap-1.5">
+          <a href="/camasir-odasi-modelleri/" class="px-3 py-1.5 bg-white hover:bg-[#FAF9F6] text-[#010205] font-semibold rounded-lg border border-black/10 hover:border-[#010205] transition flex items-center gap-1.5">
             <span>Çamaşır Odası</span>
-            <span class="text-[#006039] font-bold">(9)</span>
+            <span class="text-[#010205] font-bold">(9)</span>
           </a>
         </div>
       </div>
@@ -156,14 +156,14 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
   <section class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto min-h-[70vh]">
     <div class="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-stone-200 pb-4">
       <div>
-        <h2 id="ozel-imalat-mutfak-ve-dolap-koleksiyonu" class="text-2xl sm:text-3xl font-serif font-bold text-[#1E1810]">
+        <h2 id="ozel-imalat-mutfak-ve-dolap-koleksiyonu" class="text-2xl sm:text-3xl font-bold text-[#010205]">
           Özel İmalat Mutfak, Kapı, Banyo ve Gömme Dolap Modelleri
         </h2>
         <p class="text-xs sm:text-sm text-stone-600 mt-1.5 max-w-2xl leading-relaxed">
           Buca Adatepe tesisimizde 18 mm E1 sertifikalı neme dayanıklı MDF-Lam gövde ve Blum frenli mekanizmalarla milimetrik ölçüde üretilen {tasarimlar.length} modelimizi inceleyebilirsiniz.
         </p>
       </div>
-      <a href="/kahve-kosesi-modelleri/" class="shrink-0 inline-flex items-center gap-2 px-4 py-2 bg-[#006039] hover:bg-[#004e2e] text-white text-xs font-bold uppercase tracking-wider rounded-lg transition">
+      <a href="/kahve-kosesi-modelleri/" class="shrink-0 inline-flex items-center gap-2 px-4 py-2 bg-[#010205] hover:bg-[#27272a] text-white text-xs font-bold uppercase tracking-wider rounded-lg transition">
         <span>Kahve Köşesi Ölçü Seçenekleri ({kahveCount}) →</span>
       </a>
     </div>
@@ -202,14 +202,14 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
           </div>
 
           <!-- Yeşilay Mutfak Birebir Fly Overlay (Hover Durumunda Açılan Amber Katman) -->
-          <figcaption class="absolute inset-0 bg-[#006039]/92 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-6 text-white z-20 pointer-events-none backdrop-blur-xs">
+          <figcaption class="absolute inset-0 bg-[#010205]/92 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-6 text-white z-20 pointer-events-none backdrop-blur-xs">
             <span class="text-xs font-semibold tracking-widest uppercase text-white/90 mb-1 text-[11px] font-bold">
               {item.category}
             </span>
-            <div class="text-lg sm:text-xl font-serif font-bold text-white leading-tight max-w-xs font-bold">
+            <div class="text-lg sm:text-xl font-bold text-white leading-tight max-w-xs font-bold">
               {item.title}
             </div>
-            <div class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 bg-[#0E2017] text-white text-xs font-bold uppercase tracking-wider shadow-md">
+            <div class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 bg-[#010205] text-white text-xs font-bold uppercase tracking-wider shadow-md">
               <span>İncele &bull; 3D Çizdir</span>
               <span>&rarr;</span>
             </div>
@@ -220,10 +220,10 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
 
     <!-- Arama Sonucu Bulunamadı -->
     <div id="noResults" class="hidden text-center py-20 space-y-3">
-      <div class="w-12 h-12 bg-stone-100 text-stone-400 rounded-full flex items-center justify-center mx-auto text-xl font-serif">
+      <div class="w-12 h-12 bg-stone-100 text-stone-400 rounded-full flex items-center justify-center mx-auto text-xl font-sans">
         &empty;
       </div>
-      <h3 class="text-lg font-serif font-bold text-[#1E1810]">Aradığınız Model Bulunamadı</h3>
+      <h3 class="text-lg font-bold text-[#010205]">Aradığınız Model Bulunamadı</h3>
       <p class="text-xs sm:text-sm text-stone-500 max-w-sm mx-auto">
         Lütfen model numarası veya arama kelimesini kontrol edin.
       </p>
@@ -378,7 +378,7 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
   <!-- ATÖLYE TEKNİK ÖZETİ & KATEGORİ MATRİSİ -->
   <section id="atolye-teknik-standartlari" class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-stone-200 bg-[#FAF9F6]">
     <div class="mb-6">
-      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-[#1E1810]">
+      <h2 class="text-2xl sm:text-3xl font-bold text-[#010205]">
         Kategori Bazlı Atölye Üretim ve Malzeme Standartları
       </h2>
       <p class="text-xs sm:text-sm text-stone-600 mt-2 max-w-3xl leading-relaxed">
@@ -388,7 +388,7 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
     <div class="overflow-x-auto bg-white border border-stone-200 shadow-2xs">
       <table class="w-full text-left border-collapse text-xs sm:text-sm">
         <thead>
-          <tr class="bg-[#15231C] text-white">
+          <tr class="bg-[#010205] text-white">
             <th scope="col" class="p-3.5 font-semibold">Koleksiyon Grubu</th>
             <th scope="col" class="p-3.5 font-semibold">Model Adedi</th>
             <th scope="col" class="p-3.5 font-semibold">Gövde &amp; Yüzey Standardı</th>
@@ -397,34 +397,34 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
         </thead>
         <tbody class="divide-y divide-stone-200 text-stone-700">
           <tr>
-            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">Özel Ölçü Mutfak Dolapları</th>
+            <th scope="row" class="p-3.5 font-bold text-[#010205]">Özel Ölçü Mutfak Dolapları</th>
             <td class="p-3.5">{kitchenCount} model</td>
             <td class="p-3.5">18 mm E1 MDF-Lam, İpek Mat Fırın Lake, Blum tandem ray</td>
-            <td class="p-3.5"><a href="/izmir-mutfak-dolabi-imalati/" class="text-[#006039] font-semibold underline underline-offset-2">20 iş günü · Mutfak Modelleri →</a></td>
+            <td class="p-3.5"><a href="/izmir-mutfak-dolabi-imalati/" class="text-[#010205] font-semibold underline underline-offset-2">20 iş günü · Mutfak Modelleri →</a></td>
           </tr>
           <tr class="bg-stone-50/70">
-            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">Barista Kahve Köşesi Dolapları</th>
+            <th scope="row" class="p-3.5 font-bold text-[#010205]">Barista Kahve Köşesi Dolapları</th>
             <td class="p-3.5">{kahveCount} model</td>
             <td class="p-3.5">Suya mukavim tezgah, gizli priz kanalı, alüminyum fluted cam</td>
-            <td class="p-3.5"><a href="/kahve-kosesi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-2">15 iş günü · Ölçü Seçenekleri →</a></td>
+            <td class="p-3.5"><a href="/kahve-kosesi-modelleri/" class="text-[#010205] font-semibold underline underline-offset-2">15 iş günü · Ölçü Seçenekleri →</a></td>
           </tr>
           <tr>
-            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">Gömme Dolap &amp; Giyinme Odası</th>
+            <th scope="row" class="p-3.5 font-bold text-[#010205]">Gömme Dolap &amp; Giyinme Odası</th>
             <td class="p-3.5">{wardrobeCount} model</td>
             <td class="p-3.5">260 cm tavana sıfır tasarım, frenli sürme ve LED askılık</td>
-            <td class="p-3.5"><a href="/yatak-odasi-modelleri/" class="text-[#006039] font-semibold underline underline-offset-2">18 iş günü · Gardırop Modelleri →</a></td>
+            <td class="p-3.5"><a href="/yatak-odasi-modelleri/" class="text-[#010205] font-semibold underline underline-offset-2">18 iş günü · Gardırop Modelleri →</a></td>
           </tr>
           <tr class="bg-stone-50/70">
-            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">Hilton &amp; Marin Banyo Dolapları</th>
+            <th scope="row" class="p-3.5 font-bold text-[#010205]">Hilton &amp; Marin Banyo Dolapları</th>
             <td class="p-3.5">{bathCount} model</td>
             <td class="p-3.5">Buhara dayanıklı yeşil marin MDF, akrilik/porselen lavabo</td>
-            <td class="p-3.5"><a href="/izmir-banyo-yenileme-seramik/" class="text-[#006039] font-semibold underline underline-offset-2">12 iş günü · Banyo Yenileme →</a></td>
+            <td class="p-3.5"><a href="/izmir-banyo-yenileme-seramik/" class="text-[#010205] font-semibold underline underline-offset-2">12 iş günü · Banyo Yenileme →</a></td>
           </tr>
           <tr>
-            <th scope="row" class="p-3.5 font-bold text-[#1E1810]">CNC Lake &amp; Doğal Ahşap İç Kapılar</th>
+            <th scope="row" class="p-3.5 font-bold text-[#010205]">CNC Lake &amp; Doğal Ahşap İç Kapılar</th>
             <td class="p-3.5">{doorCount} model</td>
             <td class="p-3.5">Poliüretan mat lake boya, ses contalı gizli menteşeli kasa</td>
-            <td class="p-3.5"><a href="/izmir-komple-daire-tadilati/" class="text-[#006039] font-semibold underline underline-offset-2">15 iş günü · Komple Daire →</a></td>
+            <td class="p-3.5"><a href="/izmir-komple-daire-tadilati/" class="text-[#010205] font-semibold underline underline-offset-2">15 iş günü · Komple Daire →</a></td>
           </tr>
         </tbody>
       </table>
@@ -443,8 +443,8 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
       <!-- Modal Üst Başlık -->
       <div class="p-3.5 bg-stone-900 text-white flex items-center justify-between">
         <div>
-          <span id="modalCategory" class="text-[11px] font-semibold text-[#006039] uppercase tracking-wider block"></span>
-          <h3 id="modalTitle" class="text-base sm:text-lg font-serif font-bold text-white"></h3>
+          <span id="modalCategory" class="text-[11px] font-semibold text-[#010205] uppercase tracking-wider block"></span>
+          <h3 id="modalTitle" class="text-base sm:text-lg font-bold text-white"></h3>
         </div>
         <button 
           type="button" 
@@ -537,9 +537,9 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
       if (currentFilter !== "all") {
         filterBtns.forEach(b => {
           if (b.getAttribute("data-filter") === currentFilter) {
-            b.className = "filter-btn px-3 py-1.5 transition border-b-2 border-[#006039] text-[#1E1810] font-bold";
+            b.className = "filter-btn px-3 py-1.5 transition border-b-2 border-[#006039] text-[#010205] font-bold";
           } else {
-            b.className = "filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#1E1810]";
+            b.className = "filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#010205]";
           }
         });
         filterCards();
@@ -649,9 +649,9 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
         currentFilter = "all";
         filterBtns.forEach(btn => {
           if (btn.getAttribute("data-filter") === "all") {
-            btn.className = "filter-btn px-3 py-1.5 transition border-b-2 border-[#006039] text-[#1E1810] font-bold";
+            btn.className = "filter-btn px-3 py-1.5 transition border-b-2 border-[#006039] text-[#010205] font-bold";
           } else {
-            btn.className = "filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#1E1810]";
+            btn.className = "filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#010205]";
           }
         });
         filterCards();
@@ -661,9 +661,9 @@ const bathCount = tasarimlar.filter(t => t.category === "Banyo Dolapları").leng
       filterBtns.forEach((btn) => {
         btn.addEventListener("click", () => {
           filterBtns.forEach(b => {
-            b.className = "filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#1E1810]";
+            b.className = "filter-btn px-3 py-1.5 transition border-b-2 border-transparent text-stone-500 hover:text-[#010205]";
           });
-          btn.className = "filter-btn px-3 py-1.5 transition border-b-2 border-[#006039] text-[#1E1810] font-bold";
+          btn.className = "filter-btn px-3 py-1.5 transition border-b-2 border-[#006039] text-[#010205] font-bold";
           currentFilter = btn.getAttribute("data-filter");
           filterCards();
         });

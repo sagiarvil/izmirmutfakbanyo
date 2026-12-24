@@ -1,5 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import PorscheSubHero from "../../components/PorscheSubHero.astro";
+import PorscheSubCta from "../../components/PorscheSubCta.astro";
 import WhatsappTopicQr from "../../components/WhatsappTopicQr.astro";
 import { siteConfig } from "../../data/siteConfig";
 
@@ -32,46 +34,13 @@ const seo = {
 <Layout seo={seo} activeService="Mimari Rehber">
   
   <!-- HERO BÖLÜMÜ -->
-  <section class="relative bg-[#0E2017] text-white py-20 sm:py-28 overflow-hidden">
-    <img src="/media/hero/hero-slide-3.webp" alt="2026 İzmir Mutfak Dolabı Fiyatları Rehberi" width="1920" height="977" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-85" />
-    <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(10, 26, 18, 0.90), rgba(10, 26, 18, 0.48), rgba(10, 26, 18, 0.62));"></div>
-    
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
-      <nav class="flex flex-wrap items-center gap-2 text-xs font-semibold text-stone-300 uppercase tracking-widest" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-white transition">Ana Sayfa</a>
-        <span>/</span>
-        <span class="text-emerald-400">2026 Mutfak Dolabı Fiyatları Rehberi</span>
-      </nav>
-
-      <span class="inline-block px-3.5 py-1.5 bg-emerald-950/80 border border-emerald-400/40 text-emerald-300 text-[11px] font-medium tracking-[0.04em]">
-        1998'DEN BUGÜNE 28 YILLIK TECRÜBE • ŞEFFAF ATÖLYE HESAPLAMA STANDARDI
-      </span>
-
-      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-[1.15]" style="font-family: inherit;">
-        2026 İzmir Mutfak Dolabı Fiyatları: <br /><span class="font-normal">Metretül Hesaplama Cetveli &amp; 3D Mimari Projelendirme</span>
-      </h1>
-
-      <p class="text-sm sm:text-base text-stone-300 font-light leading-relaxed max-w-2xl">
-        Ekonomik kaliteli MDF-Lam'dan ultra lüks lake, akrilik ve porselen tezgahlı ada mutfak modellerine kadar şeffaf maliyet yapısı. İzmir Buca Adatepe imalat atölyemizden aracısız, mimar onaylı sözleşme ve ücretsiz 3D keşif güvencesiyle.
-      </p>
-
-      <div class="flex flex-wrap items-center gap-4 pt-2">
-        <a href="https://wa.me/905324261788?text=Merhaba,%202026%20mutfak%20dolabı%20fiyatları%20ve%203D%20keşif%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shadow-lg inline-flex items-center gap-2">
-          <span>Mimarımızla 3D Çizim Başlat</span>
-        </a>
-        <a href="tel:+905324261788" class="px-8 py-3.5 bg-transparent border border-stone-400 text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-stone-950 transition">
-          0532 426 17 88
-        </a>
-      </div>
-      <WhatsappTopicQr topicKey="fiyatlar-2026" theme="dark" />
-    </div>
-  </section>
+  <PorscheSubHero image="/media/hero/hero-slide-3.webp" alt="2026 İzmir Mutfak Dolabı Fiyatları Rehberi" kicker="İzmir · Buca Adatepe · 1998" title="2026 İzmir Mutfak Dolabı Fiyatları: Metretül Hesaplama Cetveli &amp; 3D Mimari Projelendirme" subtitle="Ekonomik kaliteli MDF-Lam'dan ultra lüks lake, akrilik ve porselen tezgahlı ada mutfak modellerine kadar şeffaf maliyet yapısı. İzmir Buca Adatepe imalat atölyemizden aracısız, mimar onaylı sözleşme ve ücretsiz 3D keşif güvencesiyle." breadcrumbs={[{ name: "Ana Sayfa", href: "/" }, { name: "2026 İzmir Mutfak Dolabı Fiyatları" }]} primaryCtaLabel="Ücretsiz 3D Keşif" primaryCtaHref="https://wa.me/905324261788?text=Merhaba,%202026%20mutfak%20dolabı%20fiyatları%20ve%203D%20keşif%20hakkında%20bilgi%20almak%20istiyorum." secondaryCtaLabel="0532 426 17 88" />
 
   <!-- METRETÜL CETVELİ VE MALİYET PARAMETRELERİ DETAYLI TABLO -->
-  <section class="bg-white border-b border-stone-200 py-16" id="fiyat-cetveli">
+  <section class="p-sub-band" id="fiyat-cetveli">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-8">
-      <div class="border-l-4 border-emerald-600 pl-4 space-y-1">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-800">2026 ATÖLYE HESAPLAMA MATRİSİ</span>
+      <div class=" space-y-1">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#010205]">2026 ATÖLYE HESAPLAMA MATRİSİ</span>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900">
           İzmir Mutfak Dolabı Kapak ve Donanım Segment Karşılaştırması
         </h2>
@@ -81,9 +50,9 @@ const seo = {
       </div>
 
       <div class="overflow-x-auto">
-        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+        <table class="p-sub-table">
           <thead>
-            <tr class="bg-[#15231C] text-white">
+            <tr class="bg-[#010205] text-white">
               <th class="p-3.5 font-semibold">Malzeme & Segment</th>
               <th class="p-3.5 font-semibold">Gövde & Kapak Yapısı</th>
               <th class="p-3.5 font-semibold">Standart Mekanizma</th>
@@ -91,7 +60,7 @@ const seo = {
               <th class="p-3.5 font-semibold">Bütçe Seviyesi & Tavsiye</th>
             </tr>
           </thead>
-          <tbody class="divide-y divide-stone-200 text-stone-700">
+          <tbody class="divide-y divide-black/10 text-stone-700">
             <tr>
               <td class="p-3.5 font-bold text-[#15231C]">E1 MDF-Lam Standart</td>
               <td class="p-3.5">18 mm neme dayanıklı yeşil MDF gövde, desenli melamin kapak</td>
@@ -125,7 +94,7 @@ const seo = {
       </div>
 
       <!-- TEZGAH MALZEME SEÇENEKLERİ EK TABLOSU -->
-      <div class="mt-8 bg-stone-50 rounded-2xl border border-stone-200 p-6 sm:p-8">
+      <div class="mt-8 bg-stone-50 rounded-2xl border border-black/10 p-6 sm:p-8">
         <h3 class="text-base sm:text-lg font-bold text-[#15231C] mb-2">
           Tezgah Malzemesi Seçim Rehberi (Kuvars vs Porselen vs Granit)
         </h3>
@@ -133,15 +102,15 @@ const seo = {
           Mutfak bütçesini kapaklar kadar tezgah seçimi de belirler. Sıcak tencere teması, leke tutmama ve limon asidine direnç kriterlerine göre öne çıkan tezgah tipleri:
         </p>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-          <div class="p-4 bg-white rounded-xl border border-stone-200">
+          <div class="p-4 bg-white rounded-xl border border-black/10">
             <h4 class="font-bold text-[#15231C] mb-1">Porselen Plaka (Laminam / Neolith)</h4>
             <p class="text-stone-600">12 mm kalınlık, 1200°C ısıya tam direnç, bıçakla çizilmez, sıfır gözenekli hijyen. Lüks ada mutfakların vazgeçilmezidir.</p>
           </div>
-          <div class="p-4 bg-white rounded-xl border border-stone-200">
+          <div class="p-4 bg-white rounded-xl border border-black/10">
             <h4 class="font-bold text-[#15231C] mb-1">Kuvars Esaslı Taş (Çimstone / Belenco)</h4>
             <p class="text-stone-600">%93 doğal kuvars minerali. Darbelere karşı yüksek mukavemet, leke tutmaz pürüzsüz yüzey ve geniş renk kartelası.</p>
           </div>
-          <div class="p-4 bg-white rounded-xl border border-stone-200">
+          <div class="p-4 bg-white rounded-xl border border-black/10">
             <h4 class="font-bold text-[#15231C] mb-1">Doğal Masif Ahşap Tabla</h4>
             <p class="text-stone-600">Fırınlanmış meşe ve iroko. Country ve rustik mutfaklarda sıcak atmosfer sağlar; periyodik organik yağ bakımı gerektirir.</p>
           </div>
@@ -151,32 +120,32 @@ const seo = {
   </section>
 
   <!-- 4 SÜTUN GÜVEN ŞERİDİ -->
-  <section class="bg-[#121212] text-white border-b border-stone-800 py-8">
+  <section class="p-sub-band p-sub-band--dark">
     <div class="max-w-7xl mx-auto px-4 sm:px-8">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="flex items-start gap-4">
-          <span class="text-3xl text-emerald-400 font-editorial shrink-0">1998</span>
+          <span class="text-3xl text-white  shrink-0">1998</span>
           <div class="space-y-1">
             <h4 class="text-sm font-bold uppercase tracking-wider text-white">Doğrudan İmalat</h4>
             <p class="text-xs text-stone-400 font-light leading-relaxed">Aracı komisyonu yok, Buca atölyemizden doğrudan fabrika maliyeti.</p>
           </div>
         </div>
         <div class="flex items-start gap-3.5">
-          <span class="text-2xl text-emerald-400 shrink-0"></span>
+          <span class="text-2xl text-white shrink-0"></span>
           <div class="space-y-1">
             <h4 class="text-sm font-bold uppercase tracking-wider text-white">Ücretsiz 3D Çizim</h4>
             <p class="text-xs text-stone-400 font-light leading-relaxed">İç mimarlarımız evinize özel çizimi hazırlar, bütçeyi netleştirir.</p>
           </div>
         </div>
         <div class="flex items-start gap-3.5">
-          <span class="text-2xl text-emerald-400 shrink-0">🔒</span>
+          <span class="text-2xl text-white shrink-0">🔒</span>
           <div class="space-y-1">
             <h4 class="text-sm font-bold uppercase tracking-wider text-white">Mimar Onaylı Sözleşme Güvencesi</h4>
             <p class="text-xs text-stone-400 font-light leading-relaxed">Sözleşmede belirlenen tutar değişmez, tek kuruş sürpriz çıkmaz.</p>
           </div>
         </div>
         <div class="flex items-start gap-3.5">
-          <span class="text-2xl text-emerald-400 shrink-0"></span>
+          <span class="text-2xl text-white shrink-0"></span>
           <div class="space-y-1">
             <h4 class="text-sm font-bold uppercase tracking-wider text-white">Tüm İzmir'e Keşif</h4>
             <p class="text-xs text-stone-400 font-light leading-relaxed">Buca merkezli olarak 30 ilçenin tamamına ücretsiz yerinde ölçü.</p>
@@ -187,48 +156,48 @@ const seo = {
   </section>
 
   <!-- GERÇEK ATÖLYE & SHOWROOM VİTRİNİ -->
-  <section class="py-20 bg-white border-b border-stone-200">
+  <section class="p-sub-band">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
       <div class="max-w-3xl space-y-2">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-700 block">GERÇEK İMALAT VE TEŞHİR KANITI</span>
-        <h2 class="text-2xl sm:text-4xl font-light text-stone-950 font-editorial">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#010205] block">GERÇEK İMALAT VE TEŞHİR KANITI</span>
+        <h2 class="text-2xl sm:text-4xl font-light text-stone-950 ">
           Komple Mutfak Renovasyonunda Gerçek Atölye Güvencesi
         </h2>
         <p class="text-sm text-stone-600 font-light leading-relaxed">
-          Kırım ve tesisattan lake dolap imalatına, porselen tezgahtan montaja kadar tek muhatap garantisi. Detaylar için <a href="/izmir-komple-mutfak-tadilati/" class="text-[#006039] font-semibold underline underline-offset-4">komple mutfak tadilatı</a> sayfamızı inceleyebilirsiniz.
+          Kırım ve tesisattan lake dolap imalatına, porselen tezgahtan montaja kadar tek muhatap garantisi. Detaylar için <a href="/izmir-komple-mutfak-tadilati/" class="text-[#010205] font-semibold underline underline-offset-4">komple mutfak tadilatı</a> sayfamızı inceleyebilirsiniz.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="group bg-[#FAF9F6] border border-stone-200 overflow-hidden rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="group bg-[#f1f1f4] rounded-[26px] overflow-hidden border border-black/10 transition">
           <div class="aspect-[4/3] overflow-hidden bg-stone-900 relative">
             <img src="/media/real/yesilay-showroom-gece-cephe.webp" alt="Yeşilay Mutfak Showroom Dış Cephesi Buca İzmir" width="1672" height="941" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
-            <span class="absolute top-3 left-3 px-3 py-1 bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider rounded">AMİRAL SHOWROOM</span>
+            <span class="absolute top-3 left-3 px-3 py-1 bg-[#010205] text-white text-[10px] font-bold uppercase tracking-wider rounded">AMİRAL SHOWROOM</span>
           </div>
           <div class="p-6 space-y-2">
-            <h3 class="text-base font-bold text-stone-900 group-hover:text-emerald-700 transition">Buca Gaziler Showroom</h3>
+            <h3 class="text-base font-bold text-stone-900 group-hover:text-[#010205] transition">Buca Gaziler Showroom</h3>
             <p class="text-xs text-stone-600 leading-relaxed">Yeni nesil ada mutfak modellerini ve kapak seçeneklerini canlı görün.</p>
           </div>
         </div>
 
-        <div class="group bg-[#FAF9F6] border border-stone-200 overflow-hidden rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="group bg-[#f1f1f4] rounded-[26px] overflow-hidden border border-black/10 transition">
           <div class="aspect-[4/3] overflow-hidden bg-stone-900 relative">
             <img src="/media/real/yesilay-aluminyum-fluted-cam-kapak-square.webp" alt="Alüminyum Profil ve Fluted Cam Kapak İmalatı" width="800" height="800" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
-            <span class="absolute top-3 left-3 px-3 py-1 bg-stone-900 text-emerald-400 border border-emerald-500/30 text-[10px] font-bold uppercase tracking-wider rounded">İTALYAN DONANIM</span>
+            <span class="absolute top-3 left-3 px-3 py-1 bg-stone-900 text-white border border-white/25 text-[10px] font-bold uppercase tracking-wider rounded">İTALYAN DONANIM</span>
           </div>
           <div class="p-6 space-y-2">
-            <h3 class="text-base font-bold text-stone-900 group-hover:text-emerald-700 transition">Fluted Cam & Çerçeve Profiller</h3>
+            <h3 class="text-base font-bold text-stone-900 group-hover:text-[#010205] transition">Fluted Cam & Çerçeve Profiller</h3>
             <p class="text-xs text-stone-600 leading-relaxed">Buhara ve çizilmeye dayanıklı modern cam kiler dolap sistemleri.</p>
           </div>
         </div>
 
-        <div class="group bg-[#FAF9F6] border border-stone-200 overflow-hidden rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300">
+        <div class="group bg-[#f1f1f4] rounded-[26px] overflow-hidden border border-black/10 transition">
           <div class="aspect-[4/3] overflow-hidden bg-stone-900 relative">
             <img src="/media/real/yesilay-mimari-danismanlik-toplanti-wide.webp" alt="Mimari Danışmanlık ve Mutfak Bütçe Planlama Toplantısı" width="1200" height="675" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
-            <span class="absolute top-3 left-3 px-3 py-1 bg-emerald-700 text-white text-[10px] font-bold uppercase tracking-wider rounded">BİREBİR REHBERLİK</span>
+            <span class="absolute top-3 left-3 px-3 py-1 bg-[#010205] text-white text-[10px] font-bold uppercase tracking-wider rounded">BİREBİR REHBERLİK</span>
           </div>
           <div class="p-6 space-y-2">
-            <h3 class="text-base font-bold text-stone-900 group-hover:text-emerald-700 transition">3D Projelendirme & Sabit Fiyat</h3>
+            <h3 class="text-base font-bold text-stone-900 group-hover:text-[#010205] transition">3D Projelendirme & Sabit Fiyat</h3>
             <p class="text-xs text-stone-600 leading-relaxed">Lazer rölöve sonrası sözleşmeyle sürpriz masrafsız net teslimat.</p>
           </div>
         </div>
@@ -237,16 +206,16 @@ const seo = {
   </section>
 
   <!-- SSS BÖLÜMÜ -->
-  <section class="py-20 sm:py-24 bg-stone-50 border-b border-stone-200">
+  <section class="p-sub-band p-sub-band--surface">
     <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-8">
       <div class="text-center space-y-2">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-700 block">MERAK EDİLENLER</span>
-        <h2 class="text-2xl sm:text-3xl font-light text-stone-950 font-editorial">Mutfak Dolabı Maliyeti ve Tasarım Hakkında Sorularınız</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-[#010205] block">MERAK EDİLENLER</span>
+        <h2 class="text-2xl sm:text-3xl font-light text-stone-950 ">Mutfak Dolabı Maliyeti ve Tasarım Hakkında Sorularınız</h2>
       </div>
 
       <div class="space-y-4">
         {seo.faqList.map((faq) => (
-          <div class="bg-white border border-stone-200 p-6 space-y-2 shadow-2xs">
+          <div class="p-sub-card-light">
             <h3 class="font-bold text-sm text-stone-900">{faq.question}</h3>
             <p class="text-xs text-stone-600 font-light leading-relaxed">{faq.answer}</p>
           </div>
@@ -256,18 +225,6 @@ const seo = {
   </section>
 
   <!-- ÇAĞRI BÖLÜMÜ -->
-  <section class="py-16 bg-stone-900 text-white text-center">
-    <div class="max-w-3xl mx-auto px-4 space-y-6">
-      <h2 class="text-2xl sm:text-3xl font-light font-editorial">Siz Hayal Edin, Birlikte Ortaya Çıkaralım: 3D Çizim Randevusu Alın</h2>
-      <p class="text-xs sm:text-sm text-stone-300 font-light">
-        Ölçülerinizi WhatsApp'tan gönderin veya ücretsiz keşif isteyin; 3D çizim ve kalem kalem dökümlü mimari projenizi 24 saatte hazırlayalım. Hazır mutfak seçenekleri için <a href="/hazir-mutfak-modelleri-izmir/" class="text-emerald-400 underline underline-offset-4">hazır mutfak modelleri</a> sayfamızı da inceleyebilirsiniz.
-      </p>
-      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
-        <a href="https://wa.me/905324261788?text=Merhaba,%20mutfak%20dolabı%20fiyatları%20ve%203D%20keşif%20için%20görüşmek%20istiyorum." target="_blank" rel="noopener noreferrer" class="px-8 py-3.5 bg-emerald-500 text-stone-950 text-xs font-bold uppercase tracking-widest hover:bg-emerald-400 transition shadow-lg">
-          Mimarımızla Görüşün & 3D Çizim Alın (0532 426 17 88)
-        </a>
-      </div>
-    </div>
-  </section>
+  <PorscheSubCta title="Ücretsiz 3D keşif randevusu alın" subtitle="Buca atölyemizden tüm İzmir geneline sabit fiyatlı sözleşmeli imalat ve montaj." />
 
 </Layout>
