@@ -7,7 +7,7 @@
   'use strict';
 
   const WA_BASE = 'https://wa.me/905324261788';
-  const KB_URL = '/assets/asistan-kb.json?v=20261224i';
+  const KB_URL = '/assets/asistan-kb.json?v=20261224j';
 
   const SYNONYMS = {
     mtfak: 'mutfak', mtfk: 'mutfak', mufak: 'mutfak', mutfk: 'mutfak', mutfa: 'mutfak',
@@ -39,6 +39,15 @@
     kac: 'ne kadar', ucretsiz: 'ucretsiz', bedava: 'ucretsiz',
     taksit: 'odeme', kart: 'odeme', kredi: 'odeme', havale: 'odeme',
     ofis: 'ofis', klinik: 'klinik', magaza: 'magaza', dukkan: 'magaza', muteahhit: 'muteahhit',
+    bozulurmu: 'bozulur', sisermi: 'sisme', sararirmi: 'sararma', cizilirmi: 'cizik',
+    catlarmi: 'catlama', kirilirmi: 'kirik', sizarmi: 'sizinti', kokuyormu: 'koku',
+    sarkarmi: 'sarkma', akarmi: 'su', yagmurda: 'yagmur', paslanirmi: 'pas',
+    kuf: 'kuf', kuflenirmi: 'kuf', rutubet: 'rutubet', bugu: 'bugulanma',
+    terler: 'terleme', islik: 'islik', isinirmi: 'yazin isinir', ekmasraf: 'ek maliyet',
+    gecikirmi: 'gecikme', yarim: 'yarim birakirsa', birakirsa: 'yarim birakirsa',
+    dolandir: 'dolandiricilik', guvenilirmi: 'guvenilir', komsu: 'komsu',
+    lagim: 'lagim', altkata: 'alt kata', toz: 'toz', moloz: 'moloz',
+    faturasiz: 'fatura', pesin: 'pesinat', priz: 'priz',
     price: 'fiyat', cost: 'fiyat', kitchen: 'mutfak', bathroom: 'banyo', address: 'adres',
     location: 'adres', warranty: 'garanti', hours: 'saat', phone: 'telefon', villa: 'villa',
   };
@@ -56,7 +65,8 @@
     'merhaba', 'selam', 'slm', 'mrb', 'meraba', 'mrba', 'gunaydin', 'selaam', 'hey'
   ]);
 
-  const REPAIR_INTENT_RE = /(tamir|servis|bozuk|bozuldu|kirik|kirildi|sarkiyor|sarkti|sisti|sisme|su aldi|kacak|sizinti|silikon|raydan|tekerlek|amortisor|piston|ayar|mentese|kapak degis|sadece kapak|kulp kir|eski dolap|montaj hizmeti)/;
+  const REPAIR_INTENT_RE = /(tamir|servis|bozuk|bozuldu|kirik|kirildi|sarkti|sisti|su aldi|raydan|tekerlek|amortisor|piston|ayar|mentese degis|kapak degis|sadece kapak|kulp kir|eski dolap|montaj hizmeti)/;
+  const ANXIETY_INTENT_RE = /(bozulur mu|bozulurmu|siser mi|sisermi|sararir mi|sararirmi|cizilir mi|cizilirmi|catlar mi|catlarmi|kirilir mi|kirilirmi|su sizar|alt kata|koku|lagim|kuf|rutubet|bugu|terler|islik|ruzgar sesi|isinir mi|sera|yarim|gecikir|surpriz|ek maliyet|maliyet artar|pisman|muhatap|komsu|toz|soyulur|kalkar|akar mi|su alirsa|su alir mi|sarkar mi|guvenilir|fatura|pesin|basinc testi|site yonetimi|insaat yasagi)/;
   const BUY_INTENT_RE = /(istiyorum|istiyorm|istyrm|istiyrm|isterim|istiyoruz|istedim|almak|alacagim|satin al|yaptirmak|yaptiracagim|siparis|ariyorum|lazim|bakiyorum|modelleri|cesitleri|hazir|yeni)/;
   const GREETING_ONLY_RE = /^(merhaba|selam|slm|mrb|meraba|mrba|selaam|gunaydin|iyi gunler|iyi aksamlar|hey|hello|hi)$/;
   const DOMAIN_SUBJECTS = ['banyo', 'mutfak', 'kahve', 'cam balkon', 'balkon', 'gardirop', 'giyinme', 'salon', 'tv', 'genc', 'cocuk', 'camasir', 'kiler', 'vestiyer', 'portmanto', 'villa', 'ofis', 'klinik', 'kafe'];
@@ -86,12 +96,14 @@
     villa: 'Villanız hangi bölgede (Çeşme, Alaçatı, Urla, Güzelbahçe vb.) ve hedef teslim döneminiz ne zaman?',
     fiyat: 'Yaklaşık ölçüyü veya alanın 2–3 fotoğrafını WhatsApp’a bırakın; malzeme sınıfına göre şeffaf net bütçe çıkaralım.',
     b2b: 'Projeniz hangi sektör (ofis, klinik, kafe, mağaza, otel) ve yaklaşık kaç m²? B2B hattımız +90 544 634 83 44 ile de görüşebilirsiniz.',
-    servis: 'Arızalı bölgenin yakın çekim 1–2 fotoğrafını WhatsApp’a gönderin; ustamız yola çıkmadan yapılacak işi ve bedeli net paylaşalım.'
+    servis: 'Arızalı bölgenin yakın çekim 1–2 fotoğrafını WhatsApp’a gönderin; ustamız yola çıkmadan yapılacak işi ve bedeli net paylaşalım.',
+    kaygi: 'Aklınıza takılan başka bir detay varsa hemen sorun — dilerseniz malzeme kesitlerini ve su yalıtım örneklerini Buca showroomumuzda canlı inceleyebilirsiniz.'
   };
 
   function detectTopicKey(query, entry) {
     const qf = fold(query);
     if (entry.cat === 'servis_tamir') return 'servis';
+    if (entry.cat === 'kaygi_ve_cozum' && !/\b(banyo|mutfak|cam balkon|tezgah|villa|tadilat)\b/.test(qf)) return 'kaygi';
     if (entry.cat === 'ticari_b2b' || /\b(ofis|klinik|kafe|cafe|restoran|magaza|otel|b2b)\b/.test(qf)) return 'b2b';
     if (/\bbanyo\b/.test(qf)) return 'banyo';
     if (/\bl\s*mutfak\b|\bkose mutfak\b/.test(qf)) return 'mutfak_l';
@@ -288,7 +300,8 @@
     const qTg = trigrams(normQuery);
     const modelCodeMatch = qFold.match(/\b(kk-\d{2}|model-\d+(?:-\d+)?)\b/);
     const isRepairQuery = REPAIR_INTENT_RE.test(normQuery);
-    const isBuyQuery = BUY_INTENT_RE.test(normQuery);
+    const isAnxietyQuery = ANXIETY_INTENT_RE.test(normQuery);
+    const isBuyQuery = BUY_INTENT_RE.test(normQuery) && !isAnxietyQuery;
     const wantsReady = /\bhazir\b|\bmoduler\b|\bstok\b/.test(normQuery);
     const qSubjects = DOMAIN_SUBJECTS.filter((s) => normQuery.includes(s));
 
@@ -358,7 +371,12 @@
       if (doc.e.cat === 'fiyat_sozlesme' && /\b(fiyat|butce|maliyet|kac lira|metretul|ucret)\b/.test(normQuery) && !isRepairQuery) {
         score += 5.0;
       }
-      if (doc.e.cat === 'satis_urun' && !isRepairQuery && (isBuyQuery || qSubjects.length > 0)) {
+      // 1.5 Boost pain-point / anxiety Q&As on worry/fear questions (never hijack pure buy queries)
+      if (doc.e.cat === 'kaygi_ve_cozum' && isAnxietyQuery) {
+        score += 5.2;
+      }
+      // 2. Boost dedicated sales/product Q&As on buyer-intent queries (and clean non-repair queries)
+      if (doc.e.cat === 'satis_urun' && !isRepairQuery && !isAnxietyQuery && (isBuyQuery || qSubjects.length > 0)) {
         score += isBuyQuery ? 4.5 : 2.2;
         if (!wantsReady && doc.qFold.includes('hazir')) score -= 1.8;
         if (wantsReady && doc.qFold.includes('hazir')) score += 2.6;

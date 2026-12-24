@@ -167,902 +167,902 @@ Kaynak: https://yesilaymutfak.com/projelendirme/
 Hiçbir taahhüt olmadan net karar verin: İzmir genelinde yerinde lazer rölöve, fotogerçekçi 3D ön yerleşim ve şeffaf kalemli teklif ücretsizdir.
 Kaynak: https://yesilaymutfak.com/iletisim/
 
-### QA-0767: Banyo dolabı nasıl yaptırılır?
+### QA-0867: Banyo dolabı nasıl yaptırılır?
 banyo dolabı için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası suya dayanıklı marin MDF gövde ve çift kat yalıtım disipliniyle Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0768: Banyo dolabı garantisi var mı?
+### QA-0868: Banyo dolabı garantisi var mı?
 Evet. banyo dolabı projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0769: Banyo dolabı keşif ücreti alınıyor mu?
+### QA-0869: Banyo dolabı keşif ücreti alınıyor mu?
 Hayır. İzmir geneli banyo dolabı yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0770: Banyo dolabı renk ve malzeme seçimi nasıl yapılır?
+### QA-0870: Banyo dolabı renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında banyo dolabı için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0771: Banyo dolabı ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0871: Banyo dolabı ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. banyo dolabı tamamen hazır paket yerine mekânınızın ölçüsüne özel, suya dayanıklı marin MDF gövde ve çift kat yalıtım disipliniyle üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0772: Banyo dolabı fiyat teklifi nasıl alınır?
+### QA-0872: Banyo dolabı fiyat teklifi nasıl alınır?
 banyo dolabı teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0773: Banyo dolabı teslim ve montaj dahil mi?
+### QA-0873: Banyo dolabı teslim ve montaj dahil mi?
 İzmir içi banyo dolabı projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0774: Banyo dolabı temizliği ve bakımı nasıl yapılır?
+### QA-0874: Banyo dolabı temizliği ve bakımı nasıl yapılır?
 banyo dolabı yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0775: Banyo dolabı su ve neme dayanıklı mıdır?
+### QA-0875: Banyo dolabı su ve neme dayanıklı mıdır?
 İzmir iklimi için banyo dolabı imalatında suya dayanıklı marin MDF gövde ve çift kat yalıtım disipliniyle nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0776: Banyo dolabı 3D çizimi önceden görebilir miyim?
+### QA-0876: Banyo dolabı 3D çizimi önceden görebilir miyim?
 Evet. banyo dolabı üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0777: Banyo dolabı sözleşme imzalanıyor mu?
+### QA-0877: Banyo dolabı sözleşme imzalanıyor mu?
 Evet. banyo dolabı projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0778: Banyo dolabı hangi İzmir ilçelerine hizmet var?
+### QA-0878: Banyo dolabı hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine banyo dolabı hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0779: Banyo dolabı Buca showroomda görebilir miyim?
+### QA-0879: Banyo dolabı Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda banyo dolabı ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0780: Banyo dolabı en iyi marka veya malzeme standardınız nedir?
+### QA-0880: Banyo dolabı en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak banyo dolabı standardında suya dayanıklı marin MDF gövde ve çift kat yalıtım disipliniyle çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0781: Banyo dolabı hafta sonu keşif randevusu alabilir miyim?
+### QA-0881: Banyo dolabı hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. banyo dolabı randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0782: Banyo dolabı tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-0882: Banyo dolabı tadilat sırasında tesisat yenilemesi gerekiyor mu?
 banyo dolabı keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0783: Banyo dolabı eski mobilya / dolap sökümü dahil mi?
+### QA-0883: Banyo dolabı eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde banyo dolabı öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0784: Banyo dolabı esnek ödeme imkânı var mı?
+### QA-0884: Banyo dolabı esnek ödeme imkânı var mı?
 banyo dolabı projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0785: Banyo dolabı kendi mimarımın projesini uygular mısınız?
+### QA-0885: Banyo dolabı kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa banyo dolabı için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0786: Banyo dolabı küçük metrekareli alanlara uygulanır mı?
+### QA-0886: Banyo dolabı küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle banyo dolabı maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0787: Banyo dolabı ışık / LED entegrasyonu mümkün mü?
+### QA-0887: Banyo dolabı ışık / LED entegrasyonu mümkün mü?
 Evet. banyo dolabı tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0788: Banyo dolabı fiyatlar neden firmadan firmaya değişiyor?
+### QA-0888: Banyo dolabı fiyatlar neden firmadan firmaya değişiyor?
 banyo dolabı fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0789: Banyo dolabı imalattan teslimat sonrası servis desteği var mı?
+### QA-0889: Banyo dolabı imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için banyo dolabı teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0790: Banyo dolabı uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-0890: Banyo dolabı uzun ömürlü olması için neye dikkat etmeliyim?
 banyo dolabı seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0791: Banyo dolabı aynı gün geri dönüş alabilir miyim?
+### QA-0891: Banyo dolabı aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen banyo dolabı mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0792: Banyo dolabı online ön bilgi almak için ne göndermeliyim?
+### QA-0892: Banyo dolabı online ön bilgi almak için ne göndermeliyim?
 banyo dolabı için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0793: Banyo dolabı villalarda ve yazlıklarda uygulanabilir mi?
+### QA-0893: Banyo dolabı villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında banyo dolabı projeleri suya dayanıklı marin MDF gövde ve çift kat yalıtım disipliniyle nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0794: Banyo dolabı apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-0894: Banyo dolabı apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0795: Banyo dolabı referans fotoğrafı paylaşabilir misiniz?
+### QA-0895: Banyo dolabı referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0796: Banyo dolabı ne kadar önceden sipariş vermeliyim?
+### QA-0896: Banyo dolabı ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0797: Banyo dolabı acil durumlarda hızlı randevu var mı?
+### QA-0897: Banyo dolabı acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre banyo dolabı için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0798: Banyo dolabı farklı bir tarzla kombinlenebilir mi?
+### QA-0898: Banyo dolabı farklı bir tarzla kombinlenebilir mi?
 Evet. banyo dolabı tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0799: Banyo dolabı yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-0899: Banyo dolabı yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0800: Banyo dolabı ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-0900: Banyo dolabı ek bütçe çıkarmadan nasıl ilerlenir?
 banyo dolabı öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0801: Banyo dolabı kalite kontrol nasıl yapılır?
+### QA-0901: Banyo dolabı kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0802: Banyo dolabı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-0902: Banyo dolabı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0803: Banyo dolabı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-0903: Banyo dolabı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 banyo dolabı projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0804: Banyo dolabı koku yapar mı, hemen kullanılabilir mi?
+### QA-0904: Banyo dolabı koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0805: Banyo dolabı eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-0905: Banyo dolabı eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında banyo dolabı için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0806: Banyo dolabı için ölçü hatası riski nasıl önlenir?
+### QA-0906: Banyo dolabı için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle banyo dolabı projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0807: Banyo dolabı ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-0907: Banyo dolabı ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0808: Banyo dolabı komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-0908: Banyo dolabı komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen banyo dolabı ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0809: Banyo dolabı teklif geçerlilik süresi nedir?
+### QA-0909: Banyo dolabı teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı banyo dolabı teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0810: Banyo dolabı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-0910: Banyo dolabı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren banyo dolabı projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0811: Banyo dolabı doğru karar vermek için hangi rehberi okumalıyım?
+### QA-0911: Banyo dolabı doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-banyo-yenileme-seramik/
 
-### QA-0812: Cam balkon nasıl yaptırılır?
+### QA-0912: Cam balkon nasıl yaptırılır?
 cam balkon için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası Şişecam Konfor ısıcamlı katlanır, eşiksiz sürme ve motorlu giyotin profillerle Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0813: Cam balkon garantisi var mı?
+### QA-0913: Cam balkon garantisi var mı?
 Evet. cam balkon projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0814: Cam balkon keşif ücreti alınıyor mu?
+### QA-0914: Cam balkon keşif ücreti alınıyor mu?
 Hayır. İzmir geneli cam balkon yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0815: Cam balkon renk ve malzeme seçimi nasıl yapılır?
+### QA-0915: Cam balkon renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında cam balkon için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0816: Cam balkon ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0916: Cam balkon ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. cam balkon tamamen hazır paket yerine mekânınızın ölçüsüne özel, Şişecam Konfor ısıcamlı katlanır, eşiksiz sürme ve motorlu giyotin profillerle üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0817: Cam balkon fiyat teklifi nasıl alınır?
+### QA-0917: Cam balkon fiyat teklifi nasıl alınır?
 cam balkon teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0818: Cam balkon teslim ve montaj dahil mi?
+### QA-0918: Cam balkon teslim ve montaj dahil mi?
 İzmir içi cam balkon projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0819: Cam balkon temizliği ve bakımı nasıl yapılır?
+### QA-0919: Cam balkon temizliği ve bakımı nasıl yapılır?
 cam balkon yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0820: Cam balkon su ve neme dayanıklı mıdır?
+### QA-0920: Cam balkon su ve neme dayanıklı mıdır?
 İzmir iklimi için cam balkon imalatında Şişecam Konfor ısıcamlı katlanır, eşiksiz sürme ve motorlu giyotin profillerle nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0821: Cam balkon 3D çizimi önceden görebilir miyim?
+### QA-0921: Cam balkon 3D çizimi önceden görebilir miyim?
 Evet. cam balkon üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0822: Cam balkon sözleşme imzalanıyor mu?
+### QA-0922: Cam balkon sözleşme imzalanıyor mu?
 Evet. cam balkon projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0823: Cam balkon hangi İzmir ilçelerine hizmet var?
+### QA-0923: Cam balkon hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine cam balkon hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0824: Cam balkon Buca showroomda görebilir miyim?
+### QA-0924: Cam balkon Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda cam balkon ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0825: Cam balkon en iyi marka veya malzeme standardınız nedir?
+### QA-0925: Cam balkon en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak cam balkon standardında Şişecam Konfor ısıcamlı katlanır, eşiksiz sürme ve motorlu giyotin profillerle çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0826: Cam balkon hafta sonu keşif randevusu alabilir miyim?
+### QA-0926: Cam balkon hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. cam balkon randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0827: Cam balkon tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-0927: Cam balkon tadilat sırasında tesisat yenilemesi gerekiyor mu?
 cam balkon keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0828: Cam balkon eski mobilya / dolap sökümü dahil mi?
+### QA-0928: Cam balkon eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde cam balkon öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0829: Cam balkon esnek ödeme imkânı var mı?
+### QA-0929: Cam balkon esnek ödeme imkânı var mı?
 cam balkon projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0830: Cam balkon kendi mimarımın projesini uygular mısınız?
+### QA-0930: Cam balkon kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa cam balkon için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0831: Cam balkon küçük metrekareli alanlara uygulanır mı?
+### QA-0931: Cam balkon küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle cam balkon maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0832: Cam balkon ışık / LED entegrasyonu mümkün mü?
+### QA-0932: Cam balkon ışık / LED entegrasyonu mümkün mü?
 Evet. cam balkon tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0833: Cam balkon fiyatlar neden firmadan firmaya değişiyor?
+### QA-0933: Cam balkon fiyatlar neden firmadan firmaya değişiyor?
 cam balkon fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0834: Cam balkon imalattan teslimat sonrası servis desteği var mı?
+### QA-0934: Cam balkon imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için cam balkon teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0835: Cam balkon uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-0935: Cam balkon uzun ömürlü olması için neye dikkat etmeliyim?
 cam balkon seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0836: Cam balkon aynı gün geri dönüş alabilir miyim?
+### QA-0936: Cam balkon aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen cam balkon mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0837: Cam balkon online ön bilgi almak için ne göndermeliyim?
+### QA-0937: Cam balkon online ön bilgi almak için ne göndermeliyim?
 cam balkon için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0838: Cam balkon villalarda ve yazlıklarda uygulanabilir mi?
+### QA-0938: Cam balkon villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında cam balkon projeleri Şişecam Konfor ısıcamlı katlanır, eşiksiz sürme ve motorlu giyotin profillerle nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0839: Cam balkon apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-0939: Cam balkon apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0840: Cam balkon referans fotoğrafı paylaşabilir misiniz?
+### QA-0940: Cam balkon referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0841: Cam balkon ne kadar önceden sipariş vermeliyim?
+### QA-0941: Cam balkon ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0842: Cam balkon acil durumlarda hızlı randevu var mı?
+### QA-0942: Cam balkon acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre cam balkon için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0843: Cam balkon farklı bir tarzla kombinlenebilir mi?
+### QA-0943: Cam balkon farklı bir tarzla kombinlenebilir mi?
 Evet. cam balkon tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0844: Cam balkon yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-0944: Cam balkon yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0845: Cam balkon ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-0945: Cam balkon ek bütçe çıkarmadan nasıl ilerlenir?
 cam balkon öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0846: Cam balkon kalite kontrol nasıl yapılır?
+### QA-0946: Cam balkon kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0847: Cam balkon deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-0947: Cam balkon deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0848: Cam balkon çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-0948: Cam balkon çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 cam balkon projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0849: Cam balkon koku yapar mı, hemen kullanılabilir mi?
+### QA-0949: Cam balkon koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0850: Cam balkon eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-0950: Cam balkon eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında cam balkon için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0851: Cam balkon için ölçü hatası riski nasıl önlenir?
+### QA-0951: Cam balkon için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle cam balkon projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0852: Cam balkon ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-0952: Cam balkon ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0853: Cam balkon komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-0953: Cam balkon komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen cam balkon ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0854: Cam balkon teklif geçerlilik süresi nedir?
+### QA-0954: Cam balkon teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı cam balkon teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0855: Cam balkon beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-0955: Cam balkon beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren cam balkon projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0856: Cam balkon doğru karar vermek için hangi rehberi okumalıyım?
+### QA-0956: Cam balkon doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-cam-balkon-sistemleri/
 
-### QA-0857: Komple daire tadilatı nasıl yaptırılır?
+### QA-0957: Komple daire tadilatı nasıl yaptırılır?
 komple daire tadilatı için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası tek mimar yönetiminde sözleşmeli kırım, tesisat, parke, boya ve mobilyayla Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0858: Komple daire tadilatı garantisi var mı?
+### QA-0958: Komple daire tadilatı garantisi var mı?
 Evet. komple daire tadilatı projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0859: Komple daire tadilatı keşif ücreti alınıyor mu?
+### QA-0959: Komple daire tadilatı keşif ücreti alınıyor mu?
 Hayır. İzmir geneli komple daire tadilatı yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0860: Komple daire tadilatı renk ve malzeme seçimi nasıl yapılır?
+### QA-0960: Komple daire tadilatı renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında komple daire tadilatı için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0861: Komple daire tadilatı ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-0961: Komple daire tadilatı ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. komple daire tadilatı tamamen hazır paket yerine mekânınızın ölçüsüne özel, tek mimar yönetiminde sözleşmeli kırım, tesisat, parke, boya ve mobilyayla üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0862: Komple daire tadilatı fiyat teklifi nasıl alınır?
+### QA-0962: Komple daire tadilatı fiyat teklifi nasıl alınır?
 komple daire tadilatı teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0863: Komple daire tadilatı teslim ve montaj dahil mi?
+### QA-0963: Komple daire tadilatı teslim ve montaj dahil mi?
 İzmir içi komple daire tadilatı projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0864: Komple daire tadilatı temizliği ve bakımı nasıl yapılır?
+### QA-0964: Komple daire tadilatı temizliği ve bakımı nasıl yapılır?
 komple daire tadilatı yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0865: Komple daire tadilatı su ve neme dayanıklı mıdır?
+### QA-0965: Komple daire tadilatı su ve neme dayanıklı mıdır?
 İzmir iklimi için komple daire tadilatı imalatında tek mimar yönetiminde sözleşmeli kırım, tesisat, parke, boya ve mobilyayla nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0866: Komple daire tadilatı 3D çizimi önceden görebilir miyim?
+### QA-0966: Komple daire tadilatı 3D çizimi önceden görebilir miyim?
 Evet. komple daire tadilatı üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0867: Komple daire tadilatı sözleşme imzalanıyor mu?
+### QA-0967: Komple daire tadilatı sözleşme imzalanıyor mu?
 Evet. komple daire tadilatı projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0868: Komple daire tadilatı hangi İzmir ilçelerine hizmet var?
+### QA-0968: Komple daire tadilatı hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine komple daire tadilatı hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0869: Komple daire tadilatı Buca showroomda görebilir miyim?
+### QA-0969: Komple daire tadilatı Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda komple daire tadilatı ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0870: Komple daire tadilatı en iyi marka veya malzeme standardınız nedir?
+### QA-0970: Komple daire tadilatı en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak komple daire tadilatı standardında tek mimar yönetiminde sözleşmeli kırım, tesisat, parke, boya ve mobilyayla çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0871: Komple daire tadilatı hafta sonu keşif randevusu alabilir miyim?
+### QA-0971: Komple daire tadilatı hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. komple daire tadilatı randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0872: Komple daire tadilatı tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-0972: Komple daire tadilatı tadilat sırasında tesisat yenilemesi gerekiyor mu?
 komple daire tadilatı keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0873: Komple daire tadilatı eski mobilya / dolap sökümü dahil mi?
+### QA-0973: Komple daire tadilatı eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde komple daire tadilatı öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0874: Komple daire tadilatı esnek ödeme imkânı var mı?
+### QA-0974: Komple daire tadilatı esnek ödeme imkânı var mı?
 komple daire tadilatı projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0875: Komple daire tadilatı kendi mimarımın projesini uygular mısınız?
+### QA-0975: Komple daire tadilatı kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa komple daire tadilatı için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0876: Komple daire tadilatı küçük metrekareli alanlara uygulanır mı?
+### QA-0976: Komple daire tadilatı küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle komple daire tadilatı maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0877: Komple daire tadilatı ışık / LED entegrasyonu mümkün mü?
+### QA-0977: Komple daire tadilatı ışık / LED entegrasyonu mümkün mü?
 Evet. komple daire tadilatı tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0878: Komple daire tadilatı fiyatlar neden firmadan firmaya değişiyor?
+### QA-0978: Komple daire tadilatı fiyatlar neden firmadan firmaya değişiyor?
 komple daire tadilatı fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0879: Komple daire tadilatı imalattan teslimat sonrası servis desteği var mı?
+### QA-0979: Komple daire tadilatı imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için komple daire tadilatı teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0880: Komple daire tadilatı uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-0980: Komple daire tadilatı uzun ömürlü olması için neye dikkat etmeliyim?
 komple daire tadilatı seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0881: Komple daire tadilatı aynı gün geri dönüş alabilir miyim?
+### QA-0981: Komple daire tadilatı aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen komple daire tadilatı mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0882: Komple daire tadilatı online ön bilgi almak için ne göndermeliyim?
+### QA-0982: Komple daire tadilatı online ön bilgi almak için ne göndermeliyim?
 komple daire tadilatı için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0883: Komple daire tadilatı villalarda ve yazlıklarda uygulanabilir mi?
+### QA-0983: Komple daire tadilatı villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında komple daire tadilatı projeleri tek mimar yönetiminde sözleşmeli kırım, tesisat, parke, boya ve mobilyayla nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0884: Komple daire tadilatı apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-0984: Komple daire tadilatı apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0885: Komple daire tadilatı referans fotoğrafı paylaşabilir misiniz?
+### QA-0985: Komple daire tadilatı referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0886: Komple daire tadilatı ne kadar önceden sipariş vermeliyim?
+### QA-0986: Komple daire tadilatı ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0887: Komple daire tadilatı acil durumlarda hızlı randevu var mı?
+### QA-0987: Komple daire tadilatı acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre komple daire tadilatı için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0888: Komple daire tadilatı farklı bir tarzla kombinlenebilir mi?
+### QA-0988: Komple daire tadilatı farklı bir tarzla kombinlenebilir mi?
 Evet. komple daire tadilatı tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0889: Komple daire tadilatı yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-0989: Komple daire tadilatı yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0890: Komple daire tadilatı ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-0990: Komple daire tadilatı ek bütçe çıkarmadan nasıl ilerlenir?
 komple daire tadilatı öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0891: Komple daire tadilatı kalite kontrol nasıl yapılır?
+### QA-0991: Komple daire tadilatı kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0892: Komple daire tadilatı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-0992: Komple daire tadilatı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0893: Komple daire tadilatı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-0993: Komple daire tadilatı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 komple daire tadilatı projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0894: Komple daire tadilatı koku yapar mı, hemen kullanılabilir mi?
+### QA-0994: Komple daire tadilatı koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0895: Komple daire tadilatı eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-0995: Komple daire tadilatı eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında komple daire tadilatı için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0896: Komple daire tadilatı için ölçü hatası riski nasıl önlenir?
+### QA-0996: Komple daire tadilatı için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle komple daire tadilatı projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0897: Komple daire tadilatı ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-0997: Komple daire tadilatı ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0898: Komple daire tadilatı komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-0998: Komple daire tadilatı komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen komple daire tadilatı ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0899: Komple daire tadilatı teklif geçerlilik süresi nedir?
+### QA-0999: Komple daire tadilatı teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı komple daire tadilatı teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0900: Komple daire tadilatı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-1000: Komple daire tadilatı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren komple daire tadilatı projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0901: Komple daire tadilatı doğru karar vermek için hangi rehberi okumalıyım?
+### QA-1001: Komple daire tadilatı doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-komple-daire-tadilati/
 
-### QA-0902: Villa tadilatı nasıl yaptırılır?
+### QA-1002: Villa tadilatı nasıl yaptırılır?
 villa tadilatı için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası sabit bütçeli ve inşaat yasağı öncesi gecikme tazminatlı teslim takvimiyle Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0903: Villa tadilatı garantisi var mı?
+### QA-1003: Villa tadilatı garantisi var mı?
 Evet. villa tadilatı projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0904: Villa tadilatı keşif ücreti alınıyor mu?
+### QA-1004: Villa tadilatı keşif ücreti alınıyor mu?
 Hayır. İzmir geneli villa tadilatı yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0905: Villa tadilatı renk ve malzeme seçimi nasıl yapılır?
+### QA-1005: Villa tadilatı renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında villa tadilatı için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0906: Villa tadilatı ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-1006: Villa tadilatı ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. villa tadilatı tamamen hazır paket yerine mekânınızın ölçüsüne özel, sabit bütçeli ve inşaat yasağı öncesi gecikme tazminatlı teslim takvimiyle üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0907: Villa tadilatı fiyat teklifi nasıl alınır?
+### QA-1007: Villa tadilatı fiyat teklifi nasıl alınır?
 villa tadilatı teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0908: Villa tadilatı teslim ve montaj dahil mi?
+### QA-1008: Villa tadilatı teslim ve montaj dahil mi?
 İzmir içi villa tadilatı projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0909: Villa tadilatı temizliği ve bakımı nasıl yapılır?
+### QA-1009: Villa tadilatı temizliği ve bakımı nasıl yapılır?
 villa tadilatı yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0910: Villa tadilatı su ve neme dayanıklı mıdır?
+### QA-1010: Villa tadilatı su ve neme dayanıklı mıdır?
 İzmir iklimi için villa tadilatı imalatında sabit bütçeli ve inşaat yasağı öncesi gecikme tazminatlı teslim takvimiyle nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0911: Villa tadilatı 3D çizimi önceden görebilir miyim?
+### QA-1011: Villa tadilatı 3D çizimi önceden görebilir miyim?
 Evet. villa tadilatı üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0912: Villa tadilatı sözleşme imzalanıyor mu?
+### QA-1012: Villa tadilatı sözleşme imzalanıyor mu?
 Evet. villa tadilatı projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0913: Villa tadilatı hangi İzmir ilçelerine hizmet var?
+### QA-1013: Villa tadilatı hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine villa tadilatı hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0914: Villa tadilatı Buca showroomda görebilir miyim?
+### QA-1014: Villa tadilatı Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda villa tadilatı ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0915: Villa tadilatı en iyi marka veya malzeme standardınız nedir?
+### QA-1015: Villa tadilatı en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak villa tadilatı standardında sabit bütçeli ve inşaat yasağı öncesi gecikme tazminatlı teslim takvimiyle çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0916: Villa tadilatı hafta sonu keşif randevusu alabilir miyim?
+### QA-1016: Villa tadilatı hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. villa tadilatı randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0917: Villa tadilatı tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-1017: Villa tadilatı tadilat sırasında tesisat yenilemesi gerekiyor mu?
 villa tadilatı keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0918: Villa tadilatı eski mobilya / dolap sökümü dahil mi?
+### QA-1018: Villa tadilatı eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde villa tadilatı öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0919: Villa tadilatı esnek ödeme imkânı var mı?
+### QA-1019: Villa tadilatı esnek ödeme imkânı var mı?
 villa tadilatı projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0920: Villa tadilatı kendi mimarımın projesini uygular mısınız?
+### QA-1020: Villa tadilatı kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa villa tadilatı için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0921: Villa tadilatı küçük metrekareli alanlara uygulanır mı?
+### QA-1021: Villa tadilatı küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle villa tadilatı maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0922: Villa tadilatı ışık / LED entegrasyonu mümkün mü?
+### QA-1022: Villa tadilatı ışık / LED entegrasyonu mümkün mü?
 Evet. villa tadilatı tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0923: Villa tadilatı fiyatlar neden firmadan firmaya değişiyor?
+### QA-1023: Villa tadilatı fiyatlar neden firmadan firmaya değişiyor?
 villa tadilatı fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0924: Villa tadilatı imalattan teslimat sonrası servis desteği var mı?
+### QA-1024: Villa tadilatı imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için villa tadilatı teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0925: Villa tadilatı uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-1025: Villa tadilatı uzun ömürlü olması için neye dikkat etmeliyim?
 villa tadilatı seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0926: Villa tadilatı aynı gün geri dönüş alabilir miyim?
+### QA-1026: Villa tadilatı aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen villa tadilatı mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0927: Villa tadilatı online ön bilgi almak için ne göndermeliyim?
+### QA-1027: Villa tadilatı online ön bilgi almak için ne göndermeliyim?
 villa tadilatı için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0928: Villa tadilatı villalarda ve yazlıklarda uygulanabilir mi?
+### QA-1028: Villa tadilatı villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında villa tadilatı projeleri sabit bütçeli ve inşaat yasağı öncesi gecikme tazminatlı teslim takvimiyle nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0929: Villa tadilatı apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-1029: Villa tadilatı apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0930: Villa tadilatı referans fotoğrafı paylaşabilir misiniz?
+### QA-1030: Villa tadilatı referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0931: Villa tadilatı ne kadar önceden sipariş vermeliyim?
+### QA-1031: Villa tadilatı ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0932: Villa tadilatı acil durumlarda hızlı randevu var mı?
+### QA-1032: Villa tadilatı acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre villa tadilatı için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0933: Villa tadilatı farklı bir tarzla kombinlenebilir mi?
+### QA-1033: Villa tadilatı farklı bir tarzla kombinlenebilir mi?
 Evet. villa tadilatı tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0934: Villa tadilatı yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-1034: Villa tadilatı yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0935: Villa tadilatı ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-1035: Villa tadilatı ek bütçe çıkarmadan nasıl ilerlenir?
 villa tadilatı öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0936: Villa tadilatı kalite kontrol nasıl yapılır?
+### QA-1036: Villa tadilatı kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0937: Villa tadilatı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-1037: Villa tadilatı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0938: Villa tadilatı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-1038: Villa tadilatı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 villa tadilatı projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0939: Villa tadilatı koku yapar mı, hemen kullanılabilir mi?
+### QA-1039: Villa tadilatı koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0940: Villa tadilatı eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-1040: Villa tadilatı eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında villa tadilatı için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0941: Villa tadilatı için ölçü hatası riski nasıl önlenir?
+### QA-1041: Villa tadilatı için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle villa tadilatı projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0942: Villa tadilatı ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-1042: Villa tadilatı ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0943: Villa tadilatı komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-1043: Villa tadilatı komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen villa tadilatı ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0944: Villa tadilatı teklif geçerlilik süresi nedir?
+### QA-1044: Villa tadilatı teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı villa tadilatı teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0945: Villa tadilatı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-1045: Villa tadilatı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren villa tadilatı projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-0946: Villa tadilatı doğru karar vermek için hangi rehberi okumalıyım?
+### QA-1046: Villa tadilatı doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/izmir-anahtar-teslim-tadilat/
 
-### QA-1172: Çamaşır odası dolabı nasıl yaptırılır?
+### QA-1272: Çamaşır odası dolabı nasıl yaptırılır?
 çamaşır odası dolabı için 0532 426 17 88 üzerinden fotoğraf veya ölçü gönderin; ücretsiz lazer rölöve ve 3D çizim sonrası makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle Buca Adatepe atölyemizde üretim başlatılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1173: Çamaşır odası dolabı garantisi var mı?
+### QA-1273: Çamaşır odası dolabı garantisi var mı?
 Evet. çamaşır odası dolabı projelerinde 18 mm E1 MDF-Lam gövde için 10 yıl yazılı gövde garantisi verilir; donanımlar ilgili marka standartları kapsamındadır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1174: Çamaşır odası dolabı keşif ücreti alınıyor mu?
+### QA-1274: Çamaşır odası dolabı keşif ücreti alınıyor mu?
 Hayır. İzmir geneli çamaşır odası dolabı yerinde lazer rölöve keşfi ve ön değerlendirme ücretsizdir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1175: Çamaşır odası dolabı renk ve malzeme seçimi nasıl yapılır?
+### QA-1275: Çamaşır odası dolabı renk ve malzeme seçimi nasıl yapılır?
 Buca Gaziler showroomumuzda veya keşif sırasında çamaşır odası dolabı için kapak, gövde, kulp ve tezgah numunelerini gün ışığında birlikte seçebilirsiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1176: Çamaşır odası dolabı ölçüye göre özel üretim mi yapıyorsunuz?
+### QA-1276: Çamaşır odası dolabı ölçüye göre özel üretim mi yapıyorsunuz?
 Evet. çamaşır odası dolabı tamamen hazır paket yerine mekânınızın ölçüsüne özel, makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle üretilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1177: Çamaşır odası dolabı fiyat teklifi nasıl alınır?
+### QA-1277: Çamaşır odası dolabı fiyat teklifi nasıl alınır?
 çamaşır odası dolabı teklifi için yaklaşık ölçü veya fotoğrafı 0532 426 17 88 WhatsApp hattına gönderin; kapsam ve malzeme sınıfına göre şeffaf bütçe oluşturulur.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1178: Çamaşır odası dolabı teslim ve montaj dahil mi?
+### QA-1278: Çamaşır odası dolabı teslim ve montaj dahil mi?
 İzmir içi çamaşır odası dolabı projelerinde kendi uzman ekibimizle nakliye ve montaj kapsamı resmi sözleşmede açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1179: Çamaşır odası dolabı temizliği ve bakımı nasıl yapılır?
+### QA-1279: Çamaşır odası dolabı temizliği ve bakımı nasıl yapılır?
 çamaşır odası dolabı yüzeylerinde çamaşır suyu veya aşındırıcı kimyasal yerine nemli yumuşak mikrofiber bez ve nötr sabunlu su kullanılması uzun ömür sağlar.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1180: Çamaşır odası dolabı su ve neme dayanıklı mıdır?
+### QA-1280: Çamaşır odası dolabı su ve neme dayanıklı mıdır?
 İzmir iklimi için çamaşır odası dolabı imalatında makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle nem/buhar koruma önlemleri (PUR bant, alüminyum taban veya marin gövde) uygulanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1181: Çamaşır odası dolabı 3D çizimi önceden görebilir miyim?
+### QA-1281: Çamaşır odası dolabı 3D çizimi önceden görebilir miyim?
 Evet. çamaşır odası dolabı üretimine girmeden önce kadrolu mimarlarımız tarafından fotogerçekçi 3D görselleştirme hazırlanıp onayınız alınır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1182: Çamaşır odası dolabı sözleşme imzalanıyor mu?
+### QA-1282: Çamaşır odası dolabı sözleşme imzalanıyor mu?
 Evet. çamaşır odası dolabı projelerinde tüm teknik bileşenler, sabit bütçe ve teslim tarihi yazılı sözleşmeye bağlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1183: Çamaşır odası dolabı hangi İzmir ilçelerine hizmet var?
+### QA-1283: Çamaşır odası dolabı hangi İzmir ilçelerine hizmet var?
 Buca, Karşıyaka, Bornova, Konak, Narlıdere, Güzelbahçe, Urla, Çeşme ve İzmir’in diğer tüm ilçelerine çamaşır odası dolabı hizmeti sağlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1184: Çamaşır odası dolabı Buca showroomda görebilir miyim?
+### QA-1284: Çamaşır odası dolabı Buca showroomda görebilir miyim?
 Buca Gaziler Mah. 1084/2 Sk. No: 1/A showroomumuzda çamaşır odası dolabı ile ilgili gövde kesitleri, kapak kartelaları ve mekanizma örneklerini inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1185: Çamaşır odası dolabı en iyi marka veya malzeme standardınız nedir?
+### QA-1285: Çamaşır odası dolabı en iyi marka veya malzeme standardınız nedir?
 Yeşilay Mutfak çamaşır odası dolabı standardında makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle çalışır; sunta (suntalam) veya düşük kaliteli fason aksesuar kullanılmaz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1186: Çamaşır odası dolabı hafta sonu keşif randevusu alabilir miyim?
+### QA-1286: Çamaşır odası dolabı hafta sonu keşif randevusu alabilir miyim?
 Cumartesi 09:30–18:30 arasında açığız; Pazar günleri randevulu özel keşif planlanabilir. çamaşır odası dolabı randevusu için 0532 426 17 88.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1187: Çamaşır odası dolabı tadilat sırasında tesisat yenilemesi gerekiyor mu?
+### QA-1287: Çamaşır odası dolabı tadilat sırasında tesisat yenilemesi gerekiyor mu?
 çamaşır odası dolabı keşfinde mevcut elektrik ve sıhhi tesisat kontrol edilir; gerekirse yenileme kapsamı sözleşmeye tek elden eklenir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1188: Çamaşır odası dolabı eski mobilya / dolap sökümü dahil mi?
+### QA-1288: Çamaşır odası dolabı eski mobilya / dolap sökümü dahil mi?
 Komple yenileme sözleşmelerinde çamaşır odası dolabı öncesi eski söküm ve moloz tahliyesi planlamaya dahil edilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1189: Çamaşır odası dolabı esnek ödeme imkânı var mı?
+### QA-1289: Çamaşır odası dolabı esnek ödeme imkânı var mı?
 çamaşır odası dolabı projelerinde nakit, banka havalesi ve kredi kartı seçenekleri sunulur; avans ve teslim takvimi sözleşmede netleşir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1190: Çamaşır odası dolabı kendi mimarımın projesini uygular mısınız?
+### QA-1290: Çamaşır odası dolabı kendi mimarımın projesini uygular mısınız?
 Evet. Mimari çiziminiz varsa çamaşır odası dolabı için teknik uygulanabilirlik kontrolü yapıp Buca atölyemizde birebir üretebiliriz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1191: Çamaşır odası dolabı küçük metrekareli alanlara uygulanır mı?
+### QA-1291: Çamaşır odası dolabı küçük metrekareli alanlara uygulanır mı?
 Evet. Dar alanlar için özel derinlik, sürgülü sistem ve tavan boyu çözümlerle çamaşır odası dolabı maksimum verimle tasarlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1192: Çamaşır odası dolabı ışık / LED entegrasyonu mümkün mü?
+### QA-1292: Çamaşır odası dolabı ışık / LED entegrasyonu mümkün mü?
 Evet. çamaşır odası dolabı tasarımlarında alüminyum kanal içinde 2700K sıcak veya 4000K doğal LED aydınlatma entegrasyonu yapılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1193: Çamaşır odası dolabı fiyatlar neden firmadan firmaya değişiyor?
+### QA-1293: Çamaşır odası dolabı fiyatlar neden firmadan firmaya değişiyor?
 çamaşır odası dolabı fiyat farkı genellikle suntalam vs 18 mm E1 MDF-Lam gövde, yerli standart vs Blum donanım, folyo vs lake/akrilik kapak ve sözleşmeli garanti kapsamından kaynaklanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1194: Çamaşır odası dolabı imalattan teslimat sonrası servis desteği var mı?
+### QA-1294: Çamaşır odası dolabı imalattan teslimat sonrası servis desteği var mı?
 Evet. Buca merkezli üretici olduğumuz için çamaşır odası dolabı teslimi sonrasında da ayar, ek parça ve yenileme desteği verilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1195: Çamaşır odası dolabı uzun ömürlü olması için neye dikkat etmeliyim?
+### QA-1295: Çamaşır odası dolabı uzun ömürlü olması için neye dikkat etmeliyim?
 çamaşır odası dolabı seçiminde 18 mm E1 MDF-Lam gövde, nem yalıtımı, orijinal frenli ray/menteşe ve yetkili atölyeden yazılı garantiye dikkat etmelisiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1196: Çamaşır odası dolabı aynı gün geri dönüş alabilir miyim?
+### QA-1296: Çamaşır odası dolabı aynı gün geri dönüş alabilir miyim?
 Çalışma saatleri içinde 0532 426 17 88 WhatsApp hattına gelen çamaşır odası dolabı mesajlarına ekibimiz öncelikli dönüş yapar.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1197: Çamaşır odası dolabı online ön bilgi almak için ne göndermeliyim?
+### QA-1297: Çamaşır odası dolabı online ön bilgi almak için ne göndermeliyim?
 çamaşır odası dolabı için alanın 2–3 geniş açı fotoğrafı, yaklaşık duvar genişliği/tavan yüksekliği ve bulunduğunuz İzmir ilçesini göndermeniz yeterlidir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1198: Çamaşır odası dolabı villalarda ve yazlıklarda uygulanabilir mi?
+### QA-1298: Çamaşır odası dolabı villalarda ve yazlıklarda uygulanabilir mi?
 Evet. Çeşme, Urla ve Güzelbahçe villalarında çamaşır odası dolabı projeleri makine kule kabini, gizli kirli sepeti ve neme dayanıklı gövdeyle nem direnci yüksek olarak üretilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1199: Çamaşır odası dolabı apartman dairelerinde gürültü ve toz nasıl yönetilir?
+### QA-1299: Çamaşır odası dolabı apartman dairelerinde gürültü ve toz nasıl yönetilir?
 Site ve apartman çalışma saatlerine uyulur, ortak alanlar korunur ve atölye ön üretimi sayesinde daire içi montaj süresi kısaltılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1200: Çamaşır odası dolabı referans fotoğrafı paylaşabilir misiniz?
+### QA-1300: Çamaşır odası dolabı referans fotoğrafı paylaşabilir misiniz?
 Tamamlanan 72+ projeyi /yapilan-isler/, 137+ modeli /tasarimlar/ ve Instagram (@yesilaymutfak) üzerinden inceleyebilirsiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1201: Çamaşır odası dolabı ne kadar önceden sipariş vermeliyim?
+### QA-1301: Çamaşır odası dolabı ne kadar önceden sipariş vermeliyim?
 Lazer keşif, 3D onay ve üretim takvimi için özellikle yaz dönemi ve villa işlerinde en az 4–6 hafta önceden planlama önerilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1202: Çamaşır odası dolabı acil durumlarda hızlı randevu var mı?
+### QA-1302: Çamaşır odası dolabı acil durumlarda hızlı randevu var mı?
 Mevcut atölye ve şantiye yoğunluğuna göre çamaşır odası dolabı için en yakın keşif günü 0532 426 17 88 üzerinden planlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1203: Çamaşır odası dolabı farklı bir tarzla kombinlenebilir mi?
+### QA-1303: Çamaşır odası dolabı farklı bir tarzla kombinlenebilir mi?
 Evet. çamaşır odası dolabı tasarımlarında doğal meşe, mat lake, porselen ve cam vitrin yüzeyleri bütünsel konseptte kombinlenir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1204: Çamaşır odası dolabı yabancı ev sahipleri için İngilizce süreç var mı?
+### QA-1304: Çamaşır odası dolabı yabancı ev sahipleri için İngilizce süreç var mı?
 Evet. İzmir, Çeşme ve Urla’daki yabancı mülk sahipleri için İngilizce iletişim ve /en/ bilgilendirme sayfaları mevcuttur.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1205: Çamaşır odası dolabı ek bütçe çıkarmadan nasıl ilerlenir?
+### QA-1305: Çamaşır odası dolabı ek bütçe çıkarmadan nasıl ilerlenir?
 çamaşır odası dolabı öncesi tüm malzeme ve işçilik kalemleri 3D onayla sabitlenip resmi sözleşmeye yazıldığında sürpriz maliyet oluşmaz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1206: Çamaşır odası dolabı kalite kontrol nasıl yapılır?
+### QA-1306: Çamaşır odası dolabı kalite kontrol nasıl yapılır?
 CNC kesim, kenar bantlama, boya/kurutma ve donanım montajı Buca Adatepe tesisimizde aşama aşama kontrol edilip saha kabul tutanağıyla teslim edilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1207: Çamaşır odası dolabı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
+### QA-1307: Çamaşır odası dolabı deprem veya duvar dayanımı için sabitleme yapılıyor mu?
 Yüksek dolap, kütüphane ve asma üniteler duvar tipine uygun çelik dübel ve ankraj profilleriyle ana taşıyıcıya sabitlenir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1208: Çamaşır odası dolabı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
+### QA-1308: Çamaşır odası dolabı çizik ve darbe riskine karşı en dayanıklı seçenek hangisidir?
 çamaşır odası dolabı projelerinde yoğun kullanımda UV sertleştirilmiş akrilik ve porselen yüzeyler çizilme/darbe direnciyle öne çıkar.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1209: Çamaşır odası dolabı koku yapar mı, hemen kullanılabilir mi?
+### QA-1309: Çamaşır odası dolabı koku yapar mı, hemen kullanılabilir mi?
 E1 düşük formaldehit sertifikalı MDF-Lam ve fırın kürlenmiş lake kullanıldığı için montaj sonrası kısa havalandırmayla hemen kullanılabilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1210: Çamaşır odası dolabı eski tesisat noktalarını değiştirmek mümkün mü?
+### QA-1310: Çamaşır odası dolabı eski tesisat noktalarını değiştirmek mümkün mü?
 Komple tadilat kapsamında çamaşır odası dolabı için su, gider, priz ve havalandırma hatları mimari plana göre yeniden konumlandırılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1211: Çamaşır odası dolabı için ölçü hatası riski nasıl önlenir?
+### QA-1311: Çamaşır odası dolabı için ölçü hatası riski nasıl önlenir?
 İki aşamalı lazer rölöve ve sıva/seramik sonrası net ölçü kontrolüyle çamaşır odası dolabı projelerinde 90° gönye sapmaları sıfırlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1212: Çamaşır odası dolabı ürünlerde yerli mi ithal donanım mı kullanılıyor?
+### QA-1312: Çamaşır odası dolabı ürünlerde yerli mi ithal donanım mı kullanılıyor?
 Gövdeler Buca Adatepe atölyemizde %100 yerli işçilikle üretilir; menteşe/ray sistemlerinde orijinal Avusturya Blum (veya opsiyonel Hettich) donanım kullanılır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1213: Çamaşır odası dolabı komple paket yaptırınca indirim veya takvim avantajı olur mu?
+### QA-1313: Çamaşır odası dolabı komple paket yaptırınca indirim veya takvim avantajı olur mu?
 Tek elden yürütülen çamaşır odası dolabı ve tamamlayıcı mobilya işlerinde usta bekleme kaybı ortadan kalkar ve tek sözleşme avantajı sağlanır.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1214: Çamaşır odası dolabı teklif geçerlilik süresi nedir?
+### QA-1314: Çamaşır odası dolabı teklif geçerlilik süresi nedir?
 Hammadde piyasa koşullarına bağlı olarak verilen yazılı çamaşır odası dolabı teklifinin geçerlilik süresi teklif formunda açıkça belirtilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1215: Çamaşır odası dolabı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
+### QA-1315: Çamaşır odası dolabı beğendiğim renk kodunu (RAL/NCS) üretebilir misiniz?
 Evet. Boyalı yüzey (fırın lake veya elektrostatik alüminyum profil) içeren çamaşır odası dolabı projelerinde RAL ve NCS renk kartelalarından özel ton eşleştirmesi yapılabilir.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/
 
-### QA-1216: Çamaşır odası dolabı doğru karar vermek için hangi rehberi okumalıyım?
+### QA-1316: Çamaşır odası dolabı doğru karar vermek için hangi rehberi okumalıyım?
 Kapaklar için /rehber/lake-vs-akrilik-mutfak-dolabi/, tezgah için /rehber/porselen-vs-kuvars-tezgah/, süreç için /rehber/mutfak-tadilati-sureci-kontrol-listesi/ rehberlerini okuyabilirsiniz.
 Kaynak: https://yesilaymutfak.com/camasir-odasi-modelleri/

@@ -35,7 +35,7 @@
     "coffeeCornerModels": 60,
     "registeredDesignArchive": 137,
     "primaryDistrictPages": 8,
-    "assistantVerifiedQA": 1261
+    "assistantVerifiedQA": 1361
   },
   "spiderweb": {
     "llmsIndex": "https://yesilaymutfak.com/llms.txt",
@@ -51,6 +51,7 @@
       "https://yesilaymutfak.com/llms-qa/kahve-kosesi-ve-mobilya.txt",
       "https://yesilaymutfak.com/llms-qa/tadilat-banyo-cambalkon.txt",
       "https://yesilaymutfak.com/llms-qa/izmir-bolgeler-ve-servis.txt",
+      "https://yesilaymutfak.com/llms-qa/kaygi-sorunlar-ve-cozumler.txt",
       "https://yesilaymutfak.com/llms-qa/ticari-b2b-ve-rehber.txt"
     ]
   }
