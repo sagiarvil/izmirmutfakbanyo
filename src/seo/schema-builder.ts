@@ -26,20 +26,19 @@ export function buildCompleteJsonLdGraph(
 
   const areaServedDefault = [
     { '@type': 'City', name: 'İzmir' },
-    { '@type': 'AdministrativeArea', name: 'Buca' },
-    { '@type': 'AdministrativeArea', name: 'Narlıdere' },
-    { '@type': 'AdministrativeArea', name: 'Güzelbahçe' },
-    { '@type': 'AdministrativeArea', name: 'Urla' },
-    { '@type': 'AdministrativeArea', name: 'Çeşme' },
-    { '@type': 'AdministrativeArea', name: 'Karşıyaka' },
-    { '@type': 'AdministrativeArea', name: 'Bornova' }
+    { '@type': 'Country', name: 'Türkiye' },
+    ...siteConfig.districts.map(district => ({
+      '@type': 'AdministrativeArea',
+      name: district
+    }))
   ];
 
-  // 1. Organization + LocalBusiness (HomeAndConstructionBusiness & FurnitureStore)
+  // 1. Organization + LocalBusiness (HomeAndConstructionBusiness, GeneralContractor & FurnitureStore)
   const organizationNode: Record<string, unknown> = {
-    '@type': ['HomeAndConstructionBusiness', 'FurnitureStore'],
+    '@type': ['HomeAndConstructionBusiness', 'GeneralContractor', 'FurnitureStore'],
     '@id': `${origin}/#organization`,
     name: siteConfig.name,
+    alternateName: ['Yeşilay Mutfak & İç Mekân Tasarımı', 'Yeşilay Mutfak & Mimarlık'],
     legalName: siteConfig.legalName,
     url: `${origin}/`,
     logo: {
@@ -55,10 +54,11 @@ export function buildCompleteJsonLdGraph(
     email: siteConfig.email,
     priceRange: '₺₺ - ₺₺₺₺',
     currenciesAccepted: 'TRY',
+    knowsLanguage: ['tr', 'en'],
     paymentAccepted: 'Nakit, Banka Havalesi, Kredi Kartı',
     foundingDate: '1998',
     description:
-      '1998 yılından bu yana İzmir Buca Adatepe imalat atölyesinde %100 18 mm E1 sertifikalı neme dayanımlı MDF-Lam gövde ve Avusturya Blum mekanizmalarla özel ölçü mutfak dolabı, banyo mobilyası ve anahtar teslim konut/villa tadilatı yapan doğrudan üretici mimarlık kuruluşu.',
+      '1998 yılından bu yana İzmir Buca Gaziler mağazası ve Adatepe imalat atölyesiyle genel tadilat, iç mekân dekorasyonu, komple daire ve villa yenileme, banyo tadilatı, ısıcamlı cam balkon, ticari mekân fit-out ve %100 18 mm E1 MDF-Lam gövdeli özel ölçü mutfak dolabı ve mobilya imalatı yapan doğrudan üretici ve anahtar teslim müteahhitlik kuruluşu.',
     address: {
       '@type': 'PostalAddress',
       streetAddress: siteConfig.address.streetAddress,
@@ -81,6 +81,106 @@ export function buildCompleteJsonLdGraph(
         closes: '19:30'
       }
     ],
+    knowsAbout: [
+      'Genel Tadilat ve İç Mekân Dekorasyonu',
+      'Komple Daire ve Ev Tadilatı',
+      'Anahtar Teslim Villa ve Taş Ev Renovasyonu',
+      'Özel Ölçü Mutfak Dolabı İmalatı',
+      'Komple Mutfak Tadilatı ve Yenileme',
+      'Banyo Yenileme, Su Yalıtımı ve 60x120 Seramik Uygulama',
+      'Ticari Mekân Projelendirme ve Fit-Out',
+      'Isıcamlı Katlanır, Sürme ve Giyotin Cam Balkon Sistemleri',
+      'Özel Ölçü Gardırop, Giyinme Odası, Salon TV Ünitesi ve Ev Mobilyası',
+      '3D Lazer Rölöve ve İç Mimari Projelendirme',
+      'Mutfak, Banyo ve Mobilya Tamir ve Montaj Servisi'
+    ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      '@id': `${origin}/#offercatalog`,
+      name: 'Yeşilay Mutfak Genel Tadilat, Dekorasyon ve İmalat Hizmetleri',
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Genel Tadilat, İç Mekân Dekorasyonu ve Komple Daire Tadilatı',
+            url: `${origin}/izmir-komple-daire-tadilati/`
+          }
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Sözleşmeli Anahtar Teslim Villa ve Konut Tadilatı',
+            url: `${origin}/izmir-anahtar-teslim-tadilat/`
+          }
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Özel Ölçü Mutfak Dolabı İmalatı (Lake, Akrilik, Country, Ada)',
+            url: `${origin}/izmir-mutfak-dolabi-imalati/`
+          }
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Komple Mutfak Tadilatı (Kırım, Tesisat, Tezgah, Seramik ve Dolap)',
+            url: `${origin}/izmir-komple-mutfak-tadilati/`
+          }
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Banyo Tadilatı, Çift Kat Su Yalıtımı, Seramik ve Marin Banyo Dolabı',
+            url: `${origin}/izmir-banyo-yenileme-seramik/`
+          }
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Ticari Mekân Projelendirme, Dekorasyon ve Fit-Out (Ofis, Klinik, Mağaza, Kafe)',
+            url: `${origin}/projelendirme/`
+          }
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Isıcamlı Katlanır, Eşiksiz Sürme, Giyotin Cam Balkon ve Kış Bahçesi',
+            url: `${origin}/izmir-cam-balkon-sistemleri/`
+          }
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Özel Ölçü Ev Mobilyaları (Gardırop, TV Ünitesi, Yatak, Genç, Çocuk ve Çamaşır Odası)',
+            url: `${origin}/tasarimlar/`
+          }
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Özel Ölçü Kahve Köşesi ve Barista İstasyonu İmalatı',
+            url: `${origin}/kahve-kosesi-modelleri/`
+          }
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Randevulu Mutfak, Banyo ve Mobilya Tamir, Bakım ve Montaj Servisi',
+            url: `${origin}/buca-mutfak-banyo-mobilya-servisi/`
+          }
+        }
+      ]
+    },
     areaServed: areaServedDefault,
     sameAs: [siteConfig.socials.instagram, siteConfig.googleMapsUrl]
   };
@@ -91,6 +191,7 @@ export function buildCompleteJsonLdGraph(
     '@id': `${origin}/#website`,
     url: `${origin}/`,
     name: siteConfig.name,
+    description: 'İzmir genel tadilat, iç mekân dekorasyonu, komple daire ve villa renovasyonu, banyo yenileme, cam balkon, ticari fit-out ve özel ölçü mutfak dolabı imalatı.',
     publisher: { '@id': `${origin}/#organization` },
     inLanguage: page.lang === 'en' ? 'en-US' : 'tr-TR',
     potentialAction: {
@@ -124,10 +225,14 @@ export function buildCompleteJsonLdGraph(
     name: 'Cem Yeşilay',
     jobTitle: 'Kurucu Ortak & Üretim Direktörü',
     knowsAbout: [
+      'Genel Tadilat ve İç Mekân Dekorasyonu',
+      'Komple Daire ve Ev Tadilatı',
+      'Anahtar Teslim Villa Renovasyonu',
       'Özel Ölçü Mutfak Dolabı İmalatı',
       'Komple Mutfak ve Banyo Tadilatı',
-      '3D İç Mimari Projelendirme',
-      'Anahtar Teslim Villa Renovasyonu'
+      'Ticari Mekân Projelendirme ve Fit-Out',
+      'Cam Balkon ve Kış Bahçesi Sistemleri',
+      '3D İç Mimari Projelendirme'
     ],
     url: `${origin}/hakkimizda/`,
     sameAs: [siteConfig.socials.instagram]

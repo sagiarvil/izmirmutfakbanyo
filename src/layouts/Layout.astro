@@ -1,4 +1,5 @@
 ---
+import "../styles/porsche-theme.css";
 import SEO, { type Props as SEOProps } from "../components/SEO.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
@@ -9,9 +10,10 @@ import { SEO_REGISTRY } from "../seo/registry";
 export interface Props {
   seo: SEOProps;
   activeService?: string;
+  heroMode?: boolean;
 }
 
-const { seo, activeService } = Astro.props;
+const { seo, activeService, heroMode = true } = Astro.props;
 const rawPathname = Astro.url.pathname;
 const normalizedRoute = rawPathname.endsWith(".html")
   ? rawPathname
@@ -21,10 +23,23 @@ const normalizedRoute = rawPathname.endsWith(".html")
 const resolvedModifiedDate =
   SEO_REGISTRY[normalizedRoute]?.modifiedAt || seo.modifiedTime || "2026-12-01";
 const resolvedLang = SEO_REGISTRY[normalizedRoute]?.lang || seo.lang || "tr";
+const isUtilityPage =
+  normalizedRoute === "/ara/" ||
+  normalizedRoute === "/kvkk-aydinlatma-metni/" ||
+  normalizedRoute === "/tasarimlar/" ||
+  normalizedRoute === "/buca-mutfak-banyo-mobilya-servisi/" ||
+  normalizedRoute === "/izmir-mutfak-dolabi-imalati/" ||
+  normalizedRoute === "/salon-modelleri/" ||
+  normalizedRoute === "/yatak-odasi-modelleri/" ||
+  normalizedRoute === "/genc-odasi-modelleri/" ||
+  normalizedRoute === "/cocuk-odasi-modelleri/" ||
+  normalizedRoute === "/camasir-odasi-modelleri/" ||
+  normalizedRoute === "/iletisim/";
+const useHeroHeader = heroMode && !isUtilityPage;
 ---
 
 <!doctype html>
-<html lang={resolvedLang} class="scroll-smooth overflow-x-hidden bg-[#FAF9F6] text-[#1D1D1F]">
+<html lang={resolvedLang} class="scroll-smooth overflow-x-hidden bg-white text-[#010205]">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, minimum-scale=1, maximum-scale=5" />
@@ -33,7 +48,7 @@ const resolvedLang = SEO_REGISTRY[normalizedRoute]?.lang || seo.lang || "tr";
 
     <link rel="stylesheet" href="/assets/tailwind-build.css" />
 
-    <!-- Favicon & Touch Icons (Logo İle Senkron - v=20261028c Cache-Buster) -->
+    <!-- Favicon & Touch Icons -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=20261028c" />
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=20261028c" />
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?v=20261028c" />
@@ -47,80 +62,117 @@ const resolvedLang = SEO_REGISTRY[normalizedRoute]?.lang || seo.lang || "tr";
 
     <!-- Mobil & PWA Standartları -->
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Yeşilay Mutfak" />
     <meta name="format-detection" content="telephone=yes" />
-    <meta name="theme-color" content="#FAF9F6" />
+    <meta name="theme-color" content="#010205" />
 
     <!-- Alpine.js 3.x with Collapse Plugin (Local Self-Hosted Bundle) -->
     <script defer src="/assets/alpine-collapse.min.js"></script>
     <script defer src="/assets/alpine.min.js"></script>
     <link rel="llms-txt" href="https://yesilaymutfak.com/llms.txt" />
-  <link rel="llms-txt" hreflang="en" href="https://yesilaymutfak.com/llms-en.txt" />
-  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://yesilaymutfak.com/sitemap.xml" />
-</head>
-  <body class="min-h-screen flex flex-col font-sans architect-grid-bg text-[#1D1D1F] overflow-x-hidden antialiased selection:bg-[#006039] selection:text-white">
-    <Header activeService={activeService} />
-    <main id="main-content" class="flex-1 w-full overflow-hidden">
+    <link rel="llms-txt" hreflang="en" href="https://yesilaymutfak.com/llms-en.txt" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://yesilaymutfak.com/sitemap.xml" />
+  </head>
+  <body class={`min-h-screen flex flex-col bg-white text-[#010205] overflow-x-hidden antialiased selection:bg-[#010205] selection:text-white ${useHeroHeader ? "p-has-hero-header" : ""}`}>
+    <Header activeService={activeService} heroMode={useHeroHeader} lang={resolvedLang} />
+    <main id="main-content" class="flex-1 w-full overflow-x-hidden">
       <slot />
     </main>
-    <Footer modifiedDate={resolvedModifiedDate} />
+    <Footer modifiedDate={resolvedModifiedDate} lang={resolvedLang} />
     <WhatsAppFloating service={activeService} />
     <ScrollToTop />
-  
+
+    <!-- Porsche Motion Engine: Scroll Reveals + Dynamic Light/Dark Section Transition -->
     <script is:inline>
       document.addEventListener("DOMContentLoaded", () => {
-        const targetSelectors = [
+        const vh = window.innerHeight || 900;
+
+        // 1. Scroll-triggered staggered tile reveals (.p-reveal & legacy subpage cards)
+        const explicitReveals = Array.from(document.querySelectorAll(".p-reveal"));
+        const legacySelectors = [
           "section > div > div.grid > div",
+          "section > div > div.grid > article",
           ".apple-card",
           "details",
-          "table",
-          "section h2"
+          "main table"
         ];
-        const vh = window.innerHeight || 900;
-        const elements = document.querySelectorAll(targetSelectors.join(", "));
-        const pending = [];
-        elements.forEach((el, index) => {
-          if (el.closest("#siteHeader") || el.closest("footer")) return;
+        const legacyCandidates = Array.from(document.querySelectorAll(legacySelectors.join(", ")));
+        const allPending = [];
+
+        explicitReveals.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh + 80) {
+            el.classList.add("is-revealed");
+          } else {
+            allPending.push(el);
+          }
+        });
+
+        legacyCandidates.forEach((el, index) => {
+          if (el.closest("#siteHeader") || el.closest("footer") || el.closest(".p-hero") || el.classList.contains("p-reveal") || el.closest(".p-range-section")) return;
           const rect = el.getBoundingClientRect();
           if (rect.top < vh + 120) return;
           if (!el.classList.contains("reveal-on-scroll")) {
             el.classList.add("reveal-on-scroll");
-            const stagger = (index % 4) * 80;
+            const stagger = (index % 3) * 140;
             if (stagger > 0) el.style.transitionDelay = stagger + "ms";
-            pending.push(el);
+            allPending.push(el);
           }
         });
-        if (!pending.length) return;
+
         const revealEl = (el) => {
           el.classList.add("is-revealed");
         };
-        if ("IntersectionObserver" in window) {
-          const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-              if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight + 160) {
-                revealEl(entry.target);
-                revealObserver.unobserve(entry.target);
-              }
-            });
-          }, { threshold: 0.01, rootMargin: "160px 0px 160px 0px" });
-          pending.forEach(el => revealObserver.observe(el));
-          const revealAboveFold = () => {
-            const limit = (window.innerHeight || 900) + 160;
-            pending.forEach(el => {
+
+        if (allPending.length) {
+          const sweep = () => {
+            const limit = (window.innerHeight || 900) + 280;
+            allPending.forEach((el) => {
               if (!el.classList.contains("is-revealed") && el.getBoundingClientRect().top <= limit) {
                 revealEl(el);
-                revealObserver.unobserve(el);
               }
             });
           };
-          window.addEventListener("scroll", revealAboveFold, { passive: true });
-          window.addEventListener("hashchange", () => setTimeout(revealAboveFold, 50), { passive: true });
-        } else {
-          pending.forEach(revealEl);
+          if ("IntersectionObserver" in window) {
+            const io = new IntersectionObserver((entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight + 280) {
+                  revealEl(entry.target);
+                  io.unobserve(entry.target);
+                }
+              });
+            }, { threshold: 0.01, rootMargin: "320px 0px 320px 0px" });
+            allPending.forEach((el) => io.observe(el));
+            window.addEventListener("scroll", sweep, { passive: true });
+            window.addEventListener("resize", sweep, { passive: true });
+            window.addEventListener("hashchange", () => setTimeout(sweep, 40), { passive: true });
+            setTimeout(sweep, 200);
+          } else {
+            allPending.forEach(revealEl);
+          }
+        }
+
+        // 2. Porsche Signature CarRange Scroll Light ↔ Dark Background Morph
+        const rangeSections = document.querySelectorAll("[data-p-dark-morph]");
+        if (rangeSections.length && "IntersectionObserver" in window) {
+          const morphObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-dark-phase");
+              } else {
+                entry.target.classList.remove("is-dark-phase");
+              }
+            });
+          }, {
+            rootMargin: "-18% 0px -22% 0px",
+            threshold: 0.05
+          });
+          rangeSections.forEach((sec) => morphObserver.observe(sec));
         }
       });
     </script>
+
     <!-- Google tag (gtag.js) Deferred Until After Initial Paint & PII-Free Event Contract (K13) -->
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
@@ -232,54 +284,10 @@ const resolvedLang = SEO_REGISTRY[normalizedRoute]?.lang || seo.lang || "tr";
 </html>
 
 <style is:global>
-  *, *::before, *::after {
-    box-sizing: border-box;
-  }
-
-  html, body {
-    max-width: 100vw;
-    overflow-x: hidden !important;
-    background-color: #FAF9F6;
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    text-rendering: optimizeLegibility;
-  }
-
-  :focus-visible {
-    outline: 2px solid #006039;
-    outline-offset: 2px;
-  }
-
-  /* Apple Glass & Card Elevation */
-  .apple-glass {
-    background: rgba(255, 255, 255, 0.85);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(210, 210, 215, 0.7);
-  }
-
-  .apple-card {
-    background: #FFFFFF;
-    border: 1px solid #E5DFD5;
-    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.04);
-    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-
-  .apple-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 16px 36px -6px rgba(0, 96, 57, 0.10);
-    border-color: #006039;
-  }
-
-  /* ===================================================================== */
-  /* CINEMATIC SCROLL & INTERACTION MOTION ENGINE (Apple & GSAP Standard) */
-  /* ===================================================================== */
-  
   .reveal-on-scroll {
     opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: translateY(22px);
+    transition: opacity 0.55s cubic-bezier(0, 0, 0.2, 1), transform 0.55s cubic-bezier(0, 0, 0.2, 1);
     will-change: opacity, transform;
   }
 
@@ -288,41 +296,14 @@ const resolvedLang = SEO_REGISTRY[normalizedRoute]?.lang || seo.lang || "tr";
     transform: translateY(0);
   }
 
-  /* Micro Stagger Delays */
-  .delay-100 { transition-delay: 100ms; }
-  .delay-200 { transition-delay: 200ms; }
-  .delay-300 { transition-delay: 300ms; }
-  .delay-400 { transition-delay: 400ms; }
-
-  /* Premium Card Hover Lift */
-  .hover-lift {
-    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
-  }
-  .hover-lift:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 20px 40px -10px rgba(0, 96, 57, 0.12);
-  }
-
-  /* Mimari Teknik Cizim Milimetrik Grid Deseni (Sayfa ve Bolum Duz Arka Planlarinda) */
-  .architect-grid-bg {
-    background-color: #FAF9F6;
-    background-image: 
-      linear-gradient(to right, rgba(29, 29, 31, 0.04) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(29, 29, 31, 0.04) 1px, transparent 1px),
-      linear-gradient(to right, rgba(197, 168, 128, 0.08) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(197, 168, 128, 0.08) 1px, transparent 1px);
-    background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
-    background-position: 0 0, 0 0, 0 0, 0 0;
-  }
-
-  /* Missing Tailwind utility parity rules */
+  /* Missing Tailwind utility parity rules for legacy subpages */
   .aspect-4\/3 { aspect-ratio: 4 / 3; }
   .rounded-xs { border-radius: 0.125rem; }
   .shadow-2xs { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03); }
   .shadow-xs, .hover\:shadow-xs:hover { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); }
   .backdrop-blur-xs { -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
-  .bg-\[\#006039\]\/8 { background-color: rgba(0, 96, 57, 0.08); }
-  .bg-\[\#006039\]\/92 { background-color: rgba(0, 96, 57, 0.92); }
+  .bg-\[\#006039\]\/8 { background-color: rgba(1, 2, 5, 0.05); }
+  .bg-\[\#006039\]\/92 { background-color: rgba(1, 2, 5, 0.92); }
   .bottom-20 { bottom: 5rem; }
   .bottom-22 { bottom: 5.5rem; }
   .bottom-36 { bottom: 9rem; }
@@ -348,13 +329,4 @@ const resolvedLang = SEO_REGISTRY[normalizedRoute]?.lang || seo.lang || "tr";
     .lg\:h-\[68svh\] { height: 68svh; }
     .lg\:h-\[calc\(100svh-88px\)\] { height: calc(100svh - 88px); }
   }
-
-  @media (prefers-reduced-motion: reduce), print {
-    .reveal-on-scroll {
-      opacity: 1 !important;
-      transform: none !important;
-      transition: none !important;
-    }
-  }
-
 </style>

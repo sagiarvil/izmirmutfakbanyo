@@ -1,5 +1,5 @@
 {
-  "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+  "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell",
   "e2e_flows": {
     "home_whatsapp_cta": {
       "passed": true,
@@ -22,9 +22,9 @@
       "path": "/2026-mutfak-dolabi-fiyatlari/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 280,
+      "h1Top": 253.2,
       "cls": 0.0,
-      "domWords": 1029,
+      "domWords": 875,
       "badLocalCount": 0
     },
     {
@@ -32,9 +32,9 @@
       "path": "/buca-mutfak-banyo-mobilya-servisi/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 141.8,
+      "h1Top": 152.8,
       "cls": 0.0,
-      "domWords": 1194,
+      "domWords": 1045,
       "badLocalCount": 0
     },
     {
@@ -42,9 +42,9 @@
       "path": "/camasir-odasi-modelleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 172.5,
+      "h1Top": 183.5,
       "cls": 0.0,
-      "domWords": 879,
+      "domWords": 726,
       "badLocalCount": 0
     },
     {
@@ -52,9 +52,9 @@
       "path": "/cocuk-odasi-modelleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 172.5,
+      "h1Top": 183.5,
       "cls": 0.0,
-      "domWords": 857,
+      "domWords": 704,
       "badLocalCount": 0
     },
     {
@@ -62,9 +62,9 @@
       "path": "/en/cesme-urla-villa-renovation/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 181,
+      "h1Top": 154.2,
       "cls": 0.0,
-      "domWords": 580,
+      "domWords": 431,
       "badLocalCount": 0
     },
     {
@@ -72,9 +72,9 @@
       "path": "/en/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 663,
+      "domWords": 514,
       "badLocalCount": 0
     },
     {
@@ -82,9 +82,9 @@
       "path": "/en/izmir-kitchen-renovation/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 181,
+      "h1Top": 154.2,
       "cls": 0.0,
-      "domWords": 625,
+      "domWords": 476,
       "badLocalCount": 0
     },
     {
@@ -92,9 +92,9 @@
       "path": "/genc-odasi-modelleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 172.5,
+      "h1Top": 183.5,
       "cls": 0.0,
-      "domWords": 889,
+      "domWords": 736,
       "badLocalCount": 0
     },
     {
@@ -102,9 +102,9 @@
       "path": "/hakkimizda/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 326.9,
+      "h1Top": 252.7,
       "cls": 0.0,
-      "domWords": 1284,
+      "domWords": 1120,
       "badLocalCount": 0
     },
     {
@@ -112,9 +112,9 @@
       "path": "/hazir-mutfak-modelleri-izmir/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 272,
+      "h1Top": 245.2,
       "cls": 0.0,
-      "domWords": 1028,
+      "domWords": 873,
       "badLocalCount": 0
     },
     {
@@ -122,9 +122,9 @@
       "path": "/hizmet-bolgeleri/bornova/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 885,
+      "domWords": 692,
       "badLocalCount": 0
     },
     {
@@ -132,9 +132,9 @@
       "path": "/hizmet-bolgeleri/buca/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 272.5,
+      "h1Top": 212.7,
       "cls": 0.0,
-      "domWords": 1040,
+      "domWords": 840,
       "badLocalCount": 0
     },
     {
@@ -142,9 +142,9 @@
       "path": "/hizmet-bolgeleri/cesme/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 976,
+      "domWords": 783,
       "badLocalCount": 0
     },
     {
@@ -152,9 +152,9 @@
       "path": "/hizmet-bolgeleri/guzelbahce/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 272,
+      "h1Top": 228.7,
       "cls": 0.0,
-      "domWords": 977,
+      "domWords": 783,
       "badLocalCount": 0
     },
     {
@@ -162,9 +162,9 @@
       "path": "/hizmet-bolgeleri/karsiyaka/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 903,
+      "domWords": 710,
       "badLocalCount": 0
     },
     {
@@ -172,9 +172,9 @@
       "path": "/hizmet-bolgeleri/konak/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 859,
+      "domWords": 666,
       "badLocalCount": 0
     },
     {
@@ -182,9 +182,9 @@
       "path": "/hizmet-bolgeleri/narlidere/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 970,
+      "domWords": 774,
       "badLocalCount": 0
     },
     {
@@ -192,9 +192,9 @@
       "path": "/hizmet-bolgeleri/urla/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 970,
+      "domWords": 777,
       "badLocalCount": 0
     },
     {
@@ -202,9 +202,9 @@
       "path": "/iletisim/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 240,
+      "h1Top": 131.2,
       "cls": 0.0,
-      "domWords": 1027,
+      "domWords": 617,
       "badLocalCount": 0
     },
     {
@@ -212,9 +212,9 @@
       "path": "/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 141,
+      "h1Top": 458.3,
       "cls": 0.0,
-      "domWords": 1564,
+      "domWords": 464,
       "badLocalCount": 0
     },
     {
@@ -222,9 +222,9 @@
       "path": "/izmir-anahtar-teslim-tadilat/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 1462,
+      "domWords": 1305,
       "badLocalCount": 0
     },
     {
@@ -232,9 +232,9 @@
       "path": "/izmir-banyo-yenileme-seramik/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 923,
+      "domWords": 768,
       "badLocalCount": 0
     },
     {
@@ -242,9 +242,9 @@
       "path": "/izmir-cam-balkon-sistemleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 299,
+      "h1Top": 224.2,
       "cls": 0.0,
-      "domWords": 1130,
+      "domWords": 979,
       "badLocalCount": 0
     },
     {
@@ -252,9 +252,9 @@
       "path": "/izmir-komple-daire-tadilati/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 212.7,
       "cls": 0.0,
-      "domWords": 925,
+      "domWords": 766,
       "badLocalCount": 0
     },
     {
@@ -262,9 +262,9 @@
       "path": "/izmir-komple-mutfak-tadilati/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 256,
+      "h1Top": 212.7,
       "cls": 0.0,
-      "domWords": 984,
+      "domWords": 825,
       "badLocalCount": 0
     },
     {
@@ -272,9 +272,9 @@
       "path": "/izmir-mutfak-dolabi-imalati/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 156.5,
+      "h1Top": 144,
       "cls": 0.0,
-      "domWords": 1019,
+      "domWords": 952,
       "badLocalCount": 0
     },
     {
@@ -282,9 +282,9 @@
       "path": "/kahve-kosesi-modelleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 299,
+      "h1Top": 224.2,
       "cls": 0.0,
-      "domWords": 4542,
+      "domWords": 4408,
       "badLocalCount": 0
     },
     {
@@ -292,9 +292,9 @@
       "path": "/klasik-country-mutfak-modelleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 272,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 1470,
+      "domWords": 1318,
       "badLocalCount": 0
     },
     {
@@ -302,9 +302,9 @@
       "path": "/modern-mutfak-modelleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 272,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 1574,
+      "domWords": 1422,
       "badLocalCount": 0
     },
     {
@@ -312,9 +312,9 @@
       "path": "/projelendirme/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 187,
-      "cls": 0.0,
-      "domWords": 1805,
+      "h1Top": 546,
+      "cls": 0.0006,
+      "domWords": 1636,
       "badLocalCount": 0
     },
     {
@@ -322,9 +322,9 @@
       "path": "/rehber/izmir-banyo-su-yalitimi-rehberi/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 218,
+      "h1Top": 207.2,
       "cls": 0.0,
-      "domWords": 650,
+      "domWords": 501,
       "badLocalCount": 0
     },
     {
@@ -332,9 +332,9 @@
       "path": "/rehber/lake-vs-akrilik-mutfak-dolabi/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 218,
+      "h1Top": 207.2,
       "cls": 0.0,
-      "domWords": 812,
+      "domWords": 663,
       "badLocalCount": 0
     },
     {
@@ -342,9 +342,9 @@
       "path": "/rehber/mutfak-tadilati-sureci-kontrol-listesi/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 218,
+      "h1Top": 207.2,
       "cls": 0.0,
-      "domWords": 693,
+      "domWords": 544,
       "badLocalCount": 0
     },
     {
@@ -352,9 +352,9 @@
       "path": "/rehber/porselen-vs-kuvars-tezgah/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 218,
+      "h1Top": 207.2,
       "cls": 0.0,
-      "domWords": 674,
+      "domWords": 525,
       "badLocalCount": 0
     },
     {
@@ -362,9 +362,9 @@
       "path": "/salon-modelleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 172.5,
+      "h1Top": 183.5,
       "cls": 0.0,
-      "domWords": 933,
+      "domWords": 780,
       "badLocalCount": 0
     },
     {
@@ -372,9 +372,9 @@
       "path": "/tasarimlar/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 117,
+      "h1Top": 128,
       "cls": 0.0,
-      "domWords": 5243,
+      "domWords": 5098,
       "badLocalCount": 0
     },
     {
@@ -382,9 +382,9 @@
       "path": "/yapilan-isler/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 324,
+      "h1Top": 264.7,
       "cls": 0.0,
-      "domWords": 5887,
+      "domWords": 5651,
       "badLocalCount": 0
     },
     {
@@ -392,9 +392,9 @@
       "path": "/yasam-alanlari-mutfak-modelleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 272,
+      "h1Top": 229.2,
       "cls": 0.0,
-      "domWords": 1548,
+      "domWords": 1396,
       "badLocalCount": 0
     },
     {
@@ -402,9 +402,9 @@
       "path": "/yatak-odasi-modelleri/",
       "scrollWidth": 390,
       "innerWidth": 390,
-      "h1Top": 172.5,
+      "h1Top": 183.5,
       "cls": 0.0,
-      "domWords": 938,
+      "domWords": 785,
       "badLocalCount": 0
     },
     {
@@ -412,9 +412,9 @@
       "path": "/2026-mutfak-dolabi-fiyatlari/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 1080,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 882,
       "badLocalCount": 0
     },
     {
@@ -422,9 +422,9 @@
       "path": "/buca-mutfak-banyo-mobilya-servisi/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 199.2,
-      "cls": 0.0,
-      "domWords": 1271,
+      "h1Top": 182.8,
+      "cls": 0.0106,
+      "domWords": 1081,
       "badLocalCount": 0
     },
     {
@@ -432,9 +432,9 @@
       "path": "/camasir-odasi-modelleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 244,
-      "cls": 0.0,
-      "domWords": 929,
+      "h1Top": 227.5,
+      "cls": 0.0106,
+      "domWords": 751,
       "badLocalCount": 0
     },
     {
@@ -442,9 +442,9 @@
       "path": "/cocuk-odasi-modelleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 244,
-      "cls": 0.0,
-      "domWords": 908,
+      "h1Top": 227.5,
+      "cls": 0.0106,
+      "domWords": 730,
       "badLocalCount": 0
     },
     {
@@ -452,9 +452,9 @@
       "path": "/en/cesme-urla-villa-renovation/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 236.5,
-      "cls": 0.0,
-      "domWords": 612,
+      "h1Top": 162,
+      "cls": 0.0079,
+      "domWords": 439,
       "badLocalCount": 0
     },
     {
@@ -462,9 +462,9 @@
       "path": "/en/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 695,
+      "h1Top": 220.5,
+      "cls": 0.0079,
+      "domWords": 522,
       "badLocalCount": 0
     },
     {
@@ -472,9 +472,9 @@
       "path": "/en/izmir-kitchen-renovation/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 236.5,
-      "cls": 0.0,
-      "domWords": 657,
+      "h1Top": 162,
+      "cls": 0.0079,
+      "domWords": 484,
       "badLocalCount": 0
     },
     {
@@ -482,9 +482,9 @@
       "path": "/genc-odasi-modelleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 244,
-      "cls": 0.0,
-      "domWords": 938,
+      "h1Top": 227.5,
+      "cls": 0.0106,
+      "domWords": 760,
       "badLocalCount": 0
     },
     {
@@ -492,9 +492,9 @@
       "path": "/hakkimizda/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 457.1,
-      "cls": 0.0,
-      "domWords": 1334,
+      "h1Top": 262,
+      "cls": 0.008,
+      "domWords": 1127,
       "badLocalCount": 0
     },
     {
@@ -502,9 +502,9 @@
       "path": "/hazir-mutfak-modelleri-izmir/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 1077,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 880,
       "badLocalCount": 0
     },
     {
@@ -512,9 +512,9 @@
       "path": "/hizmet-bolgeleri/bornova/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 934,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 699,
       "badLocalCount": 0
     },
     {
@@ -522,9 +522,9 @@
       "path": "/hizmet-bolgeleri/buca/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 1090,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 847,
       "badLocalCount": 0
     },
     {
@@ -532,9 +532,9 @@
       "path": "/hizmet-bolgeleri/cesme/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 1027,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 790,
       "badLocalCount": 0
     },
     {
@@ -542,9 +542,9 @@
       "path": "/hizmet-bolgeleri/guzelbahce/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 1026,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 790,
       "badLocalCount": 0
     },
     {
@@ -552,9 +552,9 @@
       "path": "/hizmet-bolgeleri/karsiyaka/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 952,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 717,
       "badLocalCount": 0
     },
     {
@@ -562,9 +562,9 @@
       "path": "/hizmet-bolgeleri/konak/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 908,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 673,
       "badLocalCount": 0
     },
     {
@@ -572,9 +572,9 @@
       "path": "/hizmet-bolgeleri/narlidere/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 1018,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 781,
       "badLocalCount": 0
     },
     {
@@ -582,9 +582,9 @@
       "path": "/hizmet-bolgeleri/urla/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 1021,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 784,
       "badLocalCount": 0
     },
     {
@@ -592,9 +592,9 @@
       "path": "/iletisim/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 295,
-      "cls": 0.0,
-      "domWords": 1093,
+      "h1Top": 195.4,
+      "cls": 0.0106,
+      "domWords": 624,
       "badLocalCount": 0
     },
     {
@@ -602,9 +602,9 @@
       "path": "/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 834.5,
-      "cls": 0.0,
-      "domWords": 1616,
+      "h1Top": 427.3,
+      "cls": 0.008,
+      "domWords": 512,
       "badLocalCount": 0
     },
     {
@@ -612,9 +612,9 @@
       "path": "/izmir-anahtar-teslim-tadilat/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 1513,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 1312,
       "badLocalCount": 0
     },
     {
@@ -622,9 +622,9 @@
       "path": "/izmir-banyo-yenileme-seramik/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 974,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 775,
       "badLocalCount": 0
     },
     {
@@ -632,9 +632,9 @@
       "path": "/izmir-cam-balkon-sistemleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 354.5,
-      "cls": 0.0,
-      "domWords": 1180,
+      "h1Top": 268.5,
+      "cls": 0.008,
+      "domWords": 986,
       "badLocalCount": 0
     },
     {
@@ -642,9 +642,9 @@
       "path": "/izmir-komple-daire-tadilati/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 974,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 773,
       "badLocalCount": 0
     },
     {
@@ -652,9 +652,9 @@
       "path": "/izmir-komple-mutfak-tadilati/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 1035,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 832,
       "badLocalCount": 0
     },
     {
@@ -662,9 +662,9 @@
       "path": "/izmir-mutfak-dolabi-imalati/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 228,
-      "cls": 0.0,
-      "domWords": 1070,
+      "h1Top": 180,
+      "cls": 0.0106,
+      "domWords": 978,
       "badLocalCount": 0
     },
     {
@@ -672,9 +672,9 @@
       "path": "/kahve-kosesi-modelleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 354.5,
-      "cls": 0.0,
-      "domWords": 4604,
+      "h1Top": 216,
+      "cls": 0.008,
+      "domWords": 4426,
       "badLocalCount": 0
     },
     {
@@ -682,9 +682,9 @@
       "path": "/klasik-country-mutfak-modelleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 327,
-      "cls": 0.0,
-      "domWords": 1520,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 1325,
       "badLocalCount": 0
     },
     {
@@ -692,9 +692,9 @@
       "path": "/modern-mutfak-modelleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 327,
-      "cls": 0.0,
-      "domWords": 1624,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 1429,
       "badLocalCount": 0
     },
     {
@@ -702,9 +702,9 @@
       "path": "/projelendirme/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 1082.5,
-      "cls": 0.0,
-      "domWords": 1855,
+      "h1Top": 1066,
+      "cls": 0.008,
+      "domWords": 1681,
       "badLocalCount": 0
     },
     {
@@ -712,9 +712,9 @@
       "path": "/rehber/izmir-banyo-su-yalitimi-rehberi/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 273,
-      "cls": 0.0,
-      "domWords": 682,
+      "h1Top": 198.5,
+      "cls": 0.0079,
+      "domWords": 508,
       "badLocalCount": 0
     },
     {
@@ -722,9 +722,9 @@
       "path": "/rehber/lake-vs-akrilik-mutfak-dolabi/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 273,
-      "cls": 0.0,
-      "domWords": 844,
+      "h1Top": 198.5,
+      "cls": 0.008,
+      "domWords": 670,
       "badLocalCount": 0
     },
     {
@@ -732,9 +732,9 @@
       "path": "/rehber/mutfak-tadilati-sureci-kontrol-listesi/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 273,
-      "cls": 0.0,
-      "domWords": 725,
+      "h1Top": 198.5,
+      "cls": 0.0079,
+      "domWords": 551,
       "badLocalCount": 0
     },
     {
@@ -742,9 +742,9 @@
       "path": "/rehber/porselen-vs-kuvars-tezgah/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 273,
-      "cls": 0.0,
-      "domWords": 706,
+      "h1Top": 198.5,
+      "cls": 0.0079,
+      "domWords": 532,
       "badLocalCount": 0
     },
     {
@@ -752,9 +752,9 @@
       "path": "/salon-modelleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 244,
-      "cls": 0.0,
-      "domWords": 984,
+      "h1Top": 227.5,
+      "cls": 0.0106,
+      "domWords": 806,
       "badLocalCount": 0
     },
     {
@@ -762,9 +762,9 @@
       "path": "/tasarimlar/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 164.5,
-      "cls": 0.0,
-      "domWords": 5292,
+      "h1Top": 148,
+      "cls": 0.0106,
+      "domWords": 5122,
       "badLocalCount": 0
     },
     {
@@ -772,9 +772,9 @@
       "path": "/yapilan-isler/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 311,
-      "cls": 0.0,
-      "domWords": 5934,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 5658,
       "badLocalCount": 0
     },
     {
@@ -782,9 +782,9 @@
       "path": "/yasam-alanlari-mutfak-modelleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 327,
-      "cls": 0.0,
-      "domWords": 1599,
+      "h1Top": 220.5,
+      "cls": 0.008,
+      "domWords": 1403,
       "badLocalCount": 0
     },
     {
@@ -792,9 +792,9 @@
       "path": "/yatak-odasi-modelleri/",
       "scrollWidth": 1440,
       "innerWidth": 1440,
-      "h1Top": 244,
-      "cls": 0.0,
-      "domWords": 989,
+      "h1Top": 227.5,
+      "cls": 0.0106,
+      "domWords": 811,
       "badLocalCount": 0
     }
   ]

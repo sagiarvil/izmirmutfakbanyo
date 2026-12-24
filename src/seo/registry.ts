@@ -13,13 +13,13 @@ export const SEO_REGISTRY: Record<string, SeoPageRecord> = {
   '/': {
     route: '/',
     role: 'home',
-    title: 'İzmir Özel Ölçü Mutfak Dolabı & Tadilat | Yeşilay Mutfak',
-    metaDescription: 'İzmir Buca Adatepe atölyemizde 18 mm E1 MDF ve Blum donanımla özel ölçü mutfak dolabı, banyo ve anahtar teslim tadilat. Ücretsiz 3D keşif randevusu alın.',
+    title: 'İzmir Mutfak Dolabı, Genel Tadilat & Dekorasyon | Yeşilay Mutfak',
+    metaDescription: 'İzmir Buca atölyemizden özel ölçü mutfak dolabı, genel tadilat, iç dekorasyon, banyo ve anahtar teslim daire/villa yenileme. Ücretsiz 3D keşif alın.',
     image: '/media/hero/hero-slide-1.webp',
     imageWidth: 1920,
     imageHeight: 977,
     publishedAt: PUBLISHED_AT,
-    modifiedAt: DEC6_AT,
+    modifiedAt: '2026-12-24T20:10:00+03:00',
     alternates: [
       { hreflang: 'tr', href: '/' },
       { hreflang: 'en', href: '/en/' },

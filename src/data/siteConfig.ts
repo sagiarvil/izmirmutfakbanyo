@@ -86,6 +86,46 @@ export const siteConfig = {
       shortDesc: "Zaman ve bütçe garantili anahtar teslim prestijli mimari uygulama.",
       keywords: ["anahtar teslim tadilat izmir", "çeşme villa tadilatı", "urla taş ev renovasyonu", "lüks mimari taahhüt"],
       features: ["Sabit Maliyet & Fiyat Artış Muafiyeti Garantisi", "Gecikme Cezalı Hukuki Sözleşme", "Özel Detay İmalat & Şantiye Şefliği", "10 Yıl Bütünleşik Garanti"]
+    },
+    {
+      id: "komple-daire-tadilati",
+      slug: "izmir-komple-daire-tadilati",
+      title: "Genel Tadilat, İç Mekân Dekorasyonu & Komple Daire Yenileme",
+      navTitle: "Komple Daire Tadilatı",
+      description: "Kırım ve moloz tahliyesi, elektrik ve sıhhi tesisat, şap, alçıpan asma tavan, saten boya, 60x120 seramik, parke, lake iç kapı ve özel ölçü mobilya dahil sözleşmeli genel tadilat ve dekorasyon.",
+      shortDesc: "Elektrik-su tesisatı, parke, boya, alçı, kapı ve mobilyayla komple ev tadilatı.",
+      keywords: ["genel tadilat izmir", "iç mekan dekorasyon izmir", "komple daire tadilatı", "ev tadilatı izmir", "dekorasyon firmaları izmir"],
+      features: ["Tek Muhatap Mimari Şantiye Şefliği", "20–30 İş Günü Standart 3+1 Daire Teslimi", "Günlük Fotoğraflı/Videolu Şantiye Takibi", "Gecikme Cezalı ve Sabit Bütçeli Sözleşme"]
+    },
+    {
+      id: "cam-balkon",
+      slug: "izmir-cam-balkon-sistemleri",
+      title: "Isıcamlı Katlanır, Sürme & Giyotin Cam Balkon Sistemleri",
+      navTitle: "Cam Balkon",
+      description: "Şişecam Konfor ısıcamlı katlanır, eşiksiz sürgülü, motorlu giyotin cam balkon, kış bahçesi, biyoklimatik pergola ve plise perde sistemleri.",
+      shortDesc: "Isıcamlı katlanır, sürme, giyotin cam balkon ve kış bahçesi.",
+      keywords: ["cam balkon izmir", "ısıcamlı cam balkon", "kış bahçesi izmir", "giyotin cam balkon", "pergola sistemleri"],
+      features: ["Şişecam Konfor 4+16+4 / 4+12+4 Isıcam Üniteleri", "EPDM Conta ve Eğimli Su Tahliye Kanalı", "7–10 İş Günü İmalat ve 1 Günde Montaj", "İzmir İçi 24 Saatte Lazerli Keşif"]
+    },
+    {
+      id: "projelendirme",
+      slug: "projelendirme",
+      title: "Ticari Mekân Tadilatı, İç Dekorasyon & Fit-Out (B2B)",
+      navTitle: "Ticari Projelendirme",
+      description: "Ofis, hukuk bürosu, klinik (diş/veteriner), kuyumcu, optik, perakende mağaza, kafe, restoran, butik otel ve banka şubeleri için 3D mimari projelendirme, özel ahşap imalat ve anahtar teslim fit-out.",
+      shortDesc: "Ofis, klinik, mağaza ve kafe-restoran için anahtar teslim fit-out.",
+      keywords: ["ticari mekan tadilatı izmir", "ofis dekorasyonu izmir", "mağaza fit-out", "klinik mimarisi", "kafe restoran tadilatı"],
+      features: ["Kurumsal B2B Proje Hattı (+90 544 634 83 44)", "3D Mimari Modelleme & Özel CNC İmalat", "Sıkı Teslim Takvimli Şantiye Yönetimi", "Yurtdışı Ticari Proje ve İhracat İmalatı"]
+    },
+    {
+      id: "tamir-servis",
+      slug: "buca-mutfak-banyo-mobilya-servisi",
+      title: "Randevulu Mutfak, Banyo & Mobilya Tamir ve Montaj Servisi",
+      navTitle: "Tamir & Servis",
+      description: "Kapak sarkması, menteşe tamiri, çekmece rayı/fren değişimi, kapak yenileme ve showroomdan montajlı hazır dolap teslimatı.",
+      shortDesc: "WhatsApp fotoğrafıyla ön fiyatlı tamir, bakım ve montaj servisi.",
+      keywords: ["mutfak dolabı tamiri buca", "çekmece ray değişimi izmir", "kapak yenileme", "mobilya montaj servisi"],
+      features: ["Ekip Çıkmadan WhatsApp Fotoğrafıyla Net Kapsam", "Yerinde Tamir & Kapıda Ödeme", "Özel Ölçü Atölye Kapak Yenileme", "Showroomdan Montajlı Hazır Ürün"]
     }
   ]
 };

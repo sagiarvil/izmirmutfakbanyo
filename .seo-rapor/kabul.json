@@ -1,7 +1,7 @@
 {
   "contract": "SEO_AEO_GEO_v2.0_2026-12-07",
-  "run_id": "d582db92332e",
-  "utc": "2026-12-17T18:38:42+00:00",
+  "run_id": "57b50b716480",
+  "utc": "2026-12-24T19:47:40+00:00",
   "mode": "preview",
   "canonical_origin": "https://yesilaymutfak.com",
   "outcome": "TEST_VERIFIED",
@@ -28,7 +28,7 @@
     },
     "browser": {
       "status": "GEÇTİ",
-      "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-mac-arm64/chrome-headless-shell",
+      "engine": "/Users/macair1/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell",
       "tested_count": 39,
       "e2e_flows": {
         "home_whatsapp_cta": {

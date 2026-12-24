@@ -1,16 +1,15 @@
 ---
 ---
 
-<!-- Başa Dön / Yukarı Çık Butonu (Tüm Sayfalar İçin) -->
-<button 
-  type="button" 
-  id="btnScrollToTop" 
-  class="fixed bottom-36 xl:bottom-24 right-5 sm:right-6 z-40 w-10 h-10 sm:w-11 sm:h-11 bg-stone-900/90 hover:bg-stone-950 text-white rounded-full shadow-xl border border-stone-700/80 flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-300 backdrop-blur-xs cursor-pointer group"
+<button
+  type="button"
+  id="btnScrollToTop"
+  class="p-scroll-top"
   aria-label="Sayfanın Başına Çık"
   title="Sayfa Başına Çık"
 >
-  <svg class="w-5 h-5 text-stone-200 group-hover:text-[#F9C349] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"></path>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7" />
   </svg>
 </button>
 
@@ -18,25 +17,9 @@
   document.addEventListener("DOMContentLoaded", () => {
     const btn = document.getElementById("btnScrollToTop");
     if (!btn) return;
-
-    function checkScroll() {
-      if (window.scrollY > 280) {
-        btn.classList.remove("opacity-0", "pointer-events-none", "translate-y-3");
-        btn.classList.add("opacity-100", "pointer-events-auto", "translate-y-0");
-      } else {
-        btn.classList.remove("opacity-100", "pointer-events-auto", "translate-y-0");
-        btn.classList.add("opacity-0", "pointer-events-none", "translate-y-3");
-      }
-    }
-
-    window.addEventListener("scroll", checkScroll, { passive: true });
-    checkScroll();
-
-    btn.addEventListener("click", () => {
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-      });
-    });
+    const sync = () => btn.classList.toggle("is-visible", window.scrollY > 360);
+    window.addEventListener("scroll", sync, { passive: true });
+    sync();
+    btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   });
 </script>

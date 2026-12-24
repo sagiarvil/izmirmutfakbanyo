@@ -98,6 +98,11 @@ if (!noindex) {
 const resolvedLang = registeredPage?.lang || lang || "tr";
 const resolvedAlternates = registeredPage?.alternates || alternates || [];
 const ogLocale = resolvedLang === "en" ? "en_US" : "tr_TR";
+const ogLocaleAlternate = resolvedLang === "en"
+  ? "tr_TR"
+  : resolvedAlternates.some((a) => a.hreflang === "en")
+    ? "en_US"
+    : "";
 const mdAlternateUrl = `${siteUrl}${normalizedRoute === "/" ? "/index.md" : `${normalizedRoute}index.md`}`;
 const preloadHref = heroPreload || resolvedImageRel;
 ---
@@ -126,6 +131,7 @@ const preloadHref = heroPreload || resolvedImageRel;
 <meta property="og:description" content={resolvedDescription} />
 <meta property="og:image" content={imageUrl} />
 <meta property="og:locale" content={ogLocale} />
+{ogLocaleAlternate && <meta property="og:locale:alternate" content={ogLocaleAlternate} />}
 <meta property="og:site_name" content="Yeşilay Mutfak" />
 
 <!-- Twitter Card -->
@@ -137,6 +143,6 @@ const preloadHref = heroPreload || resolvedImageRel;
 
 <!-- Yerel Konum Sinyalleri -->
 <meta name="geo.region" content="TR-35" />
-<meta name="geo.placename" content="Buca, İzmir" />
+<meta name="geo.placename" content="Buca, İzmir, Türkiye" />
 <meta name="geo.position" content={`${siteConfig.geo.latitude};${siteConfig.geo.longitude}`} />
 <meta name="ICBM" content={`${siteConfig.geo.latitude}, ${siteConfig.geo.longitude}`} />

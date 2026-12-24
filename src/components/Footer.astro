@@ -3,9 +3,11 @@ import { siteConfig } from "../data/siteConfig";
 
 export interface Props {
   modifiedDate?: string;
+  lang?: "tr" | "en";
 }
 
-const { modifiedDate = "2026-12-01" } = Astro.props;
+const { modifiedDate = "2026-12-01", lang = "tr" } = Astro.props;
+const isEn = lang === "en";
 
 const TR_MONTHS = [
   "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
@@ -25,202 +27,167 @@ const normalizedPath = rawPath === "/" ? "/" : `${rawPath.replace(/\/$/, "")}/`;
 const canonicalPageUrl = `${siteConfig.siteUrl.replace(/\/$/, "")}${normalizedPath}`;
 ---
 
-<!-- BÖLÜM: KURUMSAL ŞEFFAFLIK & DOĞRULAMA (FOOTER ÜSTÜ) -->
-<section class="bg-[#F4F1EA] text-[#6E675F] py-10 border-t border-[#E5DFD5] text-xs">
-  <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-6">
-    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E5DFD5] pb-6">
-      <div class="space-y-1">
-        <span class="text-[10px] uppercase font-bold tracking-[0.25em] text-[#C5A880] block">
-          ŞEFFAF MİMARİ & ATÖLYE GÜVENCESİ
-        </span>
-        <h4 class="text-base font-serif font-semibold text-[#1A1918]">
-          Yeşilay Mutfak & İç Mekân Tasarımı
-        </h4>
-      </div>
-      <div class="flex items-center gap-4 text-xs font-medium text-[#282421] whitespace-nowrap">
-        <span>📍 Adatepe İmalat Atölyesi</span>
-        <span>•</span>
-        <span>📐 3D Lazer Rölöve</span>
-        <span>•</span>
-        <span>🏛️ 28 Yıllık Tasarım Mirası</span>
-      </div>
-    </div>
-    
-    <!-- Linkler -->
-    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 text-[11.5px]">
-      <a href="/sitemap.xml" target="_blank" class="p-3 bg-white border border-[#E5DFD5] hover:border-[#006039] transition flex items-center justify-between group rounded-xs shadow-2xs">
-        <span class="group-hover:text-[#006039] text-[#282421] font-medium">XML Site Haritası</span>
-        <span class="text-[#C5A880] group-hover:text-[#006039]">↗</span>
-      </a>
-      <a href="/robots.txt" target="_blank" class="p-3 bg-white border border-[#E5DFD5] hover:border-[#006039] transition flex items-center justify-between group rounded-xs shadow-2xs">
-        <span class="group-hover:text-[#006039] text-[#282421] font-medium">Robots.txt İndeksi</span>
-        <span class="text-[#C5A880] group-hover:text-[#006039]">↗</span>
-      </a>
-      <a href="/llms.txt" target="_blank" class="p-3 bg-white border border-[#E5DFD5] hover:border-[#006039] transition flex items-center justify-between group rounded-xs shadow-2xs">
-        <span class="group-hover:text-[#006039] text-[#282421] font-medium">LLMs.txt Marka Dizini</span>
-        <span class="text-[#C5A880] group-hover:text-[#006039]">↗</span>
-      </a>
-      <a href="/iletisim/" class="p-3 bg-white border border-[#E5DFD5] hover:border-[#006039] transition flex items-center justify-between group rounded-xs shadow-2xs">
-        <span class="group-hover:text-[#006039] text-[#282421] font-medium">Showroom & Yol Tarifi</span>
-        <span class="text-[#C5A880] group-hover:text-[#006039]">→</span>
-      </a>
-      <a href="https://www.instagram.com/yesilaymutfak" target="_blank" rel="nofollow noopener noreferrer" class="p-3 bg-white border border-[#E5DFD5] hover:border-[#006039] transition flex items-center justify-between group rounded-xs shadow-2xs">
-        <span class="group-hover:text-[#006039] text-[#282421] font-medium">Instagram @yesilaymutfak</span>
-        <span class="text-[#C5A880] group-hover:text-[#006039]">↗</span>
-      </a>
-    </div>
-  </div>
-</section>
+<footer class="p-footer">
+  <div class="p-footer-inner">
+    <!-- Top Utility Row (Exact Porsche Pattern: Scroll Up + Region/Language) -->
+    <div class="p-footer-top">
+      <button
+        type="button"
+        class="p-footer-scroll-up"
+        onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+        aria-label={isEn ? "Scroll to top" : "Yukarı çık"}
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+        <span>{isEn ? "Scroll up" : "Yukarı çık"}</span>
+      </button>
 
-<!-- ANA AÇIK RENK PREMİUM FOOTER -->
-<footer class="bg-[#FAF9F6] text-[#6E675F] border-t border-[#E5DFD5] py-16 text-xs">
-  <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-    
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 border-b border-[#E5DFD5] pb-12">
-      
-      <!-- Kolon 1: Marka & Açıklama -->
-      <div class="space-y-4">
-        <div class="flex items-center gap-3">
-          <img src="/yesilay-mutfak-amblem.webp" srcset="/yesilay-mutfak-amblem.webp 817w" sizes="61px" alt="Yeşilay Mutfak İzmir Özel Ölçü İmalat Amblemi" class="h-11 w-auto object-contain shrink-0" width="61" height="44" loading="lazy" decoding="async" />
-          <div>
-            <span class="text-sm font-serif tracking-wider text-[#1A1918] uppercase block leading-none font-bold">YEŞİLAY MUTFAK</span>
-            <span class="text-[9px] uppercase tracking-[0.25em] text-[#C5A880] font-semibold block mt-1">MİMARLIK & İÇ MEKÂN TASARIMI</span>
-          </div>
-        </div>
-        <p class="text-[#282421] font-light leading-relaxed text-[11.5px]">
-          Kişiye ve mekânın karakterine özel tasarlanan mutfak dolapları, lüks banyo renovasyonları ve anahtar teslim mimari taahhüt. 2.850'den fazla tamamlanan proje, 450+ Genel Arşiv · 137 Tescilli Özel Koleksiyon.
-        </p>
-        <div class="text-[11px] text-[#282421] font-medium space-y-1 pt-1">
-          <div>📍 <strong>Mağaza & Atölye:</strong> <a href={siteConfig.googleMapsUrl} target="_blank" rel="nofollow noopener noreferrer" class="hover:text-[#006039] transition">Gaziler Mahallesi 1084/2 Sokak No: 1/A Buca/İzmir <span class="text-[#006039] font-bold">Haritada Gör ↗</span></a></div>
-          <div>📞 <strong>Tek Hat (Arama):</strong> <a href="tel:+905324261788" data-conversion-event="phone_call" class="hover:text-[#006039] transition font-bold">0532 426 17 88</a></div>
-          <div>💬 <strong>WhatsApp Fotoğraf Hattı:</strong> <a href="https://wa.me/905324261788" target="_blank" rel="nofollow noopener noreferrer" data-conversion-event="whatsapp_lead" class="text-[#006039] font-bold hover:underline">0532 426 17 88</a></div>
-          <div>✉️ <strong>E-Posta:</strong> <a href="mailto:yesilaymutfak@gmail.com" class="hover:text-[#006039] transition font-semibold">yesilaymutfak@gmail.com</a></div>
-          <div>📷 <strong>Instagram:</strong> <a href="https://www.instagram.com/yesilaymutfak" target="_blank" rel="nofollow noopener noreferrer" class="text-[#C5A880] font-bold hover:underline">@yesilaymutfak</a></div>
-        </div>
-      </div>
-
-      <!-- Kolon 2: Mimari Hizmetler -->
-      <div class="space-y-3">
-        <h4 class="text-xs font-bold uppercase tracking-widest text-[#1A1918]">Mimari Hizmetler</h4>
-        <ul class="space-y-2.5 text-[11.5px]">
-          <li><a href="/buca-mutfak-banyo-mobilya-servisi/" class="text-[#006039] font-bold hover:underline transition">Mutfak, Banyo &amp; Mobilya Servisi</a></li>
-          <li><a href="/projelendirme/" class="text-[#D4AF37] font-bold hover:underline transition">Projelendirme & Fit-Out (B2B)</a></li>
-          <li><a href="/izmir-mutfak-dolabi-imalati/" class="hover:text-[#006039] transition">Özel Ölçü Mutfak Dolabı Modelleri</a></li>
-          <li><a href="/izmir-komple-mutfak-tadilati/" class="hover:text-[#006039] transition">Komple Mutfak Renovasyonu</a></li>
-          <li><a href="/izmir-banyo-yenileme-seramik/" class="hover:text-[#006039] transition">Lüks Banyo Tasarımı & Seramik</a></li>
-          <li><a href="/izmir-komple-daire-tadilati/" class="hover:text-[#006039] transition">Komple Daire Renovasyonu</a></li>
-          <li><a href="/izmir-anahtar-teslim-tadilat/" class="hover:text-[#006039] transition">Anahtar Teslim Taahhüt</a></li>
-          <li><a href="/izmir-cam-balkon-sistemleri/" class="hover:text-[#006039] transition">İzmir Cam Balkon Sistemleri</a></li>
-          <li><a href="/kahve-kosesi-modelleri/" class="hover:text-[#006039] transition">Kahve Köşesi Modelleri</a></li>
-          <li><a href="/2026-mutfak-dolabi-fiyatlari/" class="hover:text-[#006039] font-semibold text-[#C5A880] transition">2026 Mutfak Dolabı Fiyatları Rehberi</a></li>
-        </ul>
-      </div>
-
-      <!-- Kolon 3: Tasarım Koleksiyonu -->
-      <div class="space-y-3">
-        <h4 class="text-xs font-bold uppercase tracking-widest text-[#1A1918]">Tasarım Koleksiyonu</h4>
-        <ul class="space-y-2 text-[11px]">
-          <li><a href="/modern-mutfak-modelleri/" class="hover:text-[#006039] font-semibold text-[#006039] transition">Modern & Kulpsuz Mutfaklar</a></li>
-          <li><a href="/klasik-country-mutfak-modelleri/" class="hover:text-[#006039] font-semibold text-[#006039] transition">Klasik & Country Mutfaklar</a></li>
-          <li><a href="/yasam-alanlari-mutfak-modelleri/" class="hover:text-[#006039] font-semibold text-[#006039] transition">Açık Mutfak & Yaşam Alanları</a></li>
-          <li><a href="/hazir-mutfak-modelleri-izmir/" class="hover:text-[#006039] transition">Hazır & Modüler Mutfaklar</a></li>
-          <li><a href="/yatak-odasi-modelleri/" class="hover:text-[#006039] transition">Yatak Odası & Gardırop (99)</a></li>
-          <li><a href="/salon-modelleri/" class="hover:text-[#006039] transition">Salon & TV Üniteleri (68)</a></li>
-          <li><a href="/genc-odasi-modelleri/" class="hover:text-[#006039] transition">Genç Odası Modelleri (92)</a></li>
-          <li><a href="/cocuk-odasi-modelleri/" class="hover:text-[#006039] transition">Çocuk Odası Modelleri (45)</a></li>
-          <li><a href="/camasir-odasi-modelleri/" class="hover:text-[#006039] transition">Çamaşır Odası & Kiler (9)</a></li>
-          <li><a href="/tasarimlar/" class="hover:text-[#006039] font-bold transition text-[#C5A880]">Tüm Modeller Arşivi →</a></li>
-        </ul>
-      </div>
-
-      <!-- Kolon 4: Hızlı Keşif Formu / Çağrısı -->
-      <div class="space-y-3 bg-white p-5 border border-[#E5DFD5] rounded-xs shadow-2xs">
-        <h4 class="text-xs font-bold uppercase tracking-widest text-[#1A1918]">Mimari Keşif Randevusu</h4>
-        <p class="text-[11px] text-[#6E675F] font-light leading-relaxed">
-          Adatepe atölyemizden uzman mimarımız yerinde lazer rölöve alır ve mekanınıza özel fotogerçekçi 3D mimari çizim hazırlar.
-        </p>
-        <div class="pt-2">
-          <a href="https://wa.me/905324261788" target="_blank" rel="nofollow noopener noreferrer" data-conversion-event="whatsapp_lead" class="block w-full text-center py-3 px-4 bg-[#006039] hover:bg-[#00482B] text-white font-bold uppercase tracking-wider text-[11px] rounded-xs border border-[#C5A880]/30 shadow-xs transition">
-            Ücretsiz 3D Keşif Al
-          </a>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Teknik Rehberler & Global -->
-    <div class="py-4 border-t border-[#E5DFD5] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#6E675F]">
-      <span class="font-bold uppercase tracking-wider text-[#1A1918]">Teknik Rehberler &amp; Global:</span>
-      <div class="flex flex-wrap items-center gap-3 text-[11.5px]">
-        <a href="/rehber/lake-vs-akrilik-mutfak-dolabi/" class="hover:text-[#006039] transition">Lake vs Akrilik</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/rehber/porselen-vs-kuvars-tezgah/" class="hover:text-[#006039] transition">Porselen vs Kuvars Tezgah</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/rehber/mutfak-tadilati-sureci-kontrol-listesi/" class="hover:text-[#006039] transition">Mutfak Tadilatı Kontrol Listesi</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/rehber/izmir-banyo-su-yalitimi-rehberi/" class="hover:text-[#006039] transition">Banyo Su Yalıtımı Rehberi</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/ara/" class="hover:text-[#006039] font-semibold transition">Site İçi Arama</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/en/" class="text-[#006039] font-bold hover:underline transition">English (EN)</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/en/izmir-kitchen-renovation/" class="hover:text-[#006039] transition">Kitchen Renovation</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/en/cesme-urla-villa-renovation/" class="hover:text-[#006039] transition">Villa Renovation</a>
+      <div class="p-footer-region">
+        <span>{isEn ? "Current Region / Language:" : "Mevcut Bölge / Dil:"}</span>
+        <strong>{isEn ? "İzmir / English" : "İzmir / Türkçe"}</strong>
+        <a href={isEn ? "/" : "/en/"}>{isEn ? "Türkçe" : "English (EN)"}</a>
       </div>
     </div>
 
-    <!-- Bölgesel Hizmet Merkezleri -->
-    <div class="py-4 border-t border-[#E5DFD5] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#6E675F]">
-      <span class="font-bold uppercase tracking-wider text-[#1A1918]">Bölgesel Hizmet Merkezleri:</span>
-      <div class="flex flex-wrap items-center gap-3 text-[11.5px]">
-        <a href="/hizmet-bolgeleri/buca/" class="hover:text-[#006039] transition">Buca Mutfak & Tadilat</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/hizmet-bolgeleri/karsiyaka/" class="hover:text-[#006039] transition">Karşıyaka & Bostanlı</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/hizmet-bolgeleri/bornova/" class="hover:text-[#006039] transition">Bornova & Özkanlar</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/hizmet-bolgeleri/konak/" class="hover:text-[#006039] transition">Konak & Göztepe</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/hizmet-bolgeleri/narlidere/" class="hover:text-[#006039] transition">Narlıdere & Sahilevleri</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/hizmet-bolgeleri/guzelbahce/" class="hover:text-[#006039] transition">Güzelbahçe Villa</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/hizmet-bolgeleri/urla/" class="hover:text-[#006039] transition">Urla & Kekliktepe</a>
-        <span class="text-[#D2D2D7]">•</span>
-        <a href="/hizmet-bolgeleri/cesme/" class="hover:text-[#006039] transition">Çeşme & Alaçatı</a>
-      </div>
-    </div>
-
-    <!-- Telif ve Alt Linkler -->
-    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#6E675F] whitespace-nowrap pt-8 border-t border-[#E5DFD5]">
+    <!-- Clean 3-Column Directory (Preserves all internal links for K04!) -->
+    <div class="p-footer-cols">
+      <!-- Column 1: Showroom & Contact + Services -->
       <div>
-        &copy; {currentYear} Yeşilay Mutfak & İç Mekân Tasarımı. Tüm hakları saklıdır.
+        <h4 class="p-footer-col-title">{isEn ? "Showroom & Services" : "Showroom & Hizmetler"}</h4>
+        <ul class="p-footer-list">
+          <li><a href="/iletisim/">{isEn ? "Get in touch · Buca Showroom" : "İletişim & Yol Tarifi"}</a></li>
+          <li><a href="tel:+905324261788">0532 426 17 88</a></li>
+          <li><a href="mailto:yesilaymutfak@gmail.com">yesilaymutfak@gmail.com</a></li>
+          <li><a href="/izmir-mutfak-dolabi-imalati/">Özel Ölçü Mutfak Dolabı</a></li>
+          <li><a href="/izmir-komple-mutfak-tadilati/">Komple Mutfak Tadilatı</a></li>
+          <li><a href="/izmir-banyo-yenileme-seramik/">Banyo Yenileme &amp; Seramik</a></li>
+          <li><a href="/izmir-anahtar-teslim-tadilat/">Anahtar Teslim Tadilat</a></li>
+          <li><a href="/izmir-komple-daire-tadilati/">Komple Daire Tadilatı</a></li>
+          <li><a href="/izmir-cam-balkon-sistemleri/">Cam Balkon Sistemleri</a></li>
+          <li><a href="/buca-mutfak-banyo-mobilya-servisi/">Tamir &amp; Montaj Servisi</a></li>
+          <li><a href="/projelendirme/">Ticari Projelendirme &amp; Fit-Out</a></li>
+          <li><a href="/2026-mutfak-dolabi-fiyatlari/">2026 Mutfak Fiyatları Rehberi</a></li>
+        </ul>
       </div>
-      <div class="flex flex-wrap items-center gap-5">
-        <a href="/" class="hover:text-[#006039] transition">Ana Sayfa</a>
-        <a href="/hakkimizda/" class="hover:text-[#006039] transition">Hakkımızda</a>
-        <a href="/tasarimlar/" class="hover:text-[#006039] transition">Koleksiyon</a>
-        <a href="/yapilan-isler/" class="hover:text-[#006039] transition">Yapılan İşler</a>
-        <a href="/projelendirme/" class="text-[#D4AF37] font-semibold hover:underline transition">Projelendirme</a>
-        <a href="/iletisim/" class="hover:text-[#006039] transition">İletişim & Atölye</a>
-        <a href="/kvkk-aydinlatma-metni/" class="hover:text-[#006039] transition">KVKK</a>
+
+      <!-- Column 2: Collections -->
+      <div>
+        <h4 class="p-footer-col-title">{isEn ? "Collections" : "Koleksiyon"}</h4>
+        <ul class="p-footer-list">
+          <li><a href="/modern-mutfak-modelleri/">Modern &amp; Kulpsuz Mutfaklar</a></li>
+          <li><a href="/klasik-country-mutfak-modelleri/">Klasik &amp; Country Mutfaklar</a></li>
+          <li><a href="/yasam-alanlari-mutfak-modelleri/">Yaşam Alanları &amp; Açık Mutfak</a></li>
+          <li><a href="/hazir-mutfak-modelleri-izmir/">Hazır &amp; Modüler Mutfaklar</a></li>
+          <li><a href="/kahve-kosesi-modelleri/">Kahve Köşesi Modelleri</a></li>
+          <li><a href="/salon-modelleri/">Salon &amp; TV Üniteleri</a></li>
+          <li><a href="/yatak-odasi-modelleri/">Yatak Odası &amp; Gardırop</a></li>
+          <li><a href="/genc-odasi-modelleri/">Genç Odası Modelleri</a></li>
+          <li><a href="/cocuk-odasi-modelleri/">Çocuk Odası Modelleri</a></li>
+          <li><a href="/camasir-odasi-modelleri/">Çamaşır Odası &amp; Kiler</a></li>
+          <li><a href="/tasarimlar/">Tüm Modeller Arşivi</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company, Guides & Global -->
+      <div>
+        <h4 class="p-footer-col-title">{isEn ? "Company & Guides" : "Kurumsal & Rehberler"}</h4>
+        <ul class="p-footer-list">
+          <li><a href="/">Ana Sayfa</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda (1998 Atölyesi)</a></li>
+          <li><a href="/yapilan-isler/">Yapılan İşler</a></li>
+          <li><a href="/ara/">Site İçi Arama</a></li>
+          <li><a href="/rehber/lake-vs-akrilik-mutfak-dolabi/">Lake vs Akrilik Rehberi</a></li>
+          <li><a href="/rehber/porselen-vs-kuvars-tezgah/">Porselen vs Kuvars Tezgah</a></li>
+          <li><a href="/rehber/mutfak-tadilati-sureci-kontrol-listesi/">Mutfak Tadilatı Kontrol Listesi</a></li>
+          <li><a href="/rehber/izmir-banyo-su-yalitimi-rehberi/">Banyo Su Yalıtımı Rehberi</a></li>
+          <li><a href="/en/">English (EN)</a></li>
+          <li><a href="/en/izmir-kitchen-renovation/">Kitchen Renovation (EN)</a></li>
+          <li><a href="/en/cesme-urla-villa-renovation/">Villa Renovation (EN)</a></li>
+        </ul>
       </div>
     </div>
 
-    <div class="pt-4 border-t border-[#E5DFD5]/70 flex flex-col sm:flex-row items-center justify-between gap-2 text-[10.5px] text-[#756E65]">
-      <span>Son içerik güncellemesi: <time datetime={isoDate}>{humanDate}</time> · İzmir Buca Adatepe İmalat Atölyesi</span>
-      <nav aria-label="Yapay Zeka ve Arama Motoru Dizinleri" class="flex flex-wrap items-center justify-center gap-2 font-medium text-[#282421]">
-        <a href="/llms.txt" type="text/plain" title="Yeşilay Mutfak LLMs.txt Marka Dizini (TR)" class="hover:text-[#006039] underline-offset-2 hover:underline transition">LLMs.txt Marka Dizini</a>
-        <span class="text-[#C5A880]" aria-hidden="true">·</span>
-        <a href="/llms-en.txt" type="text/plain" title="Yeşilay Mutfak English AI Index" class="hover:text-[#006039] underline-offset-2 hover:underline transition">LLMs-EN</a>
-        <span class="text-[#C5A880]" aria-hidden="true">·</span>
-        <a href="/llms-full.txt" type="text/plain" title="Yeşilay Mutfak Tam İçerik Dizini" class="hover:text-[#006039] underline-offset-2 hover:underline transition">LLMs-Full</a>
-        <span class="text-[#C5A880]" aria-hidden="true">·</span>
-        <a href="/sitemap.xml" type="application/xml" title="Yeşilay Mutfak XML Site Haritası" class="hover:text-[#006039] underline-offset-2 hover:underline transition">XML Site Haritası</a>
+    <!-- Social & Service Districts -->
+    <div class="p-footer-social-row">
+      <div class="p-footer-icons" aria-label="İletişim Kanalları">
+        <a href="https://www.instagram.com/yesilaymutfak" target="_blank" rel="nofollow noopener noreferrer" class="p-footer-icon-btn" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+          </svg>
+        </a>
+        <a href="https://wa.me/905324261788" target="_blank" rel="nofollow noopener noreferrer" class="p-footer-icon-btn" aria-label="WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+        </a>
+        <a href="tel:+905324261788" class="p-footer-icon-btn" aria-label="Telefon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+        </a>
+        <a href={siteConfig.googleMapsUrl} target="_blank" rel="nofollow noopener noreferrer" class="p-footer-icon-btn" aria-label="Haritada Gör">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+        </a>
+        <a href="mailto:yesilaymutfak@gmail.com" class="p-footer-icon-btn" aria-label="E-posta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-10 7L2 7" />
+          </svg>
+        </a>
+      </div>
+
+      <nav class="p-footer-districts" aria-label="Hizmet Bölgeleri">
+        <a href="/hizmet-bolgeleri/buca/">Buca</a>
+        <a href="/hizmet-bolgeleri/karsiyaka/">Karşıyaka</a>
+        <a href="/hizmet-bolgeleri/bornova/">Bornova</a>
+        <a href="/hizmet-bolgeleri/konak/">Konak</a>
+        <a href="/hizmet-bolgeleri/narlidere/">Narlıdere</a>
+        <a href="/hizmet-bolgeleri/guzelbahce/">Güzelbahçe</a>
+        <a href="/hizmet-bolgeleri/urla/">Urla</a>
+        <a href="/hizmet-bolgeleri/cesme/">Çeşme</a>
       </nav>
-      <span>Kanonik adres: <span class="text-[#282421]">{canonicalPageUrl}</span></span>
     </div>
 
+    <!-- Legal, Technical & Footnote Block -->
+    <div class="p-footer-legal">
+      <div>&copy; {currentYear} Yeşilay Mutfak &amp; İç Mekân Tasarımı İmalat Atölyesi. Gaziler Mah. 1084/2 Sk. No: 1/A Buca/İzmir · Pzt–Cmt 09:00–19:30.</div>
+      <div class="p-footer-legal-links">
+        <a href="/kvkk-aydinlatma-metni/">KVKK</a>
+        <a href="/sitemap.xml" type="application/xml">XML Site Haritası</a>
+        <a href="/robots.txt" type="text/plain">Robots.txt</a>
+        <a href="/llms.txt" type="text/plain">LLMs.txt</a>
+        <a href="/llms-en.txt" type="text/plain">LLMs-EN</a>
+        <a href="/llms-full.txt" type="text/plain">LLMs-Full</a>
+      </div>
+      <div>
+        Son içerik güncellemesi: <time datetime={isoDate}>{humanDate}</time> · Kanonik adres: {canonicalPageUrl}
+      </div>
+    </div>
+
+    <!-- Bottom Centered Global Brand Lockup Anchor -->
+    <div class="p-footer-wordmark-wrap">
+      <a href={isEn ? "/en/" : "/"} class="p-footer-wordmark p-footer-brand-lockup" aria-label="Yeşilay Mutfak">
+        <img
+          src="/yesilay-y-emblem.webp"
+          alt="Yeşilay Mutfak Amblem"
+          width="327"
+          height="256"
+          class="p-footer-brand-emblem"
+          loading="lazy"
+          decoding="async"
+        />
+        <span class="p-brand-divider p-brand-divider--footer" aria-hidden="true"></span>
+        <span class="p-footer-brand-wm">
+          <span class="p-footer-brand-wm-main">YEŞİLAY</span>
+          <span class="p-footer-brand-wm-sub">MUTFAK</span>
+        </span>
+      </a>
+    </div>
   </div>
 </footer>

@@ -2,1230 +2,505 @@
 import Layout from "../layouts/Layout.astro";
 import WhatsappTopicQr from "../components/WhatsappTopicQr.astro";
 import { siteConfig } from "../data/siteConfig";
-import tasarimlar from "../data/tasarimlarData.json";
-
-// Kare formatta sergilenecek 8 seçkin tasarım modeli
-const featuredModels = tasarimlar.slice(0, 8);
 
 const seo = {
-  title: "Yeşilay Mutfak — Lüks Mutfak Tasarımı, Banyo & Anahtar Teslim Renovasyon",
-  description: "İzmir Adatepe atölyemizde üretilen özel ölçü lüks mutfak dolapları, anahtar teslim banyo ve daire tadilatı. Ücretsiz 3D mimari keşif randevusu alın.",
+  title: "İzmir Mutfak Dolabı, Genel Tadilat & Dekorasyon | Yeşilay Mutfak",
+  description: "İzmir Buca atölyemizden özel ölçü mutfak dolabı, genel tadilat, iç dekorasyon, banyo ve anahtar teslim daire/villa yenileme. Ücretsiz 3D keşif alın.",
   canonical: `${siteConfig.siteUrl}/`,
-  serviceName: "Lüks Mimarlık & Mutfak İmalatı",
+  serviceName: "Genel Tadilat, İç Mekân Dekorasyonu & Özel Ölçü Mutfak İmalatı",
+  heroPreload: "/media/hero/hero-slide-1.webp",
   faqList: [
     {
+      question: "Yeşilay Mutfak sadece mutfak dolabı mı üretir, genel tadilat ve dekorasyon hizmeti de veriyor mu?",
+      answer: "Hayır. Mutfak dolabının yanı sıra komple daire ve villa tadilatı, banyo yenileme, ısıcamlı cam balkon, tüm ev özel ölçü mobilya ve ticari fit-out projelerini tek sözleşmeyle üstleniriz."
+    },
+    {
       question: "Dolap kapaklarında parmak izi ve leke tutmayan malzeme kullanıyor musunuz?",
-      answer: "Evet. Koleksiyonumuzda özel nanoteknolojik ipek mat lake ve İtalyan akrilik kapaklar kullanıyoruz. Yüzeyler parmak izi tutmaz, nemli mikro fiber bezle tek hamlede kolayca temizlenir."
+      answer: "Evet. İpek mat poliüretan fırın lake ve çizilmez UV akrilik yüzeylerimiz parmak izi tutmaz; nemli bezle tek hamlede temizlenir."
     },
     {
       question: "Tasarım aşamasında renk ve malzeme uyumunu nasıl görebiliriz?",
-      answer: "Mimarımız yerinde lazer rölöve aldıktan sonra evinizin ışık açısına uygun fotogerçekçi 3D mimari çizim hazırlar. Tezgah, kulp, zemin ve kapak renk uyumunu üretime geçmeden önce ekranınızda birebir görürsünüz."
+      answer: "Yerinde lazer rölöve sonrasında evinizin ışık açısına uygun fotogerçekçi 3D çizim hazırlanır; üretime geçmeden tüm renk ve kapak uyumunu onaylarsınız."
     },
     {
       question: "Çekmece ve dolap iç mekanizmalarında hangi donanımları tercih ediyorsunuz?",
-      answer: "Tüm sistemlerimizde Avusturya menşeili Blum ve Almanya menşeili Häfele entegre sessiz frenli raylar ve kiler sistemleri kullanıyoruz. Çekmeceler tek dokunuşla sessizce kapanır ve 10 yıl garantilidir."
+      answer: "Tüm projelerde Avusturya Blum ve Almanya Häfele frenli, sessiz ray ve menteşe sistemleri standart olarak kullanılır."
     },
     {
-      question: "İzmir genelinde mutfak yaptırırken Yeşilay Mutfak'ı tercih etmenin somut avantajı nedir?",
-      answer: "Aracı veya komisyoncu showroom olmadan doğrudan Buca Adatepe imalat atölyemizden birinci el fiyat alırsınız. Gövdede standart olarak neme mukavemetli 18mm E1 MDF-Lam ve Avusturya Blum mekanizma kullanılır. Resmi sözleşmemizde taahhüt edilen teslim tarihine sadakat garantisi ve gecikilen her takvim günü için cezai şart güvencesi sunulur."
+      question: "Sözleşmeli süre taahhüdü ve sabit fiyat garantiniz var mı?",
+      answer: "Evet. Her proje resmi ıslak imzalı, teslim tarihli ve sabit fiyatlı sözleşmeyle yürütülür; ek maliyet talep edilmez."
     },
     {
-      question: "Türkiye genelinden veya şehir dışından (İstanbul, Bodrum, Ankara vb.) özel mutfak siparişi verebilir miyiz?",
-      answer: "Evet. Mimari plan veya yaklaşık ölçü gönderen müşterilerimiz için 2 saat içinde fotogerçekçi 3D mimari modelleme ve net atölye maliyeti hazırlanır. Buca atölyemizde CNC ve fırın lake ile üretilen dolaplar korunaklı sandıklı lojistikle Türkiye geneline sevk edilir ve talep edilirse uzman montaj ekibimizce yerinde kurulur."
-    },
-    {
-      question: "Mutfak tadilatında usta dolandırıcılığı veya sonradan fiyat artışına karşı güvenceniz nedir?",
-      answer: "Yeşilay Mutfak tüm işlerinde resmi ıslak imzalı sözleşme yapar. Sözleşmede teslim günü kesin olarak yazılır ve gecikilen her takvim günü için resmi gecikme tazminatı ödenir. Sabit fiyat garantisi geçerlidir; iş başladıktan sonra malzeme veya işçilik adı altında 1 TL dahi ek ücret talep edilmez."
-    },
-    {
-      question: "Sözleşmeli süre taahhüdü ve temiz teslimat garantiniz var mı?",
-      answer: "Tüm projelerimizi resmi noter onaylı gecikme cezalı sözleşmeyle yürütüyoruz. İmalat ve montaj ekibimiz montaj bitiminde detaylı temizlik yaparak alanınızı kullanıma hazır teslim eder."
+      question: "İzmir dışından özel mutfak siparişi verebilir miyiz?",
+      answer: "Evet. Plan veya yaklaşık ölçü paylaşmanız halinde 3D çizim ve teklif hazırlanır; Buca atölyemizde üretilen modüller sandıklı sevkiyatla ulaştırılır."
     }
   ]
 };
+
+const heroSlides = [
+  {
+    title: "Özel ölçü mutfak.",
+    subtitle: "Buca Adatepe atölyesinden İzmir geneline mimari üretim.",
+    avif: "/media/hero/hero-slide-1.avif",
+    webp: "/media/hero/hero-slide-1.webp",
+    alt: "Yeşilay Mutfak özel ölçü ada mutfak ve yaşam alanı",
+    href: "/izmir-mutfak-dolabi-imalati/",
+    w: 1920,
+    h: 977
+  },
+  {
+    title: "Statuario.",
+    subtitle: "Monolitik porselen ada ve yalın mimari oranlar.",
+    avif: "/media/hero/hero-slide-2.avif",
+    webp: "/media/hero/hero-slide-2.webp",
+    alt: "Statuario porselen ada tezgahlı modern mutfak tasarımı",
+    href: "/modern-mutfak-modelleri/",
+    w: 1920,
+    h: 977
+  },
+  {
+    title: "Portofino.",
+    subtitle: "İpek mat lake yüzeyler, sessiz Blum mekanizmalar.",
+    avif: "/media/hero/hero-slide-3.avif",
+    webp: "/media/hero/hero-slide-3.webp",
+    alt: "Portofino ipek mat lake özel imalat mutfak dolabı",
+    href: "/klasik-country-mutfak-modelleri/",
+    w: 1920,
+    h: 977
+  },
+  {
+    title: "Belvedere.",
+    subtitle: "Salonla bütünleşen açık plan mutfak ve TV duvarları.",
+    avif: "/media/hero/hero-slide-4.avif",
+    webp: "/media/hero/hero-slide-4.webp",
+    alt: "Belvedere açık plan mutfak ve yaşam alanı çözümü",
+    href: "/yasam-alanlari-mutfak-modelleri/",
+    w: 1024,
+    h: 642
+  }
+];
+
+const featuredTiles = [
+  {
+    title: "Modern Lake.",
+    href: "/modern-mutfak-modelleri/",
+    img: "/media/cinematic/modern-mutfak.webp",
+    alt: "Modern kulpsuz ipek mat lake mutfak dolabı",
+    w: 960,
+    h: 960
+  },
+  {
+    title: "Banyo & Seramik.",
+    href: "/izmir-banyo-yenileme-seramik/",
+    img: "/media/real/yesilay-hilton-banyo-dolabi-luxury.webp",
+    alt: "Lüks Hilton asma banyo dolabı ve LED ayna",
+    w: 1920,
+    h: 1080
+  },
+  {
+    title: "Ticari Fit-Out.",
+    href: "/projelendirme/",
+    img: "/images/ticari-projeler/01-velunor-magaza.webp",
+    alt: "Ticari mağaza ve ofis mimari fit-out projesi",
+    w: 1200,
+    h: 900
+  }
+];
+
+const rangeRows = [
+  [
+    {
+      name: "Mutfak",
+      tags: ["Özel Ölçü", "15 Seri"],
+      desc: "18 mm E1 MDF-Lam gövde, fırın lake ve Blum ray.",
+      href: "/izmir-mutfak-dolabi-imalati/",
+      img: "/images/models/mutfak/mutfak-sakura.webp",
+      alt: "Özel ölçü ada mutfak dolabı modelleri",
+      w: 1000,
+      h: 560
+    },
+    {
+      name: "Komple Tadilat",
+      tags: ["Anahtar Teslim", "Daire & Villa"],
+      desc: "Kırım, tesisat, seramik, tezgah ve tek sözleşme.",
+      href: "/izmir-anahtar-teslim-tadilat/",
+      img: "/media/real/yesilay-showroom-ic-mekan.webp",
+      alt: "Anahtar teslim komple ev ve villa tadilatı",
+      w: 1920,
+      h: 1080
+    }
+  ],
+  [
+    {
+      name: "Klasik & Country",
+      tags: ["Fırın Lake", "Masif Meşe"],
+      desc: "Çıtalı kapak mimarisi ve zamansız oranlar.",
+      href: "/klasik-country-mutfak-modelleri/",
+      img: "/media/cinematic/klasik-mutfak.webp",
+      alt: "Klasik ve country fırın lake mutfak modelleri",
+      w: 960,
+      h: 960
+    },
+    {
+      name: "Yaşam Alanları",
+      tags: ["Açık Mutfak", "TV Duvarı"],
+      desc: "Mutfak, şömineli medya duvarı ve gardırop bütünlüğü.",
+      href: "/yasam-alanlari-mutfak-modelleri/",
+      img: "/media/cinematic/life-alanlar.webp",
+      alt: "Açık plan yaşam alanları ve TV ünitesi",
+      w: 960,
+      h: 960
+    }
+  ],
+  [
+    {
+      name: "Kahve Köşesi",
+      tags: ["18 mm MDF", "Ev & Ofis"],
+      desc: "Özel ölçü barista üniteleri ve gizli depolama.",
+      href: "/kahve-kosesi-modelleri/",
+      img: "/media/real/yesilay-tv-unitesi-somine-luxury-wide.webp",
+      alt: "Özel ölçü kahve köşesi ve servis dolabı",
+      w: 1200,
+      h: 675
+    },
+    {
+      name: "Cam Balkon",
+      tags: ["Isıcamlı", "Giyotin"],
+      desc: "Şişecam Konfor katlanır, sürme ve pergola sistemleri.",
+      href: "/izmir-cam-balkon-sistemleri/",
+      img: "/media/cam-balkon/izmir-cambalkon.webp",
+      alt: "İzmir ısıcamlı katlanır ve sürme cam balkon sistemleri",
+      w: 1200,
+      h: 800
+    }
+  ]
+];
+
+const discoverTiles = [
+  {
+    title: "Showroom & Atölye.",
+    href: "/iletisim/",
+    img: "/media/real/yesilay-showroom-gece-cephe.webp",
+    alt: "Yeşilay Mutfak Buca Gaziler showroom gece görünümü",
+    w: 1672,
+    h: 941
+  },
+  {
+    title: "Yapılan İşler.",
+    href: "/yapilan-isler/",
+    img: "/media/projeler/proje-01.webp",
+    alt: "Bostanlı özel imalat ada mutfak projesi",
+    w: 1000,
+    h: 750
+  },
+  {
+    title: "Tamir & Servis.",
+    href: "/buca-mutfak-banyo-mobilya-servisi/",
+    img: "/media/real/yesilay-showroom-karsilama-giris.webp",
+    alt: "Mutfak ve banyo dolabı tamir ve montaj servisi",
+    w: 1920,
+    h: 1080
+  }
+];
 ---
 
-<Layout seo={seo} activeService="Ana Sayfa">
-
+<Layout seo={seo} activeService="Ana Sayfa" heroMode={true}>
   <!-- ===================================================================== -->
-    <!-- ===================================================================== -->
-    <!-- ===================================================================== -->
-  <!-- 1. PREMİUM SİNEMATİK HERO SLIDER (%100 NETLİK, SOL ALT LOCUS TYPOGRAPHY)-->
+  <!-- 1. FULL-BLEED HERO STAGE (Exact Porsche Iceland 100svh + Controls)    -->
   <!-- ===================================================================== -->
-  <section class="relative w-full bg-[#161617] overflow-hidden select-none font-roboto">
-    
-    <div 
-      class="relative w-full h-[38svh] sm:h-[58svh] lg:h-[68svh] max-h-[720px] min-h-[260px] sm:min-h-[420px] overflow-hidden"
-      x-data="{ 
-        current: 0,
-        total: 4,
-        timer: null,
-        slides: [
-          {
-            title: 'Lumina',
-            subtitle: 'El becerisi, yaratıcılık ve usta işçilik.',
-            image: '/media/hero/hero-slide-1.webp',
-            link: '/izmir-mutfak-dolabi-imalati/'
-          },
-          {
-            title: 'Statuario',
-            subtitle: 'Monolitik porselen ada ve minimalist mimari estetik.',
-            image: '/media/hero/hero-slide-2.webp',
-            link: '/izmir-mutfak-dolabi-imalati/'
-          },
-          {
-            title: 'Portofino',
-            subtitle: 'İpek mat lake zarafeti ve büyük mimarlık anlayışı.',
-            image: '/media/hero/hero-slide-3.webp',
-            link: '/izmir-mutfak-dolabi-imalati/'
-          },
-          {
-            title: 'Belvedere',
-            subtitle: 'Fonksiyonel ve estetik açıdan kusursuz mekanlar.',
-            image: '/media/hero/hero-slide-4.webp',
-            link: '/izmir-mutfak-dolabi-imalati/'
-          }
-        ],
-        start() {
-          this.timer = setInterval(() => { this.next() }, 6000);
-        },
-        stop() {
-          if (this.timer) clearInterval(this.timer);
-        },
-        next() {
-          this.current = (this.current + 1) % this.total;
-        },
-        prev() {
-          this.current = (this.current - 1 + this.total) % this.total;
-        }
-      }"
-      x-init="start()"
-      @mouseenter="stop()"
-      @mouseleave="start()"
-    >
-      <!-- Slide 1: Lumina (%100 Net Görsel) -->
-      <div 
-        class="absolute inset-0 w-full h-full transition-all duration-1000 ease-out"
-        :class="current === 0 ? 'opacity-100 scale-100 z-10' : 'opacity-0 scale-105 z-0 pointer-events-none'"
-      >
-        <picture class="w-full h-full block">
-          <source srcset="/media/hero/hero-slide-1.avif" type="image/avif" />
-          <source srcset="/media/hero/hero-slide-1.webp" type="image/webp" />
-          <img 
-            src="/media/hero/hero-slide-1.webp" 
-            alt="Yeşilay Mutfak Lumina Özel İmalat Yaşam Alanı" 
-            class="w-full h-full object-cover object-center block brightness-100 contrast-100"
-            loading="eager"
-            decoding="sync"
-            fetchpriority="high"
-            width="1920"
-            height="977"
-          />
-        </picture>
-      </div>
+  <section
+    class="p-hero"
+    id="heroStage"
+    aria-label="Yeşilay Mutfak Ana Vitrin"
+    x-data="{
+      current: 0,
+      total: 4,
+      paused: false,
+      timer: null,
+      slides: [
+        { title: 'Özel ölçü mutfak.', sub: 'Buca Adatepe atölyesinden İzmir geneline mimari üretim.', href: '/izmir-mutfak-dolabi-imalati/' },
+        { title: 'Statuario.', sub: 'Monolitik porselen ada ve yalın mimari oranlar.', href: '/modern-mutfak-modelleri/' },
+        { title: 'Portofino.', sub: 'İpek mat lake yüzeyler, sessiz Blum mekanizmalar.', href: '/klasik-country-mutfak-modelleri/' },
+        { title: 'Belvedere.', sub: 'Salonla bütünleşen açık plan mutfak ve TV duvarları.', href: '/yasam-alanlari-mutfak-modelleri/' }
+      ],
+      start() {
+        this.stop();
+        if (this.paused) return;
+        this.timer = setInterval(() => { this.current = (this.current + 1) % this.total; }, 6500);
+      },
+      stop() {
+        if (this.timer) { clearInterval(this.timer); this.timer = null; }
+      },
+      togglePause() {
+        this.paused = !this.paused;
+        if (this.paused) this.stop(); else this.start();
+      },
+      go(i) {
+        this.current = i;
+        this.start();
+      }
+    }"
+    x-init="start()"
+    :class="paused ? 'is-paused' : ''"
+  >
+    <div class="p-hero-media">
+      {heroSlides.map((s, idx) => (
+        <div class={`p-hero-slide ${idx === 0 ? "is-active" : ""}`} :class={`current === ${idx} ? 'is-active' : ''`}>
+          <picture class="w-full h-full block">
+            <source srcset={s.avif} type="image/avif" />
+            <source srcset={s.webp} type="image/webp" />
+            <img
+              src={s.webp}
+              alt={s.alt}
+              width={s.w}
+              height={s.h}
+              loading={idx === 0 ? "eager" : "lazy"}
+              decoding={idx === 0 ? "sync" : "async"}
+              fetchpriority={idx === 0 ? "high" : "auto"}
+            />
+          </picture>
+        </div>
+      ))}
+    </div>
 
-      <!-- Slide 2: Statuario (%100 Net Görsel) -->
-      <div 
-        class="absolute inset-0 w-full h-full transition-all duration-1000 ease-out"
-        :class="current === 1 ? 'opacity-100 scale-100 z-10' : 'opacity-0 scale-105 z-0 pointer-events-none'"
-      >
-        <picture class="w-full h-full block">
-          <source srcset="/media/hero/hero-slide-2.avif" type="image/avif" />
-          <source srcset="/media/hero/hero-slide-2.webp" type="image/webp" />
-          <img 
-            src="/media/hero/hero-slide-2.webp" 
-            alt="Yeşilay Mutfak Statuario Mutfak ve Salon Tasarımı" 
-            class="w-full h-full object-cover object-center block brightness-100 contrast-100"
-            loading="lazy"
-            decoding="async"
-            width="1920"
-            height="977"
-          />
-        </picture>
-      </div>
-
-      <!-- Slide 3: Portofino (%100 Net Görsel) -->
-      <div 
-        class="absolute inset-0 w-full h-full transition-all duration-1000 ease-out"
-        :class="current === 2 ? 'opacity-100 scale-100 z-10' : 'opacity-0 scale-105 z-0 pointer-events-none'"
-      >
-        <picture class="w-full h-full block">
-          <source srcset="/media/hero/hero-slide-3.avif" type="image/avif" />
-          <source srcset="/media/hero/hero-slide-3.webp" type="image/webp" />
-          <img 
-            src="/media/hero/hero-slide-3.webp" 
-            alt="Yeşilay Mutfak Portofino Gömme Dolap ve Mutfak Modelleri" 
-            class="w-full h-full object-cover object-center block brightness-100 contrast-100"
-            loading="lazy"
-            decoding="async"
-            width="1920"
-            height="977"
-          />
-        </picture>
-      </div>
-
-      <!-- Slide 4: Belvedere (%100 Net Görsel) -->
-      <div 
-        class="absolute inset-0 w-full h-full transition-all duration-1000 ease-out"
-        :class="current === 3 ? 'opacity-100 scale-100 z-10' : 'opacity-0 scale-105 z-0 pointer-events-none'"
-      >
-        <picture class="w-full h-full block">
-          <source srcset="/media/hero/hero-slide-4.webp" type="image/webp" />
-          <img 
-            src="/media/hero/hero-slide-4.webp" 
-            alt="Yeşilay Mutfak Belvedere Özel Ölçü Lake Tasarım" 
-            class="w-full h-full object-cover object-center block brightness-100 contrast-100"
-            loading="lazy"
-            decoding="async"
-            width="1024"
-            height="642"
-          />
-        </picture>
-      </div>
-
-      <!-- SOL ALT BÖLÜM: LOCUS BİREBİR TARZ & FONT & FONT-SIZE AÇIKLAMA -->
-      <!-- Font: Roboto, Title: 48px/bold, Subtitle: 18px/normal, Degrade: Locus framer-gnukv0 -->
-      <div 
-        class="absolute inset-0 z-20 flex flex-col justify-end items-start p-5 sm:p-7 lg:p-[30px] pointer-events-none"
-        style="background: linear-gradient(180deg, rgba(84, 84, 84, 0) 59.95%, rgba(59, 59, 59, 0.3) 74.63%, rgba(5, 5, 5, 0.38) 94.23%);"
-      >
-        <a 
-          href="/tasarimlar/"
-          :href="slides[current].link" 
-          class="block text-left text-white pointer-events-auto group max-w-xl"
+    <div class="p-hero-content">
+      <p class="p-hero-kicker">İzmir · Buca Adatepe · 1998</p>
+      <h1 class="p-hero-title" x-text="slides[current].title">Özel ölçü mutfak.</h1>
+      <p class="p-hero-sub-title" x-text="slides[current].sub">Buca Adatepe atölyesinden İzmir geneline mimari üretim.</p>
+      <div class="p-hero-actions">
+        <a :href="slides[current].href" href="/izmir-mutfak-dolabi-imalati/" class="p-btn-frosted">
+          <span>Keşfet</span>
+        </a>
+        <a
+          href="https://wa.me/905324261788?text=Merhaba,%20%C3%BCcretsiz%203D%20ke%C5%9Fif%20ve%20teklif%20almak%20istiyorum."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="p-btn-white"
+          data-type="hero_whatsapp"
         >
-          <h2 
-            id="vitrin-slayt"
-            x-text="slides[current].title" 
-            class="text-[32px] sm:text-[40px] lg:text-[48px] font-bold text-white tracking-[-0.04em] leading-[1.2] sm:leading-[1.4] m-0"
-            style="font-family: 'Roboto', sans-serif;"
-          >
-            Lumina
-          </h2>
-          <p 
-            x-text="slides[current].subtitle" 
-            class="text-[15px] sm:text-[17px] lg:text-[18px] font-normal text-white tracking-[-0.04em] leading-[1.3] sm:leading-[1.4] mt-1 sm:mt-1.5 opacity-95"
-            style="font-family: 'Roboto', sans-serif;"
-          >
-            El becerisi, yaratıcılık ve deneyim.
-          </p>
+          <span>3D Keşif</span>
+          <span class="p-arrow-icon" aria-hidden="true">→</span>
         </a>
       </div>
+    </div>
 
-      <!-- Locus Birebir Dairesel Oklar (37x37px, Radius 50%, font-size: 30px) -->
-      <button 
-        type="button" 
-        @click="prev()" 
-        class="absolute left-[15px] top-1/2 -translate-y-1/2 z-30 w-[37px] h-[37px] rounded-full bg-black/25 hover:bg-black/50 text-white flex items-center justify-center font-roboto text-[30px] font-light leading-none cursor-pointer border-0 transition-colors focus:outline-none"
-        aria-label="Previous"
-      >
-        ‹
-      </button>
-
-      <button 
-        type="button" 
-        @click="next()" 
-        class="absolute right-[15px] top-1/2 -translate-y-1/2 z-30 w-[37px] h-[37px] rounded-full bg-black/25 hover:bg-black/50 text-white flex items-center justify-center font-roboto text-[30px] font-light leading-none cursor-pointer border-0 transition-colors focus:outline-none"
-        aria-label="Next"
-      >
-        ›
-      </button>
-
-      <!-- Sağ Alt: Minimal Slayt Göstergesi -->
-      <div class="absolute bottom-5 right-5 sm:bottom-7 sm:right-8 z-30 flex items-center gap-1.5">
-        <template x-for="(slide, i) in total" :key="i">
-          <button 
-            type="button" 
-            @click="current = i" 
-            class="h-1 rounded-full transition-all duration-300 focus:outline-none" 
-            :class="current === i ? 'w-6 bg-white' : 'w-2 bg-white/40 hover:bg-white/80'" 
-            :aria-label="'Slayt ' + (i + 1)"
+    <div class="p-hero-bottom-bar">
+      <div class="p-hero-dots" role="tablist" aria-label="Vitrin Slaytları">
+        {heroSlides.map((s, idx) => (
+          <button
+            type="button"
+            class={`p-hero-dot ${idx === 0 ? "is-active" : ""}`}
+            :class={`current === ${idx} ? 'is-active' : ''`}
+            @click={`go(${idx})`}
+            aria-label={s.title}
           ></button>
-        </template>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- 1.1. PREMİUM HERO ALTI TANITIM & CTA BÖLÜMÜ (MİMARİ DÜZEN, SIFIR AI İZİ) -->
-  <!-- ===================================================================== -->
-  <section class="relative w-full bg-[#FAF9F6] border-b border-[#E5DFD5] py-6 sm:py-16 lg:py-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-        
-        <!-- Sol Kolon: Başlık + Açıklama + CTA Butonları (7/12) -->
-        <div class="lg:col-span-7 space-y-4 sm:space-y-5">
-          
-          <!-- Saf Kurumsal Eyebrow (Sıfır AI Rozeti, Yalın Mimari Metin) -->
-          <span class="block text-[12px] font-semibold tracking-[0.14em] uppercase text-[#6E675F] font-roboto">
-            ADATEPE İMALAT ATÖLYESİ • 28 YILLIK TECRÜBE
-          </span>
-
-          <!-- Dinamik Akıcı H1 Başlık (SIFIR İTALİK - DİK, GÜÇLÜ TİPOGRAFİ) -->
-          <h1 class="text-[clamp(28px,3.2vw,48px)] font-bold text-[#1D1D1F] leading-[1.15] tracking-[-0.03em]">
-            Hayalinizdeki Mutfağı, <br />
-            <span class="text-[#006039]">Kişiye Özel Çizgilerle</span> <br />
-            <span class="text-[#0A2E1F]">Gerçeğe Dönüştürüyoruz.</span>
-          </h1>
-
-          <!-- Dinamik Alt Metin -->
-          <p id="hero-answer-engine" class="text-[15px] sm:text-[16px] text-[#424245] font-normal leading-[1.55] max-w-xl tracking-[-0.01em]">
-            Leke tutmayan ipek mat kapaklar, fırçalanmış pirinç detaylar, kadife sessizliğinde Blum raylar ve ferahlatıcı mimari planlama. İzmir genelinde ücretsiz 3D keşif ve sözleşmeli üretim garantisi.
-          </p>
-
-          <!-- Call to Action Buttons (Hero Altında Ergonomik ve Kurumsal) -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
-            <a 
-              href={siteConfig.whatsappUrl} 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              class="px-7 py-3.5 sm:py-4 bg-[#006039] hover:bg-[#00482B] text-white text-[13px] sm:text-[13.5px] font-semibold tracking-[-0.01em] rounded-full border border-[#C5A880]/60 shadow-[0_8px_24px_rgba(0,96,57,0.3)] hover:shadow-[0_12px_32px_rgba(0,96,57,0.4)] transition duration-200 flex items-center justify-center gap-2 group"
-            >
-              <span>WhatsApp ile 3D Keşif İste</span>
-              <span class="group-hover:translate-x-1 transition-transform">→</span>
-            </a>
-            <a 
-              href="/tasarimlar/" 
-              class="px-7 py-3.5 sm:py-4 bg-white hover:bg-[#F5F5F7] text-[#006039] border border-[#006039]/30 hover:border-[#006039] text-[13px] sm:text-[13.5px] font-semibold tracking-[-0.01em] rounded-full shadow-2xs hover:shadow-xs transition duration-200 flex items-center justify-center gap-2"
-            >
-              <span>450+ Genel Arşiv · 137 Özel Koleksiyon</span>
-            </a>
-            <a 
-              href="tel:+905324261788" 
-              class="px-4 py-3 sm:py-3.5 text-[#55504A] hover:text-[#006039] text-[12.5px] sm:text-[13px] font-medium transition duration-200 flex items-center justify-center gap-1.5"
-            >
-              <span>📞 0532 426 17 88</span>
-            </a>
-          </div>
-
-        </div>
-
-        <!-- Sağ Kolon: Genişletilmiş Premium Hareketli Sayaç Kartı (5/12) -->
-        <div class="lg:col-span-5">
-          <div id="statsDock" class="bg-white border border-[#006039]/20 rounded-2xl p-6 sm:p-7 shadow-[0_14px_40px_rgba(0,96,57,0.07)] relative overflow-hidden">
-            <div class="absolute -right-8 -bottom-8 w-44 h-44 bg-[#006039]/10 rounded-full blur-3xl pointer-events-none"></div>
-            <div class="absolute -left-8 -top-8 w-36 h-36 bg-[#C5A880]/10 rounded-full blur-2xl pointer-events-none"></div>
-
-            <div class="grid grid-cols-2 gap-4 sm:gap-6 relative z-10">
-              
-              <!-- Sayaç 1: 137 Model -->
-              <div class="space-y-1 pr-2 border-r border-[#E5DFD5]/80">
-                <div class="flex items-baseline gap-1.5">
-                  <span class="stat-counter text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-tight text-[#1D1D1F] font-sans" data-target="137">137</span>
-                  <span class="text-xs sm:text-sm font-bold text-[#C5A880]">Model</span>
-                </div>
-                <div class="text-[10px] sm:text-[10.5px] uppercase tracking-wider text-[#C5A880] font-bold">Tescilli Özel Koleksiyon</div>
-                <p class="text-[11px] text-[#6E675F] leading-snug">450+ genel arşiv · mutfak, banyo, kapı.</p>
-              </div>
-
-              <!-- Sayaç 2: 28 Yıl -->
-              <div class="space-y-1 pl-2">
-                <div class="flex items-baseline gap-1.5">
-                  <span class="stat-counter text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-tight text-[#006039] font-sans" data-target="28">28</span>
-                  <span class="text-xs sm:text-sm font-bold text-[#006039]">Yıl</span>
-                </div>
-                <div class="text-[10px] sm:text-[10.5px] uppercase tracking-wider text-[#006039] font-bold">Atölye Mirası</div>
-                <p class="text-[11px] text-[#6E675F] leading-snug">1998'den bu yana imalat.</p>
-              </div>
-
-              <!-- Sayaç 3: 10 Yıl -->
-              <div class="space-y-1 pr-2 pt-3 sm:pt-4 border-r border-t border-[#E5DFD5]/80">
-                <div class="flex items-baseline gap-1.5">
-                  <span class="stat-counter text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-tight text-[#1D1D1F] font-sans" data-target="10">10</span>
-                  <span class="text-xs sm:text-sm font-bold text-[#C5A880]">Yıl</span>
-                </div>
-                <div class="text-[10px] sm:text-[10.5px] uppercase tracking-wider text-[#C5A880] font-bold">Gövde Garantisi</div>
-                <p class="text-[11px] text-[#6E675F] leading-snug">E1 neme dayanımlı MDF.</p>
-              </div>
-
-              <!-- Sayaç 4: 2.850+ -->
-              <div class="space-y-1 pl-2 pt-3 sm:pt-4 border-t border-[#E5DFD5]/80">
-                <div class="flex items-baseline gap-0.5">
-                  <span class="stat-counter text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-tight text-[#1D1D1F] font-sans" data-target="2850" data-format="comma">2.850</span>
-                  <span class="text-xl sm:text-2xl font-extrabold text-[#006039]">+</span>
-                </div>
-                <div class="text-[10px] sm:text-[10.5px] uppercase tracking-wider text-[#006039] font-bold">Tamamlanan Proje</div>
-                <p class="text-[11px] text-[#6E675F] leading-snug">Mutlu müşteri referansı.</p>
-              </div>
-
-            </div>
-
-            <!-- Kurumsal Güvence Barı (Sıfır AI İzi) -->
-            <div class="mt-4 pt-3 border-t border-[#E5DFD5]/80 flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 text-[11px] text-[#55504A] relative z-10">
-              <div>
-                <span><strong>Adatepe Atölyesi:</strong> Aracı komisyonsuz, milimetrik lazer rölöve ve 3D çizim.</span>
-              </div>
-              <a href="/tasarimlar/" class="text-[#006039] font-bold hover:underline inline-flex items-center gap-1 shrink-0">
-                Koleksiyonu İncele →
-              </a>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-<!-- 2. APPLE 4-SÜTUNLU MİMARİ AVANTAJ KARTLARI (BÜYÜK & PREMİUM NUMARALAR)-->
-  <!-- ===================================================================== -->
-  <section class="py-16 sm:py-20 border-b border-[#E5DFD5]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-      
-      <!-- GHOST / WATERMARK TYPOGRAPHY HEADER (Dev Enlemesine Soft Watermark Üstte, Altında Başlık Grubu) -->
-      <div class="text-center w-full max-w-7xl mx-auto flex flex-col items-center justify-center space-y-2 sm:space-y-3">
-        <div class="w-full max-w-3xl sm:max-w-4xl md:max-w-5xl px-4 flex items-center justify-center pointer-events-none select-none">
-          <svg viewBox="0 0 580 165" class="w-full h-auto max-h-[85px] sm:max-h-[115px] md:max-h-[140px]" preserveAspectRatio="xMidYMid meet">
-            <text x="50%" y="54%" dominant-baseline="central" text-anchor="middle" font-size="160" font-weight="700" font-style="normal" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" fill="#D5D0C5" letter-spacing="-0.02em">Zanaat.</text>
-          </svg>
-        </div>
-        <div class="space-y-2.5 px-4 max-w-3xl mx-auto">
-          <h2 class="text-[28px] sm:text-[38px] md:text-[44px] font-extrabold text-[#1D1D1F] tracking-tight leading-tight">
-            Kusursuz Detaylar. Tavizsiz Kalite.
-          </h2>
-          <p class="text-[15px] sm:text-[16.5px] text-[#55504A] font-normal max-w-xl mx-auto leading-relaxed">
-            Her milimetresi yaşam alışkanlıklarınıza ve mekanınızın ışığına göre şekillenen birinci sınıf atölye üretimi.
-          </p>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        
-        <!-- Kart 01 -->
-        <div class="p-8 bg-white border border-[#E5DFD5] hover:border-[#006039]/50 rounded-2xl apple-card space-y-5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_16px_36px_rgba(0,96,57,0.12)] transition duration-300 group">
-          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#006039] to-[#042015] text-[#C5A880] border border-[#C5A880]/50 flex items-center justify-center text-[38px] font-black font-sans shadow-[0_8px_24px_rgba(0,96,57,0.4)] group-hover:scale-105 transition-transform duration-300">
-            01
-          </div>
-          <h3 class="text-[21px] sm:text-[22px] font-extrabold text-[#1D1D1F] tracking-tight leading-snug">Leke Tutmayan Mat Yüzeyler</h3>
-          <p class="text-[15px] text-[#55504A] font-normal leading-[1.6]">
-            Parmak izi bırakmayan, nem ve buhardan etkilenmeyen antibakteriyel İtalyan lake ve akrilik teknolojisi.
-          </p>
-        </div>
-
-        <!-- Kart 02 -->
-        <div class="p-8 bg-white border border-[#E5DFD5] hover:border-[#006039]/50 rounded-2xl apple-card space-y-5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_16px_36px_rgba(0,96,57,0.12)] transition duration-300 group">
-          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#006039] to-[#042015] text-[#C5A880] border border-[#C5A880]/50 flex items-center justify-center text-[38px] font-black font-sans shadow-[0_8px_24px_rgba(0,96,57,0.4)] group-hover:scale-105 transition-transform duration-300">
-            02
-          </div>
-          <h3 class="text-[21px] sm:text-[22px] font-extrabold text-[#1D1D1F] tracking-tight leading-snug">Kadife Sessizliğinde Blum Ray</h3>
-          <p class="text-[15px] text-[#55504A] font-normal leading-[1.6]">
-            Avusturya menşeili entegre frenli mekanizmalar ile dolap kapakları ve çekmeceler daima sessizce kapanır.
-          </p>
-        </div>
-
-        <!-- Kart 03 -->
-        <div class="p-8 bg-white border border-[#E5DFD5] hover:border-[#006039]/50 rounded-2xl apple-card space-y-5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_16px_36px_rgba(0,96,57,0.12)] transition duration-300 group">
-          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#006039] to-[#042015] text-[#C5A880] border border-[#C5A880]/50 flex items-center justify-center text-[38px] font-black font-sans shadow-[0_8px_24px_rgba(0,96,57,0.4)] group-hover:scale-105 transition-transform duration-300">
-            03
-          </div>
-          <h3 class="text-[21px] sm:text-[22px] font-extrabold text-[#1D1D1F] tracking-tight leading-snug">3D Çizimle Birebir Önizleme</h3>
-          <p class="text-[15px] text-[#55504A] font-normal leading-[1.6]">
-            Evinizin ölçülerine özel fotogerçekçi 3D mimari modelleme ile renkleri ve kulpları önceden görün.
-          </p>
-        </div>
-
-        <!-- Kart 04 -->
-        <div class="p-8 bg-white border border-[#E5DFD5] hover:border-[#006039]/50 rounded-2xl apple-card space-y-5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_16px_36px_rgba(0,96,57,0.12)] transition duration-300 group">
-          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#006039] to-[#042015] text-[#C5A880] border border-[#C5A880]/50 flex items-center justify-center text-[38px] font-black font-sans shadow-[0_8px_24px_rgba(0,96,57,0.4)] group-hover:scale-105 transition-transform duration-300">
-            04
-          </div>
-          <h3 class="text-[21px] sm:text-[22px] font-extrabold text-[#1D1D1F] tracking-tight leading-snug">Sözleşmeli Süre & Sabit Fiyat</h3>
-          <p class="text-[15px] text-[#55504A] font-normal leading-[1.6]">
-            Sürpriz masraf çıkarmayan resmi sözleşme, gecikme cezası garantisi ve temiz, tertipli montaj teslimi.
-          </p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- 3. %100 KARE VE SİMETRİK GÖRSEL VİTRİNİ (APPLE PHOTO GRID)          -->
-  <!-- ===================================================================== -->
-  <section class="py-20 border-b border-[#E5DFD5]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-      
-      <!-- GHOST / WATERMARK TYPOGRAPHY HEADER (Dev Enlemesine Soft Watermark Üstte, Altında Başlık Grubu) -->
-      <div class="text-center w-full max-w-7xl mx-auto flex flex-col items-center justify-center space-y-2 sm:space-y-3">
-        <div class="w-full max-w-3xl sm:max-w-4xl md:max-w-5xl px-4 flex items-center justify-center pointer-events-none select-none">
-          <svg viewBox="0 0 920 165" class="w-full h-auto max-h-[85px] sm:max-h-[115px] md:max-h-[140px]" preserveAspectRatio="xMidYMid meet">
-            <text x="50%" y="54%" dominant-baseline="central" text-anchor="middle" font-size="160" font-weight="700" font-style="normal" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" fill="#DBD7CD" letter-spacing="-0.02em">Koleksiyon.</text>
-          </svg>
-        </div>
-        <div class="space-y-2.5 px-4 max-w-3xl mx-auto">
-          <h2 class="text-[28px] sm:text-[38px] md:text-[44px] font-extrabold text-[#1D1D1F] tracking-tight leading-tight">
-            Öne Çıkan Mimari Modellerimiz.
-          </h2>
-          <p class="text-[15px] sm:text-[16.5px] text-[#55504A] font-normal max-w-xl mx-auto leading-relaxed">
-            İzmir genelinde villa ve seçkin konutlar için üretilen <strong>450+ Genel Arşiv · 137 Tescilli Özel Koleksiyon</strong>.
-          </p>
-        </div>
-      </div>
-
-      <!-- Kategori Filtre Butonları -->
-      <div class="flex flex-wrap gap-2 text-[12px]">
-        <a href="/tasarimlar/" class="px-4 py-2 bg-[#006039] hover:bg-[#00482B] text-white font-semibold rounded-full border border-[#C5A880]/40 shadow-[0_4px_12px_rgba(0,96,57,0.25)]">Tümü (450+ Arşiv · 137 Tescilli)</a>
-        <a href="/tasarimlar/?kategori=mutfak" class="px-4 py-2 bg-white text-[#1D1D1F] hover:text-[#006039] hover:border-[#006039] font-medium rounded-full border border-[#D2D2D7] hover:bg-[#F5F5F7] transition">Mutfak Tasarımları (40)</a>
-        <a href="/tasarimlar/?kategori=kapilar" class="px-4 py-2 bg-white text-[#1D1D1F] hover:text-[#006039] hover:border-[#006039] font-medium rounded-full border border-[#D2D2D7] hover:bg-[#F5F5F7] transition">Özel Kapılar (39)</a>
-        <a href="/tasarimlar/?kategori=gomme-dolap" class="px-4 py-2 bg-white text-[#1D1D1F] hover:text-[#006039] hover:border-[#006039] font-medium rounded-full border border-[#D2D2D7] hover:bg-[#F5F5F7] transition">Giyinme Odası (33)</a>
-        <a href="/tasarimlar/?kategori=banyo" class="px-4 py-2 bg-white text-[#1D1D1F] hover:text-[#006039] hover:border-[#006039] font-medium rounded-full border border-[#D2D2D7] hover:bg-[#F5F5F7] transition">Lüks Banyo (25)</a>
-        <a href="/kahve-kosesi-modelleri/" class="px-4 py-2 bg-white text-[#1D1D1F] hover:text-[#006039] hover:border-[#006039] font-medium rounded-full border border-[#D2D2D7] hover:bg-[#F5F5F7] transition">Kahve Köşesi · 18 mm MDF</a>
-      </div>
-
-      <!-- %100 KARE VE SİMETRİK GRID (aspect-square & hizada kartlar) -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        {featuredModels.map((item) => (
-          <div class="group bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-xl overflow-hidden flex flex-col justify-between apple-card transition duration-300">
-            
-            <!-- KARE GÖRSEL KAPSAYICI (aspect-square: 100% simetrik, taşma yok) -->
-            <div class="relative w-full aspect-square overflow-hidden bg-[#F5F5F7] shrink-0">
-              <img 
-                src={item.img} 
-                alt={item.altText || item.title} 
-                width="480"
-                height="480"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-                loading="lazy" 
-                decoding="async"
-              />
-              <span class="absolute top-3 left-3 px-2.5 py-1 bg-[#006039]/95 backdrop-blur-md text-white text-[10px] font-semibold uppercase tracking-wider rounded-md border border-[#C5A880]/40 shadow-2xs">
-                {item.modelNo}
-              </span>
-            </div>
-
-            <!-- Bilgi Alanı (Kusursuz Eşit Yükseklik & Tipografi) -->
-            <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
-              <div class="space-y-1">
-                <span class="text-[11px] uppercase tracking-wider font-semibold text-[#C5A880] block">
-                  {item.category}
-                </span>
-                <h3 class="text-[14px] font-semibold text-[#1D1D1F] group-hover:text-[#006039] transition line-clamp-2 leading-snug tracking-tight">
-                  {item.title}
-                </h3>
-              </div>
-              
-              <div class="pt-3 border-t border-[#E5DFD5] flex items-center justify-between text-[12px]">
-                <span class="text-[#86868B]">Özel Ölçü Üretim</span>
-                <a 
-                  href={`https://wa.me/905324261788?text=Merhaba,%20${item.modelNo}%20kodlu%20modeliniz%20hakkında%20bilgi%20ve%20ücretsiz%203D%20keşif%20istiyorum.`} 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  class="px-2.5 py-1 bg-[#006039]/10 hover:bg-[#006039] text-[#006039] hover:text-white rounded-full font-semibold text-[11.5px] transition flex items-center gap-1 border border-[#006039]/20 hover:border-[#006039]"
-                >
-                  <span>3D Keşif</span> <span>→</span>
-                </a>
-              </div>
-            </div>
-
-          </div>
         ))}
       </div>
 
-      <!-- Alt Buton -->
-      <div class="text-center pt-4">
-        <a href="/tasarimlar/" class="inline-block px-10 py-3.5 bg-white hover:bg-[#F5F5F7] text-[#1D1D1F] border border-[#D2D2D7] text-[13px] font-semibold tracking-tight rounded-full shadow-2xs transition">
-          450+ Genel Arşiv · 137 Tescilli Özel Koleksiyonu İncele
+      <div class="p-hero-center-meta">
+        <a href="#vitrin-koleksiyon" class="p-hero-scroll-arrow" aria-label="Aşağı kaydır">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M19 12l-7 7-7-7" />
+          </svg>
+        </a>
+        <p class="p-hero-footnote">
+          28 yıllık atölye üretimi · 2.850+ teslim edilen proje · 18 mm E1 MDF-Lam &amp; Blum · 10 yıl gövde garantisi.
+        </p>
+      </div>
+
+      <div class="p-hero-pause-wrap">
+        <button
+          type="button"
+          class="p-hero-pause-btn"
+          @click="togglePause()"
+          :aria-label="paused ? 'Oynat' : 'Duraklat'"
+          aria-label="Duraklat"
+        >
+          <svg x-show="!paused" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="6" y="4" width="4" height="16" rx="1" />
+            <rect x="14" y="4" width="4" height="16" rx="1" />
+          </svg>
+          <svg x-show="paused" style="display: none;" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6 4l15 8-15 8V4z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 2. FEATURED CONTENT — 3-COLUMN 4:3 TILES (Stagger Reveal + 1.05 Zoom) -->
+  <!-- ===================================================================== -->
+  <section id="vitrin-koleksiyon" class="p-section-light" aria-label="Öne Çıkan Koleksiyonlar">
+    <div class="p-container-editorial">
+      <div class="p-tiles-3 p-reveal-stagger">
+        {featuredTiles.map((tile) => (
+          <a href={tile.href} class="p-tile p-reveal">
+            <img
+              src={tile.img}
+              alt={tile.alt}
+              width={tile.w}
+              height={tile.h}
+              class="p-tile-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="p-tile-overlay">
+              <span class="p-tile-title">{tile.title}</span>
+              <span class="p-tile-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        ))}
+      </div>
+      <p class="p-footnote-caption">
+        Aracı showroom olmadan doğrudan Buca Adatepe atölyesinden üretim. Sabit fiyat ve teslim tarihli sözleşme.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. SIGNATURE RANGE GRID (Scroll White↔#010205 + 55%/45% Hover Expand) -->
+  <!-- ===================================================================== -->
+  <section class="p-range-section" data-p-dark-morph aria-label="Koleksiyon Serileri">
+    <div class="p-container-wide">
+      <h2 id="koleksiyon-serileri" class="p-range-heading">
+        Mekânınızın yeni standardı burada başlıyor.
+      </h2>
+
+      <div class="p-range-rows">
+        {rangeRows.map((pair) => (
+          <div class="p-range-row">
+            {pair.map((card) => (
+              <a href={card.href} class="p-range-card">
+                <img
+                  src={card.img}
+                  alt={card.alt}
+                  width={card.w}
+                  height={card.h}
+                  class="p-range-card-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="p-range-card-head">{card.name}</div>
+                <div class="p-range-card-foot">
+                  <div class="p-range-card-info">
+                    <div class="p-range-tags">
+                      {card.tags.map((tag) => (
+                        <span class="p-tag-frosted">{tag}</span>
+                      ))}
+                    </div>
+                    <p class="p-range-desc">{card.desc}</p>
+                  </div>
+                  <span class="p-range-explore">
+                    <span>İncele</span>
+                    <span class="p-arrow-icon" aria-hidden="true">→</span>
+                  </span>
+                </div>
+              </a>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. DISCOVER — 3-COLUMN SQUARE EDITORIAL ROW                           -->
+  <!-- ===================================================================== -->
+  <section class="p-section-light" aria-label="Keşfet">
+    <div class="p-container-editorial">
+      <h2 id="kesfet" class="p-heading-center">Keşfet</h2>
+      <div class="p-tiles-3 p-reveal-stagger">
+        {discoverTiles.map((tile) => (
+          <a href={tile.href} class="p-tile p-tile--square p-reveal">
+            <img
+              src={tile.img}
+              alt={tile.alt}
+              width={tile.w}
+              height={tile.h}
+              class="p-tile-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="p-tile-overlay">
+              <span class="p-tile-title">{tile.title}</span>
+              <span class="p-tile-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <div style="margin-top: 40px; text-align: center;">
+        <a href="/tasarimlar/" class="p-btn-outline">
+          <span>137 Özel Model Arşivini İncele</span>
+          <span class="p-arrow-icon" aria-hidden="true">→</span>
         </a>
       </div>
-
     </div>
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 3.8. GERÇEK SHOWROOM & İMALAT DENEYİMİ (CANLI VİTRİN VE ATÖLYE KANITI) -->
+  <!-- 5. MINIMAL SPECIFICATIONS & FAQ (Clean Hairlines, Exact SEO Match)    -->
   <!-- ===================================================================== -->
-  <section class="py-20 sm:py-28 border-b border-[#E5DFD5] relative overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-      
-      <!-- GHOST / WATERMARK TYPOGRAPHY HEADER -->
-      <div class="text-center w-full max-w-7xl mx-auto flex flex-col items-center justify-center space-y-2 sm:space-y-3">
-        <div class="w-full max-w-3xl sm:max-w-4xl md:max-w-5xl px-4 flex items-center justify-center pointer-events-none select-none">
-          <svg viewBox="0 0 920 165" class="w-full h-auto max-h-[85px] sm:max-h-[115px] md:max-h-[140px]" preserveAspectRatio="xMidYMid meet">
-            <text x="50%" y="54%" dominant-baseline="central" text-anchor="middle" font-size="160" font-weight="700" font-style="normal" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" fill="#DBD7CD" letter-spacing="-0.02em">Showroom.</text>
-          </svg>
+  <section class="p-section-surface" aria-label="Üretim Standartları ve Sıkça Sorulan Sorular">
+    <div class="p-container-editorial" style="max-width: 900px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 28px; padding-bottom: 48px; margin-bottom: 48px; border-bottom: 1px solid rgba(17,17,19,0.12);">
+        <div class="p-reveal">
+          <div style="font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1;">28</div>
+          <p style="margin: 8px 0 0; font-size: 13.5px; color: rgba(17,17,19,0.68);">Yıllık Adatepe atölye üretimi (1998'den beri).</p>
         </div>
-        <div class="space-y-2.5 px-4 max-w-3xl mx-auto">
-          <span class="block text-[12px] font-semibold text-[#006039] uppercase tracking-[0.14em] font-roboto">
-            BUCA GAZİLER MAĞAZAMIZ & ADATEPE ATÖLYEMİZ
-          </span>
-          <h2 class="text-[28px] sm:text-[38px] md:text-[44px] font-extrabold text-[#1D1D1F] tracking-tight leading-tight">
-            Canlı Showroomumuzda Dokunun, Keşfedin.
-          </h2>
-          <p class="text-[15px] sm:text-[16.5px] text-[#55504A] font-normal max-w-2xl mx-auto leading-relaxed">
-            Sadece sanal kataloglarda değil; İzmir Buca Gaziler'deki seçkin showroomumuzda ışıl ışıl aydınlatmalar, birinci sınıf lake kapaklar, porselen tezgahlar ve sessiz mekanizmaları birebir deneyimleyebilirsiniz.
-          </p>
+        <div class="p-reveal">
+          <div style="font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1;">2.850+</div>
+          <p style="margin: 8px 0 0; font-size: 13.5px; color: rgba(17,17,19,0.68);">Teslim edilen konut, villa ve ticari proje.</p>
+        </div>
+        <div class="p-reveal">
+          <div style="font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1;">10 Yıl</div>
+          <p style="margin: 8px 0 0; font-size: 13.5px; color: rgba(17,17,19,0.68);">18 mm E1 MDF-Lam gövde ve işçilik garantisi.</p>
         </div>
       </div>
 
-      <!-- BÜYÜK SHOWROOM HERO BANNER & REALITY GRID -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-stretch">
-        
-        <!-- BÜYÜK KART: GECE SHOWROOM DIŞ CEPHE (7 KOLON) -->
-        <div class="lg:col-span-7 group relative bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_36px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(0,96,57,0.12)] transition-all duration-500 flex flex-col">
-          <div class="relative w-full aspect-[16/10] overflow-hidden bg-[#1A1A1A]">
-            <img 
-              src="/media/real/yesilay-showroom-gece-cephe.webp" 
-              alt="Yeşilay Mutfak Buca Gaziler Lüks Showroom Gece Dış Cephesi" 
-              width="1672"
-              height="941"
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" 
-              loading="lazy" 
-              decoding="async"
-            />
-            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
-            
-            <div class="absolute top-4 left-4 flex flex-wrap gap-2">
-              <span class="px-3 py-1 bg-[#006039]/90 backdrop-blur-md text-white text-[11px] font-bold uppercase tracking-wider rounded-full border border-[#C5A880]/50 shadow-md">
-                LÜKS SHOWROOM
-              </span>
-              <span class="px-3 py-1 bg-black/70 backdrop-blur-md text-white text-[11px] font-medium rounded-full border border-white/20">
-                Gaziler Mh. 1084/2 Sk. No: 1/A Buca
-              </span>
-            </div>
-
-            <div class="absolute bottom-4 left-4 right-4 text-white space-y-1.5">
-              <span class="text-[#C5A880] text-[12px] font-semibold tracking-wider uppercase block">İZMİR'İN KALBİNDE</span>
-              <h3 class="text-xl sm:text-2xl font-bold tracking-tight text-white">Cem Yeşilay Luxury Mutfak & Banyo Deneyimi</h3>
-              <p class="text-xs sm:text-sm text-gray-200 line-clamp-2 font-light">
-                Geniş vitrinli, son teknoloji aydınlatmalı ve en yeni mimari trendleri sergileyen amiral mağazamız haftanın 6 günü hizmetinizdedir.
-              </p>
-            </div>
-          </div>
-          
-          <div class="p-6 bg-white flex flex-wrap items-center justify-between gap-4 border-t border-[#E5DFD5]">
-            <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-full bg-[#006039]/10 text-[#006039] flex items-center justify-center font-bold text-lg">
-                📍
-              </div>
-              <div>
-                <span class="text-xs text-[#86868B] block">Konum & Ziyaret</span>
-                <span class="text-sm font-semibold text-[#1D1D1F]">Buca Gaziler • 09:00 - 19:30</span>
-              </div>
-            </div>
-            <a 
-              href="/iletisim/" 
-              class="px-5 py-2.5 bg-[#006039] hover:bg-[#00482B] text-white text-[12.5px] font-semibold rounded-full border border-[#C5A880]/40 transition shadow-2xs inline-flex items-center gap-1.5"
-            >
-              <span>Yol Tarifi Al</span>
-              <span>→</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- 2 DİKEY/KARE KART: MİMARİ DANIŞMANLIK & İÇ MEKAN (5 KOLON) -->
-        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6">
-          
-          <!-- Kart 1: Gerçek Mimari Danışmanlık ve Proje Masası -->
-          <div class="group bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-2xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_16px_36px_rgba(0,96,57,0.1)] transition-all duration-300 flex flex-col sm:flex-row lg:flex-row">
-            <div class="relative w-full sm:w-48 lg:w-48 aspect-video sm:aspect-square lg:aspect-square shrink-0 overflow-hidden bg-[#1A1A1A]">
-              <img 
-                src="/media/real/yesilay-mimari-danismanlik-toplanti-square.webp" 
-                alt="Cem Yeşilay Mimari Danışmanlık ve Müşteri Projelendirme Toplantısı" 
-                width="800"
-                height="800"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-                loading="lazy" 
-                decoding="async"
-              />
-              <span class="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#006039] text-white text-[9.5px] font-bold uppercase rounded">
-                MİMARİ PROJE
-              </span>
-            </div>
-            <div class="p-5 flex flex-col justify-between space-y-2">
-              <div class="space-y-1">
-                <span class="text-[11px] font-bold text-[#C5A880] uppercase tracking-wider block">BİREBİR REHBERLİK</span>
-                <h4 class="text-[15px] font-bold text-[#1D1D1F] group-hover:text-[#006039] transition leading-snug">
-                  Mimarımızla Birlikte Hayalinizdeki Mutfağı Çizin
-                </h4>
-                <p class="text-[12px] text-[#6E675F] leading-relaxed line-clamp-2">
-                  Renk kartelaları, kapak numuneleri ve zemin uyumunu masamızda birlikte inceleyip fotogerçekçi 3D planlıyoruz.
-                </p>
-              </div>
-              <a href="/iletisim/" class="text-[11.5px] font-semibold text-[#006039] flex items-center gap-1">
-                <span>Ücretsiz Keşif Randevusu</span> <span>→</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Kart 2: Showroom Panoramik İç Mekan & Yaşam Alanı -->
-          <div class="group bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-2xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_16px_36px_rgba(0,96,57,0.1)] transition-all duration-300 flex flex-col sm:flex-row lg:flex-row">
-            <div class="relative w-full sm:w-48 lg:w-48 aspect-video sm:aspect-square lg:aspect-square shrink-0 overflow-hidden bg-[#1A1A1A]">
-              <img 
-                src="/media/real/yesilay-showroom-ic-mekan-square.webp" 
-                alt="Yeşilay Mutfak Showroom İç Mekan ve Teşhir Alanı" 
-                width="800"
-                height="800"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-                loading="lazy" 
-                decoding="async"
-              />
-              <span class="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#C5A880] text-[#1D1D1F] text-[9.5px] font-bold uppercase rounded">
-                CANLI TEŞHİR
-              </span>
-            </div>
-            <div class="p-5 flex flex-col justify-between space-y-2">
-              <div class="space-y-1">
-                <span class="text-[11px] font-bold text-[#006039] uppercase tracking-wider block">MERMER & LÜKS PANEL</span>
-                <h4 class="text-[15px] font-bold text-[#1D1D1F] group-hover:text-[#006039] transition leading-snug">
-                  Şömineli TV Duvarı & Hilton Banyo Köşesi
-                </h4>
-                <p class="text-[12px] text-[#6E675F] leading-relaxed line-clamp-2">
-                  Mermer arka plan panelleri, gizli LED detayları ve lake mobilya kombinasyonlarını showroomumuzda canlı görün.
-                </p>
-              </div>
-              <a href="/yasam-alanlari-mutfak-modelleri/" class="text-[11.5px] font-semibold text-[#006039] flex items-center gap-1">
-                <span>Detayları İnceleyin</span> <span>→</span>
-              </a>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- 4 KARTLI GERÇEK ÜRÜN GALERİSİ -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-4">
-        
-        <!-- Ürün 1: Hilton Banyo Dolabı Luxury -->
-        <div class="group bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-2xl overflow-hidden shadow-2xs hover:shadow-xl transition-all duration-300 flex flex-col">
-          <div class="relative w-full aspect-square overflow-hidden bg-[#F5F5F7]">
-            <img 
-              src="/media/real/yesilay-hilton-banyo-dolabi-luxury-square.webp" 
-              alt="Özel İmalat Hilton Banyo Dolabı ve LED Ayna" 
-              width="800"
-              height="800"
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-              loading="lazy" 
-              decoding="async"
-            />
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-white/90 backdrop-blur-md text-[#1D1D1F] text-[10px] font-bold uppercase rounded-md shadow-2xs">
-              SHOWROOM MODELİ
-            </span>
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between space-y-2">
-            <div class="space-y-1">
-              <span class="text-[10.5px] uppercase font-bold text-[#006039]">Lüks Banyo Mobilyası</span>
-              <h4 class="text-[15px] font-bold text-[#1D1D1F] group-hover:text-[#006039] transition leading-snug">
-                Hilton Asma Banyo Dolabı & Dokunmatik LED Ayna
-              </h4>
-              <p class="text-[12px] text-[#6E675F] leading-relaxed line-clamp-2">
-                E1 yeşil marin gövde, İtalyan ipek mat lake kapaklar ve çanak lavabolu mimari uygulama.
-              </p>
-            </div>
-            <a href="/izmir-banyo-yenileme-seramik/" class="pt-2 text-[12px] font-bold text-[#006039] hover:underline inline-flex items-center gap-1">
-              <span>Banyo Çözümlerini İncele</span> <span>→</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Ürün 2: Müşteri Malzeme Seçim Alanı -->
-        <div class="group bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-2xl overflow-hidden shadow-2xs hover:shadow-xl transition-all duration-300 flex flex-col">
-          <div class="relative w-full aspect-square overflow-hidden bg-[#F5F5F7]">
-            <img 
-              src="/media/real/yesilay-banyo-secimi-musteri-square.webp" 
-              alt="Müşterimiz Showroomda Banyo ve Seramik Malzemelerini İncelerken" 
-              width="800"
-              height="800"
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-              loading="lazy" 
-              decoding="async"
-            />
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-white/90 backdrop-blur-md text-[#1D1D1F] text-[10px] font-bold uppercase rounded-md shadow-2xs">
-              GERÇEK DENEYİM
-            </span>
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between space-y-2">
-            <div class="space-y-1">
-              <span class="text-[10.5px] uppercase font-bold text-[#C5A880]">Yerinde Karar Kolaylığı</span>
-              <h4 class="text-[15px] font-bold text-[#1D1D1F] group-hover:text-[#006039] transition leading-snug">
-                Canlı Numunelerle Banyo & Islak Hacim Seçimi
-              </h4>
-              <p class="text-[12px] text-[#6E675F] leading-relaxed line-clamp-2">
-                Gömme bataryalar, seramikler ve ayna tasarımlarını atölye ustalarımızla birlikte seçme konforu.
-              </p>
-            </div>
-            <a href="/izmir-banyo-yenileme-seramik/" class="pt-2 text-[12px] font-bold text-[#006039] hover:underline inline-flex items-center gap-1">
-              <span>Banyo Yenileme Rehberi</span> <span>→</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Ürün 3: Şömineli TV Ünitesi & Mermer Duvar -->
-        <div class="group bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-2xl overflow-hidden shadow-2xs hover:shadow-xl transition-all duration-300 flex flex-col">
-          <div class="relative w-full aspect-square overflow-hidden bg-[#F5F5F7]">
-            <img 
-              src="/media/real/yesilay-tv-unitesi-somine-luxury-square.webp" 
-              alt="Lüks Mermer Panel ve Şömineli Akıllı TV Duvarı Ünitesi" 
-              width="800"
-              height="800"
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-              loading="lazy" 
-              decoding="async"
-            />
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-white/90 backdrop-blur-md text-[#1D1D1F] text-[10px] font-bold uppercase rounded-md shadow-2xs">
-              YAŞAM ALANI
-            </span>
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between space-y-2">
-            <div class="space-y-1">
-              <span class="text-[10.5px] uppercase font-bold text-[#006039]">Özel Konsept Tasarım</span>
-              <h4 class="text-[15px] font-bold text-[#1D1D1F] group-hover:text-[#006039] transition leading-snug">
-                Mermer Duvar & Şömineli Akıllı TV Ünitesi
-              </h4>
-              <p class="text-[12px] text-[#6E675F] leading-relaxed line-clamp-2">
-                Büyük boy bookmatch mermer desen plakalar, lineer gizli LED aydınlatma ve lake konsol.
-              </p>
-            </div>
-            <a href="/yasam-alanlari-mutfak-modelleri/" class="pt-2 text-[12px] font-bold text-[#006039] hover:underline inline-flex items-center gap-1">
-              <span>Yaşam Alanlarını Gör</span> <span>→</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Ürün 4: Fluted Cam Kapak Mekanizması -->
-        <div class="group bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-2xl overflow-hidden shadow-2xs hover:shadow-xl transition-all duration-300 flex flex-col">
-          <div class="relative w-full aspect-square overflow-hidden bg-[#F5F5F7]">
-            <img 
-              src="/media/real/yesilay-aluminyum-fluted-cam-kapak-square.webp" 
-              alt="Alüminyum Çerçeveli ve Fluted Tırtıklı Cam Mutfak Dolabı Kapağı" 
-              width="800"
-              height="800"
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-              loading="lazy" 
-              decoding="async"
-            />
-            <span class="absolute top-3 left-3 px-2.5 py-1 bg-white/90 backdrop-blur-md text-[#1D1D1F] text-[10px] font-bold uppercase rounded-md shadow-2xs">
-              MİMARİ DONANIM
-            </span>
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between space-y-2">
-            <div class="space-y-1">
-              <span class="text-[10.5px] uppercase font-bold text-[#C5A880]">İtalyan Trend Donanım</span>
-              <h4 class="text-[15px] font-bold text-[#1D1D1F] group-hover:text-[#006039] transition leading-snug">
-                Fluted Cam & Alüminyum Profil Kapak Sistemi
-              </h4>
-              <p class="text-[12px] text-[#6E675F] leading-relaxed line-clamp-2">
-                Entegre LED dikey profilli, parmak izi bırakmayan füme ve bronz cam kapak çözümleri.
-              </p>
-            </div>
-            <a href="/izmir-mutfak-dolabi-imalati/" class="pt-2 text-[12px] font-bold text-[#006039] hover:underline inline-flex items-center gap-1">
-              <span>Mutfak Modellerini İncele</span> <span>→</span>
-            </a>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- 4. APPLE BENTO HİZMET BLOKLARI                                       -->
-  <!-- ===================================================================== -->
-  <section class="py-20 border-b border-[#E5DFD5]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-      
-      <!-- GHOST / WATERMARK TYPOGRAPHY HEADER (Dev Enlemesine Soft Watermark Üstte, Altında Başlık Grubu) -->
-      <div class="text-center w-full max-w-7xl mx-auto flex flex-col items-center justify-center space-y-2 sm:space-y-3">
-        <div class="w-full max-w-3xl sm:max-w-4xl md:max-w-5xl px-4 flex items-center justify-center pointer-events-none select-none">
-          <svg viewBox="0 0 1080 165" class="w-full h-auto max-h-[85px] sm:max-h-[115px] md:max-h-[140px]" preserveAspectRatio="xMidYMid meet">
-            <text x="50%" y="54%" dominant-baseline="central" text-anchor="middle" font-size="160" font-weight="700" font-style="normal" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" fill="#D5D0C5" letter-spacing="-0.02em">Mühendislik.</text>
-          </svg>
-        </div>
-        <div class="space-y-2.5 px-4 max-w-3xl mx-auto">
-          <h2 class="text-[28px] sm:text-[38px] md:text-[44px] font-extrabold text-[#1D1D1F] tracking-tight leading-tight">
-            Evinizin Her Detayına Özel Mühendislik.
-          </h2>
-          <p class="text-[15px] sm:text-[16.5px] text-[#55504A] font-normal max-w-xl mx-auto leading-relaxed">
-            Özel ölçü mutfak dolabı imalatından banyo renovasyonuna ve komple anahtar teslim taahhüde.
-          </p>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        
-        <!-- Hizmet 1 -->
-        <div class="bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-xl p-6 space-y-4 apple-card flex flex-col justify-between group transition duration-300">
-          <div class="space-y-3">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-white bg-[#006039] px-3 py-1 rounded-full border border-[#C5A880]/40 inline-block shadow-2xs">
-              MUTFAK İMALATI
-            </span>
-            <h3 class="text-[17px] font-semibold text-[#1D1D1F] tracking-tight group-hover:text-[#006039] transition">Özel Ölçü Lüks Mutfak Dolabı</h3>
-            <p class="text-[13px] text-[#6E675F] font-normal leading-[1.45]">
-              İpek mat lake, İtalyan akrilik ve masif ahşap kapaklar. Mekanınıza milimetrik oturan ergonomik dolap sistemleri.
-            </p>
-          </div>
-          <a href="/izmir-mutfak-dolabi-imalati/" class="text-[13px] font-bold text-[#006039] hover:underline inline-flex items-center gap-1 pt-2">
-            <span>İncele</span> <span>→</span>
-          </a>
-        </div>
-
-        <!-- Hizmet 2 -->
-        <div class="bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-xl p-6 space-y-4 apple-card flex flex-col justify-between group transition duration-300">
-          <div class="space-y-3">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-white bg-[#006039] px-3 py-1 rounded-full border border-[#C5A880]/40 inline-block shadow-2xs">
-              RENOVASYON
-            </span>
-            <h3 class="text-[17px] font-semibold text-[#1D1D1F] tracking-tight group-hover:text-[#006039] transition">Komple Mutfak Renovasyonu</h3>
-            <p class="text-[13px] text-[#6E675F] font-normal leading-[1.45]">
-              Kırım, su tesisatı, elektrik altyapısı, porselen veya kuvars tezgah dahil A'dan Z'ye anahtar teslim mutfak dönüşümü.
-            </p>
-          </div>
-          <a href="/izmir-komple-mutfak-tadilati/" class="text-[13px] font-bold text-[#006039] hover:underline inline-flex items-center gap-1 pt-2">
-            <span>İncele</span> <span>→</span>
-          </a>
-        </div>
-
-        <!-- Hizmet 3 -->
-        <div class="bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-xl p-6 space-y-4 apple-card flex flex-col justify-between group transition duration-300">
-          <div class="space-y-3">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-white bg-[#006039] px-3 py-1 rounded-full border border-[#C5A880]/40 inline-block shadow-2xs">
-              ISLAK HACİM
-            </span>
-            <h3 class="text-[17px] font-semibold text-[#1D1D1F] tracking-tight group-hover:text-[#006039] transition">Lüks Banyo & Seramik</h3>
-            <p class="text-[13px] text-[#6E675F] font-normal leading-[1.45]">
-              Çift kat sürme izolasyon güvencesi, 60x120 İtalyan porselen seramik, gömme armatürler ve marin banyo mobilyaları.
-            </p>
-          </div>
-          <a href="/izmir-banyo-yenileme-seramik/" class="text-[13px] font-bold text-[#006039] hover:underline inline-flex items-center gap-1 pt-2">
-            <span>İncele</span> <span>→</span>
-          </a>
-        </div>
-
-        <!-- Hizmet 4 -->
-        <div class="bg-white border border-[#E5DFD5] hover:border-[#006039] rounded-xl p-6 space-y-4 apple-card flex flex-col justify-between group transition duration-300">
-          <div class="space-y-3">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-white bg-[#006039] px-3 py-1 rounded-full border border-[#C5A880]/40 inline-block shadow-2xs">
-              ANAHTAR TESLİM
-            </span>
-            <h3 class="text-[17px] font-semibold text-[#1D1D1F] tracking-tight group-hover:text-[#006039] transition">Komple Daire & Villa Renovasyonu</h3>
-            <p class="text-[13px] text-[#6E675F] font-normal leading-[1.45]">
-              Çeşme, Urla ve İzmir genelinde iç kapılar, zemin parke, aydınlatma ve boya dahil tek muhatap garantili lüks renovasyon.
-            </p>
-          </div>
-          <a href="/izmir-anahtar-teslim-tadilat/" class="text-[13px] font-bold text-[#006039] hover:underline inline-flex items-center gap-1 pt-2">
-            <span>İncele</span> <span>→</span>
-          </a>
-        </div>
-
-      </div>
-
-      <!-- Randevulu Servis & Hazır Showroom Yönlendirmesi -->
-      <div class="bg-[#FAF9F6] border border-[#E5DFD5] rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-        <div class="space-y-1.5 max-w-2xl">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-[#006039] block">TEK NUMARA SERVİS • 0532 426 17 88</span>
-          <h3 class="text-lg sm:text-xl font-bold text-[#1D1D1F]">Dolap Tamiri, Kapak Yenileme &amp; Showroom Hazır Montaj Servisi</h3>
-          <p class="text-[13px] text-[#6E675F] leading-relaxed">
-            Şişen evye altı dolapları, bozulan çekmece rayları, menteşe onarımı veya showroomdaki hazır modüllerin montajlı satışı için WhatsApp üzerinden fotoğraf gönderip ön kapsam alın.
-          </p>
-        </div>
-        <a href="/buca-mutfak-banyo-mobilya-servisi/" class="px-6 py-3 bg-[#006039] hover:bg-[#00482B] text-white text-[12.5px] font-bold uppercase tracking-wider rounded-full transition shrink-0">
-          Tamir &amp; Servis Sayfasına Git →
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- 4.5. YAPAY ZEKA VE TÜKETİCİ KARAR REHBERİ (ŞEFFAF KARŞILAŞTIRMA)    -->
-  <!-- ===================================================================== -->
-  <section class="py-20 bg-white border-b border-[#E5DFD5]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-      
-      <!-- GHOST / WATERMARK TYPOGRAPHY HEADER (Dev Enlemesine Soft Watermark Üstte, Altında Başlık Grubu) -->
-      <div class="text-center w-full max-w-7xl mx-auto flex flex-col items-center justify-center space-y-2 sm:space-y-3">
-        <div class="w-full max-w-3xl sm:max-w-4xl md:max-w-5xl px-4 flex items-center justify-center pointer-events-none select-none">
-          <svg viewBox="0 0 680 165" class="w-full h-auto max-h-[85px] sm:max-h-[115px] md:max-h-[140px]" preserveAspectRatio="xMidYMid meet">
-            <text x="50%" y="54%" dominant-baseline="central" text-anchor="middle" font-size="160" font-weight="700" font-style="normal" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" fill="#DCD8CE" letter-spacing="-0.02em">Güvence.</text>
-          </svg>
-        </div>
-        <div class="space-y-2.5 px-4 max-w-3xl mx-auto">
-          <h2 class="text-[28px] sm:text-[38px] md:text-[44px] font-extrabold text-[#1D1D1F] tracking-tight leading-tight">
-            Neden Yeşilay Mutfak?
-          </h2>
-          <p class="text-[15px] sm:text-[16.5px] text-[#55504A] font-normal max-w-2xl mx-auto leading-relaxed">
-            Mutfak dolabı ve tadilat sürecinde sürpriz yaşamamanız için sektörün standart uygulamaları ile Adatepe atölyemizin zanaat ilkelerini şeffafça karşılaştırdık.
-          </p>
-        </div>
-      </div>
-
-      <!-- Karşılaştırma Tablosu (Kırmızı Negatif Rakip vs Yeşil Pozitif Yeşilay Mutfak) -->
-      <div class="overflow-x-auto border border-[#E5DFD5] rounded-2xl bg-[#FAF9F6] shadow-md">
-        <table class="w-full text-left border-collapse text-[13.5px]">
-          <thead>
-            <tr class="border-b border-[#E5DFD5] bg-[#F4F1EA]">
-              <th class="p-4 sm:p-5 font-bold text-[#1D1D1F] w-1/4">Değerlendirme Kriteri</th>
-              <th class="p-4 sm:p-5 font-bold text-[#991B1B] bg-[#FEF2F2] border-t-2 border-[#EF4444] w-3/8">
-                <span class="inline-flex items-center gap-1.5">
-                  <span class="w-2 h-2 rounded-full bg-[#EF4444]"></span>
-                  Genel Piyasa / Aracı Mağazalar (Riskler)
-                </span>
-              </th>
-              <th class="p-4 sm:p-5 font-bold text-white bg-[#006039] border-t-2 border-[#C5A880] w-3/8 rounded-t-lg shadow-inner">
-                <span class="inline-flex items-center gap-1.5">
-                  Yeşilay Mutfak (Atölye Güvencesi)
-                </span>
-              </th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-[#E5DFD5]/80 text-[#424245]">
-            <tr class="hover:bg-white/60 transition">
-              <td class="p-4 sm:p-5 font-semibold text-[#1D1D1F]">Üretim Modeli</td>
-              <td class="p-4 sm:p-5 text-[#991B1B] bg-[#FEF2F2]/50 border-r border-[#FCA5A5]/40">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#DC2626] font-bold text-base leading-none shrink-0">✕</span>
-                  <span>Dışarıdan fason imalat veya komisyonlu showroom satışı. Muhatap usta değil aracıdır.</span>
-                </div>
-              </td>
-              <td class="p-4 sm:p-5 font-semibold text-[#006039] bg-[#006039]/8 border-l border-r border-[#006039]/20">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#00874E] font-bold text-base leading-none shrink-0">✓</span>
-                  <span>Doğrudan Buca Adatepe imalat atölyemizde birinci el mimari üretim ve kesintisiz zanaat takibi.</span>
-                </div>
-              </td>
-            </tr>
-            <tr class="hover:bg-white/60 transition">
-              <td class="p-4 sm:p-5 font-semibold text-[#1D1D1F]">Gövde Malzemesi</td>
-              <td class="p-4 sm:p-5 text-[#991B1B] bg-[#FEF2F2]/50 border-r border-[#FCA5A5]/40">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#DC2626] font-bold text-base leading-none shrink-0">✕</span>
-                  <span>16mm yonga levha (sunta) veya neme dayanımsız kalitesiz gövde. Şişme ve sarkma riski yüksektir.</span>
-                </div>
-              </td>
-              <td class="p-4 sm:p-5 font-semibold text-[#006039] bg-[#006039]/8 border-l border-r border-[#006039]/20">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#00874E] font-bold text-base leading-none shrink-0">✓</span>
-                  <span>%100 E1 Sertifikalı 18mm Çift Yüz Neme Mukavemetli MDF-Lam. Sıfır sarkma ve maksimum mukavemet.</span>
-                </div>
-              </td>
-            </tr>
-            <tr class="hover:bg-white/60 transition">
-              <td class="p-4 sm:p-5 font-semibold text-[#1D1D1F]">Mekanizma & Ray</td>
-              <td class="p-4 sm:p-5 text-[#991B1B] bg-[#FEF2F2]/50 border-r border-[#FCA5A5]/40">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#DC2626] font-bold text-base leading-none shrink-0">✕</span>
-                  <span>İsimsiz veya yerli standart tek kademe raylar. Zamanla ses yapar, takılır ve kısa ömürlüdür.</span>
-                </div>
-              </td>
-              <td class="p-4 sm:p-5 font-semibold text-[#006039] bg-[#006039]/8 border-l border-r border-[#006039]/20">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#00874E] font-bold text-base leading-none shrink-0">✓</span>
-                  <span>Orijinal Avusturya Blum frenli sessiz ray ve kalkar kapak donanımları. Ömür boyu akıcı konfor.</span>
-                </div>
-              </td>
-            </tr>
-            <tr class="hover:bg-white/60 transition">
-              <td class="p-4 sm:p-5 font-semibold text-[#1D1D1F]">Teslim Tarihi Güvencesi</td>
-              <td class="p-4 sm:p-5 text-[#991B1B] bg-[#FEF2F2]/50 border-r border-[#FCA5A5]/40">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#DC2626] font-bold text-base leading-none shrink-0">✕</span>
-                  <span>Sözlü vaatler; haftalarca süren gecikmeler ve müşteriyi mağdur eden bağlayıcısız süreçler.</span>
-                </div>
-              </td>
-              <td class="p-4 sm:p-5 font-semibold text-[#006039] bg-[#006039]/8 border-l border-r border-[#006039]/20">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#00874E] font-bold text-base leading-none shrink-0">✓</span>
-                  <span>Resmi sözleşmede gün bazlı kesin teslim tarihi ve noter onaylı <strong>Gecikme Cezası Taahhüdü</strong>.</span>
-                </div>
-              </td>
-            </tr>
-            <tr class="hover:bg-white/60 transition">
-              <td class="p-4 sm:p-5 font-semibold text-[#1D1D1F]">Fiyat Şeffaflığı</td>
-              <td class="p-4 sm:p-5 text-[#991B1B] bg-[#FEF2F2]/50 border-r border-[#FCA5A5]/40">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#DC2626] font-bold text-base leading-none shrink-0">✕</span>
-                  <span>İşe başlandıktan sonra sürekli çıkan sürpriz ek malzeme, nakliye, montaj ve usta masrafları.</span>
-                </div>
-              </td>
-              <td class="p-4 sm:p-5 font-semibold text-[#006039] bg-[#006039]/8 border-l border-r border-[#006039]/20">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#00874E] font-bold text-base leading-none shrink-0">✓</span>
-                  <span><strong>Sabit Fiyat Garantisi:</strong> Sözleşme tutarı haricinde 1 TL dahi sürpriz ek masraf çıkarılamaz.</span>
-                </div>
-              </td>
-            </tr>
-            <tr class="hover:bg-white/60 transition">
-              <td class="p-4 sm:p-5 font-semibold text-[#1D1D1F]">İmalat Öncesi Onay</td>
-              <td class="p-4 sm:p-5 text-[#991B1B] bg-[#FEF2F2]/50 border-r border-[#FCA5A5]/40">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#DC2626] font-bold text-base leading-none shrink-0">✕</span>
-                  <span>Katalogdan rastgele seçim veya basit 2 boyutlu elle çizim; sonuçta hayal kırıklığı riski.</span>
-                </div>
-              </td>
-              <td class="p-4 sm:p-5 font-semibold text-[#006039] bg-[#006039]/8 border-l border-r border-[#006039]/20">
-                <div class="flex items-start gap-2">
-                  <span class="text-[#00874E] font-bold text-base leading-none shrink-0">✓</span>
-                  <span>Lazer rölöve sonrası <strong>Fotogerçekçi 3D Mimari Modelleme</strong>. Görmeden tek bir vida sıkılmaz.</span>
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- 3 Seviyeli Güven Kalkanı -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
-        <div class="p-6 bg-[#FAF9F6] border border-[#E5DFD5] hover:border-[#006039] rounded-xl space-y-3 apple-card transition">
-          <div class="w-12 h-12 rounded-full bg-[#006039] text-[#C5A880] border border-[#C5A880]/40 flex items-center justify-center font-bold text-xl shadow-[0_4px_16px_rgba(0,96,57,0.3)]">✓</div>
-          <h3 class="text-[17px] font-bold text-[#1D1D1F]">Yazılı & Noterli Taahhüt</h3>
-          <p class="text-[13px] text-[#6E675F] leading-relaxed">
-            Tüm teknik malzeme detayları, teslim tarihi ve cezai koşullar ıslak imzalı sözleşmeyle güvence altına alınır.
-          </p>
-        </div>
-
-        <div class="p-6 bg-[#FAF9F6] border border-[#E5DFD5] hover:border-[#8B1E2D] rounded-xl space-y-3 apple-card transition">
-          <div class="w-12 h-12 rounded-full bg-[#8B1E2D] text-white border border-[#C5A880]/40 flex items-center justify-center font-bold text-lg shadow-[0_4px_16px_rgba(139,30,45,0.3)]">10</div>
-          <h3 class="text-[17px] font-bold text-[#1D1D1F]">10 Yıl Gövde Garantisi</h3>
-          <p class="text-[13px] text-[#6E675F] leading-relaxed">
-            Kendi atölyemizde imal edilen tüm dolap gövdelerinde neme ve deformasyona karşı 10 yıl yapısal garanti.
-          </p>
-        </div>
-
-        <div class="p-6 bg-[#FAF9F6] border border-[#E5DFD5] hover:border-[#006039] rounded-xl space-y-3 apple-card transition">
-          <div class="w-12 h-12 rounded-full bg-[#006039] text-[#C5A880] border border-[#C5A880]/40 flex items-center justify-center font-bold text-lg shadow-[0_4px_16px_rgba(0,96,57,0.3)]">%0</div>
-          <h3 class="text-[17px] font-bold text-[#1D1D1F]">Sıfır Sürpriz Maliyet</h3>
-          <p class="text-[13px] text-[#6E675F] leading-relaxed">
-            Keşifte anlaşılan sabit bütçe kesinleşir; montaj tamamlanıp anahtar teslim edilene dek ekstra ücret talep edilmez.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- 5. SIKÇA SORULAN SORULAR                                             -->
-  <!-- ===================================================================== -->
-  <section class="py-20 border-b border-[#E5DFD5]">
-    <div class="max-w-4xl mx-auto px-4 sm:px-8 space-y-10">
-      
-      <!-- GHOST / WATERMARK TYPOGRAPHY HEADER (Dev Enlemesine Soft Watermark Üstte, Altında Başlık Grubu) -->
-      <div class="text-center w-full max-w-4xl mx-auto flex flex-col items-center justify-center space-y-2 sm:space-y-3">
-        <div class="w-full max-w-3xl sm:max-w-4xl md:max-w-5xl px-4 flex items-center justify-center pointer-events-none select-none">
-          <svg viewBox="0 0 760 165" class="w-full h-auto max-h-[85px] sm:max-h-[115px] md:max-h-[140px]" preserveAspectRatio="xMidYMid meet">
-            <text x="50%" y="54%" dominant-baseline="central" text-anchor="middle" font-size="160" font-weight="700" font-style="normal" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" fill="#DBD7CD" letter-spacing="-0.02em">Şeffaflık.</text>
-          </svg>
-        </div>
-        <div class="space-y-2.5 px-4 max-w-3xl mx-auto">
-          <h2 class="text-[28px] sm:text-[38px] md:text-[44px] font-extrabold text-[#1D1D1F] tracking-tight leading-tight">
-            Sıkça Sorulan Sorular.
-          </h2>
-          <p class="text-[15px] sm:text-[16.5px] text-[#55504A] font-normal max-w-xl mx-auto leading-relaxed">
-            Sözleşme güvencesi, 3D çizim süreci, malzeme kalitesi ve teslimat taahhütleri hakkında şeffaf bilgiler.
-          </p>
-        </div>
-      </div>
-
-      <div class="space-y-3.5">
+      <h2 id="sikca-sorulan-sorular" class="p-heading-left">Sıkça sorulan sorular.</h2>
+      <div class="p-faq-list">
         {seo.faqList.map((faq) => (
-          <details class="group bg-white border border-[#E5DFD5] p-5 rounded-xl transition open:border-[#006039] apple-card">
-            <summary class="text-[15px] font-semibold text-[#1D1D1F] cursor-pointer list-none flex items-center justify-between tracking-tight">
+          <details class="p-faq-item">
+            <summary>
               <span>{faq.question}</span>
-              <span class="text-[#C5A880] group-open:rotate-180 transition-transform text-xs">▼</span>
+              <span class="p-faq-plus" aria-hidden="true">+</span>
             </summary>
-            <p class="mt-3 text-[13px] text-[#6E675F] font-normal leading-[1.5] border-t border-[#E5DFD5] pt-3">
-              {faq.answer}
-            </p>
+            <p class="p-faq-body">{faq.answer}</p>
           </details>
         ))}
       </div>
-
     </div>
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 6. SON ÇAĞRI (ROLEX ZÜMRÜT KÖŞKÜ & VIP MİMARİ RANDEVU)              -->
+  <!-- 6. CLOSING DARK CTA BANNER                                            -->
   <!-- ===================================================================== -->
-  <section class="py-24 relative overflow-hidden bg-gradient-to-b from-[#042015] via-[#073322] to-[#03150D] text-center border-t border-b border-[#0A3D2A] text-white">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,96,57,0.4)_0%,transparent_70%)] pointer-events-none"></div>
-    <div class="relative max-w-3xl mx-auto px-4 sm:px-8 space-y-6 z-10">
-      <span class="block text-[#C5A880] text-[12px] uppercase font-bold tracking-[0.18em] font-roboto">
-        MİMARİ KEŞİF & ÖZEL RANDEVU
-      </span>
-      <h2 class="text-[34px] sm:text-[46px] font-bold text-white tracking-tight leading-[1.12]">
-        Evinizin Ruhuna Uygun <br />
-        <span class="text-[#C5A880] font-serif">Yeni Bir Mutfak Deneyimi</span>
-      </h2>
-      <p class="text-[15px] text-[#D8D2C7] font-normal leading-relaxed max-w-xl mx-auto">
-        Adatepe atölyemizden uzman mimarımız yerinde milimetrik lazer ölçüsü alsın ve mekanınıza özel fotogerçekçi 3D mimari modelleme hazırlayalım.
+  <section class="p-section-dark" style="text-align: center; border-bottom: 1px solid rgba(255,255,255,0.10);">
+    <div class="p-container-editorial" style="max-width: 720px; display: flex; flex-direction: column; align-items: center; gap: 22px;">
+      <p style="margin: 0; font-size: 13px; letter-spacing: 0.04em; color: rgba(250,251,255,0.65);">
+        Gaziler Mah. 1084/2 Sk. No: 1/A · Buca / İzmir
       </p>
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-3">
-        <a 
-          href="https://wa.me/905324261788" 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          class="w-full sm:w-auto px-10 py-4 bg-[#006039] hover:bg-[#00482B] text-white font-bold text-[13px] tracking-wide uppercase rounded-full border border-[#C5A880] shadow-[0_8px_24px_rgba(0,96,57,0.5)] transition duration-300 flex items-center justify-center gap-2 group"
+      <h2 id="ucretsiz-kesif" style="margin: 0; font-size: var(--p-text-3xl); font-weight: 600; letter-spacing: -0.025em; line-height: 1.08; color: #ffffff;">
+        Ücretsiz 3D keşif.
+      </h2>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;">
+        <a
+          href="https://wa.me/905324261788?text=Merhaba,%20%C3%BCcretsiz%203D%20ke%C5%9Fif%20randevusu%20almak%20istiyorum."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="p-btn-white"
+          data-type="closing_whatsapp"
         >
-          <span>WhatsApp ile VIP Keşif Al</span>
-          <span class="text-[#C5A880] group-hover:translate-x-1 transition-transform">→</span>
+          <span>WhatsApp ile Yaz</span>
+          <span class="p-arrow-icon" aria-hidden="true">→</span>
         </a>
-        <a 
-          href="tel:+905324261788" 
-          class="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 text-white border border-white/25 backdrop-blur-md font-semibold text-[13px] tracking-tight rounded-full transition"
-        >
-          📞 0532 426 17 88
+        <a href="tel:+905324261788" class="p-btn-frosted">
+          <span>0532 426 17 88</span>
         </a>
       </div>
-      <div class="pt-4 flex justify-center">
-        <WhatsappTopicQr topicKey="ana-sayfa" theme="dark" align="center" />
-      </div>
+      <WhatsappTopicQr topicKey="ana-sayfa" theme="dark" align="center" />
     </div>
   </section>
-
-  <script is:inline>
-    document.addEventListener("DOMContentLoaded", () => {
-      // Hero video kaldırıldı, yerine yüksek performanslı CSS/Alpine slider entegre edildi.
-
-      const counters = document.querySelectorAll(".stat-counter");
-      if (!counters.length) return;
-
-      let animated = false;
-      const animateCounters = () => {
-        if (animated) return;
-        animated = true;
-
-        counters.forEach((counter) => {
-          const target = parseInt(counter.getAttribute("data-target") || "0", 10);
-          const format = counter.getAttribute("data-format");
-          const duration = 1800;
-          const startTime = performance.now();
-
-          const updateCount = (currentTime) => {
-            const elapsed = currentTime - startTime;
-            const progress = Math.min(elapsed / duration, 1);
-            // Ease out cubic
-            const easeProgress = 1 - Math.pow(1 - progress, 3);
-            const currentVal = Math.floor(easeProgress * target);
-
-            if (format === "comma") {
-              counter.textContent = currentVal.toLocaleString("tr-TR");
-            } else {
-              counter.textContent = currentVal.toString();
-            }
-
-            if (progress < 1) {
-              requestAnimationFrame(updateCount);
-            } else {
-              if (format === "comma") {
-                counter.textContent = target.toLocaleString("tr-TR");
-              } else {
-                counter.textContent = target.toString();
-              }
-            }
-          };
-
-          requestAnimationFrame(updateCount);
-        });
-      };
-
-      // Anında ve pürüzsüz animasyon tetikleme (hero alanında doğrudan çalışır)
-      setTimeout(() => {
-        animateCounters();
-      }, 350);
-    });
-  </script>
-
 </Layout>

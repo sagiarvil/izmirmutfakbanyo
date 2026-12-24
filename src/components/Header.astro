@@ -1,15 +1,17 @@
 ---
-import { siteConfig } from "../data/siteConfig";
-
 export interface Props {
   activeService?: string;
+  heroMode?: boolean;
+  lang?: "tr" | "en";
 }
 
-const { activeService } = Astro.props;
+const { activeService, heroMode = false, lang = "tr" } = Astro.props;
+const isEn = lang === "en";
 
-// Hizmete göre dinamik ve güvenli WhatsApp mesajı belirleme
-let dynamicWaText = "Merhaba, Yeşilay Mutfak'tan keşif ve teklif almak istiyorum.";
-if (activeService) {
+let dynamicWaText = isEn
+  ? "Hello, I would like to request a 3D kitchen or renovation consultation in İzmir."
+  : "Merhaba, Yeşilay Mutfak'tan keşif ve teklif almak istiyorum.";
+if (activeService && !isEn) {
   const norm = activeService.toLowerCase();
   if (norm.includes("buca servis") || norm.includes("tamir") || norm.includes("servis")) {
     dynamicWaText = "Merhaba, Buca randevulu mutfak, banyo ve mobilya servisi için fotoğraf gönderip bilgi almak istiyorum.";
@@ -27,542 +29,358 @@ if (activeService) {
 }
 
 const waCtaUrl = `https://wa.me/905324261788?text=${encodeURIComponent(dynamicWaText)}`;
+
+const drawerModels = [
+  { name: "Mutfak Modelleri", tag: "15 Özel Seri", href: "/izmir-mutfak-dolabi-imalati/", img: "/images/models/mutfak/mutfak-sakura.webp" },
+  { name: "Modern & Kulpsuz", tag: "Lake · Akrilik", href: "/modern-mutfak-modelleri/", img: "/media/cinematic/modern-mutfak.webp" },
+  { name: "Klasik & Country", tag: "Fırın Lake · Meşe", href: "/klasik-country-mutfak-modelleri/", img: "/media/cinematic/klasik-mutfak.webp" },
+  { name: "Yaşam Alanları", tag: "Açık Mutfak · TV", href: "/yasam-alanlari-mutfak-modelleri/", img: "/media/cinematic/life-alanlar.webp" },
+  { name: "Kahve Köşesi", tag: "18 mm MDF · Barista", href: "/kahve-kosesi-modelleri/", img: "/media/real/yesilay-aluminyum-fluted-cam-kapak-thumb.webp" },
+  { name: "Hazır Mutfak", tag: "Modüler · Hızlı", href: "/hazir-mutfak-modelleri-izmir/", img: "/media/hero/hero-slide-4.webp" },
+  { name: "Salon & TV", tag: "Koleksiyon", href: "/salon-modelleri/", img: "/images/models/koleksiyonlar/salon-golf.webp" },
+  { name: "Yatak Odası", tag: "Gardırop", href: "/yatak-odasi-modelleri/", img: "/images/models/koleksiyonlar/yatak-golf.webp" },
+  { name: "Genç Odası", tag: "Koleksiyon", href: "/genc-odasi-modelleri/", img: "/images/models/koleksiyonlar/genc-golf.webp" },
+  { name: "Çocuk Odası", tag: "Koleksiyon", href: "/cocuk-odasi-modelleri/", img: "/images/models/koleksiyonlar/cocuk-golf.webp" },
+  { name: "Çamaşır Odası", tag: "Kiler & Modül", href: "/camasir-odasi-modelleri/", img: "/images/models/koleksiyonlar/camasir-ana.webp" },
+  { name: "Tüm Arşiv", tag: "137 Özel Koleksiyon", href: "/tasarimlar/", img: "/media/tasarimlar/model-1-3.webp" }
+];
 ---
 
-<!-- ===================================================================== -->
-<!-- PREMİUM AÇIK RENK MİMARİ HEADER & NAVİGASYON (MANDATE STANDARTLARI)   -->
-<!-- Renk Paleti: Arka Plan #FAF9F6 | Metin #15231C | Vurgu #C5A880        -->
-<!-- Ayrım Çizgisi #E5E2DA | Masaüstü ~78px | Mobil ~68px                   -->
-<!-- ===================================================================== -->
-<header 
-  class="sticky top-0 z-50 w-full bg-[#FAF9F6]/95 backdrop-blur-md border-b border-[#E5E2DA] shadow-[0_2px_12px_rgba(21,35,28,0.04)] text-[#15231C] transition-all duration-200" 
+<header
   id="siteHeader"
-  x-data="{ mobileOpen: false, openMenu: null }"
-  @keydown.escape="mobileOpen = false; openMenu = null"
+  class={`p-header ${heroMode ? "p-header--hero" : "p-header--solid"}`}
+  x-data="{
+    drawerOpen: false,
+    activeTab: 'koleksiyon',
+    toggle(val) {
+      this.drawerOpen = val;
+      document.body.classList.toggle('p-drawer-open', val);
+    }
+  }"
+  @keydown.escape.window="toggle(false)"
 >
-  
-  <!-- 1. ÜST YARDIMCI MİMARİ BİLGİ ŞERİDİ (Buca Showroom & Doğrudan Telefon) -->
-  <div class="w-full bg-[#F3EFEA] border-b border-[#E5E2DA] text-[11px] text-[#4A443D] py-1 px-4 sm:px-6 lg:px-8 hidden md:block">
-    <div class="max-w-7xl mx-auto flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <a href="/iletisim/" class="hover:text-[#15231C] flex items-center gap-1.5 transition font-medium">
-          <span class="text-[#C5A880]">📍</span>
-          <span>Buca Showroom & İmalat Atölyesi</span>
-          <span class="text-[#C5A880] text-[9px] font-bold">→ İletişim & Harita</span>
-        </a>
-        <span class="text-[#D0CAC0]">•</span>
-        <span class="text-[#756E65]">Pzt - Cmt: 09:00 - 19:30</span>
-      </div>
-      <div class="flex items-center gap-4 font-medium">
-        <span class="text-[#756E65]">Tek Hat (Arama & WhatsApp):</span>
-        <a 
-          href="tel:+905324261788" 
-          class="text-[#15231C] hover:text-[#C5A880] font-bold tracking-tight transition flex items-center gap-1.5"
-          data-track="contact_start"
-          data-category="telefon"
-          data-type="header_top_phone"
-        >
-          <svg class="w-3 h-3 text-[#C5A880] fill-current" viewBox="0 0 24 24">
-            <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.44-5.15-3.75-6.59-6.59l1.97-1.57c.28-.27.36-.67.25-1.02A11.36 11.36 0 019 4.31a1 1 0 00-1-1H4.5c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/>
-          </svg>
-          <span>0532 426 17 88</span>
-        </a>
-      </div>
+  <div class="p-header-inner">
+    <!-- Left: Minimal Menu Trigger (Exact Porsche anatomy) -->
+    <div class="p-header-left">
+      <button
+        type="button"
+        class="p-header-menu-btn"
+        :class="{ 'is-open': drawerOpen }"
+        aria-label={isEn ? "Open menu" : "Menüyü aç"}
+        :aria-expanded="drawerOpen"
+        aria-controls="porscheDrawer"
+        @click="toggle(true)"
+        data-track="nav_click"
+        data-category="drawer_toggle"
+      >
+        <span class="p-burger" aria-hidden="true">
+          <span class="p-burger-line p-burger-line--1"></span>
+          <span class="p-burger-line p-burger-line--2"></span>
+          <span class="p-burger-line p-burger-line--3"></span>
+        </span>
+        <span class="p-header-menu-label">{isEn ? "Menu" : "Menü"}</span>
+      </button>
     </div>
-  </div>
 
-  <!-- 2. ANA NAVİGASYON ŞERİDİ (Masaüstü: ~76-82px | Mobil: ~66px) -->
-  <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 sm:py-3 flex items-center justify-between gap-4">
-    
-    <!-- SOL: YEŞİLAY MUTFAK LOGO -->
-    <a href="/" class="flex items-center group shrink-0 py-1 select-none" aria-label="Yeşilay Mutfak Anasayfa" data-track="nav_click" data-category="brand" data-label="logo">
-      <img 
-        src="/yesilay-mutfak-logo.png" 
-        alt="Yeşilay Mutfak İzmir Özel Ölçü Mutfak ve İç Mimarlık Logosu" 
-        class="h-9 sm:h-10 lg:h-[46px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
-        width="132" 
-        height="46" 
-        loading="eager" 
+    <!-- Center: Global Corporate Y Emblem + Dual-Weight Wordmark Lockup -->
+    <a
+      href={isEn ? "/en/" : "/"}
+      class="p-header-wordmark"
+      aria-label="Yeşilay Mutfak"
+      data-track="nav_click"
+      data-category="brand"
+      data-label="wordmark"
+    >
+      <img
+        src="/yesilay-y-emblem.webp"
+        alt="Yeşilay Mutfak Amblem"
+        width="327"
+        height="256"
+        class="p-brand-emblem"
+        decoding="async"
         fetchpriority="high"
       />
+      <span class="p-brand-divider" aria-hidden="true"></span>
+      <span class="p-brand-wm">
+        <span class="p-brand-wm-main">YEŞİLAY</span>
+        <span class="p-brand-wm-sub">MUTFAK</span>
+      </span>
     </a>
 
-    <!-- ORTA: TEK SIRA YENİ STRÜKTÜREL MENÜ (HİZMETLERİMİZ | MODELLER | YAPILAN İŞLER | TİCARİ PROJELER) -->
-    <nav 
-      class="hidden xl:flex items-center space-x-1.5 2xl:space-x-3 text-[13px] 2xl:text-[13.5px] font-semibold text-[#15231C] tracking-[0.03em] whitespace-nowrap"
-      aria-label="Masaüstü Ana Menü"
-    >
-      
-      <!-- 1. HİZMETLERİMİZ DROPDOWN -->
-      <div 
-        class="relative py-2" 
-        @mouseenter="openMenu = 'hizmetlerimiz'" 
-        @mouseleave="openMenu = null"
-      >
-        <button 
-          type="button" 
-          class="flex items-center gap-1 px-2.5 py-1.5 rounded-md hover:text-[#C5A880] hover:bg-[#F3EFEA]/60 transition duration-200 focus:outline-none focus:ring-2 focus:ring-[#C5A880]/50"
-          :aria-expanded="openMenu === 'hizmetlerimiz'"
-          aria-haspopup="true"
-          @click="openMenu = openMenu === 'hizmetlerimiz' ? null : 'hizmetlerimiz'"
-          data-track="nav_click"
-          data-category="hizmetlerimiz"
-          data-label="dropdown_trigger"
-        >
-          <span>HİZMETLERİMİZ</span>
-          <svg class="w-3.5 h-3.5 text-[#C5A880] transition-transform duration-200" :class="openMenu === 'hizmetlerimiz' ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <!-- Dropdown Paneli -->
-        <div 
-          x-show="openMenu === 'hizmetlerimiz'"
-          x-transition:enter="transition ease-out duration-150"
-          x-transition:enter-start="opacity-0 translate-y-1"
-          x-transition:enter-end="opacity-100 translate-y-0"
-          x-transition:leave="transition ease-in duration-100"
-          x-transition:leave-start="opacity-100 translate-y-0"
-          x-transition:leave-end="opacity-0 translate-y-1"
-          class="absolute left-0 top-full pt-1.5 min-w-[290px] w-max z-50"
-          style="display: none;"
-          role="menu"
-        >
-          <div class="bg-white rounded-lg shadow-[0_12px_36px_rgba(21,35,28,0.12)] border border-[#E5E2DA] py-2 divide-y divide-[#F3EFEA]">
-            <!-- Tamir & Montaj Servisi -->
-            <a href="/buca-mutfak-banyo-mobilya-servisi/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal" role="menuitem" data-track="nav_click" data-category="hizmetlerimiz" data-label="tamir_servis">
-              <div class="font-bold text-[#006039]">Tamir &amp; Montaj Servisi</div>
-              <div class="text-[11px] text-[#756E65]">Randevulu Dolap Tamiri, Kapak Yenileme &amp; Hazır Montaj</div>
-            </a>
-            <!-- Mutfak -->
-            <a href="/izmir-komple-mutfak-tadilati/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal" role="menuitem" data-track="nav_click" data-category="hizmetlerimiz" data-label="mutfak">
-              <div class="font-bold text-[#15231C]">Mutfak</div>
-              <div class="text-[11px] text-[#756E65]">Özel Ölçü Mutfak Dolabı & Komple Mutfak Tadilatı</div>
-            </a>
-            <!-- Banyo -->
-            <a href="/izmir-banyo-yenileme-seramik/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal" role="menuitem" data-track="nav_click" data-category="hizmetlerimiz" data-label="banyo">
-              <div class="font-bold text-[#15231C]">Banyo</div>
-              <div class="text-[11px] text-[#756E65]">Komple Banyo Yenileme, İzolasyon & Seramik</div>
-            </a>
-            <!-- Ev Tadilatı -->
-            <a href="/izmir-anahtar-teslim-tadilat/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal" role="menuitem" data-track="nav_click" data-category="hizmetlerimiz" data-label="ev_tadilati">
-              <div class="font-bold text-[#15231C]">Ev Tadilatı</div>
-              <div class="text-[11px] text-[#756E65]">Anahtar Teslim Komple Daire & Villa Renovasyonu</div>
-            </a>
-            <!-- Cam Balkon -->
-            <a href="/izmir-cam-balkon-sistemleri/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal" role="menuitem" data-track="nav_click" data-category="hizmetlerimiz" data-label="cam_balkon">
-              <div class="font-bold text-[#15231C]">Cam Balkon</div>
-              <div class="text-[11px] text-[#756E65]">Katlanır, Isıcamlı & Sürme Cam Balkon Sistemleri</div>
-            </a>
-            <!-- Kahve Köşesi -->
-            <a href="/kahve-kosesi-modelleri/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal" role="menuitem" data-track="nav_click" data-category="hizmetlerimiz" data-label="kahve_kosesi">
-              <div class="font-bold text-[#15231C]">Kahve Köşesi</div>
-              <div class="text-[11px] text-[#756E65]">18 mm E1 MDF · Evsel &amp; Ticari Özel Ölçü Barista Üniteleri</div>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 2. TAMİR & SERVİS (Tek Numara Randevulu Tamir & Montaj) -->
-      <a 
-        href="/buca-mutfak-banyo-mobilya-servisi/" 
-        class="px-2.5 py-1.5 rounded-md text-[#006039] hover:text-[#15231C] hover:bg-[#F3EFEA]/60 transition duration-200 flex items-center gap-1.5 font-bold"
+    <!-- Right: Compact Utility Icons (Phone · Language · WhatsApp) -->
+    <div class="p-header-right">
+      <a
+        href="tel:+905324261788"
+        class="p-header-icon-link"
+        aria-label="0532 426 17 88"
         data-track="nav_click"
-        data-category="tamir_servis"
-        data-label="header_top_tamir_servis"
-      >
-        <span>TAMİR &amp; SERVİS</span>
-        <span class="px-1.5 py-0.2 bg-[#006039]/10 border border-[#006039]/30 text-[#006039] text-[9.5px] rounded font-bold">RANDEVULU</span>
-      </a>
-
-      <!-- 4. MODELLER DROPDOWN -->
-      <div 
-        class="relative py-2" 
-        @mouseenter="openMenu = 'modeller'" 
-        @mouseleave="openMenu = null"
-      >
-        <button 
-          type="button" 
-          class="flex items-center gap-1 px-2.5 py-1.5 rounded-md hover:text-[#C5A880] hover:bg-[#F3EFEA]/60 transition duration-200 focus:outline-none focus:ring-2 focus:ring-[#C5A880]/50"
-          :aria-expanded="openMenu === 'modeller'"
-          aria-haspopup="true"
-          @click="openMenu = openMenu === 'modeller' ? null : 'modeller'"
-          data-track="nav_click"
-          data-category="modeller"
-          data-label="dropdown_trigger"
-        >
-          <span>MODELLER</span>
-          <svg class="w-3.5 h-3.5 text-[#C5A880] transition-transform duration-200" :class="openMenu === 'modeller' ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <!-- Dropdown Paneli -->
-        <div 
-          x-show="openMenu === 'modeller'"
-          x-transition:enter="transition ease-out duration-150"
-          x-transition:enter-start="opacity-0 translate-y-1"
-          x-transition:enter-end="opacity-100 translate-y-0"
-          x-transition:leave="transition ease-in duration-100"
-          x-transition:leave-start="opacity-100 translate-y-0"
-          x-transition:leave-end="opacity-0 translate-y-1"
-          class="absolute left-0 top-full pt-1.5 min-w-[270px] w-max z-50"
-          style="display: none;"
-          role="menu"
-        >
-          <div class="bg-white rounded-lg shadow-[0_12px_36px_rgba(21,35,28,0.12)] border border-[#E5E2DA] py-2 divide-y divide-[#F3EFEA]">
-            <a href="/izmir-mutfak-dolabi-imalati/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-bold transition tracking-normal flex items-center justify-between" role="menuitem" data-track="nav_click" data-category="modeller" data-label="mutfak_modelleri">
-              <span>Mutfak Modelleri</span>
-              <span class="text-[11px] text-[#756E65] font-normal">15 Model</span>
-            </a>
-            <a href="/salon-modelleri/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal flex items-center justify-between" role="menuitem" data-track="nav_click" data-category="modeller" data-label="salon_modelleri">
-              <span>Salon Modelleri</span>
-              <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-            </a>
-            <a href="/yatak-odasi-modelleri/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal flex items-center justify-between" role="menuitem" data-track="nav_click" data-category="modeller" data-label="yatak_odasi_modelleri">
-              <span>Yatak Odası Modelleri</span>
-              <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-            </a>
-            <a href="/genc-odasi-modelleri/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal flex items-center justify-between" role="menuitem" data-track="nav_click" data-category="modeller" data-label="genc_odasi_modelleri">
-              <span>Genç Odası Modelleri</span>
-              <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-            </a>
-            <a href="/cocuk-odasi-modelleri/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal flex items-center justify-between" role="menuitem" data-track="nav_click" data-category="modeller" data-label="cocuk_odasi_modelleri">
-              <span>Çocuk Odası Modelleri</span>
-              <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-            </a>
-            <a href="/camasir-odasi-modelleri/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-medium transition tracking-normal flex items-center justify-between" role="menuitem" data-track="nav_click" data-category="modeller" data-label="camasir_odasi_modelleri">
-              <span>Çamaşır Odası Modelleri</span>
-              <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-            </a>
-            <a href="/tasarimlar/" class="block px-4 py-2.5 text-xs text-[#15231C] hover:bg-[#FAF9F6] hover:text-[#006039] font-normal transition tracking-normal flex items-center justify-between border-t border-[#F3EFEA]" role="menuitem" data-track="nav_click" data-category="modeller" data-label="tum_modeller">
-              <span>Tüm Modeller Arşivi</span>
-              <span class="text-[11px] text-[#756E65]">450+ Arşiv · 137 Özel</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 5. YAPILAN İŞLER (Gerçek Tamamlanmış Müşteri Projeleri) -->
-      <a 
-        href="/yapilan-isler/" 
-        class="px-2.5 py-1.5 rounded-md hover:text-[#C5A880] hover:bg-[#F3EFEA]/60 transition duration-200"
-        data-track="nav_click"
-        data-category="referanslar"
-        data-label="yapilan_isler"
-      >
-        YAPILAN İŞLER
-      </a>
-
-      <!-- 6. TİCARİ PROJELER (Ofis, Klinik, Mağaza B2B Fit-Out) -->
-      <a 
-        href="/projelendirme/" 
-        class="px-2.5 py-1.5 rounded-md text-[#15231C] hover:text-[#C5A880] hover:bg-[#F3EFEA]/60 transition duration-200 flex items-center gap-1.5 font-bold"
-        data-track="nav_click"
-        data-category="ticari"
-        data-label="ticari_projeler_b2b"
-      >
-        <span>TİCARİ PROJELER</span>
-        <span class="px-1.5 py-0.2 bg-[#C5A880]/20 border border-[#C5A880]/60 text-[#8F7249] text-[9.5px] rounded font-bold">B2B</span>
-      </a>
-
-      <!-- 7. HAKKIMIZDA (28 Yıllık Zanaat & Atölye Güvencesi) -->
-      <a 
-        href="/hakkimizda/" 
-        class="px-2.5 py-1.5 rounded-md hover:text-[#C5A880] hover:bg-[#F3EFEA]/60 transition duration-200"
-        data-track="nav_click"
-        data-category="kurumsal"
-        data-label="hakkimizda"
-      >
-        HAKKIMIZDA
-      </a>
-
-    </nav>
-
-    <!-- SAĞ: BİRİNCİL DÖNÜŞÜM BUTONU (KEŞİF & TEKLİF AL) & MOBİL BUTONLARI -->
-    <div class="flex items-center gap-2.5 shrink-0">
-      
-      <!-- Masaüstü Doğrudan Telefon Butonu (Kompakt) -->
-      <a 
-        href="tel:+905324261788" 
-        class="hidden sm:inline-flex xl:hidden items-center gap-1.5 px-3 py-2 text-xs font-bold text-[#15231C] border border-[#E5E2DA] rounded-lg hover:bg-[#F3EFEA] transition"
-        aria-label="Showroom Tek Hat Telefonu"
-        data-track="contact_start"
         data-category="telefon"
-        data-type="header_compact_phone"
+        data-label="header_phone"
       >
-        <span class="text-[#C5A880]">📞</span>
-        <span>0532 426 17 88</span>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <span class="p-header-phone-label">0532 426 17 88</span>
       </a>
 
-      <!-- BİRİNCİL CTA: KEŞİF & TEKLİF AL (WhatsApp & Akıllı Teklif Hattı) -->
-      <a 
-        href={waCtaUrl} 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 bg-[#006039] hover:bg-[#00482B] text-white font-bold text-xs sm:text-[12.5px] tracking-[0.04em] uppercase rounded-lg border border-[#C5A880]/50 transition-all duration-200 shadow-[0_4px_14px_rgba(0,96,57,0.25)] hover:shadow-[0_6px_20px_rgba(0,96,57,0.35)] whitespace-nowrap"
-        data-track="cta_click"
-        data-category="primary_cta"
-        data-type="kesif_teklif_al"
-      >
-        <span>KEŞİF & TEKLİF AL</span>
-        <span class="text-[#C5A880]">→</span>
-      </a>
-
-      <!-- Mobil Menü Butonu (Touch target min 44x44px) -->
-      <button 
-        type="button" 
-        class="xl:hidden w-11 h-11 flex items-center justify-center rounded-lg bg-[#F3EFEA] hover:bg-[#EAE4DC] text-[#15231C] border border-[#E5E2DA] focus:outline-none focus:ring-2 focus:ring-[#C5A880]"
-        aria-label="Menüyü Aç/Kapat"
-        :aria-expanded="mobileOpen"
-        @click="mobileOpen = !mobileOpen"
+      <a
+        href={isEn ? "/" : "/en/"}
+        class="p-header-icon-link"
+        aria-label={isEn ? "Türkçe" : "English"}
         data-track="nav_click"
-        data-category="mobile_toggle"
+        data-category="lang"
+        data-label={isEn ? "tr" : "en"}
       >
-        <svg x-show="!mobileOpen" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-        <svg x-show="mobileOpen" class="w-5 h-5" style="display: none;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M6 18L18 6M6 6l12 12"/>
-        </svg>
-      </button>
+        {isEn ? "TR" : "EN"}
+      </a>
 
+      <a
+        href={waCtaUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="p-header-icon-link"
+        aria-label={isEn ? "WhatsApp Consultation" : "WhatsApp 3D Keşif"}
+        data-type="header_whatsapp"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- ================================================================== -->
+  <!-- PORSCHE 2-PANEL NAVIGATION DRAWER                                  -->
+  <!-- ================================================================== -->
+  <div
+    id="porscheDrawer"
+    class="p-drawer-root"
+    role="dialog"
+    aria-modal="true"
+    aria-label={isEn ? "Navigation menu" : "Site menüsü"}
+    x-show="drawerOpen"
+    style="display: none;"
+    x-transition:enter="transition ease-out duration-250"
+    x-transition:enter-start="opacity-0"
+    x-transition:enter-end="opacity-100"
+    x-transition:leave="transition ease-in duration-180"
+    x-transition:leave-start="opacity-100"
+    x-transition:leave-end="opacity-0"
+  >
+    <div class="p-drawer-backdrop" @click="toggle(false)"></div>
+
+    <div
+      class="p-drawer-shell"
+      x-show="drawerOpen"
+      x-transition:enter="transition ease-out duration-300"
+      x-transition:enter-start="-translate-x-full"
+      x-transition:enter-end="translate-x-0"
+      x-transition:leave="transition ease-in duration-200"
+      x-transition:leave-start="translate-x-0"
+      x-transition:leave-end="-translate-x-full"
+    >
+      <!-- Left Primary White Panel -->
+      <nav class="p-drawer-primary" aria-label="Ana Kategoriler">
+        <div>
+          <div class="p-drawer-brand-row">
+            <a href="/" @click="toggle(false)" aria-label="Yeşilay Mutfak" class="p-drawer-brand-lockup">
+              <img
+                src="/yesilay-y-emblem.webp"
+                alt="Yeşilay Mutfak Amblem"
+                width="327"
+                height="256"
+                class="p-drawer-brand-emblem"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="p-brand-divider p-brand-divider--dark" aria-hidden="true"></span>
+              <span class="p-drawer-brand-wm">
+                <span class="p-drawer-brand-wm-main">YEŞİLAY</span>
+                <span class="p-drawer-brand-wm-sub">MUTFAK</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="p-drawer-nav-list">
+            <button type="button" class="p-drawer-nav-btn" :class="activeTab === 'koleksiyon' ? 'is-active' : ''" @click="activeTab = 'koleksiyon'">
+              <span>{isEn ? "Collections" : "Koleksiyon"}</span>
+              <span aria-hidden="true">›</span>
+            </button>
+            <div class="p-drawer-mobile-sub" x-show="activeTab === 'koleksiyon'">
+              <a href="/izmir-mutfak-dolabi-imalati/" @click="toggle(false)">Mutfak Modelleri</a>
+              <a href="/modern-mutfak-modelleri/" @click="toggle(false)">Modern &amp; Kulpsuz</a>
+              <a href="/klasik-country-mutfak-modelleri/" @click="toggle(false)">Klasik &amp; Country</a>
+              <a href="/yasam-alanlari-mutfak-modelleri/" @click="toggle(false)">Yaşam Alanları</a>
+              <a href="/kahve-kosesi-modelleri/" @click="toggle(false)">Kahve Köşesi</a>
+              <a href="/tasarimlar/" @click="toggle(false)">Tüm Arşiv (137 Özel)</a>
+            </div>
+
+            <button type="button" class="p-drawer-nav-btn" :class="activeTab === 'hizmetler' ? 'is-active' : ''" @click="activeTab = 'hizmetler'">
+              <span>{isEn ? "Services" : "Hizmetler"}</span>
+              <span aria-hidden="true">›</span>
+            </button>
+            <div class="p-drawer-mobile-sub" x-show="activeTab === 'hizmetler'" style="display: none;">
+              <a href="/izmir-komple-mutfak-tadilati/" @click="toggle(false)">Komple Mutfak Tadilatı</a>
+              <a href="/izmir-banyo-yenileme-seramik/" @click="toggle(false)">Banyo &amp; Seramik</a>
+              <a href="/izmir-anahtar-teslim-tadilat/" @click="toggle(false)">Anahtar Teslim Tadilat</a>
+              <a href="/izmir-komple-daire-tadilati/" @click="toggle(false)">Komple Daire Tadilatı</a>
+              <a href="/izmir-cam-balkon-sistemleri/" @click="toggle(false)">Cam Balkon Sistemleri</a>
+              <a href="/2026-mutfak-dolabi-fiyatlari/" @click="toggle(false)">2026 Fiyat Rehberi</a>
+            </div>
+
+            <a href="/buca-mutfak-banyo-mobilya-servisi/" class="p-drawer-nav-link" @click="toggle(false)">
+              <span>{isEn ? "Repair & Service" : "Tamir & Servis"}</span>
+              <span aria-hidden="true">›</span>
+            </a>
+
+            <a href="/yapilan-isler/" class="p-drawer-nav-link" @click="toggle(false)">
+              <span>{isEn ? "Completed Projects" : "Yapılan İşler"}</span>
+              <span aria-hidden="true">›</span>
+            </a>
+
+            <a href="/projelendirme/" class="p-drawer-nav-link" @click="toggle(false)">
+              <span>{isEn ? "Commercial Fit-Out" : "Ticari Projeler (B2B)"}</span>
+              <span aria-hidden="true">›</span>
+            </a>
+
+            <button type="button" class="p-drawer-nav-btn" :class="activeTab === 'bolgeler' ? 'is-active' : ''" @click="activeTab = 'bolgeler'">
+              <span>{isEn ? "Districts & Guides" : "Bölgeler & Rehber"}</span>
+              <span aria-hidden="true">›</span>
+            </button>
+            <div class="p-drawer-mobile-sub" x-show="activeTab === 'bolgeler'" style="display: none;">
+              <a href="/hizmet-bolgeleri/buca/" @click="toggle(false)">Buca</a>
+              <a href="/hizmet-bolgeleri/karsiyaka/" @click="toggle(false)">Karşıyaka &amp; Bostanlı</a>
+              <a href="/hizmet-bolgeleri/bornova/" @click="toggle(false)">Bornova &amp; Özkanlar</a>
+              <a href="/hizmet-bolgeleri/cesme/" @click="toggle(false)">Çeşme &amp; Alaçatı</a>
+              <a href="/hizmet-bolgeleri/urla/" @click="toggle(false)">Urla &amp; Kekliktepe</a>
+              <a href="/rehber/lake-vs-akrilik-mutfak-dolabi/" @click="toggle(false)">Lake vs Akrilik</a>
+              <a href="/rehber/porselen-vs-kuvars-tezgah/" @click="toggle(false)">Porselen vs Kuvars</a>
+            </div>
+
+            <a href="/hakkimizda/" class="p-drawer-nav-link" @click="toggle(false)">
+              <span>{isEn ? "About Workshop" : "Hakkımızda"}</span>
+              <span aria-hidden="true">›</span>
+            </a>
+
+            <a href="/iletisim/" class="p-drawer-nav-link" @click="toggle(false)">
+              <span>{isEn ? "Showroom & Contact" : "Showroom & İletişim"}</span>
+              <span aria-hidden="true">›</span>
+            </a>
+
+            <a href="/ara/" class="p-drawer-nav-link" @click="toggle(false)">
+              <span>{isEn ? "Search" : "Arama"}</span>
+              <span aria-hidden="true">›</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="p-drawer-footer-meta">
+          <a href="tel:+905324261788" class="font-semibold text-[#010205] no-underline hover:underline">
+            0532 426 17 88
+          </a>
+          <span>Gaziler Mah. 1084/2 Sk. No: 1/A · Buca / İzmir</span>
+          <a href={waCtaUrl} target="_blank" rel="noopener noreferrer" class="p-btn-primary" style="min-height: 44px; font-size: 13.5px; margin-top: 6px;">
+            {isEn ? "Book 3D Consultation" : "3D Keşif Randevusu"}
+          </a>
+        </div>
+      </nav>
+
+      <!-- Right Secondary #f1f1f4 Visual Panel (Desktop >= 760px) -->
+      <div class="p-drawer-secondary">
+        <div x-show="activeTab === 'koleksiyon'">
+          <p class="p-drawer-sub-title">Koleksiyon Serileri</p>
+          <div class="p-drawer-sub-grid">
+            {drawerModels.map((m) => (
+              <a href={m.href} class="p-drawer-model-card" @click="toggle(false)">
+                <img
+                  src={m.img}
+                  alt={m.name}
+                  class="p-drawer-model-thumb"
+                  width="88"
+                  height="58"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div>
+                  <div class="p-drawer-model-name">{m.name}</div>
+                  <span class="p-drawer-model-tag">{m.tag}</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div x-show="activeTab === 'hizmetler'" style="display: none;">
+          <p class="p-drawer-sub-title">Mimari Hizmetler</p>
+          <div class="p-drawer-sub-links">
+            <a href="/izmir-komple-mutfak-tadilati/" class="p-drawer-sub-link" @click="toggle(false)"><span>Komple Mutfak Tadilatı</span><span>›</span></a>
+            <a href="/izmir-banyo-yenileme-seramik/" class="p-drawer-sub-link" @click="toggle(false)"><span>Banyo Yenileme &amp; Seramik</span><span>›</span></a>
+            <a href="/izmir-anahtar-teslim-tadilat/" class="p-drawer-sub-link" @click="toggle(false)"><span>Anahtar Teslim Tadilat</span><span>›</span></a>
+            <a href="/izmir-komple-daire-tadilati/" class="p-drawer-sub-link" @click="toggle(false)"><span>Komple Daire Tadilatı</span><span>›</span></a>
+            <a href="/izmir-cam-balkon-sistemleri/" class="p-drawer-sub-link" @click="toggle(false)"><span>Cam Balkon Sistemleri</span><span>›</span></a>
+            <a href="/buca-mutfak-banyo-mobilya-servisi/" class="p-drawer-sub-link" @click="toggle(false)"><span>Tamir &amp; Montaj Servisi</span><span>›</span></a>
+            <a href="/projelendirme/" class="p-drawer-sub-link" @click="toggle(false)"><span>Ticari Fit-Out (B2B)</span><span>›</span></a>
+            <a href="/2026-mutfak-dolabi-fiyatlari/" class="p-drawer-sub-link" @click="toggle(false)"><span>2026 Fiyat Rehberi</span><span>›</span></a>
+          </div>
+        </div>
+
+        <div x-show="activeTab === 'bolgeler'" style="display: none;">
+          <p class="p-drawer-sub-title">Hizmet Bölgeleri</p>
+          <div class="p-drawer-sub-links">
+            <a href="/hizmet-bolgeleri/buca/" class="p-drawer-sub-link" @click="toggle(false)"><span>Buca &amp; Adatepe</span><span>›</span></a>
+            <a href="/hizmet-bolgeleri/karsiyaka/" class="p-drawer-sub-link" @click="toggle(false)"><span>Karşıyaka &amp; Bostanlı</span><span>›</span></a>
+            <a href="/hizmet-bolgeleri/bornova/" class="p-drawer-sub-link" @click="toggle(false)"><span>Bornova &amp; Özkanlar</span><span>›</span></a>
+            <a href="/hizmet-bolgeleri/konak/" class="p-drawer-sub-link" @click="toggle(false)"><span>Konak &amp; Göztepe</span><span>›</span></a>
+            <a href="/hizmet-bolgeleri/narlidere/" class="p-drawer-sub-link" @click="toggle(false)"><span>Narlıdere &amp; Sahilevleri</span><span>›</span></a>
+            <a href="/hizmet-bolgeleri/guzelbahce/" class="p-drawer-sub-link" @click="toggle(false)"><span>Güzelbahçe Villa</span><span>›</span></a>
+            <a href="/hizmet-bolgeleri/urla/" class="p-drawer-sub-link" @click="toggle(false)"><span>Urla &amp; Kekliktepe</span><span>›</span></a>
+            <a href="/hizmet-bolgeleri/cesme/" class="p-drawer-sub-link" @click="toggle(false)"><span>Çeşme &amp; Alaçatı</span><span>›</span></a>
+          </div>
+
+          <p class="p-drawer-sub-title" style="margin-top: 28px;">Teknik Rehberler &amp; EN</p>
+          <div class="p-drawer-sub-links">
+            <a href="/rehber/lake-vs-akrilik-mutfak-dolabi/" class="p-drawer-sub-link" @click="toggle(false)"><span>Lake vs Akrilik</span><span>›</span></a>
+            <a href="/rehber/porselen-vs-kuvars-tezgah/" class="p-drawer-sub-link" @click="toggle(false)"><span>Porselen vs Kuvars</span><span>›</span></a>
+            <a href="/rehber/mutfak-tadilati-sureci-kontrol-listesi/" class="p-drawer-sub-link" @click="toggle(false)"><span>Mutfak Tadilatı Kontrol Listesi</span><span>›</span></a>
+            <a href="/rehber/izmir-banyo-su-yalitimi-rehberi/" class="p-drawer-sub-link" @click="toggle(false)"><span>Banyo Su Yalıtımı Rehberi</span><span>›</span></a>
+            <a href="/en/" class="p-drawer-sub-link" @click="toggle(false)"><span>English (EN)</span><span>›</span></a>
+          </div>
+        </div>
+      </div>
     </div>
 
+    <!-- Circular Outside Close Button (Exact Porsche Pattern) -->
+    <button
+      type="button"
+      class="p-drawer-close-btn"
+      aria-label={isEn ? "Close menu" : "Menüyü kapat"}
+      @click="toggle(false)"
+    >
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+        <path d="M18 6L6 18M6 6l12 12" />
+      </svg>
+    </button>
   </div>
-
-  <!-- ===================================================================== -->
-  <!-- 3. MOBİL AÇILIR ACCORDION MENÜ (Erişilebilir, Touch-Friendly, Açık Tema) -->
-  <!-- ===================================================================== -->
-  <div 
-    x-show="mobileOpen"
-    x-transition:enter="transition ease-out duration-200"
-    x-transition:enter-start="opacity-0 -translate-y-2"
-    x-transition:enter-end="opacity-100 translate-y-0"
-    x-transition:leave="transition ease-in duration-150"
-    x-transition:leave-start="opacity-100 translate-y-0"
-    x-transition:leave-end="opacity-0 -translate-y-2"
-    class="xl:hidden bg-[#FAF9F6] border-t border-[#E5E2DA] px-4 py-5 shadow-2xl max-h-[calc(100vh-80px)] overflow-y-auto"
-    style="display: none;"
-    id="mobileMenuPanel"
-    x-data="{ accHizmetlerimiz: false, accModeller: false }"
-  >
-    <nav class="flex flex-col space-y-2 text-sm font-semibold text-[#15231C]">
-      
-      <!-- Ana Sayfa -->
-      <a 
-        href="/" 
-        class="py-2.5 px-3 rounded-lg hover:bg-[#F3EFEA] hover:text-[#006039] transition"
-        @click="mobileOpen = false"
-      >
-        ANA SAYFA
-      </a>
-
-      <!-- Tamir & Servis Doğrudan Link -->
-      <a 
-        href="/buca-mutfak-banyo-mobilya-servisi/" 
-        class="py-2.5 px-3 rounded-lg bg-[#EEF6F2] text-[#006039] border border-[#CBE3D6] hover:bg-[#E1EFE7] transition font-bold flex items-center justify-between"
-        @click="mobileOpen = false"
-        data-track="nav_click"
-        data-category="tamir_servis"
-        data-label="mobile_top_tamir_servis"
-      >
-        <span>TAMİR &amp; SERVİS</span>
-        <span class="px-2 py-0.5 bg-[#006039] text-white text-[10px] rounded font-bold">RANDEVULU</span>
-      </a>
-
-      <!-- HİZMETLERİMİZ Accordion -->
-      <div class="border-b border-[#E5E2DA]/80 pb-1.5">
-        <button 
-          type="button" 
-          class="w-full flex items-center justify-between py-2.5 px-3 rounded-lg hover:bg-[#F3EFEA] text-left"
-          @click="accHizmetlerimiz = !accHizmetlerimiz"
-          :aria-expanded="accHizmetlerimiz"
-        >
-          <span class="font-bold">HİZMETLERİMİZ</span>
-          <svg class="w-4 h-4 text-[#C5A880] transition-transform duration-200" :class="accHizmetlerimiz ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div x-show="accHizmetlerimiz" class="pl-4 pr-2 py-1.5 space-y-1.5 text-xs text-[#4A443D] border-l-2 border-[#C5A880] ml-3 mt-1" style="display: none;">
-          <a href="/buca-mutfak-banyo-mobilya-servisi/" class="block py-2 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-medium" @click="mobileOpen = false">
-            <span class="font-bold block text-[#006039]">Tamir &amp; Montaj Servisi</span>
-            <span class="text-[11px] text-[#756E65]">Randevulu Tamir, Kapak Yenileme &amp; Hazır Montaj</span>
-          </a>
-          <a href="/izmir-komple-mutfak-tadilati/" class="block py-2 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-medium" @click="mobileOpen = false">
-            <span class="font-bold block text-[#15231C]">Mutfak</span>
-            <span class="text-[11px] text-[#756E65]">Özel Ölçü Mutfak Dolabı & Tadilat</span>
-          </a>
-          <a href="/izmir-banyo-yenileme-seramik/" class="block py-2 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-medium" @click="mobileOpen = false">
-            <span class="font-bold block text-[#15231C]">Banyo</span>
-            <span class="text-[11px] text-[#756E65]">Komple Banyo Yenileme & Seramik</span>
-          </a>
-          <a href="/izmir-anahtar-teslim-tadilat/" class="block py-2 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-medium" @click="mobileOpen = false">
-            <span class="font-bold block text-[#15231C]">Ev Tadilatı</span>
-            <span class="text-[11px] text-[#756E65]">Anahtar Teslim Komple Daire Renovasyonu</span>
-          </a>
-          <a href="/izmir-cam-balkon-sistemleri/" class="block py-2 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-medium" @click="mobileOpen = false">
-            <span class="font-bold block text-[#15231C]">Cam Balkon</span>
-            <span class="text-[11px] text-[#756E65]">Katlanır & Isıcamlı Balkon Sistemleri</span>
-          </a>
-          <a href="/kahve-kosesi-modelleri/" class="block py-2 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-medium" @click="mobileOpen = false">
-            <span class="font-bold block text-[#15231C]">Kahve Köşesi</span>
-            <span class="text-[11px] text-[#756E65]">18 mm E1 MDF · Evsel &amp; Ticari Özel Ölçü Bar Üniteleri</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- MODELLER Accordion -->
-      <div class="border-b border-[#E5E2DA]/80 pb-1.5">
-        <button 
-          type="button" 
-          class="w-full flex items-center justify-between py-2.5 px-3 rounded-lg hover:bg-[#F3EFEA] text-left"
-          @click="accModeller = !accModeller"
-          :aria-expanded="accModeller"
-        >
-          <span class="font-bold">MODELLER (450+ ARŞİV · 137 ÖZEL)</span>
-          <svg class="w-4 h-4 text-[#C5A880] transition-transform duration-200" :class="accModeller ? 'rotate-180' : ''" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div x-show="accModeller" class="pl-4 pr-2 py-1.5 space-y-1.5 text-xs text-[#4A443D] border-l-2 border-[#C5A880] ml-3 mt-1" style="display: none;">
-          <a href="/izmir-mutfak-dolabi-imalati/" class="block py-1.5 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-bold flex justify-between items-center" @click="mobileOpen = false">
-            <span>Mutfak Modelleri</span>
-            <span class="text-[11px] text-[#756E65] font-normal">15 Model</span>
-          </a>
-          <a href="/salon-modelleri/" class="block py-1.5 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-bold flex justify-between items-center" @click="mobileOpen = false">
-            <span>Salon Modelleri</span>
-            <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-          </a>
-          <a href="/yatak-odasi-modelleri/" class="block py-1.5 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-bold flex justify-between items-center" @click="mobileOpen = false">
-            <span>Yatak Odası Modelleri</span>
-            <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-          </a>
-          <a href="/genc-odasi-modelleri/" class="block py-1.5 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-bold flex justify-between items-center" @click="mobileOpen = false">
-            <span>Genç Odası Modelleri</span>
-            <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-          </a>
-          <a href="/cocuk-odasi-modelleri/" class="block py-1.5 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-bold flex justify-between items-center" @click="mobileOpen = false">
-            <span>Çocuk Odası Modelleri</span>
-            <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-          </a>
-          <a href="/camasir-odasi-modelleri/" class="block py-1.5 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-bold flex justify-between items-center" @click="mobileOpen = false">
-            <span>Çamaşır Odası Modelleri</span>
-            <span class="text-[11px] text-[#756E65] font-normal">Koleksiyon</span>
-          </a>
-          <a href="/tasarimlar/" class="block py-1.5 px-2 hover:bg-[#F3EFEA] rounded hover:text-[#006039] font-normal border-t border-[#E5E2DA] pt-2" @click="mobileOpen = false">450+ Genel Arşiv · 137 Tescilli Özel Koleksiyon</a>
-        </div>
-      </div>
-
-      <!-- YAPILAN İŞLER -->
-      <a 
-        href="/yapilan-isler/" 
-        class="py-2.5 px-3 rounded-lg hover:bg-[#F3EFEA] hover:text-[#006039] transition font-bold"
-        @click="mobileOpen = false"
-      >
-        YAPILAN İŞLER (REFERANSLAR)
-      </a>
-
-      <!-- TİCARİ PROJELER -->
-      <a 
-        href="/projelendirme/" 
-        class="py-2.5 px-3 rounded-lg bg-[#F3EFEA] text-[#15231C] hover:bg-[#EAE4DC] transition font-bold flex items-center justify-between"
-        @click="mobileOpen = false"
-      >
-        <span>TİCARİ PROJELER & FIT-OUT</span>
-        <span class="px-2 py-0.5 bg-[#C5A880] text-white text-[10px] rounded font-bold">B2B</span>
-      </a>
-
-      <!-- HAKKIMIZDA -->
-      <a 
-        href="/hakkimizda/" 
-        class="py-2.5 px-3 rounded-lg hover:bg-[#F3EFEA] hover:text-[#006039] transition font-bold"
-        @click="mobileOpen = false"
-      >
-        HAKKIMIZDA (28 YILLIK ATÖLYE)
-      </a>
-
-      <!-- İkincil Bağlantılar (Showroom & İletişim) -->
-      <div class="pt-3 border-t border-[#E5E2DA] space-y-2 text-xs">
-        <a href="/iletisim/" class="block py-2 px-3 text-[#4A443D] hover:text-[#15231C] font-medium" @click="mobileOpen = false">
-          📍 Showroom & Atölye: Buca / İzmir
-        </a>
-        <a href="tel:+905324261788" class="block py-2 px-3 text-[#15231C] font-bold bg-[#F3EFEA] rounded-lg">
-          📞 0532 426 17 88 — Tek Hat Ara
-        </a>
-      </div>
-
-      <!-- Mobil Menü İçi CTA Butonu -->
-      <div class="pt-2">
-        <a 
-          href={waCtaUrl} 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          class="w-full py-3 bg-[#006039] hover:bg-[#00482B] text-white font-bold text-center rounded-lg block uppercase text-xs tracking-wider border border-[#C5A880]/50 shadow-md"
-          data-track="cta_click"
-          data-category="mobile_menu_cta"
-        >
-          WhatsApp ile 3D Keşif İste →
-        </a>
-      </div>
-
-    </nav>
-  </div>
-
 </header>
 
-<!-- ===================================================================== -->
-<!-- 4. MOBİL ALT SABİT AKSİYON BARI (Telefonla Ara + WhatsApp Teklif Al)    -->
-<!-- ===================================================================== -->
-<div class="xl:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#FAF9F6]/95 backdrop-blur-md border-t border-[#E5E2DA] px-3 py-2 shadow-[0_-4px_16px_rgba(0,0,0,0.06)] flex items-center justify-between gap-2.5">
-  <!-- Telefonla Ara -->
-  <a 
-    href="tel:+905324261788" 
-    class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 bg-[#F3EFEA] hover:bg-[#EAE4DC] text-[#15231C] text-xs font-bold rounded-lg border border-[#E5E2DA] transition active:scale-95"
-    data-track="contact_start"
-    data-category="mobil_alt_bar"
-    data-type="telefon_ara"
-  >
-    <svg class="w-3.5 h-3.5 text-[#006039] fill-current" viewBox="0 0 24 24">
-      <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.44-5.15-3.75-6.59-6.59l1.97-1.57c.28-.27.36-.67.25-1.02A11.36 11.36 0 019 4.31a1 1 0 00-1-1H4.5c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/>
-    </svg>
+<!-- Minimal Frosted Mobile Bottom Bar -->
+<div class="p-mobile-bar" role="region" aria-label="Hızlı İletişim">
+  <a href="tel:+905324261788" class="p-mobile-bar-call" data-type="mobile_bar_phone">
     <span>0532 426 17 88</span>
   </a>
-
-  <!-- WhatsApp Teklif Al -->
-  <a 
-    href={waCtaUrl} 
-    target="_blank" 
-    rel="noopener noreferrer" 
-    class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 bg-[#006039] hover:bg-[#00482B] text-white text-xs font-bold rounded-lg border border-[#C5A880]/50 transition active:scale-95 shadow-sm"
-    data-track="cta_click"
-    data-category="mobil_alt_bar"
-    data-type="whatsapp_teklif"
-  >
-    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.075-1.115-.06-.275-.088-.63-.223-1.096-.425-1.986-.86-3.274-2.871-3.373-3.003-.099-.133-.804-1.072-.804-2.044 0-.972.508-1.45.69-1.65.182-.2.398-.25.53-.25.133 0 .265.001.382.007.123.006.288-.047.45.344.167.404.57 1.391.62 1.492.05.101.083.22.016.353-.066.133-.1.216-.199.332-.099.117-.208.261-.297.351-.099.099-.202.207-.087.404.116.198.514.849 1.103 1.374.757.675 1.396.884 1.595.983.199.099.315.083.431-.05.116-.134.498-.58.63-.779.133-.199.265-.166.448-.099.182.066 1.157.546 1.356.645.199.1.332.15.381.233.05.083.05.479-.094.884z"/>
-    </svg>
-    <span>WhatsApp Teklif</span>
+  <a href={waCtaUrl} target="_blank" rel="noopener noreferrer" class="p-mobile-bar-wa" data-type="mobile_bar_whatsapp">
+    <span>{isEn ? "WhatsApp" : "WhatsApp Keşif"}</span>
   </a>
 </div>
 
-<!-- GTM & GA4 Navigasyon Telemetri Scripti (yalnızca nav_click; tel:/wa.me olayları Layout'ta merkezi tekilleştirilir) -->
 <script is:inline>
   document.addEventListener("DOMContentLoaded", () => {
-    const trackElements = document.querySelectorAll("[data-track='nav_click']");
-    trackElements.forEach((el) => {
+    document.querySelectorAll("[data-track='nav_click']").forEach((el) => {
       el.addEventListener("click", () => {
         const category = el.getAttribute("data-category") || "";
         const label = el.getAttribute("data-label") || el.textContent.trim().slice(0, 30);
         if (typeof window.__ymEmitEvent === "function") {
-          window.__ymEmitEvent("nav_click", {
-            menu_category: category,
-            interaction_label: label
-          });
-        } else if (typeof window.gtag === "function") {
-          window.gtag("event", "nav_click", {
-            menu_category: category,
-            interaction_label: label,
-            page_path: window.location.pathname
-          });
+          window.__ymEmitEvent("nav_click", { menu_category: category, interaction_label: label });
         }
       });
     });
